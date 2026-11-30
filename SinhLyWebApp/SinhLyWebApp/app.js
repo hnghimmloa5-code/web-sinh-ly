@@ -322,7 +322,6 @@ function submit() {
 }
 
 document.querySelectorAll('.hotspot').forEach(b => b.addEventListener('click', () => pick(b.dataset.ch)));
-  document.getElementById('hdr-chap').textContent = `CHƯƠNG ${c.num} — ${c.title.toUpperCase()}`;
   document.getElementById('watermark').textContent = c.en;
   document.getElementById('sum-tag').textContent = c.tag;
   document.getElementById('sum-title').textContent = c.title;
@@ -512,4 +511,3 @@ document.getElementById('btn-retry-wrong-res').addEventListener('click', startWr
 const btn3d = document.getElementById('btn-sim-3d');
 if (btn3d) btn3d.addEventListener('click', () => window.openSim3D && window.openSim3D(activeCode));
 init();
-
