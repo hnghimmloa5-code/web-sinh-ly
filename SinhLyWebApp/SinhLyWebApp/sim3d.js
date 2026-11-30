@@ -420,7 +420,7 @@
   function selectModel(subIdx) {
     currentSub = subIdx;
     currentPhase = 0;
-    const list = LIBRARY.TIM_MACH && LIBRARY[currentCode] ? LIBRARY[currentCode] : LIBRARY.TIM_MACH;
+    const list = Object.getOwnPropertyDescriptor(LIBRARY, currentCode)?.value || LIBRARY.TIM_MACH;
     const model = list.at(subIdx) || list.at(0);
 
     document.querySelectorAll('#sim3d-models button').forEach((b, i) => {
