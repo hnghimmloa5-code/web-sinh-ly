@@ -4,7 +4,7 @@
   let canvas, ctx, offCanvas, offCtx, animId;
   let rotX = 0.08, rotY = -0.12, targetRotX = 0.08, targetRotY = -0.12;
   let scale = 1.0, targetScale = 1.0, panX = 0, panY = 0, targetPanX = 0, targetPanY = 0;
-  let isDrag = false, startX = 0, startY = 0;
+  let isDrag = false, startX = 0, startY = 0, isPaused = false;
   let meshCols = 96, meshRows = 56, gridPts = [], imgReady = false;
 
   function getList(code) {
@@ -48,8 +48,6 @@
     return { px: w / 2 + panX + x1 * s, py: h / 2 + panY + y2 * s };
   }
 
-  let isPaused = false;
-
   function drawBioCell(px, py, rx, ry, angle, c1, c2, glow) {
     ctx.save();
     ctx.translate(px, py);
@@ -68,7 +66,6 @@
   function renderPhysiologyOverlay(time, w, h, gx, gy, imgName) {
     const t = time * 0.001;
 
-    // === 1. HỆ MÁU ===
     if (imgName.includes('bach_cau')) {
       if (currentPhase === 0) {
         const c = (t * 0.35) % 1;
@@ -105,8 +102,6 @@
       }
       return;
     }
-
-    // === 2. TIM MẠCH ===
     if (imgName.includes('ap_thu_cam_the')) {
       for (let i = 0; i < 6; i++) {
         const c = (t * 0.75 + i * 0.16) % 1;
@@ -142,8 +137,6 @@
       drawBioCell(p.px, p.py, 9, 9, 0, '#fef08a', '#eab308', true);
       return;
     }
-
-    // === 3. HÔ HẤP ===
     if (imgName.includes('co_hoanh')) {
       const breath = Math.sin(t * 2.2) * 22;
       const pDia = project3D(gx, gy + 15 + breath, 36, w, h);
@@ -160,8 +153,6 @@
       }
       return;
     }
-
-    // === 4. TIÊU HÓA ===
     if (currentCode === 'TIEU_HOA') {
       for (let i = 0; i < 6; i++) {
         const c = (t * 0.5 + i * 0.16) % 1;
@@ -173,8 +164,6 @@
       }
       return;
     }
-
-    // === 5. TIẾT NIỆU ===
     if (currentCode === 'TIET_NIEU') {
       for (let i = 0; i < 6; i++) {
         const c = (t * 0.55 + i * 0.16) % 1;
@@ -185,8 +174,6 @@
       }
       return;
     }
-
-    // === 6. NỘI TIẾT ===
     if (currentCode === 'NOI_TIET') {
       for (let i = 0; i < 6; i++) {
         const c = (t * 0.55 + i * 0.16) % 1;
@@ -197,8 +184,6 @@
       }
       return;
     }
-
-    // === 7. SINH DỤC ===
     if (currentCode === 'SINH_DUC') {
       const c = (t * 0.4) % 1;
       const pOvum = project3D(gx - 35 + c * 75, gy - Math.sin(c * Math.PI) * 18, 36, w, h);
@@ -210,8 +195,49 @@
       }
       return;
     }
+    if (imgName.includes('co_co') && currentPhase === 2) {
+      const slide = (0.5 + 0.5 * Math.sin(t * 2.5)) * 26;
+      const pL = project3D(gx - 42 + slide, gy, 36, w, h);
+      const pR = project3D(gx + 42 - slide, gy, 36, w, h);
+      drawBioCell(pL.px, pL.py, 15, 5, 0, '#38bdf8', '#0369a1', true);
+      drawBioCell(pR.px, pR.py, 15, 5, 0, '#38bdf8', '#0369a1', true);
+    } else {
+      for (let k = 0; k < 5; k++) {
+        const step = ((t * 0.9 + k * 0.2) % 1);
+        const cx = currentPhase === 0 ? gx - 50 + Math.floor(step * 4) * 28 : gx + Math.sin(k * 2) * 18;
+        const cy = currentPhase === 0 ? gy : gy - 32 + step * 68;
+        const p = project3D(cx, cy, 36, w, h);
+        drawBioCell(p.px, p.py, 5.5, 5.5, 0, '#fef08a', '#d97706', true);
+      }
+    }
+  }
 
-    // === 8. THẦN KINH – CƠ ===
+  function renderMesh3D(t) {
+    animId = requestAnimationFrame(renderMesh3D);
+    const box = document.getElementById('sim3d-canvas');
+    if (!box || !canvas) return;
+    const w = canvas.width = box.clientWidth || 640;
+    const h = canvas.height = box.clientHeight || 350;
+
+    rotX += (targetRotX - rotX) * 0.12;
+    rotY += (targetRotY - rotY) * 0.12;
+    scale += (targetScale - scale) * 0.12;
+    panX += (targetPanX - panX) * 0.12;
+        drawBioCell(p.px, p.py, 6, 6, 0, imgName.includes('camp') ? '#c084fc' : '#fef08a', '#6b21a8', true);
+      }
+      return;
+    }
+    if (currentCode === 'SINH_DUC') {
+      const c = (t * 0.4) % 1;
+      const pOvum = project3D(gx - 35 + c * 75, gy - Math.sin(c * Math.PI) * 18, 36, w, h);
+      drawBioCell(pOvum.px, pOvum.py, 11, 11, 0, '#f472b6', '#be185d', true);
+      for (let s = 0; s < 4; s++) {
+        const sc = (t * 0.7 + s * 0.25) % 1;
+        const pSp = project3D(gx - 45 + sc * 85, gy + (s - 1.5) * 10 + Math.sin(t * 10 + s) * 3, 35, w, h);
+        drawBioCell(pSp.px, pSp.py, 6, 3, 0, '#fef08a', '#ca8a04', true);
+      }
+      return;
+    }
     if (imgName.includes('co_co') && currentPhase === 2) {
       const slide = (0.5 + 0.5 * Math.sin(t * 2.5)) * 26;
       const pL = project3D(gx - 42 + slide, gy, 36, w, h);
@@ -293,40 +319,6 @@
       ctx.beginPath();
       ctx.arc(gp.px, gp.py, pulse, 0, Math.PI * 2);
       ctx.stroke();
-      ctx.restore();
-    }
-  }
-
-  function loadReliefModel(basePath) {
-    const box = document.getElementById('sim3d-canvas');
-    imgReady = false;
-    cancelAnimationFrame(animId);
-    box.innerHTML = `
-      <div style="position:relative;width:100%;height:100%;overflow:hidden">
-        <canvas id="relief-canvas" style="width:100%;height:100%;display:block;cursor:grab;touch-action:none"></canvas>
-        <div id="relief-missing" style="display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;color:#94a3b8;gap:8px;background:#050a14">
-          <strong style="color:#38bdf8;font-size:15px">🖼️ Chưa tìm thấy ảnh nguồn để dựng khối 3D</strong>
-          <span style="font-size:13px">Hãy chép ảnh vào thư mục:<br><code style="color:#fbbf24">SinhLyWebApp/SinhLyWebApp/${basePath}.png</code></span>
-        </div>
-        <div style="position:absolute;top:10px;right:10px;display:flex;gap:6px;z-index:10">
-          <button id="btn-z-in" class="btn-ghost" style="padding:4px 10px;background:rgba(15,23,42,.85)">➕</button>
-          <button id="btn-z-out" class="btn-ghost" style="padding:4px 10px;background:rgba(15,23,42,.85)">➖</button>
-      const gx = (ph.x / 100 - 0.5) * 340;
-      const gy = (ph.y / 100 - 0.5) * 195;
-      const gp = project3D(gx, gy, 32, w, h);
-      const pulse = 14 + 5 * Math.sin(t * 0.006);
-      ctx.save();
-      ctx.strokeStyle = '#facc15';
-      ctx.lineWidth = 2.5;
-      ctx.shadowColor = '#facc15';
-      ctx.shadowBlur = 16;
-      ctx.beginPath();
-      ctx.arc(gp.px, gp.py, pulse, 0, Math.PI * 2);
-      ctx.stroke();
-      ctx.fillStyle = '#fef08a';
-      ctx.beginPath();
-      ctx.arc(gp.px, gp.py, 5, 0, Math.PI * 2);
-      ctx.fill();
       ctx.restore();
     }
   }
@@ -436,4 +428,12 @@
     cancelAnimationFrame(animId);
     document.getElementById('sim3d-modal').classList.add('hidden');
   });
+
+  const btnPause = document.getElementById('btn-3d-pause');
+  if (btnPause) {
+    btnPause.onclick = function () {
+      isPaused = !isPaused;
+      this.textContent = isPaused ? '▶ Tiếp tục' : '⏸ Tạm dừng';
+    };
+  }
 })();
