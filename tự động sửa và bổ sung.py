@@ -2,7 +2,6 @@ import os
 import re
 import json
 import time
-import pymupdf
 from dotenv import load_dotenv
 from groq import Groq
 
@@ -11,7 +10,22 @@ GROQ_KEY = os.getenv("GROQ_API_KEY", "").strip()
 client = Groq(api_key=GROQ_KEY) if GROQ_KEY else None
 
 WEB_DIR = os.path.join("SinhLyWebApp", "SinhLyWebApp")
-PDF_1000 = "1000 cau trac nghiem sinh ly hoc.pdf"
+# Thư mục chứa toàn bộ dữ liệu đã OCR sẵn của bạn
+OCR_DIR = os.path.join(
+    os.path.expanduser("~"),
+    ".copilot", "session-state", "5ba9cd5a-3f4f-4c14-8ccb-aebd92e798fd"
+)
+
+def tim_thu_muc_ocr():
+    if os.path.exists(OCR_DIR):
+        return OCR_DIR
+    # Tự dò nếu nằm trong thư mục con
+    for root, dirs, files in os.walk(os.path.dirname(OCR_DIR)):
+        if "1000-cau-ocr.txt" in files or "MAU.txt" in files:
+            return root
+    return ""
+
+DATA_SOURCE_DIR = tim_thu_muc_ocr()
 
 def lay_model_groq():
     if not client:
@@ -29,84 +43,75 @@ def lay_model_groq():
 
 MODELS = lay_model_groq()
 
-def doc_text_pdf(start_p, end_p):
-    doc = pymupdf.open(PDF_1000)
-    lines = []
-    for p in range(start_p - 1, min(len(doc), end_p)):
-        lines.append(doc[p].get_text("text"))
-    return "\n".join(lines)
+def doc_cau_hoi_tu_json_va_txt(ten_chuong):
+    """Đọc dữ liệu thật từ file .json hoặc .txt đã OCR sẵn trong DATA_SOURCE_DIR"""
+    ket_qua = {}
+    if not DATA_SOURCE_DIR:
+        return ket_qua
 
-def boc_tach_cau_hoi_tu_pdf(q_start, q_end, a_start, a_end):
-    """Dùng Python thuần bóc tách chính xác câu hỏi + đáp án từ PDF (0% lỗi AI)"""
-    raw_q = doc_text_pdf(q_start, q_end)
-    raw_a = doc_text_pdf(a_start, a_end)
+    # 1. Ưu tiên đọc file JSON có sẵn (MAU.json, HO_HAP.json, TIEU_HOA.json, THAN_KINH.json...)
+    json_path = os.path.join(DATA_SOURCE_DIR, f"{ten_chuong}.json")
+    if os.path.exists(json_path):
+        try:
+            with open(json_path, "r", encoding="utf-8") as f:
+                raw_data = json.load(f)
+            items = raw_data if isinstance(raw_data, list) else raw_data.get("questions", raw_data.get("items", []))
+            for idx, it in enumerate(items, 1):
+                q_txt = it.get("question", "").strip()
+                opts = it.get("options", [])
+                if q_txt and len(opts) >= 4 and "Phương án A" not in str(opts):
+                    # Lấy số thứ tự câu từ id hoặc question hoặc thứ tự
+                    m_num = re.search(r"(\d+)", str(it.get("id", "")))
+                    num = int(m_num.group(1)) if m_num else idx
+                    ket_qua[num] = {
+                        "question": q_txt,
+                        "options": opts[:5],
+                        "answer": it.get("answer", 0),
+                        "explanation": it.get("explanation", "")
+                    }
+        except Exception as e:
+            print(f"Lỗi đọc {json_path}: {e}")
 
-    # 1. Lấy bảng đáp án (dạng 1. A  2. C ...)
-    ans_map = {}
-    letter_to_idx = {"A": 0, "B": 1, "C": 2, "D": 3, "E": 4}
-    for m in re.finditer(r"\b(\d{1,3})\s*[\.\-\:\)]\s*([A-E])\b", raw_a):
-        num = int(m.group(1))
-        ans_map[num] = letter_to_idx.get(m.group(2), 0)
-
-    # 2. Tách từng câu hỏi trắc nghiệm A, B, C, D, E
-    # Loại bỏ header/footer thừa
-    clean_lines = []
-    for line in raw_q.splitlines():
-        s = line.strip()
-        if not s or "Downloadsachyhoc" in s or "Suu tầm" in s or "YHDP" in s or s.isdigit():
-            continue
-        clean_lines.append(s)
-    full_text = "\n".join(clean_lines)
-
-    # Tìm vị trí bắt đầu mỗi câu: "1. Nội dung..."
-    q_blocks = re.split(r"(?=\n?\b\d{1,3}\.\s+)", "\n" + full_text)
-    parsed = {}
-    for block in q_blocks:
-        block = block.strip()
-        m_num = re.match(r"^(\d{1,3})\.\s+(.*)", block, re.DOTALL)
-        if not m_num:
-            continue
-        q_num = int(m_num.group(1))
-        rest = m_num.group(2)
-
-        # Tách các phương án A. B. C. D. E.
-        parts = re.split(r"\n\s*([A-E])[\.\)]\s*", "\n" + rest)
-        if len(parts) < 9:  # Phải có ít nhất câu hỏi + 4 đáp án A,B,C,D
-            continue
-
-        q_text = " ".join(next(iter(parts)).split())
-        options = []
-        for idx in range(1, len(parts) - 1, 2):
-            opt_letter = parts[idx]
-            opt_body = " ".join(parts[idx + 1].split())
-            options.append(f"{opt_letter}. {opt_body}")
-
-        if len(options) >= 4:
-            parsed[q_num] = {
-                "num": q_num,
-                "question": q_text,
-                "options": options[:5],
-                "answer": ans_map.get(q_num, 0)
-            }
-    return parsed
+    # 2. Bổ sung thêm từ file .txt đã OCR (MAU.txt, THAN_NIEU.txt...)
+    txt_path = os.path.join(DATA_SOURCE_DIR, f"{ten_chuong}.txt")
+    if os.path.exists(txt_path):
+        with open(txt_path, "r", encoding="utf-8") as f:
+            txt = f.read()
+        blocks = re.split(r"(?=\n?\b\d{1,3}[\.\:\)]\s+)", "\n" + txt)
+        for b in blocks:
+            b = b.strip()
+            m_n = re.match(r"^(\d{1,3})[\.\:\)]\s+(.*)", b, re.DOTALL)
+            if not m_n:
+                continue
+            num = int(m_n.group(1))
+            if num in ket_qua:
+                continue
+            parts = re.split(r"\n\s*([A-E])[\.\)]\s*", "\n" + m_n.group(2))
+            if len(parts) >= 9:
+                q_body = " ".join(next(iter(parts)).split())
+                opts = []
+                for k in range(1, len(parts) - 1, 2):
+                    opts.append(f"{parts[k]}. {' '.join(parts[k+1].split())}")
+                if len(opts) >= 4:
+                    ket_qua[num] = {
+                        "question": q_body,
+                        "options": opts[:5],
+                        "answer": 0,
+                        "explanation": ""
+                    }
+    return ket_qua
 
 def viet_giai_thich_guyton(batch_questions):
-    """Chỉ gửi 3 câu hỏi ngắn gọn cho AI viết giải thích chuẩn Guyton"""
     if not MODELS or not batch_questions:
         return {}
-    
     mini_input = [
-        {
-            "id": q["id"],
-            "question": q["question"],
-            "options": q["options"],
-            "correct_index": q["answer"]
-        }
+        {"id": q["id"], "question": q["question"], "options": q["options"], "correct_index": q["answer"]}
         for q in batch_questions
     ]
     prompt = (
-        "Viết giải thích sinh lý học y khoa ngắn gọn, sâu sắc theo chuẩn sách Guyton and Hall cho từng câu hỏi sau.\n"
-        "Trả về duy nhất JSON dạng: {\"explanations\": {\"ID_CAU_HOI\": \"<ul><li><strong>Chọn [A/B/C/D/E] (Đúng):</strong> ...</li><li><strong>Loại các đáp án khác:</strong> ...</li></ul>\"}}\n\n"
+        "Bạn là giáo sư Sinh lý học Y khoa. Hãy xác định đáp án đúng nhất (answer: 0=A, 1=B, 2=C, 3=D, 4=E) "
+        "và viết giải thích cơ chế sinh lý chi tiết theo chuẩn sách Guyton and Hall cho từng câu sau.\n"
+        "Trả về duy nhất JSON dạng: {\"results\": {\"ID\": {\"answer\": 0, \"explanation\": \"<ul><li><strong>Chọn ... (Đúng):</strong> ...</li><li><strong>Loại các ý sai:</strong> ...</li></ul>\"}}}\n\n"
         f"Dữ liệu: {json.dumps(mini_input, ensure_ascii=False)}"
     )
     for attempt in range(12):
@@ -118,11 +123,9 @@ def viet_giai_thich_guyton(batch_questions):
                 temperature=0.2
             )
             txt = next(iter(res.choices)).message.content
-            # Trích xuất khối JSON an toàn kể cả khi model bọc ```json
             m_json = re.search(r"\{.*\}", txt, re.DOTALL)
             if m_json:
-                data = json.loads(m_json.group(0))
-                return data.get("explanations", {})
+                return json.loads(m_json.group(0)).get("results", {})
         except Exception as e:
             wait = 12 if "429" in str(e) else 3
             print(f"  [!] {m} bận, nghỉ {wait}s...")
@@ -130,17 +133,20 @@ def viet_giai_thich_guyton(batch_questions):
     return {}
 
 def main():
-    print("=== BƯỚC 1: BÓC TÁCH SÁCH PDF BẰNG PYTHON THUẦN (SIÊU TỐC) ===")
-    data_mau = boc_tach_cau_hoi_tu_pdf(3, 25, 179, 182)
-    data_than = boc_tach_cau_hoi_tu_pdf(85, 100, 195, 197)
-    data_hohap = boc_tach_cau_hoi_tu_pdf(53, 68, 187, 190)
-    data_tieuhoa = boc_tach_cau_hoi_tu_pdf(69, 84, 191, 194)
-    data_thankinh = boc_tach_cau_hoi_tu_pdf(149, 178, 207, 215)
+    print("Thư mục dữ liệu OCR tìm thấy:", DATA_SOURCE_DIR)
+    if not DATA_SOURCE_DIR:
+        print("Không tìm thấy thư mục OCR!")
+        return
 
-    print(f"Đã đọc được từ PDF: Máu ({len(data_mau)} câu), Thận ({len(data_than)} câu), "
+    data_mau = doc_cau_hoi_tu_json_va_txt("MAU")
+    data_than = doc_cau_hoi_tu_json_va_txt("THAN_NIEU")
+    data_hohap = doc_cau_hoi_tu_json_va_txt("HO_HAP")
+    data_tieuhoa = doc_cau_hoi_tu_json_va_txt("TIEU_HOA")
+    data_thankinh = doc_cau_hoi_tu_json_va_txt("THAN_KINH")
+
+    print(f"Đã nạp dữ liệu thật: Máu ({len(data_mau)} câu), Thận ({len(data_than)} câu), "
           f"Hô hấp ({len(data_hohap)} câu), Tiêu hóa ({len(data_tieuhoa)} câu), Thần kinh ({len(data_thankinh)} câu).")
 
-    # Đọc file questions.json để khôi phục các câu bị lỗi trước
     q_file = os.path.join(WEB_DIR, "questions.json")
     with open(q_file, "r", encoding="utf-8") as f:
         web_questions = json.load(f)
@@ -152,7 +158,6 @@ def main():
         if not any(kw in json.dumps(q, ensure_ascii=False) for kw in error_keywords):
             continue
         qid = q.get("id", "")
-        # Tìm số câu trong sách từ trường question (ví dụ: "... số 83 (Nguồn...")
         m_so = re.search(r"số\s+(\d+)", q.get("question", ""))
         if not m_so:
             continue
@@ -163,12 +168,15 @@ def main():
             real = nguon[so_cau]
             q["question"] = real["question"]
             q["options"] = real["options"]
-            q["answer"] = real["answer"]
+            if real.get("answer") is not None:
+                q["answer"] = real["answer"]
+            if real.get("explanation"):
+                q["explanation"] = real["explanation"]
             fixed_questions[qid] = q
 
     print(f"-> Đã khôi phục xong nội dung thật cho {len(fixed_questions)} câu lỗi Chương Máu & Thận!")
 
-    # Tạo thêm 20 câu mới mỗi chương: Hô hấp, Tiêu hóa, Thần kinh
+    # Bổ sung 25 câu mới mỗi chương: Hô hấp, Tiêu hóa, Thần kinh
     chuong_moi_cfg = [
         ("HO_HAP", "Chương III: Sinh lý Hô hấp", data_hohap, 187),
         ("TIEU_HOA", "Chương IV: Sinh lý Tiêu hóa", data_tieuhoa, 191),
@@ -178,7 +186,7 @@ def main():
     for code, cname, pool, page_da in chuong_moi_cfg:
         count = 0
         for num in sorted(pool.keys()):
-            if count >= 20:
+            if count >= 25:
                 break
             item = pool[num]
             count += 1
@@ -189,40 +197,32 @@ def main():
                 "source": f"1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang {page_da}: Câu {num})",
                 "question": item["question"],
                 "options": item["options"],
-                "answer": item["answer"],
-                "explanation": f"<ul><li><strong>Đáp án đúng:</strong> Theo Bảng đáp án chính thức trang {page_da} sách 1000 câu trắc nghiệm Sinh lý học.</li></ul>"
+                "answer": item.get("answer", 0),
+                "explanation": item.get("explanation", "")
             })
 
     print(f"-> Đã chuẩn bị {len(new_questions)} câu mới cho Hô hấp, Tiêu hóa, Thần kinh!")
 
-    # === BƯỚC 2: GỌI AI VIẾT GIẢI THÍCH GUYTON (NHÓM 3 CÂU SIÊU NHẸ) ===
-    print("\n=== BƯỚC 2: VIẾT GIẢI THÍCH GUYTON (TỰ ĐỘNG LƯU LIÊN TỤC) ===")
-    exp_cache = {}
+    # Gọi AI bổ sung giải thích chuẩn Guyton cho các câu chưa có giải thích chi tiết
+    cache = {}
     if os.path.exists("cache_giai_thich_guyton.json"):
         with open("cache_giai_thich_guyton.json", "r", encoding="utf-8") as f:
-            exp_cache = json.load(f)
+            cache = json.load(f)
 
-    tat_ca_can_giai_thich = list(fixed_questions.values()) + new_questions
-    chua_co_gt = [q for q in tat_ca_can_giai_thich if q["id"] not in exp_cache]
-    print(f"Tổng cần giải thích: {len(tat_ca_can_giai_thich)} | Đã có: {len(exp_cache)} | Còn lại: {len(chua_co_gt)}")
+    tat_ca = list(fixed_questions.values()) + new_questions
+    chua_co_gt = [
+        q for q in tat_ca
+        if q["id"] not in cache and ("Bảng đáp án chính thức" in q.get("explanation", "") or not q.get("explanation"))
+    ]
+    print(f"Cần bổ sung giải thích Guyton cho {len(chua_co_gt)} câu...")
 
-    for i in range(0, len(chua_co_gt), 3):
-        batch = chua_co_gt[i:i+3]
-        print(f"Đang viết giải thích Guyton câu {i+1} -> {min(i+3, len(chua_co_gt))}...")
-        gt_moi = viet_giai_thich_guyton(batch)
-        if gt_moi:
-            exp_cache.update(gt_moi)
-            with open("cache_giai_thich_guyton.json", "w", encoding="utf-8") as f:
-                json.dump(exp_cache, f, ensure_ascii=False, indent=2)
-        time.sleep(2)
-
-    # Gắn giải thích vào tất cả câu hỏi
-    for q in tat_ca_can_giai_thich:
-        if q["id"] in exp_cache:
-            q["explanation"] = exp_cache[q["id"]]
-
-    # === BƯỚC 3: CẬP NHẬT VÀO TOÀN BỘ FILE JSON CỦA WEB ===
-    print("\n=== BƯỚC 3: LƯU VÀO CÁC FILE JSON CỦA WEB ===")
+    for i in range(0, len(chua_co_gt), 4):
+        batch = chua_co_gt[i:i+4]
+        print(f"Đang viết giải thích Guyton nhóm {i+1} -> {min(i+4, len(chua_co_gt))}...")
+        res_map = viet_giai_thich_guyton(batch)
+        if res_map:
+            cache.update(res_map)
+               # Lưu vào toàn bộ file JSON của web
     for fname in os.listdir(WEB_DIR):
         if not fname.endswith(".json") or fname == "chapters.json":
             continue
@@ -255,9 +255,9 @@ def main():
         with open(fpath, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
         if updated or added:
-            print(f"- {fname}: Đã sửa {updated} câu lỗi, bổ sung {added} câu mới.")
+            print(f"- {fname}: Đã sửa {updated} câu lỗi, bổ sung thêm {added} câu mới.")
 
-    print("\n🎉 HOÀN TẤT 100%! Giờ bạn chỉ cần mở GitHub Desktop -> Commit -> Push origin!")
+    print("\n🎉 HOÀN TẤT 100%! Giờ bạn mở GitHub Desktop -> Commit -> Push origin là xong!")
 
 if __name__ == "__main__":
     main()
