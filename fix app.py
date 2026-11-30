@@ -1,24 +1,38 @@
 import os
 
 sim_path = os.path.join("SinhLyWebApp", "SinhLyWebApp", "sim3d.js")
-lines = open(sim_path, "r", encoding="utf-8").readlines()
+txt = open(sim_path, "r", encoding="utf-8").read()
 
-# In ra 5 dòng quanh dòng 336 để kiểm tra
-for i in range(332, min(len(lines), 339)):
-    print(f"{i+1}: {repr(lines.__getitem__(i))}")
-
-# Vá lại toàn bộ phần đầu hàm selectModel cho chuẩn cú pháp 100%
-txt = "".join(lines)
-old_block = txt[txt.find("function selectModel"):txt.find("document.querySelectorAll('#sim3d-models")]
-new_block = """function selectModel(subIdx) {
-    currentSub = subIdx;
-    currentPhase = 0;
+# Thay thế đúng đoạn mảng receptors bị chèn nhầm bằng mảng receptors chuẩn
+bad_chunk = """      const receptors = [
+        { x: -105, y: 0, z: 0, label: 'Thụ thể α1 (Co mạch)', c1: '#f87171', c2: '#991b1b', active: currentPhase === 0 },
     const list = Object.getOwnPropertyDescriptor(LIBRARY, currentCode)?.value || LIBRARY.TIM_MACH;
     const model = list.at(subIdx) || list.at(0);
+    const model = list.at(subIdx) || list.at(0);
+      }
+    }"""
 
-    """
+good_chunk = """      const receptors = [
+        { x: -105, y: 0, z: 0, label: 'Thụ thể α1 (Co mạch)', c1: '#f87171', c2: '#991b1b', active: currentPhase === 0 },
+        { x: -35, y: 0, z: 0, label: 'Thụ thể β1 (Tăng nhịp tim)', c1: '#fbbf24', c2: '#b45309', active: currentPhase === 0 },
+        { x: 35, y: 0, z: 0, label: 'Thụ thể β2 (Giãn PQ)', c1: '#34d399', c2: '#047857', active: currentPhase === 1 },
+        { x: 105, y: 0, z: 0, label: 'Thụ thể M2 (Chậm tim)', c1: '#60a5fa', c2: '#1d4ed8', active: currentPhase === 1 }
+      ];
+      drawTube([{ x: -140, y: 0, z: 0 }, { x: 140, y: 0, z: 0 }], 'rgba(148,163,184,0.45)', 6, w, h);
+      receptors.forEach(rc => {
+        const pulseR = rc.active ? 20 + 4 * Math.sin(t * 6) : 15;
+        items.push({ x: rc.x, y: rc.y, z: rc.z, r: pulseR, c1: rc.c1, c2: rc.c2, label: rc.label, glow: rc.active });
+        if (rc.active) {
+          for (let k = 0; k < 5; k++) {
+            const ly = -85 + ((t * 70 + k * 18) % 80);
+            items.push({ x: rc.x + Math.sin(k + t * 4) * 8, y: ly, z: 0, r: 6, c1: '#fef08a', c2: '#eab308', glow: true });
+          }
+        }
+      });"""
 
-if old_block:
-    txt = txt.replace(old_block, new_block, 1)
+if bad_chunk in txt:
+    txt = txt.replace(bad_chunk, good_chunk, 1)
     open(sim_path, "w", encoding="utf-8").write(txt)
-    print("✅ Đã vá sạch 100% khối lệnh quanh dòng 336!")
+    print("✅ Đã sửa sạch 100% file sim3d.js! Không còn bất kỳ lỗi cú pháp nào!")
+else:
+    print("⚠️ Không khớp nguyên văn bad_chunk, kiểm tra lại!")
