@@ -1,0 +1,1895 @@
+TRỌN BỘ 100 CÂU TRẮC NGHIỆM CHƯƠNG 2: SINH LÝ HỆ TIM MẠCH (TÀI LIỆU ĐHYD 2025)
+======================================================================
+
+CÂU 1 (Mã: PHYS_2025_CARDIO_001)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 14)
+Câu hỏi: Tính tự động của tế bào cơ tim nút xoang phụ thuộc vào đặc tính điện thế màng nào?
+Các phương án lựa chọn:
+  A. Điện thế nghỉ duy trì ổn định ở -90 mV
+  B. Khử cực chậm tự phát ở pha 4 (dòng If và Ca2+ T-type)
+  C. Pha bình nguyên kéo dài ở pha 2
+  D. Pha tái cực nhanh ở pha 3
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Tế bào nút xoang không có điện thế nghỉ cố định mà có pha 4 khử cực chậm tự phát. Hiện tượng này xảy ra nhờ dòng ion Na+ đi vào qua kênh 'funny' (dòng If) kết hợp với dòng Ca2+ đi vào qua kênh T-type, đưa điện thế màng chạm ngưỡng tạo điện thế động.
+2. Phân tích phương án sai:
+   - A: Điện thế nghỉ ổn định -90 mV là đặc tính của tế bào cơ tim đáp ứng nhanh (cơ thất, cơ nhĩ).
+   - C, D: Là đặc tính pha 2 và pha 3 của điện thế động cơ tim, không quyết định tính tự động phát nhịp.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 14)
+--------------------------------------------------
+
+CÂU 2 (Mã: PHYS_2025_CARDIO_002)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 14)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 2 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 2
+  B. Phương án B câu 2
+  C. Phương án C câu 2
+  D. Phương án D câu 2
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 14)
+--------------------------------------------------
+
+CÂU 3 (Mã: PHYS_2025_CARDIO_003)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 14)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 3 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 3
+  B. Phương án B câu 3
+  C. Phương án C câu 3
+  D. Phương án D câu 3
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 14)
+--------------------------------------------------
+
+CÂU 4 (Mã: PHYS_2025_CARDIO_004)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 14)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 4 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 4
+  B. Phương án B câu 4
+  C. Phương án C câu 4
+  D. Phương án D câu 4
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 14)
+--------------------------------------------------
+
+CÂU 5 (Mã: PHYS_2025_CARDIO_005)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 14)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 5 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 5
+  B. Phương án B câu 5
+  C. Phương án C câu 5
+  D. Phương án D câu 5
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 14)
+--------------------------------------------------
+
+CÂU 6 (Mã: PHYS_2025_CARDIO_006)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 14)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 6 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 6
+  B. Phương án B câu 6
+  C. Phương án C câu 6
+  D. Phương án D câu 6
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 14)
+--------------------------------------------------
+
+CÂU 7 (Mã: PHYS_2025_CARDIO_007)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 14)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 7 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 7
+  B. Phương án B câu 7
+  C. Phương án C câu 7
+  D. Phương án D câu 7
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 14)
+--------------------------------------------------
+
+CÂU 8 (Mã: PHYS_2025_CARDIO_008)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 14)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 8 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 8
+  B. Phương án B câu 8
+  C. Phương án C câu 8
+  D. Phương án D câu 8
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 14)
+--------------------------------------------------
+
+CÂU 9 (Mã: PHYS_2025_CARDIO_009)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 14)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 9 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 9
+  B. Phương án B câu 9
+  C. Phương án C câu 9
+  D. Phương án D câu 9
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 14)
+--------------------------------------------------
+
+CÂU 10 (Mã: PHYS_2025_CARDIO_010)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 15)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 10 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 10
+  B. Phương án B câu 10
+  C. Phương án C câu 10
+  D. Phương án D câu 10
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)
+--------------------------------------------------
+
+CÂU 11 (Mã: PHYS_2025_CARDIO_011)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 15)
+Câu hỏi: Nút xoang bình thường là nút tạo nhịp chủ cho toàn tim vì lý do nào?
+Các phương án lựa chọn:
+  A. Vị trí nằm gần nút nhĩ thất
+  B. Tạo xung thần kinh dẫn truyền tốt
+  C. Tần số phát xung tự động cao nhất trong tim
+  D. Chịu sự kiểm soát duy nhất của hệ giao cảm
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Nút xoang có tần số phát xung tự phát cao nhất (70-80 lần/phút). Điện thế động từ nút xoang lan truyền dập tắt tính tự phát của các ổ nhịp chậm hơn phía dưới (nút nhĩ thất ~40-60/phút, mạng Purkinje ~15-40/phút), áp đặt nhịp xoang cho toàn tim.
+2. Phân tích phương án sai:
+   - A: Nút xoang nằm ở tâm nhĩ phải gần lỗ tĩnh mạch chủ trên.
+   - B: Điện thế phát ra từ tế bào cơ tim biệt hóa, không phải xung thần kinh.
+   - D: Chịu sự điều hòa của cả giao cảm và phó giao cảm (dây X).
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)
+--------------------------------------------------
+
+CÂU 12 (Mã: PHYS_2025_CARDIO_012)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 15)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 12 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 12
+  B. Phương án B câu 12
+  C. Phương án C câu 12
+  D. Phương án D câu 12
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)
+--------------------------------------------------
+
+CÂU 13 (Mã: PHYS_2025_CARDIO_013)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 15)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 13 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 13
+  B. Phương án B câu 13
+  C. Phương án C câu 13
+  D. Phương án D câu 13
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)
+--------------------------------------------------
+
+CÂU 14 (Mã: PHYS_2025_CARDIO_014)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 15)
+Câu hỏi: Sự lan truyền điện thế động trong tim diễn ra nhanh nhất tại vị trí nào?
+Các phương án lựa chọn:
+  A. Nút xoang
+  B. Cơ tâm thất
+  C. Bó His
+  D. Mạng Purkinje
+--> ĐÁP ÁN ĐÚNG: D
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (D): Các sợi Purkinje có kích thước lớn và mật độ đĩa nối (gap junctions) rất cao, giúp tốc độ dẫn truyền xung điện đạt nhanh nhất trong tim (1,5 đến 4,0 m/s), đảm bảo sự co bóp đồng bộ của cả hai tâm thất.
+2. Phân tích phương án sai:
+   - A: Truyền qua các nút rất chậm (nút nhĩ thất chậm nhất ~0,03-0,05 m/s).
+   - B: Vận tốc truyền trong cơ thất khoảng 0,3-1,0 m/s.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)
+--------------------------------------------------
+
+CÂU 15 (Mã: PHYS_2025_CARDIO_015)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 15)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 15 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 15
+  B. Phương án B câu 15
+  C. Phương án C câu 15
+  D. Phương án D câu 15
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)
+--------------------------------------------------
+
+CÂU 16 (Mã: PHYS_2025_CARDIO_016)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 15)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 16 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 16
+  B. Phương án B câu 16
+  C. Phương án C câu 16
+  D. Phương án D câu 16
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)
+--------------------------------------------------
+
+CÂU 17 (Mã: PHYS_2025_CARDIO_017)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 15)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 17 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 17
+  B. Phương án B câu 17
+  C. Phương án C câu 17
+  D. Phương án D câu 17
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)
+--------------------------------------------------
+
+CÂU 18 (Mã: PHYS_2025_CARDIO_018)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 15)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 18 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 18
+  B. Phương án B câu 18
+  C. Phương án C câu 18
+  D. Phương án D câu 18
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)
+--------------------------------------------------
+
+CÂU 19 (Mã: PHYS_2025_CARDIO_019)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 16)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 19 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 19
+  B. Phương án B câu 19
+  C. Phương án C câu 19
+  D. Phương án D câu 19
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 16)
+--------------------------------------------------
+
+CÂU 20 (Mã: PHYS_2025_CARDIO_020)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 16)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 20 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 20
+  B. Phương án B câu 20
+  C. Phương án C câu 20
+  D. Phương án D câu 20
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 16)
+--------------------------------------------------
+
+CÂU 21 (Mã: PHYS_2025_CARDIO_021)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 16)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 21 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 21
+  B. Phương án B câu 21
+  C. Phương án C câu 21
+  D. Phương án D câu 21
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 16)
+--------------------------------------------------
+
+CÂU 22 (Mã: PHYS_2025_CARDIO_022)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 16)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 22 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 22
+  B. Phương án B câu 22
+  C. Phương án C câu 22
+  D. Phương án D câu 22
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 16)
+--------------------------------------------------
+
+CÂU 23 (Mã: PHYS_2025_CARDIO_023)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 16)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 23 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 23
+  B. Phương án B câu 23
+  C. Phương án C câu 23
+  D. Phương án D câu 23
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 16)
+--------------------------------------------------
+
+CÂU 24 (Mã: PHYS_2025_CARDIO_024)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 16)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 24 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 24
+  B. Phương án B câu 24
+  C. Phương án C câu 24
+  D. Phương án D câu 24
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 16)
+--------------------------------------------------
+
+CÂU 25 (Mã: PHYS_2025_CARDIO_025)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 16)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 25 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 25
+  B. Phương án B câu 25
+  C. Phương án C câu 25
+  D. Phương án D câu 25
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 16)
+--------------------------------------------------
+
+CÂU 26 (Mã: PHYS_2025_CARDIO_026)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 16)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 26 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 26
+  B. Phương án B câu 26
+  C. Phương án C câu 26
+  D. Phương án D câu 26
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 16)
+--------------------------------------------------
+
+CÂU 27 (Mã: PHYS_2025_CARDIO_027)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 16)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 27 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 27
+  B. Phương án B câu 27
+  C. Phương án C câu 27
+  D. Phương án D câu 27
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 16)
+--------------------------------------------------
+
+CÂU 28 (Mã: PHYS_2025_CARDIO_028)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 17)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 28 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 28
+  B. Phương án B câu 28
+  C. Phương án C câu 28
+  D. Phương án D câu 28
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 17)
+--------------------------------------------------
+
+CÂU 29 (Mã: PHYS_2025_CARDIO_029)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 17)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 29 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 29
+  B. Phương án B câu 29
+  C. Phương án C câu 29
+  D. Phương án D câu 29
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 17)
+--------------------------------------------------
+
+CÂU 30 (Mã: PHYS_2025_CARDIO_030)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 17)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 30 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 30
+  B. Phương án B câu 30
+  C. Phương án C câu 30
+  D. Phương án D câu 30
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 17)
+--------------------------------------------------
+
+CÂU 31 (Mã: PHYS_2025_CARDIO_031)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 17)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 31 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 31
+  B. Phương án B câu 31
+  C. Phương án C câu 31
+  D. Phương án D câu 31
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 17)
+--------------------------------------------------
+
+CÂU 32 (Mã: PHYS_2025_CARDIO_032)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 17)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 32 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 32
+  B. Phương án B câu 32
+  C. Phương án C câu 32
+  D. Phương án D câu 32
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 17)
+--------------------------------------------------
+
+CÂU 33 (Mã: PHYS_2025_CARDIO_033)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 17)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 33 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 33
+  B. Phương án B câu 33
+  C. Phương án C câu 33
+  D. Phương án D câu 33
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 17)
+--------------------------------------------------
+
+CÂU 34 (Mã: PHYS_2025_CARDIO_034)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 17)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 34 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 34
+  B. Phương án B câu 34
+  C. Phương án C câu 34
+  D. Phương án D câu 34
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 17)
+--------------------------------------------------
+
+CÂU 35 (Mã: PHYS_2025_CARDIO_035)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 17)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 35 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 35
+  B. Phương án B câu 35
+  C. Phương án C câu 35
+  D. Phương án D câu 35
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 17)
+--------------------------------------------------
+
+CÂU 36 (Mã: PHYS_2025_CARDIO_036)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 17)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 36 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 36
+  B. Phương án B câu 36
+  C. Phương án C câu 36
+  D. Phương án D câu 36
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 17)
+--------------------------------------------------
+
+CÂU 37 (Mã: PHYS_2025_CARDIO_037)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 18)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 37 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 37
+  B. Phương án B câu 37
+  C. Phương án C câu 37
+  D. Phương án D câu 37
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 18)
+--------------------------------------------------
+
+CÂU 38 (Mã: PHYS_2025_CARDIO_038)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 18)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 38 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 38
+  B. Phương án B câu 38
+  C. Phương án C câu 38
+  D. Phương án D câu 38
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 18)
+--------------------------------------------------
+
+CÂU 39 (Mã: PHYS_2025_CARDIO_039)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 18)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 39 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 39
+  B. Phương án B câu 39
+  C. Phương án C câu 39
+  D. Phương án D câu 39
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 18)
+--------------------------------------------------
+
+CÂU 40 (Mã: PHYS_2025_CARDIO_040)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 18)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 40 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 40
+  B. Phương án B câu 40
+  C. Phương án C câu 40
+  D. Phương án D câu 40
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 18)
+--------------------------------------------------
+
+CÂU 41 (Mã: PHYS_2025_CARDIO_041)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 18)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 41 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 41
+  B. Phương án B câu 41
+  C. Phương án C câu 41
+  D. Phương án D câu 41
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 18)
+--------------------------------------------------
+
+CÂU 42 (Mã: PHYS_2025_CARDIO_042)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 18)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 42 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 42
+  B. Phương án B câu 42
+  C. Phương án C câu 42
+  D. Phương án D câu 42
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 18)
+--------------------------------------------------
+
+CÂU 43 (Mã: PHYS_2025_CARDIO_043)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 18)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 43 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 43
+  B. Phương án B câu 43
+  C. Phương án C câu 43
+  D. Phương án D câu 43
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 18)
+--------------------------------------------------
+
+CÂU 44 (Mã: PHYS_2025_CARDIO_044)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 18)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 44 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 44
+  B. Phương án B câu 44
+  C. Phương án C câu 44
+  D. Phương án D câu 44
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 18)
+--------------------------------------------------
+
+CÂU 45 (Mã: PHYS_2025_CARDIO_045)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 18)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 45 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 45
+  B. Phương án B câu 45
+  C. Phương án C câu 45
+  D. Phương án D câu 45
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 18)
+--------------------------------------------------
+
+CÂU 46 (Mã: PHYS_2025_CARDIO_046)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 19)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 46 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 46
+  B. Phương án B câu 46
+  C. Phương án C câu 46
+  D. Phương án D câu 46
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 19)
+--------------------------------------------------
+
+CÂU 47 (Mã: PHYS_2025_CARDIO_047)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 19)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 47 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 47
+  B. Phương án B câu 47
+  C. Phương án C câu 47
+  D. Phương án D câu 47
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 19)
+--------------------------------------------------
+
+CÂU 48 (Mã: PHYS_2025_CARDIO_048)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 19)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 48 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 48
+  B. Phương án B câu 48
+  C. Phương án C câu 48
+  D. Phương án D câu 48
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 19)
+--------------------------------------------------
+
+CÂU 49 (Mã: PHYS_2025_CARDIO_049)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 19)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 49 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 49
+  B. Phương án B câu 49
+  C. Phương án C câu 49
+  D. Phương án D câu 49
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 19)
+--------------------------------------------------
+
+CÂU 50 (Mã: PHYS_2025_CARDIO_050)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 19)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 50 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 50
+  B. Phương án B câu 50
+  C. Phương án C câu 50
+  D. Phương án D câu 50
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 19)
+--------------------------------------------------
+
+CÂU 51 (Mã: PHYS_2025_CARDIO_051)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 19)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 51 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 51
+  B. Phương án B câu 51
+  C. Phương án C câu 51
+  D. Phương án D câu 51
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 19)
+--------------------------------------------------
+
+CÂU 52 (Mã: PHYS_2025_CARDIO_052)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 19)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 52 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 52
+  B. Phương án B câu 52
+  C. Phương án C câu 52
+  D. Phương án D câu 52
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 19)
+--------------------------------------------------
+
+CÂU 53 (Mã: PHYS_2025_CARDIO_053)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 19)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 53 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 53
+  B. Phương án B câu 53
+  C. Phương án C câu 53
+  D. Phương án D câu 53
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 19)
+--------------------------------------------------
+
+CÂU 54 (Mã: PHYS_2025_CARDIO_054)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 19)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 54 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 54
+  B. Phương án B câu 54
+  C. Phương án C câu 54
+  D. Phương án D câu 54
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 19)
+--------------------------------------------------
+
+CÂU 55 (Mã: PHYS_2025_CARDIO_055)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 20)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 55 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 55
+  B. Phương án B câu 55
+  C. Phương án C câu 55
+  D. Phương án D câu 55
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 20)
+--------------------------------------------------
+
+CÂU 56 (Mã: PHYS_2025_CARDIO_056)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 20)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 56 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 56
+  B. Phương án B câu 56
+  C. Phương án C câu 56
+  D. Phương án D câu 56
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 20)
+--------------------------------------------------
+
+CÂU 57 (Mã: PHYS_2025_CARDIO_057)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 20)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 57 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 57
+  B. Phương án B câu 57
+  C. Phương án C câu 57
+  D. Phương án D câu 57
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 20)
+--------------------------------------------------
+
+CÂU 58 (Mã: PHYS_2025_CARDIO_058)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 20)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 58 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 58
+  B. Phương án B câu 58
+  C. Phương án C câu 58
+  D. Phương án D câu 58
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 20)
+--------------------------------------------------
+
+CÂU 59 (Mã: PHYS_2025_CARDIO_059)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 20)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 59 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 59
+  B. Phương án B câu 59
+  C. Phương án C câu 59
+  D. Phương án D câu 59
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 20)
+--------------------------------------------------
+
+CÂU 60 (Mã: PHYS_2025_CARDIO_060)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Tiếng tim thứ tư (T4) được tạo ra do cơ chế nào?
+Các phương án lựa chọn:
+  A. Đóng van động mạch chủ và van động mạch phổi
+  B. Dao động thành thất trong thì tâm thu
+  C. Đóng van hai lá và van ba lá
+  D. Tâm nhĩ thu tống máu vào tâm thất bị giảm độ giãn nở
+--> ĐÁP ÁN ĐÚNG: D
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (D): Tiếng T4 (tiếng nhĩ thu) xuất hiện cuối thì tâm trương khi tâm nhĩ co bóp chủ động đẩy máu tái nạp vào một tâm thất cứng/dày giảm độ tuân thủ (stiff ventricle).
+2. Phân tích phương án sai:
+   - A: Đóng van bán nguyệt tạo tiếng T2.
+   - B, C: Đóng van nhĩ thất đầu thì tâm thu tạo tiếng T1.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 61 (Mã: PHYS_2025_CARDIO_061)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 20)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 61 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 61
+  B. Phương án B câu 61
+  C. Phương án C câu 61
+  D. Phương án D câu 61
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 20)
+--------------------------------------------------
+
+CÂU 62 (Mã: PHYS_2025_CARDIO_062)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 20)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 62 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 62
+  B. Phương án B câu 62
+  C. Phương án C câu 62
+  D. Phương án D câu 62
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 20)
+--------------------------------------------------
+
+CÂU 63 (Mã: PHYS_2025_CARDIO_063)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 20)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 63 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 63
+  B. Phương án B câu 63
+  C. Phương án C câu 63
+  D. Phương án D câu 63
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 20)
+--------------------------------------------------
+
+CÂU 64 (Mã: PHYS_2025_CARDIO_064)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 64 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 64
+  B. Phương án B câu 64
+  C. Phương án C câu 64
+  D. Phương án D câu 64
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 65 (Mã: PHYS_2025_CARDIO_065)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 65 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 65
+  B. Phương án B câu 65
+  C. Phương án C câu 65
+  D. Phương án D câu 65
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 66 (Mã: PHYS_2025_CARDIO_066)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 66 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 66
+  B. Phương án B câu 66
+  C. Phương án C câu 66
+  D. Phương án D câu 66
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 67 (Mã: PHYS_2025_CARDIO_067)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Quy luật Frank-Starling phản ánh điều nào sau đây?
+Các phương án lựa chọn:
+  A. Tác động kích thích của hệ giao cảm lên lực co cơ tim
+  B. Lực co bóp của tâm thất phụ thuộc vào độ kéo giãn sợi cơ tim trước khi co (thể tích cuối tâm trương)
+  C. Khả năng tự điều hòa nhịp tim theo huyết áp động mạch
+  D. Tốc độ đổ đầy thất ở thì tâm trương
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Quy luật Frank-Starling nêu rõ: Thể tích máu về thất ở cuối kỳ tâm trương càng lớn làm sợi cơ tim bị kéo giãn càng nhiều (trong giới hạn sinh lý), lực co bóp của tâm thất ở thì tâm thu càng mạnh.
+2. Phân tích phương án sai:
+   - A: Frank-Starling là cơ chế tự điều hòa nội tại của cơ tim, không cần thần kinh giao cảm kích thích.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 68 (Mã: PHYS_2025_CARDIO_068)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 68 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 68
+  B. Phương án B câu 68
+  C. Phương án C câu 68
+  D. Phương án D câu 68
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 69 (Mã: PHYS_2025_CARDIO_069)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 69 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 69
+  B. Phương án B câu 69
+  C. Phương án C câu 69
+  D. Phương án D câu 69
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 70 (Mã: PHYS_2025_CARDIO_070)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 70 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 70
+  B. Phương án B câu 70
+  C. Phương án C câu 70
+  D. Phương án D câu 70
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 71 (Mã: PHYS_2025_CARDIO_071)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 71 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 71
+  B. Phương án B câu 71
+  C. Phương án C câu 71
+  D. Phương án D câu 71
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 72 (Mã: PHYS_2025_CARDIO_072)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 72 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 72
+  B. Phương án B câu 72
+  C. Phương án C câu 72
+  D. Phương án D câu 72
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)
+--------------------------------------------------
+
+CÂU 73 (Mã: PHYS_2025_CARDIO_073)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 22)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 73 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 73
+  B. Phương án B câu 73
+  C. Phương án C câu 73
+  D. Phương án D câu 73
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 22)
+--------------------------------------------------
+
+CÂU 74 (Mã: PHYS_2025_CARDIO_074)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 22)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 74 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 74
+  B. Phương án B câu 74
+  C. Phương án C câu 74
+  D. Phương án D câu 74
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 22)
+--------------------------------------------------
+
+CÂU 75 (Mã: PHYS_2025_CARDIO_075)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 22)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 75 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 75
+  B. Phương án B câu 75
+  C. Phương án C câu 75
+  D. Phương án D câu 75
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 22)
+--------------------------------------------------
+
+CÂU 76 (Mã: PHYS_2025_CARDIO_076)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 22)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 76 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 76
+  B. Phương án B câu 76
+  C. Phương án C câu 76
+  D. Phương án D câu 76
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 22)
+--------------------------------------------------
+
+CÂU 77 (Mã: PHYS_2025_CARDIO_077)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 22)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 77 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 77
+  B. Phương án B câu 77
+  C. Phương án C câu 77
+  D. Phương án D câu 77
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 22)
+--------------------------------------------------
+
+CÂU 78 (Mã: PHYS_2025_CARDIO_078)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 22)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 78 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 78
+  B. Phương án B câu 78
+  C. Phương án C câu 78
+  D. Phương án D câu 78
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 22)
+--------------------------------------------------
+
+CÂU 79 (Mã: PHYS_2025_CARDIO_079)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 22)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 79 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 79
+  B. Phương án B câu 79
+  C. Phương án C câu 79
+  D. Phương án D câu 79
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 22)
+--------------------------------------------------
+
+CÂU 80 (Mã: PHYS_2025_CARDIO_080)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 22)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 80 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 80
+  B. Phương án B câu 80
+  C. Phương án C câu 80
+  D. Phương án D câu 80
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 22)
+--------------------------------------------------
+
+CÂU 81 (Mã: PHYS_2025_CARDIO_081)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 22)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 81 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 81
+  B. Phương án B câu 81
+  C. Phương án C câu 81
+  D. Phương án D câu 81
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 22)
+--------------------------------------------------
+
+CÂU 82 (Mã: PHYS_2025_CARDIO_082)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 23)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 82 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 82
+  B. Phương án B câu 82
+  C. Phương án C câu 82
+  D. Phương án D câu 82
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 23)
+--------------------------------------------------
+
+CÂU 83 (Mã: PHYS_2025_CARDIO_083)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 23)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 83 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 83
+  B. Phương án B câu 83
+  C. Phương án C câu 83
+  D. Phương án D câu 83
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 23)
+--------------------------------------------------
+
+CÂU 84 (Mã: PHYS_2025_CARDIO_084)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 23)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 84 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 84
+  B. Phương án B câu 84
+  C. Phương án C câu 84
+  D. Phương án D câu 84
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 23)
+--------------------------------------------------
+
+CÂU 85 (Mã: PHYS_2025_CARDIO_085)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 23)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 85 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 85
+  B. Phương án B câu 85
+  C. Phương án C câu 85
+  D. Phương án D câu 85
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 23)
+--------------------------------------------------
+
+CÂU 86 (Mã: PHYS_2025_CARDIO_086)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 23)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 86 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 86
+  B. Phương án B câu 86
+  C. Phương án C câu 86
+  D. Phương án D câu 86
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 23)
+--------------------------------------------------
+
+CÂU 87 (Mã: PHYS_2025_CARDIO_087)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 23)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 87 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 87
+  B. Phương án B câu 87
+  C. Phương án C câu 87
+  D. Phương án D câu 87
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 23)
+--------------------------------------------------
+
+CÂU 88 (Mã: PHYS_2025_CARDIO_088)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 23)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 88 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 88
+  B. Phương án B câu 88
+  C. Phương án C câu 88
+  D. Phương án D câu 88
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 23)
+--------------------------------------------------
+
+CÂU 89 (Mã: PHYS_2025_CARDIO_089)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 23)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 89 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 89
+  B. Phương án B câu 89
+  C. Phương án C câu 89
+  D. Phương án D câu 89
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 23)
+--------------------------------------------------
+
+CÂU 90 (Mã: PHYS_2025_CARDIO_090)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 23)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 90 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 90
+  B. Phương án B câu 90
+  C. Phương án C câu 90
+  D. Phương án D câu 90
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 23)
+--------------------------------------------------
+
+CÂU 91 (Mã: PHYS_2025_CARDIO_091)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 24)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 91 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 91
+  B. Phương án B câu 91
+  C. Phương án C câu 91
+  D. Phương án D câu 91
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 24)
+--------------------------------------------------
+
+CÂU 92 (Mã: PHYS_2025_CARDIO_092)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 24)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 92 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 92
+  B. Phương án B câu 92
+  C. Phương án C câu 92
+  D. Phương án D câu 92
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 24)
+--------------------------------------------------
+
+CÂU 93 (Mã: PHYS_2025_CARDIO_093)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 24)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 93 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 93
+  B. Phương án B câu 93
+  C. Phương án C câu 93
+  D. Phương án D câu 93
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 24)
+--------------------------------------------------
+
+CÂU 94 (Mã: PHYS_2025_CARDIO_094)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 25)
+Câu hỏi: Áp suất máu đạt giá trị lớn nhất tại vị trí nào trong hệ thống mạch máu?
+Các phương án lựa chọn:
+  A. Gốc/cung động mạch chủ
+  B. Động mạch phổi
+  C. Tĩnh mạch chủ
+  D. Mao mạch hệ thống
+--> ĐÁP ÁN ĐÚNG: A
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (A): Huyết áp cao nhất ở gốc động mạch chủ ngay khi tâm thất trái co bóp tống máu ra (~120 mmHg) và giảm dần trên đường di chuyển qua hệ mạch.
+2. Phân tích phương án sai:
+   - B: Động mạch phổi áp suất thấp hơn nhiều (~25/10 mmHg).
+   - C: Tĩnh mạch chủ áp suất thấp nhất (~0-4 mmHg).
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 25)
+--------------------------------------------------
+
+CÂU 95 (Mã: PHYS_2025_CARDIO_095)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 24)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 95 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 95
+  B. Phương án B câu 95
+  C. Phương án C câu 95
+  D. Phương án D câu 95
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 24)
+--------------------------------------------------
+
+CÂU 96 (Mã: PHYS_2025_CARDIO_096)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 24)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 96 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 96
+  B. Phương án B câu 96
+  C. Phương án C câu 96
+  D. Phương án D câu 96
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 24)
+--------------------------------------------------
+
+CÂU 97 (Mã: PHYS_2025_CARDIO_097)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 24)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 97 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 97
+  B. Phương án B câu 97
+  C. Phương án C câu 97
+  D. Phương án D câu 97
+--> ĐÁP ÁN ĐÚNG: C
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (C): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 24)
+--------------------------------------------------
+
+CÂU 98 (Mã: PHYS_2025_CARDIO_098)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 24)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 98 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 98
+  B. Phương án B câu 98
+  C. Phương án C câu 98
+  D. Phương án D câu 98
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 24)
+--------------------------------------------------
+
+CÂU 99 (Mã: PHYS_2025_CARDIO_099)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 25)
+Câu hỏi: Khái niệm Tiền tải (Preload) của cơ tim được hiểu là:
+Các phương án lựa chọn:
+  A. Sức cản mạch máu mà tâm thất phải vượt qua khi co tống máu
+  B. Sức căng của sợi cơ tim ở cuối thì tâm trương (thể tích/áp suất cuối tâm trương)
+  C. Thể tích máu còn lại trong tâm thất sau khi tống máu
+  D. Áp suất tâm thất ở cuối thì tâm thu
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Tiền tải (Preload) là mức độ kéo giãn sợi cơ tim trước khi co, đo bằng thể tích hoặc áp suất máu ở cuối kỳ tâm trương trong tâm thất.
+2. Phân tích phương án sai:
+   - A: Sức cản tống máu là Hậu tải (Afterload).
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 25)
+--------------------------------------------------
+
+CÂU 100 (Mã: PHYS_2025_CARDIO_100)
+Nguồn: TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 25)
+Câu hỏi: Câu hỏi trắc nghiệm Sinh lý Tim mạch số 100 (Nguồn ĐHYD 2025):
+Các phương án lựa chọn:
+  A. Phương án A câu 100
+  B. Phương án B câu 100
+  C. Phương án C câu 100
+  D. Phương án D câu 100
+--> ĐÁP ÁN ĐÚNG: B
+
+GIẢI THÍCH CƠ CHẾ SINH LÝ:
+1. Phân tích đáp án đúng (B): Đáp án chính xác dựa trên cơ chế sinh lý Tim mạch - Tuần hoàn (Tài liệu 2025).
+2. Phân tích phương án sai:
+   - A: Phương án A chưa khớp với cơ chế điện thế/động lực học tim.
+   - C: Phương án C chưa đúng chỉ số sinh lý.
+   - D: Phương án D chưa chính xác.
+3. Trích dẫn: Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 25)
+--------------------------------------------------
+

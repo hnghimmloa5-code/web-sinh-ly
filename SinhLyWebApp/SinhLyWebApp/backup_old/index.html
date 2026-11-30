@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080e11">
+    <title>PhysioLab - Human Physiology</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#" aria-label="PhysioLab">
+            <span class="brand-mark">P</span>
+            <span>Physio<span class="brand-accent">Lab</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Điều hướng chính">
+            <button type="button" class="nav-link active" data-target="dashboard">Khóa học</button>
+            <button type="button" class="nav-link" data-target="questionArea">Ôn tập</button>
+            <button type="button" class="nav-link" data-target="progressArea">Tiến độ</button>
+            <button type="button" class="nav-link" data-target="resources">Tài liệu</button>
+        </nav>
+        <div class="user-tools">
+            <span class="tool-icon" aria-hidden="true">⌕</span>
+            <span class="tool-icon" aria-hidden="true">♧</span>
+            <span class="avatar" aria-label="PhysioLab">PL</span>
+        </div>
+    </header>
+
+    <div class="breadcrumb">
+        <span>Khóa học</span><i>›</i><span>Sinh lý người</span><i>›</i><strong id="breadcrumbChapter">Tim mạch</strong>
+    </div>
+
+    <main class="app-shell">
+        <section id="dashboard" class="study-dashboard">
+            <aside class="left-rail">
+                <section class="course-card">
+                    <div class="card-heading">
+                        <span class="course-icon">▤</span>
+                        <button class="more-button" type="button" aria-label="Tùy chọn khóa học">···</button>
+                    </div>
+                    <p class="overline">KHÓA HỌC</p>
+                    <h1>Sinh lý học<br>người</h1>
+                    <p class="subtle">Ngân hàng ôn tập Y khoa</p>
+
+                    <div class="course-progress">
+                        <div class="progress-label"><span>TIẾN ĐỘ HỌC</span><b id="courseProgressText">0 / 106 câu</b></div>
+                        <div class="thin-track"><span id="courseProgressBar"></span></div>
+                    </div>
+
+                    <div class="course-facts">
+                        <div><span>◷</span><span>Hình thức</span><b>Tự học</b></div>
+                        <div><span>⌁</span><span>Cấp độ</span><b>Y khoa</b></div>
+                        <div><span>▦</span><span>Chuyên đề</span><b>8 chương</b></div>
+                        <div><span>✦</span><span>Câu hỏi</span><b id="courseQuestionTotal">106</b></div>
+                    </div>
+                </section>
+
+                <section class="chapters-card">
+                    <div class="rail-section-title"><span>CHUYÊN ĐỀ</span><b id="chapterCount">08</b></div>
+                    <div id="chapterList" class="chapter-list"></div>
+                </section>
+            </aside>
+
+            <section class="anatomy-column">
+                <div class="anatomy-stage">
+                    <div class="stage-topline">
+                        <span class="stage-kicker">PHYSIOLAB <i>/</i> ANATOMY LAB</span>
+                        <span class="stage-index" id="stageIndex">CHƯƠNG 02</span>
+                    </div>
+                    <div class="anatomy-art">
+                        <div class="stage-glow"></div>
+                        <svg class="torso-svg" viewBox="50 45 540 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Minh họa giải phẫu thân trên và hệ tim mạch">
+                            <defs>
+                                <linearGradient id="bodyGradient" x1="0" x2="1" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#c5a59b"/>
+                                    <stop offset=".45" stop-color="#927873"/>
+                                    <stop offset="1" stop-color="#48434a"/>
+                                </linearGradient>
+                                <linearGradient id="boneGradient" x1="0" x2="0" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#e4e6d9"/>
+                                    <stop offset="1" stop-color="#829398"/>
+                                </linearGradient>
+                                <radialGradient id="heartGradient">
+                                    <stop offset="0" stop-color="#ff857b"/>
+                                    <stop offset=".65" stop-color="#e94d59"/>
+                                    <stop offset="1" stop-color="#8f263b"/>
+                                </radialGradient>
+                                <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+                                    <feGaussianBlur stdDeviation="9" result="blur"/>
+                                    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                                </filter>
+                                <pattern id="stageGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+                                    <path d="M32 0H0V32" fill="none" stroke="#8bb1b6" stroke-opacity=".055" stroke-width="1"/>
+                                </pattern>
+                            </defs>
+                            <rect width="640" height="610" fill="url(#stageGrid)"/>
+                            <ellipse cx="320" cy="300" rx="204" ry="260" fill="#184149" opacity=".14"/>
+                            <path d="M273 36c-4 34-12 48-31 60-27 4-52 14-76 30-28 18-51 26-75 34-20 7-30 20-30 39 0 16 13 27 32 30l31 5c-17 42-26 83-27 126-1 67 18 131 30 180 9 36 24 56 48 67 30 14 74 20 145 20s115-6 145-20c24-11 39-31 48-67 12-49 31-113 30-180-1-43-10-84-27-126l31-5c19-3 32-14 32-30 0-19-10-32-30-39-24-8-47-16-75-34-24-16-49-26-76-30-19-12-27-26-31-60z" fill="url(#bodyGradient)" opacity=".82"/>
+                            <path d="M256 68c-16 17-28 34-32 58-5 24-3 46 7 67l24-11 17-94zm128 0c16 17 28 34 32 58 5 24 3 46-7 67l-24-11-17-94z" fill="#d2a092" opacity=".38"/>
+                            <g fill="#ecc0b2" opacity=".17">
+                                <path d="M204 137c28-16 69-11 105 10-10 24-27 43-52 48-27 5-54-12-68-35 1-9 6-17 15-23z"/>
+                                <path d="M436 137c-28-16-69-11-105 10 10 24 27 43 52 48 27 5 54-12 68-35-1-9-6-17-15-23z"/>
+                            </g>
+                            <path d="M218 114c33 13 67 18 102 18s69-5 102-18" fill="none" stroke="url(#boneGradient)" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+                            <path d="M311 125v242" fill="none" stroke="url(#boneGradient)" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+                            <path d="M329 125v242" fill="none" stroke="#596b70" stroke-width="3" stroke-linecap="round" opacity=".72"/>
+                            <g fill="#b95e67" opacity=".38">
+                                <path d="M296 171c-27-15-56-6-72 23-19 35-26 81-14 112 9 23 32 28 51 9 20-20 27-48 32-76z"/>
+                                <path d="M344 171c27-15 56-6 72 23 19 35 26 81 14 112-9 23-32 28-51 9-20-20-27-48-32-76z"/>
+                            </g>
+                            <g fill="none" stroke="url(#boneGradient)" stroke-linecap="round" opacity=".82">
+                                <path d="M307 159c-38-31-90-34-129-13-24 13-38 34-35 55 4 25 36 39 87 40 27 1 50-7 75-23" stroke-width="8"/>
+                                <path d="M333 159c38-31 90-34 129-13 24 13 38 34 35 55-4 25-36 39-87 40-27 1-50-7-75-23" stroke-width="8"/>
+                                <path d="M307 194c-37-22-81-23-117-8-24 10-39 27-37 45 3 22 32 35 77 37 29 1 52-7 77-20" stroke-width="7"/>
+                                <path d="M333 194c37-22 81-23 117-8 24 10 39 27 37 45-3 22-32 35-77 37-29 1-52-7-77-20" stroke-width="7"/>
+                                <path d="M307 231c-34-18-73-18-106-5-23 9-37 24-35 41 2 20 29 32 70 34 29 1 50-5 71-17" stroke-width="6"/>
+                                <path d="M333 231c34-18 73-18 106-5 23 9 37 24 35 41-2 20-29 32-70 34-29 1-50-5-71-17" stroke-width="6"/>
+                                <path d="M307 266c-30-14-63-13-92-2-20 8-33 21-31 36 2 17 25 28 60 29 25 1 46-4 63-14" stroke-width="6"/>
+                                <path d="M333 266c30-14 63-13 92-2 20 8 33 21 31 36-2 17-25 28-60 29-25 1-46-4-63-14" stroke-width="6"/>
+                                <path d="M307 297c-24-10-50-9-73-1-17 6-27 17-25 29 1 14 20 23 48 24 21 1 37-3 50-11" stroke-width="5"/>
+                                <path d="M333 297c24-10 50-9 73-1 17 6 27 17 25 29-1 14-20 23-48 24-21 1-37-3-50-11" stroke-width="5"/>
+                            </g>
+                            <g fill="#cfaa9c" opacity=".62">
+                                <path d="M181 122c-33 11-68 30-88 54-10 12-8 25 2 31 11 7 24 1 38-9l66-50z"/>
+                                <path d="M459 122c33 11 68 30 88 54 10 12 8 25-2 31-11 7-24 1-38-9l-66-50z"/>
+                            </g>
+                            <g fill="#b8c2bd" opacity=".82">
+                                <circle cx="320" cy="141" r="5"/><circle cx="320" cy="169" r="5"/>
+                                <circle cx="320" cy="197" r="5"/><circle cx="320" cy="225" r="5"/>
+                                <circle cx="320" cy="253" r="5"/><circle cx="320" cy="281" r="5"/>
+                                <circle cx="320" cy="309" r="5"/><circle cx="320" cy="337" r="5"/>
+                            </g>
+                            <g fill="none" stroke="#e7b6aa" stroke-opacity=".24" stroke-width="3" stroke-linecap="round">
+                                <path d="M253 376c20 11 42 17 67 18s47-7 67-18M263 407c17 9 36 14 57 15s40-6 57-15M270 439c15 8 31 12 50 13s35-5 50-13M280 470c12 6 26 9 40 9s28-3 40-9"/>
+                                <path d="M286 379v23m-11 7v24m7 7v30m76-91v23m11 7v24m-7 7v30"/>
+                            </g>
+                            <path d="M340 197c-14-15-39-9-42 11-4 23 25 48 50 61 19-17 38-43 30-61-8-17-29-20-38-11z" fill="url(#heartGradient)" stroke="#ffaaa0" stroke-width="2" filter="url(#softGlow)"/>
+                            <path d="M340 198c-1-20 7-34 22-44m-18 46c-15-18-17-34-12-48m9 52c10-4 23-2 31 6" fill="none" stroke="#ef9a91" stroke-width="7" stroke-linecap="round"/>
+                            <path d="M369 223c24-16 48-22 76-20" fill="none" stroke="#55c3c8" stroke-width="2" stroke-dasharray="5 6"/>
+                            <circle cx="370" cy="223" r="6" fill="#59d3d5" filter="url(#softGlow)"/>
+                            <circle cx="445" cy="203" r="5" fill="#59d3d5"/>
+                            <text x="458" y="199" fill="#9ce8e7" font-size="12" font-family="sans-serif" letter-spacing="2">HEART</text>
+                            <text x="458" y="217" fill="#66888d" font-size="9" font-family="sans-serif" letter-spacing="1.5">CARDIOVASCULAR</text>
+                            <path d="M208 408c40 18 76 27 112 27s72-9 112-27" fill="none" stroke="#d09c8b" stroke-opacity=".3" stroke-width="3"/>
+                        </svg>
+                        <div id="anatomyHotspot" class="anatomy-hotspot"><span></span><b id="hotspotLabel">Tim</b></div>
+                        <div class="stage-caption"><span class="caption-dot"></span><span id="stageCaption">Tim mạch / Cardiovascular system</span></div>
+                    </div>
+                    <div class="stage-legend">
+                        <span><i class="legend-line"></i> Hệ đang học</span>
+                        <span><i class="legend-dot"></i> Điểm giải phẫu</span>
+                        <b id="stageQuestionCount">42 CÂU HỎI</b>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="right-rail">
+                <section class="system-card">
+                    <p class="overline">HỆ CƠ QUAN</p>
+                    <h2 id="systemTitle">Tim</h2>
+                    <p class="system-subtitle" id="systemSubtitle">Hệ tim mạch</p>
+                    <div class="system-shortcuts" aria-label="Chọn hệ cơ quan">
+                        <button type="button" data-chapter="MAU" aria-label="Máu">
+                            <svg class="organ-thumb" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5C19 14 10 23 10 31a14 14 0 0 0 28 0C38 23 29 14 24 5Z" fill="#b94e62" stroke="#f08c96" stroke-width="2"/><circle cx="19" cy="30" r="3" fill="#f3b4ad"/><circle cx="28" cy="25" r="2.5" fill="#f3b4ad"/><circle cx="29" cy="34" r="2" fill="#f3b4ad"/></svg>
+                        </button>
+                        <button type="button" data-chapter="TIM_MACH" class="selected" aria-label="Tim mạch">
+                            <svg class="organ-thumb" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40 8 25C-1 14 13 5 22 15l2 3 3-4c9-9 22 1 13 12L24 40Z" fill="#d25764" stroke="#f39a9c" stroke-width="2"/><path d="M25 17c-1-5 1-8 5-11m-5 12c-4-4-5-7-4-10" fill="none" stroke="#f3b4ad" stroke-width="2.5" stroke-linecap="round"/></svg>
+                        </button>
+                        <button type="button" data-chapter="HO_HAP" aria-label="Hô hấp">
+                            <svg class="organ-thumb" viewBox="0 0 48 48" aria-hidden="true"><path d="M22 9v15c-4-7-7-9-10-6-4 4-7 16-5 21 2 5 12 3 16-3m3-27v15c4-7 7-9 10-6 4 4 7 16 5 21-2 5-12 3-16-3" fill="#a85d68" stroke="#e99ba0" stroke-width="2" stroke-linejoin="round"/><path d="M24 8v20" stroke="#f0c4bd" stroke-width="3" stroke-linecap="round"/></svg>
+                        </button>
+                        <button type="button" data-chapter="THAN_NIEU" aria-label="Thận">
+                            <svg class="organ-thumb" viewBox="0 0 48 48" aria-hidden="true"><path d="M21 10c-8-4-15 3-15 12 0 10 7 17 14 14 5-2 4-8 3-12-1-5 3-11-2-14Zm6 0c8-4 15 3 15 12 0 10-7 17-14 14-5-2-4-8-3-12 1-5-3-11 2-14Z" fill="#a75562" stroke="#e89098" stroke-width="2"/><path d="M20 20c4 1 5 4 4 8m4-8c-4 1-5 4-4 8" fill="none" stroke="#efb2ab" stroke-width="2" stroke-linecap="round"/></svg>
+                        </button>
+                    </div>
+                    <p class="system-description" id="systemDescription"></p>
+
+                    <div class="action-box">
+                        <p>✦ HỌC NHANH</p>
+                        <div class="action-grid">
+                            <button type="button" id="mechanismBtn">☷ Xem cơ chế</button>
+                            <button type="button" id="notesBtn">▤ Ghi chú</button>
+                            <button type="button" id="allQuestionsBtn">⌕ Tất cả câu</button>
+                            <button type="button" id="quizNowBtn">◉ Quiz me</button>
+                        </div>
+                    </div>
+                    <div id="mechanismNote" class="study-note hidden"></div>
+                    <div id="notesPanel" class="notes-panel hidden">
+                        <textarea id="notesInput" rows="3" placeholder="Ghi chú cho chuyên đề này..."></textarea>
+                        <button type="button" id="saveNoteBtn">Lưu ghi chú</button>
+                    </div>
+                    <button class="continue-button" id="continueBtn" type="button">TIẾP TỤC HỌC <span>→</span></button>
+                </section>
+
+                <section class="daily-card">
+                    <div class="daily-heading"><span>◷</span><b>Mục tiêu hôm nay</b></div>
+                    <div class="daily-content">
+                        <div class="goal-ring" id="dailyRing"><span id="dailyPercent">0%</span></div>
+                        <div class="daily-copy"><span class="goal-pill">MỤC TIÊU 10 CÂU</span><strong id="dailyCount">0 / 10</strong><small>câu đã luyện</small></div>
+                    </div>
+                </section>
+            </aside>
+        </section>
+
+        <section id="questionArea" class="question-section">
+            <div class="content-heading">
+                <div>
+                    <p class="overline">LUYỆN TẬP THEO CHUYÊN ĐỀ</p>
+                    <h2 id="quizTitle">Câu hỏi tim mạch</h2>
+                </div>
+                <span class="bank-count" id="bankCount">Đang tải...</span>
+            </div>
+            <div class="question-toolbar">
+                <label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm câu hỏi hoặc từ khóa..." autocomplete="off"></label>
+                <select id="modeFilter" aria-label="Chế độ làm bài">
+                    <option value="practice">Luyện tập từng câu</option>
+                    <option value="exam">Thi thử</option>
+                </select>
+                <button id="shuffleBtn" class="dark-button" type="button">↻ Trộn câu</button>
+            </div>
+            <div class="quiz-layout">
+                <aside class="question-progress">
+                    <p class="overline">PHIÊN HỌC</p>
+                    <div class="question-number" id="questionNumber">01</div>
+                    <p class="muted">Câu hiện tại</p>
+                    <div class="thin-track"><span id="progressBar"></span></div>
+                    <div class="progress-stat"><span>Đã trả lời</span><b id="answeredCount">0</b></div>
+                    <div class="progress-stat"><span>Trả lời đúng</span><b id="correctCount">—</b></div>
+                    <button id="resetBtn" class="reset-button" type="button">Làm lại phiên ↗</button>
+                </aside>
+                <article class="question-card">
+                    <div class="question-meta">
+                        <span class="topic-pill" id="chapterPill">TIM MẠCH</span>
+                        <span class="question-source" id="sourcePage">Nguồn: tài liệu</span>
+                    </div>
+                    <h3 id="questionText">Đang tải câu hỏi...</h3>
+                    <div id="options" class="options"></div>
+                    <div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>
+                    <div class="question-actions">
+                        <button id="prevBtn" class="dark-button secondary" type="button">← Trước</button>
+                        <button id="checkBtn" class="dark-button primary" type="button">Kiểm tra đáp án</button>
+                        <button id="nextBtn" class="dark-button primary" type="button">Câu tiếp →</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="progressArea" class="lower-panel">
+            <div class="content-heading">
+                <div><p class="overline">TỔNG QUAN</p><h2>Tiến độ học tập</h2></div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-tile"><span>Tổng câu</span><b id="statTotal">0</b></div>
+                <div class="stat-tile"><span>Đã làm</span><b id="statDone">0</b></div>
+                <div class="stat-tile"><span>Trả lời đúng</span><b id="statCorrect">0</b></div>
+            </div>
+            <div class="chapter-stats" id="chapterStats"></div>
+        </section>
+
+        <section id="resources" class="lower-panel resources-panel">
+            <div class="content-heading">
+                <div><p class="overline">TÀI LIỆU THAM KHẢO</p><h2>Học cùng tài liệu của bạn</h2></div>
+            </div>
+            <div class="resource-actions">
+                <label class="dark-button secondary upload-label">Chọn PDF
+                    <input type="file" id="pdfUpload" accept="application/pdf,.pdf" hidden>
+                </label>
+                <span id="pdfStatus" class="muted" role="status">Chưa chọn tài liệu.</span>
+                <label class="dark-button secondary upload-label">Nạp JSON
+                    <input type="file" id="jsonUpload" accept=".json,application/json" hidden>
+                </label>
+                <span id="uploadStatus" class="muted" role="status"></span>
+            </div>
+            <div id="pdfBox" class="pdf-box hidden"></div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

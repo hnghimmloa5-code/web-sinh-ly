@@ -1,0 +1,1111 @@
+[
+  {
+    "id": "TIM_MACH_001",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 5",
+    "question": "Cơ chế tạo ra tiếng tim thứ tư (T4) trên tâm thanh đồ là gì?",
+    "options": [
+      "Do đóng van động mạch chủ và van động mạch phổi",
+      "Do máu về thất giai đoạn tim hút máu về nhanh",
+      "Do đóng van hai lá và van ba lá",
+      "Do máu về thất giai đoạn thu nhĩ"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Tiếng tim <strong>T4</strong> xuất hiện cuối tâm trương (ngay trước T1), sinh ra do tâm nhĩ co bóp tống nốt lượng máu cuối xuống tâm thất đang giảm độ giãn nở (thất dày/cứng).</li><li><strong>Loại A:</strong> Đóng van bán nguyệt tạo tiếng T2.</li><li><strong>Loại B:</strong> Đổ đầy thất nhanh đầu tâm trương tạo tiếng T3.</li><li><strong>Loại C:</strong> Đóng van nhĩ thất tạo tiếng T1.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_002",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Trong một chu chuyển tim bình thường (tần số 75 lần/phút, kéo dài 0,8 giây), giai đoạn nào có áp suất trong tâm thất trái tăng vọt nhưng thể tích máu trong thất không thay đổi?",
+    "options": [
+      "Giai đoạn tống máu nhanh",
+      "Giai đoạn co đẳng tích (co đồng thể tích)",
+      "Giai đoạn giãn đẳng tích",
+      "Giai đoạn đổ đầy thất nhanh"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Ở đầu thì tâm thu, khi áp suất tâm thất vượt tâm nhĩ làm <strong>đóng van nhĩ thất (tiếng T1)</strong> nhưng chưa đủ lớn để mở van động mạch chủ, cả 4 van tim đều đóng kín. Cơ thất co làm <strong>áp suất tăng vọt</strong> từ ~8 mmHg lên ~80 mmHg trong khi <strong>thể tích máu không đổi</strong> (co đẳng tích).</li><li><strong>Loại A:</strong> Thể tích thất giảm mạnh khi van ĐMC mở.</li><li><strong>Loại C:</strong> Áp suất thất giảm nhanh nhưng thể tích không đổi ở đầu tâm trương.</li><li><strong>Loại D:</strong> Thể tích thất tăng lên khi van nhĩ thất mở.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_003",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Theo định luật Frank-Starling, yếu tố nào quyết định trực tiếp lực co bóp nội tại của sợi cơ tim?",
+    "options": [
+      "Tần số phát xung của nút xoang",
+      "Chiều dài ban đầu của sợi cơ tim trước khi co (thể tích cuối tâm trương)",
+      "Sức cản động mạch ngoại biên",
+      "Nồng độ ion Kali ngoại bào"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Lượng máu tĩnh mạch trở về tim nhiều làm <strong>sợi cơ tim giãn dài trước khi co (tăng tiền tải)</strong>, tối ưu hóa sự gối đầu giữa sợi actin và myosin, giúp tim co bóp mạnh hơn để tống hết lượng máu nhận được.</li><li><strong>Loại A:</strong> Quyết định nhịp tim.</li><li><strong>Loại C:</strong> Thuộc hậu tải.</li><li><strong>Loại D:</strong> Tăng Kali ngoại bào làm giảm điện thế màng và gây yếu cơ tim.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_004",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Theo định luật Poiseuille, yếu tố nào của mạch máu có ảnh hưởng mạnh mẽ nhất đến sức cản ngoại biên (R)?",
+    "options": [
+      "Chiều dài mạch máu (L)",
+      "Độ nhớt của máu (η)",
+      "Bán kính lòng mạch (r) — sức cản tỷ lệ nghịch với lũy thừa bậc 4 của bán kính (1/r^4)",
+      "Áp suất tĩnh mạch trung tâm"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Công thức Poiseuille: $R = \frac{8\\eta L}{\\pi r^4}$. Sức cản tỷ lệ nghịch với <strong>lũy thừa bậc 4 của bán kính lòng mạch ($r^4$)</strong>. Chỉ cần bán kính tiểu động mạch giảm đi một nửa thì sức cản tăng lên gấp 16 lần.</li><li><strong>Loại A & B:</strong> Chỉ tỷ lệ thuận bậc nhất với sức cản.</li><li><strong>Loại D:</strong> Không nằm trong phương trình sức cản Poiseuille.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_005",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Tại mao mạch, sự trao đổi dịch giữa lòng mạch và dịch kẽ tuân theo cân bằng Starling. Yếu tố nào sau đây có xu hướng đẩy dịch từ lòng mao mạch ra ngoài khoảng kẽ?",
+    "options": [
+      "Áp suất thủy tĩnh mao mạch (Pc) và áp suất keo dịch kẽ (πif)",
+      "Áp suất keo huyết tương (πp) và áp suất thủy tĩnh dịch kẽ (Pif)",
+      "Chỉ duy nhất áp suất keo huyết tương (πp)",
+      "Áp suất thẩm thấu của ion Natri"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương trình Starling: $NFP = K_f [(P_c - P_{if}) - (\\pi_p - \\pi_{if})]$. Hai lực hướng ra ngoài khoảng kẽ (gây lọc) là <strong>áp suất thủy tĩnh mao mạch ($P_c$)</strong> và <strong>áp suất keo dịch kẽ ($\\pi_{if}$)</strong>.</li><li><strong>Loại B & C:</strong> Áp suất keo huyết tương ($\\pi_p$) là lực chính hút dịch từ khoảng kẽ trở lại lòng mạch (tái hấp thu).</li><li><strong>Loại D:</strong> Ion Natri khuếch tán tự do qua thành mao mạch nên không tạo chênh lệch áp suất keo qua màng mao mạch.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_006",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tuần hoàn",
+    "question": "Sự khử cực tự phát (tiềm năng tạo nhịp - pacemaker potential) ở pha 4 của tế bào nút xoang nhĩ (nút SA) chủ yếu do dòng ion nào đi vào tế bào?",
+    "options": [
+      "Dòng ion K+ đi ra ngoài tế bào",
+      "Dòng ion Na+ đi chậm vào tế bào qua kênh If ('funny' channel) và dòng Ca2+ qua kênh T",
+      "Dòng ion Cl- đi vào tế bào",
+      "Dòng ion Na+ đi ồ ạt vào tế bào qua kênh Na+ nhanh"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tế bào nút SA không có điện thế nghỉ ổn định (-55 đến -60 mV) do mở <strong>kênh If cho ion $Na^+$ rò rỉ chậm vào</strong> trong pha 4, sau đó kênh $Ca^{2+}$ type T mở đưa điện thế đạt ngưỡng (-40 mV) để mở kênh $Ca^{2+}$ type L gây khử cực pha 0.</li><li><strong>Loại A:</strong> Dòng $K^+$ đi ra gây tái cực (pha 3).</li><li><strong>Loại C:</strong> Không phải cơ chế tạo nhịp nút SA.</li><li><strong>Loại D:</strong> Kênh $Na^+$ nhanh bị bất hoạt ở điện thế -60 mV của nút SA (chỉ hoạt động ở cơ tâm nhĩ, tâm thất và mạng Purkinje).</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_007",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Tim nhận máu từ:",
+    "options": [
+      "Mạch vành, thời kỳ tâm trương",
+      "Mạch vành và máu thấm từ các buồng tim",
+      "Mạch vành và từ các tĩnh mạch Thebeus",
+      "Mạch vành và từ xoang vành",
+      "Tất cả đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Máu nuôi cơ tim đến từ 2 nguồn: hệ thống động mạch vành (cung cấp đại đa số lưu lượng máu nuôi tim) và các tĩnh mạch nhỏ Thebeus (đổ trực tiếp một lượng máu nhỏ từ mô cơ tim vào các buồng tim).</li><li><strong>Loại A:</strong> Sai thiếu. Động mạch vành cấp máu chính trong thì tâm trương, nhưng chưa đề cập đến mạch Thebeus.</li><li><strong>Loại B:</strong> Sai. Máu trong buồng tim không thể thẩm thấu qua vách cơ tim dày để nuôi dưỡng tế bào cơ tim.</li><li><strong>Loại D:</strong> Sai. Xoang vành là nơi thu gom máu tĩnh mạch từ cơ tim đổ về tâm nhĩ phải, không phải nguồn cấp máu.</li><li><strong>Loại E:</strong> Sai do A, B, D sai.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_008",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Trong pha co đẳng tích của chu chuyển tim, hoạt động các van như sau:",
+    "options": [
+      "Van nhĩ thất mở, van động mạch đóng",
+      "Cả hai hệ thống van đều mở",
+      "Cả hai đều đóng",
+      "Van nhĩ thất đóng, van động mạch mở",
+      "Tất cả các câu trên đều sai"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Pha co đẳng tích bắt đầu khi áp suất trong tâm thất vừa vượt qua áp suất tâm nhĩ làm van nhĩ thất đóng lại. Tuy nhiên, áp suất thất chưa đủ lớn để vượt áp suất trong động mạch chủ/động mạch phổi nên van bán nguyệt chưa mở. Kết quả là cả hai hệ thống van đều đóng kín.</li><li><strong>Loại A:</strong> Van nhĩ thất mở trong kỳ tâm trương (pha đổ đầy thất).</li><li><strong>Loại B:</strong> Không có pha nào trong chu kỳ tim mà cả 2 van cùng mở.</li><li><strong>Loại D:</strong> Van nhĩ thất đóng, van động mạch mở xảy ra ở pha tống máu.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_009",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Vận tốc dẫn truyền xung động trong sợi cơ thất là:",
+    "options": [
+      "0,03 - 0,05 m/s",
+      "0,3 - 0,5 m/s",
+      "1,5 - 4,0 m/s",
+      "0,5 - 1 m/s",
+      "Tất cả đều sai"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Vận tốc dẫn truyền xung điện trong cơ thất khoảng 0.3 - 1.0 m/s (sợi Purkinje truyền nhanh nhất 1.5 - 4.0 m/s, nút nhĩ thất truyền chậm nhất 0.03 - 0.05 m/s).</li><li><strong>Loại A:</strong> Vận tốc dẫn truyền qua nút nhĩ thất.</li><li><strong>Loại C:</strong> Vận tốc dẫn truyền qua sợi Purkinje.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_010",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 27 & Đáp án trang 183)",
+    "question": "Huyết áp trung bình :",
+    "options": [
+      "Là trung bình cộng giữa Huyết áp tối đa và Huyết áp tối thiểu",
+      "Là hiệu số giữa Huyết áp tối đa và Huyết áp tối thiểu",
+      "Phụ thuộc vào sức co của cơ tim",
+      "Là trung bình các áp suất máu đo được trong mạch nhằm đảm bảo lưu lượng",
+      "Phụ thuộc vào huyết áp tâm trương"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Huyết áp trung bình thể hiện lực tưới máu mô hiệu dụng, phụ thuộc trực tiếp vào sức co bóp cơ tim và thể tích tống máu.</li><li><strong>Loại A:</strong> Sai vì thì tâm trương kéo dài gấp đôi thì tâm thu.</li><li><strong>Loại B:</strong> Đó là huyết áp hiệu số.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_011",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Vì sao sự trao đổi chất có thể thực hiện hiệu quả qua mao mạch?",
+    "options": [
+      "Thành mao mạch có 3 lớp",
+      "Lớp tế bào nội mô có các khoảng kẽ (lỗ mao mạch)",
+      "Tổng thiết diện mao mạch lớn nhất",
+      "Áp suất máu trong mao mạch rất thấp"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Thành mao mạch rất mỏng chỉ gồm một lớp tế bào nội mô với các khe/lỗ nhỏ giữa các tế bào, cho phép nước và các chất hòa tan nhỏ khuếch tán dễ dàng qua lại giữa máu và dịch kẽ.</li><li><strong>Loại A:</strong> Thành mao mạch chỉ có 1 lớp tế bào nội mô.</li><li><strong>Loại C, D:</strong> Là đặc tính động lực học hỗ trợ, nhưng rào cản trao đổi chất trực tiếp phụ thuộc vào cấu trúc khe kẽ nội mô.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_012",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Nút xoang bình thường là nút tạo nhịp chủ cho toàn tim vì lý do nào?",
+    "options": [
+      "Gần nút nhĩ - thất",
+      "Tạo các xung thần kinh",
+      "Nhịp xung tự phát cao hơn các nơi khác",
+      "Chịu sự kiểm soát của hệ thần kinh thực vật"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Nút xoang có tần số phát xung tự động cao nhất (70-80 lần/phút). Điện thế động từ nút xoang lan truyền dập tắt tính phát nhịp chậm hơn của các nút khác.</li><li><strong>Loại A:</strong> Nằm ở tâm nhĩ phải.</li><li><strong>Loại B:</strong> Điện thế màng cơ tim biệt hóa, không phải xung thần kinh.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_013",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Sự lan truyền điện thế động trong tim nhanh nhất ở nơi nào sau đây?",
+    "options": [
+      "Nút xoang",
+      "Cơ thất",
+      "Bó His",
+      "Sợi Purkinje"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Sợi Purkinje có kích thước đường kính tế bào lớn và mật độ đĩa nối gap junction cao nhất, cho tốc độ dẫn truyền xung động điện đạt 1.5 - 4.0 m/s (nhanh nhất trong tim).</li><li><strong>Loại A:</strong> Dẫn truyền qua nút rất chậm (~0.03-0.05 m/s).</li><li><strong>Loại B:</strong> Dẫn truyền cơ thất ~0.3-1.0 m/s.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_014",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)",
+    "question": "Tiếng tim thứ tư (T4) gây ra do:",
+    "options": [
+      "Đóng van động mạch chủ và van động mạch phổi.",
+      "Dao động thành thất trong kỳ tâm thu.",
+      "Đóng van hai lá và van ba lá.",
+      "Do tâm nhĩ thu (co bóp tống máu vào thất)."
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Tiếng tim T4 (tiếng nhĩ thu) xuất hiện ở cuối thì tâm trương ngay trước T1, tạo ra do tâm nhĩ co bóp tống máu tái nạp vào một tâm thất bị giảm độ giãn nở (tâm thất dày/cứng).</li><li><strong>Loại A:</strong> Sai. Sự đóng van động mạch chủ và van động mạch phổi tạo nên tiếng tim thứ hai (T2).</li><li><strong>Loại B:</strong> Sai. Dao động thành thất ở đầu thì tâm trương khi máu đổ về nhanh tạo nên tiếng tim thứ ba (T3).</li><li><strong>Loại C:</strong> Sai. Sự đóng van 2 lá và 3 lá ở đầu thì tâm thu tạo nên tiếng tim thứ nhất (T1).</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_015",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Sự mở kênh Ca2+ type L (long-lasting) ở màng tế bào cơ tim diễn ra ở giai đoạn nào?",
+    "options": [
+      "Khử cực (pha 0)",
+      "Tái cực (pha 3)",
+      "Điện thế màng lúc nghỉ (pha 4)",
+      "Bình nguyên (pha 2)"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Pha bình nguyên (pha 2) ở tế bào cơ tim đáp ứng nhanh được duy trì nhờ dòng Ca2+ đi chậm vào tế bào qua kênh Ca2+ týp L kéo dài, cân bằng với dòng K+ đi ra ngoài.</li><li><strong>Loại A:</strong> Pha 0 do mở kênh Na+ nhanh.</li><li><strong>Loại B:</strong> Pha 3 do đóng kênh Ca2+ và dòng K+ ra ngoài chiếm ưu thế.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_016",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Huyết áp lớn nhất ở đâu trong hệ tuần hoàn?",
+    "options": [
+      "Cung động mạch chủ",
+      "Động mạch phổi",
+      "Tĩnh mạch chủ",
+      "Mao mạch hệ thống"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Huyết áp cao nhất ở gốc/cung động mạch chủ ngay khi máu tống ra từ thất trái (~120 mmHg) và giảm dần qua các động mạch, mao mạch đến tĩnh mạch.</li><li><strong>Loại B:</strong> Động mạch phổi áp suất thấp hơn nhiều (~25/10 mmHg).</li><li><strong>Loại C:</strong> Tĩnh mạch chủ áp suất thấp nhất (~0-4 mmHg).</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_017",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Tiếng tim thứ nhất (T1) và tiếng tim thứ hai (T2) trên lâm sàng lần lượt tương ứng với sự kiện đóng của các van tim nào?",
+    "options": [
+      "T1: Đóng van bán nguyệt (ĐMC, ĐMP); T2: Đóng van nhĩ thất (2 lá, 3 lá)",
+      "T1: Đóng van nhĩ thất (2 lá, 3 lá); T2: Đóng van bán nguyệt (ĐMC, ĐMP)",
+      "T1: Mở van 2 lá; T2: Mở van ĐMC",
+      "T1: Thu nhĩ; T2: Đổ đầy thất nhanh"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> S1 sinh ra khi các van nhĩ‑thất (mitral và tricuspid) đóng lại; S2 sinh ra khi các van bán nguyệt (aortic và pulmonary) đóng lại.</li><li><strong>Loại A:</strong> Đảo ngược thứ tự van; S1 không phải là van bán nguyệt.</li><li><strong>Loại C:</strong> Mở van không tạo ra âm thanh tim; âm thanh chỉ xuất hiện khi van đóng.</li><li><strong>Loại D:</strong> Thu âm và đổ đầy thất là mô tả sinh lý, không phải âm thanh S1/S2.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_018",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Nút xoang nhĩ (nút SA) giữ vai trò là nút tạo nhịp chủ đạo của tim bình thường vì lý do nào?",
+    "options": [
+      "Nút xoang có tốc độ dẫn truyền xung động nhanh nhất hệ thống dẫn truyền",
+      "Nút xoang có tốc độ khử cực tâm trương tự phát (tính tự động) nhanh nhất (70-80 lần/phút)",
+      "Nút xoang nằm gần cơ tâm thất nhất",
+      "Nút xoang chỉ chịu sự chi phối của hệ giao cảm"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Nút xoang nhĩ (SA) có tần suất khử cực tự phát nhanh nhất (khoảng 70‑80 lần/phút), nên chiếm vị trí pacemaker chính.</li><li><strong>Loại A:</strong> Tốc độ dẫn truyền không quyết định nhịp chủ đạo; tốc độ khử cực tự phát quan trọng hơn.</li><li><strong>Loại C:</strong> Vị trí gần cơ tim thất không liên quan tới khả năng làm nhịp chủ đạo.</li><li><strong>Loại D:</strong> SA node chịu cả giao cảm và phó giao cảm; không chỉ chịu sự chi phối của hệ giao cảm.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_019",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Pha bình nguyên (pha 2) kéo dài trong điện thế hoạt động của tế bào cơ tâm thất chủ yếu do sự cân bằng giữa hai dòng ion nào?",
+    "options": [
+      "Dòng Na+ đi vào qua kênh nhanh và dòng Cl- đi vào",
+      "Dòng Ca2+ đi vào chậm qua kênh Ca2+ type L và dòng K+ đi ra",
+      "Dòng K+ đi vào và dòng Na+ bơm ra ngoài",
+      "Chỉ duy nhất dòng Na+ đi vào liên tục"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Giai đoạn 2 (pha bình nguyên) của tiềm thế hành động tim là kết quả của sự cân bằng giữa dòng Ca²⁺ vào chậm qua kênh L‑type (điện áp‑phụ thuộc) và dòng K⁺ ra qua các kênh thụ động (kênh K⁺ thụ động, K⁺_out). Khi Ca²⁺ vào làm tăng điện thế, K⁺ ra làm giảm điện thế; hai dòng này có độ lớn gần bằng nhau, khiến tiềm thế duy trì ở mức cao (khoảng +20 mV) trong khoảng 200‑300 ms, tạo ra plateau đặc trưng.</li><li><strong>Loại A:</strong> Dòng Na⁺ nhanh qua kênh Na⁺ nhanh và Cl⁻ vào không tham gia vào pha 2; Na⁺ nhanh chỉ chi phối pha 0 (điểm lên nhanh), còn Cl⁻ không có kênh điện áp‑phụ thuộc đáng kể trong tế bào cơ tim.</li><li><strong>Loại C:</strong> Dòng K⁺ vào và Na⁺ bơm ra (Na⁺/K⁺‑ATPase) là các quá trình duy trì nồng độ ion ở trạng thái nghỉ, không tạo ra dòng điện trong pha 2; Na⁺/K⁺‑ATPase hoạt động chậm và không tạo ra dòng ion tức thời.</li><li><strong>Loại D:</strong> Dòng Na⁺ liên tục vào không tồn tại; Na⁺ chỉ mở nhanh trong pha 0 và nhanh đóng lại, không duy trì trong pha 2.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_020",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Ý nghĩa sinh lý quan trọng nhất của thời kỳ trơ tuyệt đối kéo dài ở cơ tim là gì?",
+    "options": [
+      "Giúp tim co bóp mạnh hơn khi kích thích liên tục tần số cao",
+      "Ngăn ngừa hiện tượng co cứng (tetanus) cơ tim, đảm bảo tim luôn có thời gian giãn để nhận máu",
+      "Làm tăng tốc độ dẫn truyền qua nút nhĩ thất",
+      "Giảm tiêu thụ oxy của cơ tim khi gắng sức"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Thời kỳ trơ tuyệt đối kéo dài (≈250‑300 ms) ngăn không cho một kích thích điện mới gây hoạt động lại trong thời gian mà các kênh Na⁺ đã vô hiệu hoá hoàn toàn. Điều này ngăn hiện tượng co cứng (tetanus) ở tim, cho phép các tâm nhĩ và tâm thất có thời gian giãn đầy máu, duy trì chu kỳ bóp‑giãn liên tục và bảo vệ tim khỏi tiêu thụ oxy quá mức.</li><li><strong>Loại A:</strong> Thời kỳ trơ tuyệt đối không làm tim co mạnh hơn; thực tế, nếu không có thời gian giãn, độ dãn (preload) giảm và lực co sẽ giảm.</li><li><strong>Loại C:</strong> Thời kỳ trơ không tăng tốc độ dẫn truyền qua nút nhĩ‑thất; ngược lại, nó làm chậm truyền để đồng bộ hoá nhĩ‑thất.</li><li><strong>Loại D:</strong> Mặc dù giảm tiêu thụ oxy là một lợi ích gián tiếp, nhưng chức năng chính của trơ tuyệt đối là ngăn tetanus, không phải giảm nhu cầu oxy.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_021",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Xung động thần kinh bị làm chậm lại khoảng 0,09 - 0,13 giây tại nút nhĩ thất (nút AV) nhằm mục đích sinh lý gì?",
+    "options": [
+      "Giúp hai tâm thất co bóp trước hai tâm nhĩ",
+      "Đảm bảo hai tâm nhĩ co bóp tống hết máu xuống tâm thất trước khi tâm thất bắt đầu co",
+      "Ngăn ngừa rung nhĩ",
+      "Làm giảm áp lực trong động mạch chủ"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Độ trễ 0,09‑0,13 s tại nút AV (điện sinh học của nút AV) cho phép các tâm nhĩ hoàn thành quá trình co bóp và đẩy toàn bộ máu vào các tâm thất trước khi các tâm thất bắt đầu co. Nếu không có độ trễ này, áp lực trong tâm nhĩ sẽ tăng, gây tràn và giảm hiệu suất bơm.</li><li><strong>Loại A:</strong> Độ trễ không giúp hai tâm thất co trước hai tâm nhĩ; ngược lại, nó bảo đảm thứ tự nhĩ‑thất.</li><li><strong>Loại C:</strong> Ngăn rung nhĩ là chức năng của các cơ chế điện‑cơ khác (điều hòa tự động, thuốc), không phải do độ trễ AV.</li><li><strong>Loại D:</strong> Giảm áp lực trong động mạch chủ không phải là mục tiêu; thực tế, độ trễ giúp duy trì áp lực tối ưu trong nhĩ để đẩy máu vào thất.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_022",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Ở người trưởng thành khỏe mạnh lúc nghỉ ngơi, thể tích tâm thu (Stroke Volume - SV) và phân suất tống máu (Ejection Fraction - EF) bình thường vào khoảng bao nhiêu?",
+    "options": [
+      "SV ≈ 70 mL; EF ≈ 55 - 65%",
+      "SV ≈ 120 mL; EF ≈ 85 - 90%",
+      "SV ≈ 40 mL; EF ≈ 30 - 40%",
+      "SV ≈ 150 mL; EF ≈ 50%"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Ở người trưởng thành khỏe mạnh khi nghỉ, thể tích tâm thu (SV) trung bình khoảng 70 mL và phân suất tống máu (EF) nằm trong khoảng 55‑65 %. Đây là các giá trị phản ánh khả năng bơm hiệu quả của tim trong trạng thái nghỉ.</li><li><strong>Loại B:</strong> SV 120 mL và EF 85‑90 % là giá trị quá cao, thường chỉ xuất hiện ở vận động viên siêu cấp hoặc trong tình trạng tăng tải mạnh, không phải giá trị nghỉ bình thường.</li><li><strong>Loại C:</strong> SV 40 mL và EF 30‑40 % là mức giảm, thường gặp trong suy tim hoặc bệnh lý tim mạch.</li><li><strong>Loại D:</strong> SV 150 mL là giá trị cực kỳ lớn, chỉ có ở thể thao cấp cao; EF 50 % hơi thấp so với mức nghỉ bình thường.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_023",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Trên điện tâm đồ (ECG), sóng P, phức bộ QRS và sóng T lần lượt biểu thị cho các hoạt động điện học nào của tim?",
+    "options": [
+      "Khử cực thất → Khử cực nhĩ → Tái cực thất",
+      "Khử cực nhĩ → Khử cực thất → Tái cực thất",
+      "Tái cực nhĩ → Khử cực thất → Tái cực thất",
+      "Khử cực nút xoang → Dẫn truyền bó His → Co cơ thất"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Sóng P phản ánh khử cực nhĩ (điện sinh học của nhĩ), phức bộ QRS phản ánh khử cực thất (điện sinh học của thất), và sóng T phản ánh tái cực thất (phục hồi điện thế của thất). Đây là trình tự chuẩn trên ECG.</li><li><strong>Loại A:</strong> Khử cực thất trước khử cực nhĩ là ngược lại với thực tế sinh lý; nhĩ luôn khử cực trước.</li><li><strong>Loại C:</strong> Tái cực nhĩ không xuất hiện trên ECG tiêu chuẩn; sóng T luôn liên quan tới tái cực thất.</li><li><strong>Loại D:</strong> Mô tả quá trình sinh lý (khử cực nút xoang, dẫn truyền His, co cơ thất) không tương ứng với các sóng P, QRS, T trên ECG.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_024",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Huyết áp động mạch trung bình (MAP) được ước tính chính xác nhất theo công thức sinh lý nào (với SBP là huyết áp tâm thu, DBP là huyết áp tâm trương)?",
+    "options": [
+      "MAP = (SBP + DBP) / 2",
+      "MAP = DBP + 1/3 (SBP - DBP)",
+      "MAP = SBP - 1/3 (SBP - DBP)",
+      "MAP = (2 × SBP + DBP) / 3"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> MAP ≈ DBP + 1/3 (SBP − DBP) là công thức được chấp nhận rộng rãi vì trong chu kỳ tim, thời gian tim ở pha tâm trương (diastole) chiếm khoảng 2/3, do đó áp lực trung bình gần hơn tới giá trị tâm trương cộng một phần ba chênh lệch tâm thu‑tâm trương.</li><li><strong>Loại A:</strong> MAP = (SBP + DBP)/2 chỉ đúng khi thời gian tâm trương và tâm thu bằng nhau, không phản ánh thực tế (diastole dài hơn).</li><li><strong>Loại C:</strong> MAP = SBP − 1/3 (SBP − DBP) cho kết quả thấp hơn thực tế và không được sử dụng trong thực hành lâm sàng.</li><li><strong>Loại D:</strong> MAP = (2 × SBP + DBP)/3 là công thức cho MAP khi thời gian tâm thu chiếm 1/3 chu kỳ, ngược lại với thực tế (tâm trương chiếm 2/3).</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_025",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Khi huyết áp động mạch tăng đột ngột, phản xạ áp thụ thể (Baroreceptor reflex) tại xoang động mạch cảnh và quai động mạch chủ sẽ điều hòa huyết áp như thế nào?",
+    "options": [
+      "Tăng xung động theo dây IX và X về hành não → Ức chế trung tâm vận mạch, kích thích dây X làm giảm nhịp tim và giãn mạch",
+      "Giảm xung động về hành não → Kích thích hệ giao cảm làm tăng nhịp tim",
+      "Kích thích tuyến thượng thận tiết Adrenalin",
+      "Tăng tiết Vasopressin (ADH) gây co mạch"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [0] (Đúng):</strong> Khi MAP tăng đột ngột, các baroreceptor ở xoang động mạch cảnh và quai động mạch chủ bị kéo dài, làm tăng tần suất xung động qua dây thần kinh IX (carotid sinus) và X (aortic arch) tới trung tâm điều hòa huyết áp ở não. Tín hiệu afferent tăng dẫn đến ức chế trung tâm vận mạch (giảm hoạt động sympatic) và đồng thời kích hoạt trung tâm vagus (parasympathetic). Kết quả là giảm nhịp tim (bradycardia) và giãn mạch ngoại vi, hạ MAP. </li><li><strong>Loại [1]:</strong> Giảm xung động afferent sẽ làm tăng hoạt động giao cảm, tăng nhịp tim – ngược lại với phản xạ baroreceptor khi MAP tăng.</li><li><strong>Loại [2]:</strong> Kích thích tuyến thượng thận tiết adrenaline là phản ứng thứ cấp, không phải cơ chế nhanh của phản xạ baroreceptor.</li><li><strong>Loại [3]:</strong> Tăng tiết vasopressin (ADH) làm co mạch, phản ứng này xảy ra trong tình trạng giảm thể tích, không phải khi MAP tăng.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_026",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Lưu lượng máu qua động mạch vành nuôi cơ tim trái đạt giá trị cao nhất vào thời điểm nào của chu chuyển tim?",
+    "options": [
+      "Đầu thì tâm thu (giai đoạn co đẳng tích)",
+      "Giữa thì tâm thu (giai đoạn tống máu nhanh)",
+      "Đầu thì tâm trương (giai đoạn giãn đẳng tích và đổ đầy thất)",
+      "Cuối thì tâm thu"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn [2] (Đúng):</strong> Lưu lượng máu qua động mạch vành đạt đỉnh vào đầu tâm trương (giai đoạn giãn đẳng tích và đổ đầy thất). Khi thất trái thư giãn, áp lực trong cơ tim giảm, mạch vành không bị nén, cho phép máu chảy vào nhanh nhất.</li><li><strong>Loại [0]:</strong> Đầu tâm thu là giai đoạn co đẳng tích, cơ tim nén lại, làm nén mạch vành và giảm lưu lượng.</li><li><strong>Loại [1]:</strong> Giữa tâm thu vẫn là thời kỳ co mạnh, mạch vành vẫn bị nén, lưu lượng chưa đạt cực đại.</li><li><strong>Loại [3]:</strong> Cuối tâm thu vẫn chưa đạt thời điểm giải nén hoàn toàn; lưu lượng tăng dần tới đầu tâm trương.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_027",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Kích thích dây thần kinh phó giao cảm (dây X) chi phối tim làm giảm nhịp tim thông qua chất truyền đạt thần kinh Acetylcholin gắn vào thụ thể nào trên nút xoang?",
+    "options": [
+      "Thụ thể Beta-1 adrenergic; mở kênh Ca2+ và Na+",
+      "Thụ thể Muscarinic M2; mở kênh K+ gây ưu phân cực màng và ức chế kênh Ca2+",
+      "Thụ thể Alpha-1 adrenergic; gây co mạch vành",
+      "Thụ thể Nicotinic N1; gây khử cực nhanh"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1] (Đúng):</strong> Acetylcholin giải phóng từ các sợi phó giao cảm (dây X) gắn vào thụ thể muscarinic M2 trên nút xoang. Kích hoạt M2 (liên kết G i ) mở kênh kali (I_KACh), gây siêu phân cực màng và đồng thời ức chế kênh Ca2+ L‑type, làm giảm tốc độ lên xung và nhịp tim.</li><li><strong>Loại [0]:</strong> Thụ thể β1 adrenergic là thụ thể giao cảm, không liên quan tới acetylcholin.</li><li><strong>Loại [2]:</strong> Thụ thể α1 adrenergic gây co mạch, không xuất hiện trên nút xoang và không tham gia giảm nhịp tim.</li><li><strong>Loại [3]:</strong> Thụ thể nicotinic N1 là ở khớp thần kinh giao cảm‑giao cảm, gây khử cực nhanh, không phải cơ chế giảm nhịp tim.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_028",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Kích thích hệ thần kinh giao cảm tác động lên cơ tim thông qua thụ thể Beta-1 adrenergic làm tăng lực co bóp cơ tim (tác dụng điều biến co bóp dương tính) nhờ cơ chế nào?",
+    "options": [
+      "Hoạt hóa protein Gs → Tăng cAMP → Hoạt hóa PKA phosphoryl hóa kênh Ca2+ type L (tăng dòng Ca2+ đi vào) và Phospholamban (tăng thu hồi Ca2+ vào lưới nội cơ tương)",
+      "Hoạt hóa protein Gi → Giảm cAMP → Mở kênh K+",
+      "Ức chế bơm Na+/K+-ATPase làm tăng Na+ nội bào",
+      "Gắn vào thụ thể Alpha-1 gây đóng kênh Ca2+"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [0] (Đúng):</strong> Khi β1‑adrenergic receptor trên tế bào cơ tim được kích thích, protein Gs được kích hoạt → tăng adenylate cyclase → tăng cAMP → kích hoạt PKA. PKA phosphoryl hoá kênh Ca2+ type L (tăng dòng Ca2+ vào) và phospholamban (giải phóng ức chế SERCA, tăng tái hấp thu Ca2+ vào lưới sarcoplasmic). Hai cơ chế này làm tăng nồng độ Ca2+ nội bào trong giai đoạn co, tăng sức co bóp (dương tính). </li><li><strong>Loại [1]:</strong> G protein Gi giảm cAMP và mở kênh K+, đây là cơ chế của thụ thể muscarinic M2, không phải β1.</li><li><strong>Loại [2]:</strong> Ức chế Na+/K+‑ATPase không phải là con đường chính của β1‑adrenergic và không giải thích tăng lực co bóp.</li><li><strong>Loại [3]:</strong> Gắn vào thụ thể α1 gây đóng kênh Ca2+ là sai; α1 kích hoạt PLC‑IP3‑DAG, không liên quan tới β1.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_029",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Peptid lợi niệu nhĩ (ANP - Atrial Natriuretic Peptide) được tế bào cơ tâm nhĩ bài tiết khi nào và có tác dụng sinh lý gì?",
+    "options": [
+      "Tiết khi giảm thể tích tuần hoàn; gây co mạch và giữ muối nước",
+      "Tiết khi thành tâm nhĩ bị căng giãn do tăng thể tích tuần hoàn; gây giãn mạch, tăng lọc cầu thận và tăng thải Na+ và nước qua nước tiểu",
+      "Tiết khi huyết áp tụt; kích thích tiết Aldosterone",
+      "Tiết khi thiếu oxy; kích thích tủy xương sinh hồng cầu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1] (Đúng):</strong> ANP được tiết ra từ tế bào cơ tim nhĩ khi thành nhĩ bị kéo dài do tăng thể tích tuần hoàn (tràn dịch, tăng preload). ANP gắn vào thụ thể NPR‑A trên mạch máu và thận, gây giãn mạch, tăng lọc cầu thận, ức chế hệ renin‑angiotensin‑aldosterone và giảm tái hấp thu Na+ ở ống thu thận, do đó tăng thải Na+ và nước, giảm huyết áp.</li><li><strong>Loại [0]:</strong> ANP không được tiết khi thể tích giảm; trong trường hợp đó, hệ thống giữ nước được kích hoạt.</li><li><strong>Loại [2]:</strong> Khi huyết áp tụt, cơ chế chính là giải phóng renin, không phải ANP.</li><li><strong>Loại [3]:</strong> Thiếu oxy kích hoạt EPO ở thận, không liên quan tới ANP.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_030",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Trong hệ thống mạch máu, vùng nào có tổng diện tích thiết diện ngang lớn nhất và tốc độ dòng máu chảy chậm nhất, tạo điều kiện tối ưu cho trao đổi chất?",
+    "options": [
+      "Động mạch chủ",
+      "Tiểu động mạch",
+      "Mao mạch",
+      "Tĩnh mạch chủ"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn [2] (Đúng):</strong> Mao mạch có tổng diện tích thiết diện ngang lớn nhất trong toàn bộ hệ thống mạch máu, làm giảm tốc độ dòng máu xuống mức rất chậm. Điều này tạo điều kiện tối ưu cho quá trình trao đổi chất (oxy, CO₂, chất dinh dưỡng, chất thải) qua thành mao mạch.</li><li><strong>Loại [0]:</strong> Động mạch chủ có đường kính lớn nhưng diện tích thiết diện tổng cộng rất nhỏ và tốc độ dòng máu nhanh.</li><li><strong>Loại [1]:</strong> Tiểu động mạch có độ cản cao, tốc độ dòng máu nhanh hơn mao mạch và diện tích tổng cộng nhỏ hơn.</li><li><strong>Loại [3]:</strong> Tĩnh mạch chủ có tốc độ dòng máu chậm nhưng tổng diện tích thiết diện không lớn bằng mao mạch; chúng chủ yếu là ống chứa máu trở lại tim.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_031",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Tiểu động mạch (Arterioles) được gọi là 'mạch kháng lực chính' của hệ tuần hoàn vì đặc điểm cấu tạo nào?",
+    "options": [
+      "Thành mỏng và chứa nhiều sợi chun nhất",
+      "Thành có lớp cơ trơn dày phát triển mạnh, chi phối bởi thần kinh giao cảm và các chất chuyển hóa tại chỗ giúp điều chỉnh bán kính lòng mạch",
+      "Chứa tới 60% tổng lượng máu của cơ thể",
+      "Có hệ thống van một chiều ngăn máu chảy ngược"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Tiểu động mạch có lớp cơ trơn dày, phát triển mạnh và được chi phối mạnh mẽ bởi hệ thần kinh giao cảm cùng các chất chuyển hóa nội mô (NO, endothelin, prostaglandin). Sự co giãn của lớp cơ trơn cho phép thay đổi bán kính mạch nhanh chóng, tạo ra kháng lực mạch chính trong hệ tuần hoàn.</li><li><strong>Loại [A]:</strong> Thành mỏng, ít sợi đàn hồi; không phải là đặc điểm tạo kháng lực.<br><strong>Loại [C]:</strong> 60% tổng lượng máu nằm trong tĩnh mạch, không phải tiểu động mạch.<br><strong>Loại [D]:</strong> Hệ thống van một chiều chỉ tồn tại ở tĩnh mạch lớn, không có ở tiểu động mạch.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_032",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tuần hoàn",
+    "question": "Trong giai đoạn co đồng thể tích (Isovolumetric contraction) của tâm thất, trạng thái đóng/mở của các van tim như thế nào?",
+    "options": [
+      "Van nhĩ thất đóng, van tổ chim đóng",
+      "Van nhĩ thất mở, van tổ chim đóng",
+      "Van nhĩ thất đóng, van tổ chim mở",
+      "Van nhĩ thất mở, van tổ chim mở"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [A] (Đúng):</strong> Trong giai đoạn co đồng thể tích, áp suất trong thất tăng nhanh nhưng chưa vượt qua áp suất trong động mạch; do đó van nhĩ thất (AV) đóng để ngăn dòng máu ngược và van tổ chim (semilunar) vẫn đóng cho đến khi áp suất thất vượt qua áp suất động mạch.</li><li><strong>Loại [B]:</strong> Van nhĩ thất mở sẽ cho máu chảy vào thất, không phù hợp với giai đoạn co.<br><strong>Loại [C]:</strong> Van tổ chim mở chỉ xảy ra khi áp suất thất vượt qua áp suất động mạch (giai đoạn bơm).<br><strong>Loại [D]:</strong> Cả hai van mở đồng thời là trạng thái không tồn tại trong chu kỳ tim.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_033",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tuần hoàn",
+    "question": "Trong giai đoạn giãn đồng thể tích (Isovolumetric relaxation) của tâm thất, trạng thái đóng/mở của các van tim và sự thay đổi áp suất diễn ra ra sao?",
+    "options": [
+      "Van tổ chim đóng, van nhĩ thất đóng; áp suất tâm thất giảm nhanh nhưng thể tích thất không đổi",
+      "Van tổ chim mở, van nhĩ thất đóng; máu trào ngược về thất",
+      "Van tổ chim đóng, van nhĩ thất mở; máu đổ đầy thất nhanh",
+      "Cả hai bộ van đều mở để cân bằng áp suất"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [A] (Đúng):</strong> Khi giai đoạn giãn đồng thể tích bắt đầu, van tổ chim đã đóng để ngăn máu trào ngược, van nhĩ thất vẫn đóng để giữ thể tích thất không thay đổi; áp suất thất giảm nhanh do giãn cơ tim, nhưng thể tích không thay đổi.</li><li><strong>Loại [B]:</strong> Van tổ chim mở sẽ cho máu trào ngược, không xảy ra trong giãn đồng thể tích.<br><strong>Loại [C]:</strong> Van nhĩ thất mở đồng thời với van tổ chim đóng sẽ cho máu đổ vào thất, làm tăng thể tích – không phải giai đoạn này.<br><strong>Loại [D]:</strong> Cả hai van mở đồng thời là trạng thái không tồn tại trong chu kỳ tim.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_034",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Tiếng tim thứ ba (T3) sinh lý (thường nghe rõ ở trẻ em, thanh niên hoặc phụ nữ có thai) được tạo ra vào giai đoạn nào của chu chuyển tim?",
+    "options": [
+      "Giai đoạn tâm nhĩ thu",
+      "Giai đoạn đổ đầy thất nhanh đầu kỳ tâm trương (do máu từ nhĩ tràn xuống va đập vào thành tâm thất)",
+      "Giai đoạn co đồng thể tích",
+      "Giai đoạn tống máu chậm"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Tiếng tim thứ ba (S3) phát sinh trong giai đoạn đổ đầy thất nhanh (early diastole) khi máu từ nhĩ chảy mạnh vào thất, gây rung động của các thành thất và màng tim.</li><li><strong>Loại [A]:</strong> Giai đoạn tâm nhĩ thu là thời kỳ co bóp nhĩ, không tạo ra S3.<br><strong>Loại [C]:</strong> Giai đoạn co đồng thể tích là thời kỳ bơm máu ra khỏi thất, không liên quan tới S3.<br><strong>Loại [D]:</strong> Giai đoạn tống máu chậm (late diastole) không tạo ra lực đổ nhanh đủ để sinh S3.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_035",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Áp suất tâm thu và tâm trương bình thường của tâm thất phải và động mạch phổi là bao nhiêu?",
+    "options": [
+      "Tâm thất phải: 120/0 mmHg; Động mạch phổi: 120/80 mmHg",
+      "Tâm thất phải: 25/0 mmHg; Động mạch phổi: 25/8 mmHg",
+      "Tâm thất phải: 80/0 mmHg; Động mạch phổi: 80/40 mmHg",
+      "Tâm thất phải: 8/0 mmHg; Động mạch phổi: 8/2 mmHg"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Áp suất tâm thu của thất phải khoảng 25 mmHg, áp suất tâm trương gần bằng 0 mmHg; áp suất trong động mạch phổi bình thường khoảng 25 mmHg (tâm thu) và 8 mmHg (tâm trương).</li><li><strong>Loại [A]:</strong> Giá trị 120/0 mmHg là áp suất của thất trái, không phải phải.<br><strong>Loại [C]:</strong> 80/0 mmHg và 80/40 mmHg là áp suất của hệ thống động mạch hệ thống, không phải hệ thống phải‑phổi.<br><strong>Loại [D]:</strong> Giá trị 8/0 mmHg và 8/2 mmHg quá thấp so với thực tế.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_036",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Vận tốc dẫn truyền xung động điện học trong hệ thống dẫn truyền tự động của tim đạt giá trị NHANH NHẤT ở cấu trúc nào?",
+    "options": [
+      "Nút xoang nhĩ (SA)",
+      "Nút nhĩ thất (AV)",
+      "Hệ thống sợi Purkinje",
+      "Cơ tâm nhĩ"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn [C] (Đúng):</strong> Hệ thống sợi Purkinje có tốc độ dẫn truyền nhanh nhất trong hệ thống dẫn truyền tự động của tim (khoảng 2–4 m/s), cho phép đồng bộ hoá mạnh mẽ của co bóp thất.</li><li><strong>Loại [A]:</strong> Nút xoang nhĩ là điểm khởi đầu nhưng tốc độ truyền chậm hơn (≈0.5 m/s).<br><strong>Loại [B]:</strong> Nút nhĩ thất truyền tín hiệu chậm hơn Purkinje (≈0.05 m/s).<br><strong>Loại [D]:</strong> Cơ tâm nhĩ không phải là cấu trúc dẫn truyền nhanh; nó tham gia co bóp nhĩ.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_037",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tuần hoàn",
+    "question": "Trên điện tâm đồ (ECG), khoảng thời gian bình thường của khoảng PR (tính từ đầu sóng P đến đầu phức bộ QRS) là bao nhiêu?",
+    "options": [
+      "0,04 - 0,08 giây",
+      "0,12 - 0,20 giây",
+      "0,24 - 0,36 giây",
+      "0,40 - 0,48 giây"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khoảng PR bình thường 0,12‑0,20 s phản ánh thời gian truyền xung điện từ nút SA qua nút AV tới khởi phát phức bộ QRS; thời gian này bao gồm khớp SA‑AV và khớp AV‑His, cho phép tim có đủ thời gian nạp đầy trước khi bơm.</li><li><strong>Loại A:</strong> 0,04‑0,08 s quá ngắn, tương đương độ dài QT ở trẻ sơ sinh hoặc thời gian PR ở người trẻ tuổi khi có hội chứng Wolff‑Parkinson‑White, không phải giá trị bình thường.</li><li><strong>Loại C:</strong> 0,24‑0,36 s là PR kéo dài, chỉ ra chậm truyền qua nút AV (độ chậm truyền độ 1) hoặc block AV cấp độ I, không phải mức bình thường.</li><li><strong>Loại D:</strong> 0,40‑0,48 s là mức độ chậm truyền nghiêm trọng, thường gặp trong block AV cấp độ III (tam đoạn) hoặc nhịp tim chậm, không phải giá trị bình thường.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_038",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tuần hoàn",
+    "question": "Phân suất tống máu (Ejection Fraction - EF) của tâm thất trái ở người trưởng thành khỏe mạnh lúc nghỉ ngơi có giá trị bình thường là bao nhiêu?",
+    "options": [
+      "25% - 35%",
+      "40% - 45%",
+      "55% - 70%",
+      "85% - 95%"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phân suất tống máu (EF) của tâm thất trái ở người trưởng thành khỏe mạnh khi nghỉ ngơi thường nằm trong khoảng 55%‑70%; đây là chỉ số phản ánh hiệu suất bơm của tim và được duy trì nhờ độ co bóp mạnh và tải sau vừa phải.</li><li><strong>Loại A:</strong> 25%‑35% là EF giảm, thường gặp trong suy tim trái nặng.</li><li><strong>Loại B:</strong> 40%‑45% vẫn là mức giảm nhẹ, không phải giá trị bình thường ở người khỏe mạnh.</li><li><strong>Loại D:</strong> 85%‑95% là EF siêu cao, hiếm gặp và có thể liên quan tới kondisi hyperdynamic như bệnh van tim hoặc thể thao cấp độ cao, không phải mức bình thường chung.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_039",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Ba yếu tố chính quyết định trực tiếp đến Thể tích tâm thu (Stroke Volume - SV) của tâm thất là gì?",
+    "options": [
+      "Nhịp tim, độ nhớt máu và chiều dài mạch máu",
+      "Tiền tải (Preload), Hậu tải (Afterload) và Sức co bóp cơ tim (Contractility)",
+      "Áp suất keo huyết tương, đường kính tĩnh mạch và nhịp thở",
+      "Nồng độ Albumin, Hematocrit và tốc độ lắng máu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Thể tích tâm thu (SV) được quyết định bởi ba yếu tố: tiền tải (preload) – độ giãn cơ tim vào cuối kỳ trương, hậu tải (afterload) – kháng lực ngoại biên mà tim phải vượt qua, và sức co bóp (contractility) – khả năng co mạnh của cơ tim độc lập với tải.</li><li><strong>Loại A:</strong> Nhịp tim, độ nhớt máu và chiều dài mạch máu ảnh hưởng tới lưu lượng tim nhưng không phải các yếu tố trực tiếp quyết định SV.</li><li><strong>Loại C:</strong> Áp suất keo huyết tương, đường kính tĩnh mạch và nhịp thở là các yếu tố ảnh hưởng tới tuần hoàn tổng thể, không phải ba yếu tố cốt lõi của SV.</li><li><strong>Loại D:</strong> Nồng độ albumin, hematocrit và tốc độ lắng máu ảnh hưởng tới độ nhớt và áp lực thẩm thấu, không phải các yếu tố quyết định trực tiếp SV.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_040",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Khi chuyển đột ngột từ tư thế nằm sang tư thế đứng thẳng, cơ chế nào sau đây giúp duy trì lượng máu tĩnh mạch trở về tim (tiền tải) không bị tụt giảm nghiêm trọng?",
+    "options": [
+      "Giãn tĩnh mạch chi dưới và giảm trương lực giao cảm",
+      "Bơm cơ xương (co cơ chi dưới), bơm hô hấp (áp suất âm lồng ngực khi hít vào), hệ thống van tĩnh mạch một chiều và phản xạ giao cảm co tĩnh mạch",
+      "Tăng bài tiết ANP và giãn tiểu động mạch",
+      "Tăng áp suất thủy tĩnh ở mao mạch bàn chân"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi đứng lên, cơ xương chi dưới co lại (muscle pump) và tạo áp suất âm trong lồng ngực (respiratory pump) giúp đẩy máu lên tim; van tĩnh mạch một chiều ngăn máu trào ngược; đồng thời phản xạ giao cảm gây co lại tĩnh mạch (venoconstriction) duy trì tiền tải.</li><li><strong>Loại A:</strong> Giãn tĩnh mạch chi dưới và giảm trương lực giao cảm làm giảm venous return, ngược lại với nhu cầu duy trì tiền tải.</li><li><strong>Loại C:</strong> Tăng bài tiết ANP và giãn tiểu động mạch làm giảm thể tích máu và huyết áp, không hỗ trợ duy trì venous return.</li><li><strong>Loại D:</strong> Tăng áp suất thủy tĩnh ở mao mạch bàn chân không phải cơ chế chính; nó chỉ phản ánh tăng áp lực tĩnh mạch chứ không tạo lực đẩy máu lên tim.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_041",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tuần hoàn",
+    "question": "Yếu tố tại chỗ nào sau đây gây GIÃN tiểu động mạch mạnh nhất để tăng lưu lượng máu tới cơ xương đang vận động (điều hòa lưu lượng máu theo nhu cầu chuyển hóa)?",
+    "options": [
+      "Tăng phân áp O2 tại mô",
+      "Giảm phân áp O2 tại mô và tích tụ các chất chuyển hóa (Adenosin, K+, H+, CO2, Acid lactic)",
+      "Tăng giải phóng Endothelin-1",
+      "Tăng nồng độ Angiotensin II tại chỗ"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi cơ xương hoạt động, mức O₂ tại mô giảm và các chất chuyển hóa (adenosin, K+, H+, CO2, axit lactic) tích tụ; chúng kích hoạt phản ứng vasodilatation địa phương mạnh mẽ qua các kênh K+ và NO, làm giãn arterioles và tăng lưu lượng máu đáp ứng nhu cầu chuyển hóa.</li><li><strong>Loại A:</strong> Tăng phân áp O₂ tại mô là kết quả của tăng lưu lượng, không phải nguyên nhân gây giãn arterioles.</li><li><strong>Loại C:</strong> Endothelin‑1 là chất vasoconstrictor, làm giảm lưu lượng, ngược lại với yêu cầu giãn mạnh.</li><li><strong>Loại D:</strong> Angiotensin II là vasoconstrictor hệ thống, không gây giãn arterioles địa phương trong cơ hoạt động.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_042",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Hệ Renin - Angiotensin - Aldosterone (RAAS) điều hòa huyết áp dài hạn thông qua tác dụng sinh lý nào của Angiotensin II?",
+    "options": [
+      "Giãn tiểu động mạch toàn thân và tăng thải Na+ qua nước tiểu",
+      "Co tiểu động mạch mạnh làm tăng tổng sức cản ngoại biên (TPR), kích thích vỏ thượng thận tiết Aldosterone giữ muối nước và kích thích trung tâm khát/tiết ADH",
+      "Ức chế hoạt động của hệ thần kinh giao cảm",
+      "Tăng bài tiết Peptid lợi niệu nhĩ (ANP)"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Angiotensin II gây co mạnh arterioles toàn thân, tăng tổng sức cản ngoại biên (TPR); đồng thời kích thích vỏ thượng thận tiết aldosterone (giữ Na+ và nước), kích hoạt trung tâm khát và giải phóng ADH, tất cả góp phần duy trì huyết áp dài hạn.</li><li><strong>Loại A:</strong> Angiotensin II không gây giãn tiểu động mạch mà ngược lại gây co; nó cũng không tăng thải Na+.</li><li><strong>Loại C:</strong> Angiotensin II kích thích hệ giao cảm, không ức chế.</li><li><strong>Loại D:</strong> Angiotensin II không tăng bài tiết ANP; ANP được kích thích bởi tăng áp lực tim.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_043",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Cung lượng tim (Cardiac Output - CO) được tính theo công thức nào và giá trị bình thường ở người trưởng thành lúc nghỉ ngơi là bao nhiêu?",
+    "options": [
+      "CO = Nhịp tim (HR) × Thể tích tâm thu (SV); khoảng 5 - 5,5 Lít/phút",
+      "CO = Huyết áp tâm thu × Sức cản ngoại biên; khoảng 10 Lít/phút",
+      "CO = Thể tích cuối tâm trương + Thể tích cuối tâm thu; khoảng 2 Lít/phút",
+      "CO = Nhịp tim (HR) / Thể tích tâm thu (SV); khoảng 1,2 Lít/phút"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Cung lượng tim (CO) được định nghĩa là lượng máu bơm ra khỏi tim mỗi phút và được tính bằng công thức CO = Nhịp tim (HR) × Thể tích tâm thu (SV). HR được điều chỉnh bởi hệ thống tự động (tăng khi kích thích giao cảm, giảm khi tăng hoạt động phó giao cảm). SV phụ thuộc vào ba yếu tố sinh lý: preload (lượng máu quay về tim, phản ánh thể tích cuối tâm trương), afterload (kháng lực ngoại vi) và contractility (sức co bóp cơ tim). Ở người trưởng thành khi nghỉ ngơi, HR trung bình 60‑80 nhịp/phút và SV khoảng 70‑80 ml, cho CO ≈5‑5,5 L/phút.)<li><strong>Loại B, C, D:</strong> B – Công thức CO = Huyết áp tâm thu × Sức cản ngoại biên là sai; thực tế MAP = CO × SVR, do đó không thể suy ra CO từ áp lực tâm thu và SVR. C – CO = Thể tích cuối tâm trương + Thể tích cuối tâm thu là phép cộng các thể tích tĩnh, không phản ánh lưu lượng máu (đơn vị L/phút). D – CO = HR / SV là công thức vô nghĩa về mặt đơn vị (nhịp/phút chia cho ml) và không phản ánh mối quan hệ sinh lý giữa nhịp tim và thể tích tâm thu.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_044",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Khi cơ thể bị mất máu cấp tính 15-20% thể tích tuần hoàn, phản xạ bù trừ tức thì của hệ tim mạch diễn ra như thế nào?",
+    "options": [
+      "Giảm nhịp tim và giãn mạch ngoại biên để tiết kiệm năng lượng",
+      "Giảm kích thích áp thụ thể ở xoang cảnh và quai ĐMC → Tăng trương lực giao cảm, giảm phó giao cảm → Nhịp tim nhanh và co mạch ngoại biên",
+      "Tăng tiết ANP và ức chế tiết Renin",
+      "Giãn tĩnh mạch nội tạng để chứa thêm máu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi mất máu cấp tính 15‑20 % thể tích tuần hoàn, áp lực trong xoang cảnh và quai động mạch giảm, làm giảm kích thích các áp thụ thể. Điều này dẫn đến giảm hoạt động phó giao cảm và tăng hoạt động giao cảm, gây tăng nhịp tim (tachycardia), tăng lực co bóp tim và co mạch ngoại biên (tăng tổng phản kháng mạch). Đây là phản xạ bù trừ nhanh nhằm duy trì huyết áp trung bình và lưu lượng máu tới các cơ quan quan trọng. </li><li><strong>Loại A, C, D:</strong> A – Giảm nhịp tim và giãn mạch ngoại biên sẽ làm giảm huyết áp và giảm cung cấp máu tới các mô, trái ngược với nhu cầu bù trừ. C – Mất máu làm giảm độ giãn của nhĩ, do đó ANP giảm chứ không tăng; đồng thời renin được kích thích do giảm lưu lượng tới thận, không bị ức chế. D – Giãn tĩnh mạch nội tạng làm tăng khả năng chứa máu, nhưng trong bù trừ cấp tính cơ thể thực hiện co mạch tĩnh mạch (venoconstriction) để đưa máu trở lại tuần hoàn trung tâm.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_045",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tuần hoàn",
+    "question": "Đặc điểm nào của tuần hoàn bạch huyết giúp ngăn ngừa phù mô kẽ khi áp suất lọc ở mao mạch tăng nhẹ?",
+    "options": [
+      "Tốc độ dòng bạch huyết có thể tăng lên gấp 10 - 50 lần khi áp suất dịch kẽ tăng nhẹ và hút các phân tử protein thoát mạch trở về tuần hoàn máu",
+      "Mao mạch bạch huyết có áp suất thủy tĩnh cao hơn động mạch chủ",
+      "Hệ bạch huyết vận chuyển phần lớn oxy cho các mô ngoại biên",
+      "Mạch bạch huyết không có van nên dịch chảy tự do hai chiều"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Hệ thống bạch huyết có khả năng tăng tốc độ dòng chảy lên 10‑50 lần khi áp lực dịch kẽ tăng nhẹ. Khi áp lực lọc ở mao mạch tăng, dịch protein‑rich rò rỉ vào không gian kẽ; các mạch bạch huyết, nhờ van và co thắt cơ trơn, sẽ tăng lưu lượng để hút lại dịch này, ngăn ngừa tích tụ dịch và phù mô kẽ. </li><li><strong>Loại B, C, D:</strong> B – Áp suất thủy tĩnh trong mao mạch bạch huyết thực tế thấp hơn so với áp suất trong động mạch chủ; không phải cao hơn. C – Bạch huyết không phải là hệ thống vận chuyển oxy chính; oxy chủ yếu được mang bởi huyết tương trong máu. D – Mạch bạch huyết có van một chiều ngăn chặn dòng chảy ngược; do đó dòng chảy không tự do hai chiều.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_046",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Số Reynolds (Re) dự đoán khả năng xuất hiện dòng máu chảy xoáy (tạo tiếng thổi tâm thu/tâm trương trên lâm sàng) tăng lên trong trường hợp nào sau đây?",
+    "options": [
+      "Giảm vận tốc dòng máu và tăng độ nhớt máu (đa hồng cầu)",
+      "Tăng vận tốc dòng máu (qua van tim hẹp), tăng đường kính mạch máu và giảm độ nhớt máu (thiếu máu nặng)",
+      "Giảm đường kính động mạch chủ",
+      "Giảm cung lượng tim lúc nghỉ ngơi"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Số Reynolds (Re = ρ v D / μ) tăng khi vận tốc máu (v) tăng (ví dụ qua van tim hẹp), đường kính mạch (D) tăng, và độ nhớt máu (μ) giảm (như trong thiếu máu nặng, máu loãng). Khi Re vượt ngưỡng (~2000), dòng máu chuyển sang trạng thái hỗn loạn, gây tiếng thổi tâm thu hoặc tâm trương. </li><li><strong>Loại A, C, D:</strong> A – Giảm vận tốc và tăng độ nhớt (đa hồng cầu) làm giảm Re, giảm khả năng tạo hỗn loạn. C – Giảm đường kính động mạch chủ làm giảm D trong công thức, do đó Re giảm (mặc dù vận tốc có thể tăng, nhưng tổng ảnh hưởng thường làm Re giảm). D – Giảm cung lượng tim lúc nghỉ ngơi làm giảm v và/hoặc D, dẫn đến Re giảm.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_047",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tuần hoàn",
+    "question": "Trên đồ thị áp suất - thể tích của tâm thất trái (Pressure-Volume Loop), thể tích tâm thu (Stroke Volume) được biểu diễn bằng đại lượng nào?",
+    "options": [
+      "Chiều cao của vòng lặp (áp suất tâm thu tối đa)",
+      "Chiều rộng của vòng lặp (hiệu số giữa Thể tích cuối tâm trương EDV và Thể tích cuối tâm thu ESV)",
+      "Độ dốc của đường áp suất - thể tích cuối tâm trương (EDPVR)",
+      "Diện tích bên dưới đường tâm trương"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Trên đồ thị áp suất‑thể tích của tâm thất trái, chiều rộng vòng lặp (khoảng cách giữa thể tích cuối tâm trương EDV và thể tích cuối tâm thu ESV) chính là Stroke Volume (SV). Độ rộng này phản ánh lượng máu bơm ra mỗi nhịp. </li><li><strong>Loại A, C, D:</strong> A – Chiều cao vòng lặp biểu thị áp suất tối đa trong tâm thất, không liên quan trực tiếp tới thể tích. C – Độ dốc của đường EDPVR mô tả độ cứng của thành tim (compliance), không phải SV. D – Diện tích dưới đường tâm trương phản ánh công việc tim (work), không phải thể tích bơm ra.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_048",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Hiệu số huyết áp (Pulse Pressure = Huyết áp tâm thu - Huyết áp tâm trương) tăng rộng rõ rệt trong trường hợp bệnh lý nào sau đây?",
+    "options": [
+      "Hẹp van động mạch chủ khít hoặc sốc giảm thể tích nặng",
+      "Xơ cứng thành động mạch ở người cao tuổi (giảm độ đàn hồi - compliance) hoặc hở van động mạch chủ",
+      "Chèn ép tim cấp (Cardiac tamponade)",
+      "Suy tim giai đoạn cuối"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Pulse Pressure (PP) tăng rộng khi độ tuân (compliance) của động mạch giảm (xơ cứng động mạch ở người cao tuổi) hoặc khi thể tích tống máu trong mỗi nhịp tăng (hở van động mạch chủ). Độ cứng giảm khả năng hấp thụ năng lượng trong thời kỳ tâm trương, làm tăng áp lực tâm thu và giảm áp lực tâm trương, dẫn tới PP rộng. </li><li><strong>Loại A, C, D:</strong> A – Hẹp van động mạch chủ làm giảm SV và giảm PP; sốc giảm thể tích nặng cũng làm PP hẹp. C – Tamponade tim làm áp lực tâm trương và tâm thu gần như bằng nhau, gây PP hẹp. D – Suy tim giai đoạn cuối thường giảm SV và huyết áp trung bình, dẫn tới PP hẹp.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_049",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tuần hoàn",
+    "question": "Tại mao mạch phổi, điều gì giúp phế nang luôn khô ráo, không bị ngập dịch trong điều kiện sinh lý bình thường?",
+    "options": [
+      "Áp suất thủy tĩnh mao mạch phổi rất thấp (~7 - 10 mmHg) trong khi áp suất keo huyết tương cao (~25 - 28 mmHg), tạo lực giữ dịch trong lòng mạch",
+      "Áp suất thủy tĩnh mao mạch phổi cao tới 60 mmHg",
+      "Mao mạch phổi không thấm nước",
+      "Áp suất keo huyết tương ở phổi bằng 0 mmHg"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Áp suất thủy tĩnh mao mạch phổi thấp (7‑10 mmHg) trong khi áp suất keo huyết tương cao (≈25‑28 mmHg) tạo ra lực Starling dương, hút dịch về trong mạch và ngăn dịch ra vào không khí phế nang, do đó phế nang luôn khô ráo.</li><li><strong>Loại B:</strong> Áp suất thủy tĩnh mao mạch phổi không cao tới 60 mmHg; nếu như vậy lực đẩy ra ngoài sẽ vượt qua lực keo, gây tràn dịch.</li><li><strong>Loại C:</strong> Mao mạch phổi có tính thẩm thấu cho nước; chúng cho phép dịch qua màng mao mạch, nhưng cân bằng lực Starling ngăn dịch tích tụ.</li><li><strong>Loại D:</strong> Áp suất keo huyết tương ở phổi không bằng 0 mmHg; ngược lại, nó là yếu tố chính giữ dịch trong mạch.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_050",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tuần hoàn",
+    "question": "Phản xạ Bainbridge (phản xạ nhĩ) xảy ra khi lượng máu tĩnh mạch về tâm nhĩ phải tăng cao gây căng thành tâm nhĩ, dẫn đến đáp ứng nào?",
+    "options": [
+      "Giảm nhịp tim thông qua dây thần kinh phế vị",
+      "Tăng nhịp tim (khoảng 10 - 15%) thông qua tín hiệu hướng tâm theo dây X về hành não làm tăng giao cảm và ức chế phó giao cảm tới nút xoang",
+      "Co thắt mạch vành và giảm sức co bóp cơ tim",
+      "Ngừng tiết ADH và tăng co mạch thận"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi lượng máu tĩnh mạch về tăng, các thụ thể căng thẳng ở thành nhĩ được kích hoạt, tín hiệu truyền qua dây X tới trung tâm tim mạch, làm tăng hoạt động giao cảm và ức chế phó giao cảm tới nút xoang, dẫn đến tăng nhịp tim khoảng 10‑15 %.</li><li><strong>Loại A:</strong> Phản xạ Bainbridge không làm giảm nhịp tim; giảm nhịp tim là phản ứng của phản xạ vagal (phản xạ phế vị).</li><li><strong>Loại C:</strong> Co thắt mạch vành và giảm sức co bóp cơ tim không phải là đáp ứng chính của phản xạ này; chúng liên quan tới phản xạ baroreceptor.</li><li><strong>Loại D:</strong> Ngừng tiết ADH và tăng co mạch thận là phản ứng của hệ thống nội tiết trong thay đổi thể tích, không phải là phần của phản xạ Bainbridge.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_051",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Tế bào........... đều có khả năng phát xung trong điều kiện bệnh lý, mặc dù tế bào.............vẫn hoạt động bình thường:",
+    "options": [
+      "Cơ nhĩ; nút nhĩ thất",
+      "Cơ tim; nút xoang",
+      "Hệ thống dẫn truyền; cơ tim",
+      "Cơ thất; nút nhĩ thất",
+      "Tất cả đều sai"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Hệ thống dẫn truyền (như tế bào Purkinje, nút nhĩ‑đào) có thể sinh xung bất thường trong bệnh lý (tăng nhịp, nhịp ngoại sinh), trong khi cơ tim (myocytes) vẫn duy trì hoạt động bình thường.</li><li><strong>Loại A:</strong> Cơ nhĩ có thể sinh xung nhưng không phải là tế bào dẫn truyền đặc trưng; nút nhĩ‑đào không phải là nơi duy nhất duy trì nhịp bình thường.</li><li><strong>Loại B:</strong> Cơ tim (myocytes) không tự phát xung trong điều kiện sinh lý; nút xoang là pacemaker chính, không phải là tế bào bị ảnh hưởng.</li><li><strong>Loại D:</strong> Cơ thất không phải là nguồn sinh xung bệnh lý chính; nút nhĩ‑đào là một phần của hệ thống dẫn truyền, không phải là tế bào luôn hoạt động bình thường khi có rối loạn.</li><li><strong>Loại E:</strong> Không đúng vì có một đáp án đúng ở trên.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_052",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Thể tích tống máu tâm thu trung bình. . . . . . ml và xấp xỉ. . . . . . lần thể tích cuối tâm trương:",
+    "options": [
+      "50; 1",
+      "70; 0,5",
+      "200; 0,2",
+      "5; 0,2",
+      "70; 1"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Thể tích tống máu trung bình khoảng 70 ml và tương đương khoảng 0,5 lần thể tích cuối tâm trương (EDV ≈ 130‑150 ml), vì SV ≈ 0.5 × EDV.</li><li><strong>Loại A:</strong> Thể tích 50 ml thấp hơn giá trị trung bình và tỉ lệ 1 lần EDV quá cao.</li><li><strong>Loại C:</strong> Thể tích 200 ml vượt quá thực tế; tỉ lệ 0,2 không phù hợp.</li><li><strong>Loại D:</strong> Thể tích 5 ml không thể chấp nhận được; tỉ lệ 0,2 không liên quan.</li><li><strong>Loại E:</strong> 70 ml là đúng nhưng tỉ lệ 1 lần EDV không chính xác; SV không bằng EDV.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_053",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Thân nhiệt tăng gây. . . . . . nhịp tim, do tính thấm của màng tế bào cơ tim đối với các cation. . . . . . .",
+    "options": [
+      "Tăng; tăng",
+      "Tăng; giảm",
+      "Giảm; tăng",
+      "Giảm; giảm",
+      "Tăng; không thay đổi"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khi thân nhiệt tăng, tính thấm của màng tế bào cơ tim đối với các cation (Na⁺, Ca²⁺) tăng, làm tăng tốc độ lên điện thế và tăng nhịp tim.</li><li><strong>Loại B:</strong> Thị thấu tăng nhiệt độ làm tăng nhịp tim, nhưng tính thấm cation giảm không đúng; thực tế tăng.</li><li><strong>Loại C:</strong> Thân nhiệt tăng không làm giảm nhịp tim; ngược lại, nhịp tim tăng.</li><li><strong>Loại D:</strong> Cũng sai vì nhiệt độ tăng không làm giảm nhịp tim.</li><li><strong>Loại E:</strong> Thân nhiệt tăng làm tăng nhịp tim, nhưng tính thấm cation không thay đổi; thực tế có sự tăng.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_054",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 26 & Đáp án trang 183)",
+    "question": "Trong chu kỳ tim, hoạt động của hệ thống van nhĩ thất và van động mạch đóng mở................và phụ thuộc.............. :",
+    "options": [
+      "Cùng lúc; áp lực qua van",
+      "Ngược nhau; áp lực trước và sau van",
+      "Cùng lúc; áp lực thất trái",
+      "Cùng lúc; áp lực động mạch",
+      "Ngược nhau; áp lực tâm thất"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Hoạt động của van nhĩ‑đào và van động mạch là ngược nhau (khi một mở, van kia đóng) và phụ thuộc vào áp lực trước và sau van để quyết định mở/đóng.</li><li><strong>Loại A:</strong> Van không mở cùng lúc; chúng hoạt động ngược pha.</li><li><strong>Loại C:</strong> Cùng lúc không đúng; áp lực thất trái chỉ quyết định van động mạch, không áp dụng cho van nhĩ‑đào.</li><li><strong>Loại D:</strong> Cùng lúc không đúng; áp lực động mạch không quyết định van nhĩ‑đào.</li><li><strong>Loại E:</strong> Áp lực tâm thất là yếu tố quan trọng, nhưng mô tả không đầy đủ; cần áp lực trước và sau van.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_055",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 26 & Đáp án trang 183)",
+    "question": "Các phản xạ giảm áp và phản xạ tim - tim :",
+    "options": [
+      "Xảy ra thường xuyên trong cơ thể",
+      "Xuất hiện khi bệnh lý",
+      "Nhằm điều hoà áp lực động mạch",
+      "Chỉ có ở người bình thường",
+      "Câu A và D đúng"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn [2] (Đúng):</strong> Phản xạ giảm áp (baroreceptor reflex) và phản xạ tim‑tim (cardio‑inhibitory reflex) được kích hoạt để điều hòa áp lực động mạch, giảm nhịp tim và giảm sức co, nhằm duy trì huyết áp ổn định.</li><li><strong>Loại [0]:</strong> Mặc dù các phản xạ này có thể xuất hiện thường xuyên, chúng không diễn ra liên tục mà chỉ được kích hoạt khi có biến đổi áp lực.</li><li><strong>Loại [1]:</strong> Chúng không chỉ xuất hiện trong bệnh lý; chúng là cơ chế sinh lý bình thường.</li><li><strong>Loại [3]:</strong> Phản xạ này không chỉ tồn tại ở người bình thường mà còn ở các loài có hệ thống tim mạch.</li><li><strong>Loại [4]:</strong> Câu A đúng nhưng D sai, vì vậy câu này không chính xác.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_056",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 26 & Đáp án trang 183)",
+    "question": "Hệ phó giao cảm giữ vai trò chủ yếu ở trạng thái............, ngược lại, hệ giao cảm lại đóng vai trò quan trọng khi.......",
+    "options": [
+      "Ngủ; hoạt động",
+      "Không hoạt động; thay đổi tư thế",
+      "Nghỉ ngơi; vận cơ",
+      "Sinh lý; bệnh lý",
+      "Tất cả đều sai"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [0] (Đúng):</strong> Hệ phó giao cảm chi phối các chức năng “nghỉ‑tiêu hoá” (rest‑and‑digest) như ngủ, tiêu hoá; hệ giao cảm chi phối khi cơ thể hoạt động, tăng nhịp tim, co mạch.</li><li><strong>Loại [1]:</strong> “Không hoạt động” không phải là trạng thái đặc trưng của hệ phó giao cảm.</li><li><strong>Loại [2]:</strong> “Nghỉ ngơi” gần đúng nhưng “vận cơ” không phải là chức năng chính của hệ giao cảm.</li><li><strong>Loại [3]:</strong> “Sinh lý; bệnh lý” không phản ánh đúng phân chia chức năng giữa hai hệ.</li><li><strong>Loại [4]:</strong> Vì có đáp án đúng nên không thể là “tất cả đều sai”.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_057",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 26 & Đáp án trang 183)",
+    "question": "Qui luật Frank-Starling :",
+    "options": [
+      "Nói lên ảnh hưởng của hệ giao cảm lên tim",
+      "Nói lên khả năng co bóp của tâm thất",
+      "Nói lên sự tự điều hòa hoạt động của tim",
+      "Nói lên khả năng nhận máu thì tâm trương",
+      "Không còn khi bị suy tim"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn [3] (Đúng):</strong> Định luật Frank‑Starling mô tả mối quan hệ giữa thể tích tâm trương (preload) và lực co của tâm thất; khi nhận máu nhiều hơn, độ giãn tăng, dải dãn‑co tăng, làm tăng thể tích bơm ra.</li><li><strong>Loại [0]:</strong> Định luật này không đề cập tới ảnh hưởng của hệ giao cảm.</li><li><strong>Loại [1]:</strong> Mặc dù liên quan tới khả năng co bóp, nhưng trọng tâm là mối quan hệ preload‑stroke volume, không chỉ “khả năng co bóp”.</li><li><strong>Loại [2]:</strong> Tự điều hòa tim là kết quả của nhiều cơ chế, trong đó Frank‑Starling chỉ là một phần.</li><li><strong>Loại [4]:</strong> Định luật vẫn áp dụng ở tim suy, mặc dù độ dốc giảm; không phải “không còn”.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_058",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 27 & Đáp án trang 183)",
+    "question": "Sự kích thích phó giao cảm gặp trong :",
+    "options": [
+      "Phản xạ mắt- tim khi ấn nhãn cầu thông qua dây X về hành não",
+      "Phản xạ tim-tim nhằm ngăn sự ứ máu ở nhĩ phải",
+      "Phản xạ giảm áp do tăng áp suất trong quai động mạch chủ",
+      "Phản xạ giảm áp do tăng áp suất trong nhĩ phải",
+      "Câu A và C là đúng"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Chọn [4] (Đúng):</strong> Cả phản xạ mắt‑tim (ophthalmic‑cardiac reflex) và phản xạ giảm áp do tăng áp suất trong quai động mạch chủ (carotid sinus baroreceptor) đều kích hoạt hệ phó giao cảm, làm chậm nhịp tim.</li><li><strong>Loại [0]:</strong> Đây là một trong các phản xạ kích hoạt phó giao cảm, nhưng không phải duy nhất.</li><li><strong>Loại [1]:</strong> Phản xạ tim‑tim (atrioventricular reflex) không phải là cơ chế chính của phó giao cảm.</li><li><strong>Loại [2]:</strong> Phản xạ giảm áp do tăng áp suất trong quai động mạch chủ là đúng, nhưng không phải duy nhất.</li><li><strong>Loại [3]:</strong> Tăng áp suất trong nhĩ phải không gây phản xạ giảm áp qua phó giao cảm.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_059",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 27 & Đáp án trang 183)",
+    "question": "Huyết áp động mạch :",
+    "options": [
+      "Tỉ lệ thuận với sức cản mạch máu và lưu lượng tim",
+      "Tỉ lệ thuận với lưu lượng tim và đường kính động mạch",
+      ".Phụ thuộc vào sức co của cơ tim",
+      "Tỉ lệ thuận với bán kính mạch máu",
+      "Câu C và D đúng"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Bảng đáp án chính thức xác định câu D.</li><li><strong>Loại A, B, C, E:</strong> Không đúng đáp án chuẩn gốc.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_060",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 50 & Đáp án trang 183)",
+    "question": "Hiện tượng gì xảy ra khi nhịp tim nhanh ?",
+    "options": [
+      "Thời gian tâm trương ngắn lại",
+      "Tim co bóp mạnh hơn",
+      "Thể tích cuối tâm trương giảm",
+      "Tăng lưu lượng vành",
+      "Tất cả đều đúng"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Chọn E (Đúng):</strong> Khi nhịp tim tăng nhanh: thì tâm trương rút ngắn nhiều nhất, làm thể tích máu đổ về thất (EDV) giảm, đồng thời làm tăng nhu cầu O2 cơ tim dẫn đến tăng lưu lượng vành bù trừ.</li><li><strong>Loại A, B, C, D:</strong> Đều là các hiện tượng sinh lý xảy ra đồng thời khi nhịp tim nhanh.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_061",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 50 & Đáp án trang 183)",
+    "question": "Sự đóng lỗ bầu dục hoàn toàn xảy ra vào lúc :",
+    "options": [
+      "Ngay sau sinh",
+      "Tháng đầu tiên sau sinh",
+      "Tháng thứ 6 sau sinh",
+      "Sau năm đầu tiên",
+      "Tất cả đều sai"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Đóng lỗ bầu dục (ductus arteriosus) có sự đóng chức năng trong 24‑48 giờ sau sinh, nhưng quá trình biến thành mô sợi và đóng hoàn toàn thường hoàn tất vào cuối tháng đầu tiên sau sinh.</li><li><strong>Loại A:</strong> Đóng ngay sau sinh chỉ là đóng chức năng, chưa thành mô sợi; <strong>Loại C:</strong> Tháng thứ 6 là thời gian quá muộn, hầu hết đã đóng hoàn toàn; <strong>Loại D:</strong> Sau năm đầu tiên là thừa thãi; <strong>Loại E:</strong> Không đúng vì có đáp án đúng.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_062",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 50 & Đáp án trang 183)",
+    "question": "Các yếu tố liên quan đến dòng máu qua tuần hoàn vành là :",
+    "options": [
+      "Nhu cầu oxy cơ tim",
+      "Gia tăng các chất giãn mạch tại chỗ",
+      "Vai trò của các tiểu động mạch",
+      "Hoạt động giao cảm",
+      "Tất cả đều đúng"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Chọn E (Đúng):</strong> Tất cả các yếu tố nêu đều ảnh hưởng tới dòng máu qua tuần hoàn vành: nhu cầu oxy cơ tim quyết định nhu cầu lưu lượng; các chất giãn mạch tại chỗ (adenosine, NO) điều chỉnh mạch máu; tiểu động mạch quyết định kháng lực vi mô; hoạt động giao cảm qua β‑adrenergic tăng nhịp tim và co bóp, đồng thời gây co mạch.</li><li><strong>Loại A‑D:</strong> Mỗi yếu tố riêng lẻ (A‑D) chỉ là một phần của bộ ba yếu tố, vì câu hỏi yêu cầu toàn bộ các yếu tố liên quan, nên chúng không đủ.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_063",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Cơ chế thường gặp gây tăng huyết áp ở người lớn tuổi là gì?",
+    "options": [
+      "Tăng chiều dài mạch máu",
+      "Tăng nồng độ cholesterol máu",
+      "Tăng lưu lượng tim",
+      "Giảm khả năng đàn hồi (xơ cứng) của thành mạch máu"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Ở người cao tuổi thành mạch giảm tính đàn hồi (xơ cứng), làm tăng áp lực tâm thu và giảm khả năng giảm áp lực tâm thu, dẫn tới tăng huyết áp – cơ chế chính của tăng huyết áp tuổi già.</li><li><strong>Loại A:</strong> Tăng chiều dài mạch không phải là cơ chế chính; <strong>Loại B:</strong> Cholesterol cao gây xơ vữa mạch nhưng không phải nguyên nhân trực tiếp của tăng huyết áp tuổi già; <strong>Loại C:</strong> Tăng lưu lượng tim thường đi kèm với tăng huyết áp do tăng CO, nhưng không phải cơ chế đặc trưng ở người già.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_064",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Thể tích nhát bóp (SV) tăng trong điều kiện nào sau đây?",
+    "options": [
+      "Giảm sức cản ngoại biên toàn bộ",
+      "Tăng áp suất tâm nhĩ phải (tăng thể tích máu về tim)",
+      "Tăng hoạt động thần kinh giao cảm",
+      "Tăng dẫn truyền nhĩ thất"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tăng áp suất tâm nhĩ phải làm tăng thể tích máu quay về tim (preload). Theo nguyên tắc Frank‑Starling, tăng preload làm tăng thể tích nhát bóp (SV).</li><li><strong>Loại A:</strong> Giảm sức cản ngoại biên toàn bộ giảm sau tải, nhưng đồng thời làm giảm áp lực trung tâm và có thể giảm trả về tim; không phải là yếu tố tăng SV mạnh nhất; <strong>Loại C:</strong> Tăng hoạt động giao cảm làm tăng nhịp tim và co bóp nhưng đồng thời tăng sau tải, ảnh hưởng hỗn hợp; <strong>Loại D:</strong> Tăng dẫn truyền nhĩ‑thất cải thiện thời gian co bóp nhưng không làm tăng preload, do đó không phải là yếu tố chính tăng SV.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_065",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Điều gì xảy ra khi kích thích phản xạ thụ thể áp suất ở thất?",
+    "options": [
+      "Tăng nhịp tim và tăng kháng lực ngoại biên",
+      "Giảm nhịp tim và tăng kháng lực ngoại biên",
+      "Tăng nhịp tim và giảm kháng lực ngoại biên",
+      "Giảm nhịp tim và giảm kháng lực ngoại biên"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Kích thích thụ thể áp suất ở thất (cảm biến Bezold‑Jarisch) kích hoạt phản xạ vagal, gây giảm nhịp tim (bradycardia) và giãn mạch ngoại vi (giảm kháng lực).</li><li><strong>Loại A:</strong> Tăng nhịp tim và tăng kháng lực là phản ứng ngược lại; <strong>Loại B:</strong> Giảm nhịp tim nhưng tăng kháng lực không phù hợp với phản xạ này; <strong>Loại C:</strong> Tăng nhịp tim và giảm kháng lực là phản ứng của phản xạ baroreceptor cổ, không phải thất.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_066",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Tính tự động của tim thể hiện ở đâu?",
+    "options": [
+      "Hoạt động của nút xoang",
+      "Hoạt động của hệ dẫn truyền nhĩ-thất",
+      "Hoạt động của tế bào cơ nhĩ và cơ thất",
+      "Toàn bộ trái tim"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Tự động của tim được biểu hiện rõ nhất ở nút xoang (SA node), nơi có khả năng khởi tạo xung điện tự phát và chi phối nhịp tim.</li><li><strong>Loại B:</strong> Hệ dẫn truyền nhĩ‑thất (AV node) có tính tự động nhưng chậm hơn và phụ thuộc vào SA node; <strong>Loại C:</strong> Tế bào cơ nhĩ và cơ thất có khả năng tự phát rất yếu, không đủ để duy trì nhịp tim bình thường; <strong>Loại D:</strong> Toàn bộ trái tim bao gồm các cấu trúc trên, nhưng tự động chủ yếu tập trung ở SA node.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_067",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Tim nhận máu từ đâu?",
+    "options": [
+      "Mạch vành, thời kỳ tâm trương",
+      "Mạch vành và máu thấm từ các buồng tim",
+      "Mạch vành và từ các tĩnh mạch Thebeus",
+      "Mạch vành và từ xoang vành"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Mạch vành là nguồn chính cung cấp máu cho cơ tim và lưu lượng máu qua chúng đạt đỉnh trong thời kỳ tâm trương (diastole) khi áp suất aorta giảm và van bán động học đóng, cho phép máu chảy vào các động mạch vành.</li><li><strong>Loại B:</strong> Mạch vành và máu thấm từ các buồng tim – sai vì tim không nhận máu qua quá trình thấm; máu thấm (tĩnh mạch Thebesian) chỉ đóng góp một phần rất nhỏ và không phải là nguồn chính.</li><li><strong>Loại C:</strong> Mạch vành và từ các tĩnh mạch Thebeus – sai vì tĩnh mạch Thebesian cung cấp lượng máu rất ít, không đủ để đáp ứng nhu cầu oxy của cơ tim.</li><li><strong>Loại D:</strong> Mạch vành và từ xoang vành – phần đúng về nguồn (xoang vành), nhưng câu hỏi nhấn mạnh thời kỳ nhận máu; do đó đáp án này không đầy đủ.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_068",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Pha 4 trong điện thế hoạt động của tế bào nút xoang được sinh ra bởi yếu tố nào sau đây?",
+    "options": [
+      "Sự tăng dòng Natri đi vào tế bào (dòng If)",
+      "Sự tăng hoạt động của bơm Na+-K+ ATPase",
+      "Sự giảm dòng chlorua ra khỏi tế bào",
+      "Sự giảm hoạt động của bơm Na+-K+ ATPase"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Pha 4 (giai đoạn nghỉ) của điện thế hoạt động tế bào nút xoang được sinh ra chủ yếu bởi dòng Na+ “funny” (If) tăng lên, tạo ra sự thoái cực nhẹ và làm cho điện thế dần lên tới ngưỡng kích thích.</li><li><strong>Loại B:</strong> Sự tăng hoạt động của bơm Na+-K+ ATPase – sai vì bơm này duy trì gradient ion nhưng không tạo ra dòng điện tích cực trong pha 4.</li><li><strong>Loại C:</strong> Sự giảm dòng chlorua ra khỏi tế bào – sai; dòng Cl‑ thường ổn định và không phải là yếu tố quyết định pha 4.</li><li><strong>Loại D:</strong> Sự giảm hoạt động của bơm Na+-K+ ATPase – sai; giảm hoạt động bơm sẽ làm mất cân bằng ion nhưng không trực tiếp gây ra pha 4.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_069",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Điều nào sau đây đúng về ý nghĩa của quy luật Frank-Starling?",
+    "options": [
+      "Nói lên ảnh hưởng của hệ giao cảm trên tim",
+      "Nói lên khả năng co bóp của tâm thất phụ thuộc độ kéo giãn sợi cơ tim trước khi co"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Quy luật Frank‑Starling mô tả rằng sức co bóp của tim (đặc biệt là tâm thất) phụ thuộc vào độ kéo giãn của sợi cơ tim trước khi co, tức là thể tích/áp suất cuối tâm trương (preload). Khi độ kéo giãn tăng, độ dãn tối đa của sợi tăng, làm tăng sức co và stroke volume.</li><li><strong>Loại A:</strong> Nói lên ảnh hưởng của hệ giao cảm trên tim – sai; quy luật này liên quan đến tính chất cơ học nội tại của tim, không phải tới tác động thần kinh‑hormonal.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_070",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Các yếu tố sau đều làm tăng huyết áp động mạch, NGOẠI TRỪ:",
+    "options": [
+      "Cung lượng tim tăng",
+      "Kháng lực ngoại biên tăng",
+      "Tổng thể tích máu tăng",
+      "Sức đàn hồi thành mạch tăng"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Tăng sức đàn hồi (độ tuôn) của thành mạch làm giảm áp lực trong mạch khi cùng một thể tích máu, do đó không làm tăng huyết áp mà ngược lại có thể hạ huyết áp.</li><li><strong>Loại A:</strong> Cung lượng tim tăng – sai; tăng CO (cung lượng tim) làm tăng áp lực truyền động, do đó tăng huyết áp.</li><li><strong>Loại B:</strong> Kháng lực ngoại biên tăng – sai; tăng TPR (kháng lực ngoại biên) làm tăng huyết áp.</li><li><strong>Loại C:</strong> Tổng thể tích máu tăng – sai; tăng thể tích máu làm tăng preload và do đó tăng huyết áp.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_071",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Thụ thể hóa học (chemoreceptors) bị kích thích khi huyết áp giảm xuống dưới mức nào?",
+    "options": [
+      "Dưới 50 mmHg",
+      "Dưới 70 mmHg",
+      "Dưới 80 mmHg",
+      "Dưới 90 mmHg"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Các thụ thể hoá học (chemoreceptors) ở động mạch chủ và động mạch cảnh được kích hoạt khi huyết áp động mạch giảm xuống dưới khoảng 50 mmHg, dẫn tới phản xạ tăng nhịp tim và tăng tông lực tim.</li><li><strong>Loại B:</strong> Dưới 70 mmHg – sai; mức này chưa đủ thấp để kích hoạt mạnh các chemoreceptors.</li><li><strong>Loại C:</strong> Dưới 80 mmHg – sai; tương tự, mức này vẫn trên ngưỡng kích hoạt.</li><li><strong>Loại D:</strong> Dưới 90 mmHg – sai; mức này quá cao, chemoreceptors không phản ứng mạnh.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_072",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Tiền tải (Preload) của cơ tim là gì?",
+    "options": [
+      "Sức căng của sợi cơ tim khi co",
+      "Sức căng của sợi cơ tim trước khi co (thể tích/áp suất cuối tâm trương)",
+      "Thể tích máu trong tâm thất trái cuối kỳ tâm thu",
+      "Áp suất trong tâm thất trái cuối kỳ tâm thu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tiền tải (preload) là sức căng của sợi cơ tim trước khi co, thường được biểu thị bằng thể tích hoặc áp suất cuối tâm trương (EDV/EDP). Nó phản ánh độ giãn của tim trước khi bắt đầu co bóp.</li><li><strong>Loại A:</strong> Sức căng của sợi cơ tim khi co – sai; đây là sau tải (afterload) hoặc sức co, không phải preload.</li><li><strong>Loại C:</strong> Thể tích máu trong tâm thất trái cuối kỳ tâm thu – sai; đây là thể tích sau tải (stroke volume) hoặc thể tích cuối tâm thu, không phải preload.</li><li><strong>Loại D:</strong> Áp suất trong tâm thất trái cuối kỳ tâm thu – sai; áp suất cuối tâm thu liên quan đến sau tải, không phải preload.</li></ul>"
+  },
+  {
+    "id": "TIM_MACH_073",
+    "chapter": "TIM_MACH",
+    "chapterName": "Chương II: Sinh lý Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Trong giai đoạn bơm máu, độ sai biệt áp suất là nhỏ nhất giữa hai nơi nào sau đây?",
+    "options": [
+      "Động mạch phổi và nhĩ trái",
+      "Thất phải và nhĩ phải",
+      "Thất trái và động mạch chủ",
+      "Thất trái và nhĩ trái"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Loại A:</strong> Áp lực động mạch phổi (≈15‑30 mmHg) so với nhĩ trái (≈5‑10 mmHg) tạo ra chênh lệch lớn, không phải là chênh lệch nhỏ nhất.</li><li><strong>Loại B:</strong> Trong kỳ bơm, thất phải đạt áp lực ≈25 mmHg trong khi nhĩ phải chỉ vài mmHg, nên gradient lớn.</li><li><strong>Chọn C (Đúng):</strong> Khi thất trái co, áp lực trong thất nhanh chóng bằng hoặc chỉ cao hơn một chút so với áp lực trong động mạch chủ (≈120 mmHg). Do đó chênh lệch áp suất giữa thất trái và động mạch chủ là rất nhỏ, gần như bằng nhau trong suốt giai đoạn bơm.</li><li><strong>Loại D:</strong> Áp lực thất trái (≈120 mmHg) so với nhĩ trái (≈5‑10 mmHg) tạo ra gradient rất lớn.</li></ul>"
+  }
+]

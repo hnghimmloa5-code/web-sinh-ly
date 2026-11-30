@@ -1,0 +1,233 @@
+[
+  {
+    "id": "PHYS_1000_RESP_001",
+    "question_number": 1,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 53 & Đáp án trang 187)",
+    "question": "Chức năng sưởi ấm không khí của đường dẫn khí chủ yếu do cấu trúc nào đảm nhận?",
+    "options": {
+      "A": "Lớp lông mũi",
+      "B": "Mạng lưới mao mạch phong phú dưới niêm mạc mũi và đường dẫn khí",
+      "C": "Các tuyến tiết chất nhầy",
+      "D": "Vòng sụn khí quản",
+      "E": "Tế bào phế nang loại I"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Không khí khi đi qua hốc mũi và đường dẫn khí trên được sưởi ấm nhanh chóng đạt nhiệt độ cơ thể (37°C) nhờ màng lưới tĩnh mạch và mao mạch rất phong phú nằm ngay dưới lớp niêm mạc.",
+      "wrong_options_analysis": {
+        "A": "Lớp lông mũi có chức năng giữ lại các hạt bụi lớn (lọc không khí).",
+        "C": "Tuyến tiết chất nhầy có chức năng làm ẩm không khí và bẫy vi sinh vật.",
+        "D": "Vòng sụn khí quản giúp đường dẫn khí không bị xẹp.",
+        "E": "Tế bào phế nang loại I tham gia màng trao đổi khí tại phế nang."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 53 & Đáp án trang 187"
+    }
+  },
+  {
+    "id": "PHYS_1000_RESP_005",
+    "question_number": 5,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 53 & Đáp án trang 187)",
+    "question": "Tế bào phế nang loại II có chức năng:",
+    "options": {
+      "A": "Bài tiết surfactant",
+      "B": "Chống bụi",
+      "C": "Thực bào",
+      "D": "Sưởi ấm không khí đi vào",
+      "E": "Bão hòa hơi nước cho không khí đi vào"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Tế bào biểu mô phế nang loại II (Type II pneumocytes) tổng hợp và bài tiết chất hoạt hóa bề mặt Surfactant (chủ yếu là dipalmitoylphosphatidylcholine), làm giảm sức căng bề mặt phế nang, ngăn xẹp phế nang ở cuối thì thở ra.",
+      "wrong_options_analysis": {
+        "B, C": "Chức năng thực bào dọn bụi thuộc đại thực bào phế nang (alveolar macrophages).",
+        "D, E": "Sưởi ấm và bão hòa hơi nước là chức năng của niêm mạc đường dẫn khí trên."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 53 & Đáp án trang 187"
+    }
+  },
+  {
+    "id": "PHYS_1000_RESP_006",
+    "question_number": 6,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 53 & Đáp án trang 187)",
+    "question": "Kích thích muscarinic receptor sẽ gây ra:",
+    "options": {
+      "A": "Giãn cơ Reissessen",
+      "B": "Giãn phế nang",
+      "C": "Co các phế quản nhỏ",
+      "D": "Xẹp phế nang",
+      "E": "Giãn các phế quản nhỏ"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Kích thích thụ thể Muscarinic M3 của hệ thần kinh phó giao cảm (dây X) làm co cơ trơn trơn phế quản nhỏ (cơ Reissessen), gây hẹp đường dẫn khí.",
+      "wrong_options_analysis": {
+        "A, E": "Kích thích thụ thể Beta-2 Adrenergic của hệ giao cảm mới gây giãn cơ trơn phế quản.",
+        "B, D": "Muscarinic receptor không tác động trực tiếp gây giãn hay xẹp phế nang."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 53 & Đáp án trang 187"
+    }
+  },
+  {
+    "id": "PHYS_1000_RESP_008",
+    "question_number": 8,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 53 & Đáp án trang 187)",
+    "question": "Chất surfactant:",
+    "options": {
+      "A": "Lót bên trong đường dẫn khí và phế nang",
+      "B": "Không có ở người hút thuốc lá",
+      "C": "Có thành phần protein là chủ yếu",
+      "D": "Làm các phế nang co lại tốt hơn",
+      "E": "Có tác dụng tốt đối với sự trao đổi khí ở phổi"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Surfactant làm giảm sức căng bề mặt, giúp các phế nang kích thước khác nhau giữ được độ mở ổn định, ngăn ngừa hiện tượng xẹp phế nang nhỏ và chống phù phổi, từ đó đảm bảo hiệu quả trao đổi khí.",
+      "wrong_options_analysis": {
+        "A": "Surfactant chỉ lót mặt trong các phế nang, không lót đường dẫn khí.",
+        "C": "Thành phần chính là Phospholipid (85-90%), Protein chỉ chiếm khoảng 10%.",
+        "D": "Ngăn xẹp phế nang chứ không làm phế nang co lại."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 53 & Đáp án trang 187"
+    }
+  },
+  {
+    "id": "PHYS_1000_RESP_012",
+    "question_number": 12,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 54 & Đáp án trang 187)",
+    "question": "Cơ hô hấp chính trong thì hít vào bình thường nghỉ ngơi là:",
+    "options": {
+      "A": "Cơ liên sườn ngoài và cơ hoành",
+      "B": "Cơ hoành và cơ ức đòn chũm",
+      "C": "Cơ liên sườn trong và cơ hoành",
+      "D": "Cơ răng trước và cơ ngực lớn",
+      "E": "Cơ thẳng bụng và cơ liên sườn trong"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Trong thì hít vào bình thường lúc nghỉ ngơi, cơ hoành (đóng góp 75% thể tích khí hít vào) và cơ liên sườn ngoài là hai cơ hô hấp chính co lại để làm tăng kích thước lồng ngực theo 3 chiều.",
+      "wrong_options_analysis": {
+        "B, D": "Cơ ức đòn chũm, cơ ngực lớn là các cơ hô hấp phụ chỉ huy động khi hít vào gắng sức.",
+        "C, E": "Cơ liên sườn trong và cơ thẳng bụng tham gia thì thở ra gắng sức."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 54 & Đáp án trang 187"
+    }
+  },
+  {
+    "id": "PHYS_1000_RESP_018",
+    "question_number": 18,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 55 & Đáp án trang 187)",
+    "question": "Thể tích khí lưu thông (Tv - Tidal Volume) ở người trưởng thành bình thường lúc nghỉ ngơi khoảng:",
+    "options": {
+      "A": "150 ml",
+      "B": "500 ml",
+      "C": "1500 ml",
+      "D": "3000 ml",
+      "E": "4500 ml"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Thể tích khí lưu thông (Tv) là thể tích khí hít vào hoặc thở ra bình thường trong một nhịp thở lúc nghỉ ngơi, ở người trưởng thành khoảng 500 ml (hoặc 6-8 ml/kg).",
+      "wrong_options_analysis": {
+        "A": "150 ml là thể tích khoảng chết giải phẫu (Vd).",
+        "C": "1500 ml là thể tích khí dự trữ thở ra (ERV) hoặc khí cặn (RV).",
+        "D": "3000 ml là thể tích khí dự trữ hít vào (IRV).",
+        "E": "4500 ml là dung tích sống (VC)."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 55 & Đáp án trang 187"
+    }
+  },
+  {
+    "id": "PHYS_2025_RESP_001",
+    "question_number": 1,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 26",
+    "question": "Áp màng phổi của một người bình thường ngay trước hít vào trong điều kiện nghỉ ngơi khoảng -5 cm H2O. Khi người này hít vào bình thường, áp suất màng phổi sẽ có giá trị nào sau đây?",
+    "options": {
+      "A": "+3 cm H2O",
+      "B": "+7 cm H2O",
+      "C": "-3 cm H2O",
+      "D": "-7 cm H2O"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Khoang màng phổi luôn có áp suất âm. Lúc nghỉ cuối thì thở ra (trước hít vào) khoảng -5 cm H2O. Khi hít vào bình thường, lồng ngực mở rộng kéo phổi giãn ra làm áp suất khoang màng phổi càng âm hơn, giảm xuống khoảng -7 đến -7.5 cm H2O.",
+      "wrong_options_analysis": {
+        "A, B": "Áp suất màng phổi không bao giờ mang giá trị dương trong thì hít vào sinh lý bình thường.",
+        "C": "-3 cm H2O xảy ra khi bắt đầu thở ra."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 26)"
+    }
+  },
+  {
+    "id": "PHYS_2025_RESP_004",
+    "question_number": 4,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 26",
+    "question": "Dung tích cặn chức năng (FRC - Functional Residual Capacity) gồm những thể tích khí nào?",
+    "options": {
+      "A": "Tv + IRV",
+      "B": "ERV + RV",
+      "C": "Tv + ERV",
+      "D": "IRV + Tv + ERV"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Dung tích cặn chức năng (FRC) là thể tích khí còn lại trong phổi cuối thì thở ra bình thường. FRC bằng tổng Thể tích khí dự trữ thở ra (ERV) và Thể tích khí cặn (RV): FRC = ERV + RV (~2300 ml).",
+      "wrong_options_analysis": {
+        "A": "Tv + IRV là Dung tích hít vào (IC).",
+        "C": "Tv + ERV không bao gồm khí cặn.",
+        "D": "IRV + Tv + ERV là Dung tích sống (VC)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 26)"
+    }
+  },
+  {
+    "id": "PHYS_2025_RESP_015",
+    "question_number": 15,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 28",
+    "question": "Yếu tố quan trọng nhất kích thích trung tâm hô hấp ở hành não trong điều kiện bình thường là:",
+    "options": {
+      "A": "Giảm PO2 máu động mạch",
+      "B": "Tăng PCO2 và tăng nồng độ H+ trong dịch não tủy",
+      "C": "Tăng PO2 mô",
+      "D": "Giảm nồng độ H+ máu"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Trung tâm hô hấp hóa học ở hành não cực kỳ nhạy cảm với sự gia tăng nồng độ ion H+ trong dịch não tủy. Khí CO2 hòa tan dễ dàng khuếch tán qua hàng rào máu - não vào dịch não tủy kết hợp với nước tạo H2CO3 phân ly thành H+, kích thích mạnh thở nhanh và sâu.",
+      "wrong_options_analysis": {
+        "A": "Giảm PO2 kích thích chủ yếu qua thụ thể hóa học ngoại vi (thể cảnh và thể động mạch chủ), chỉ hoạt động mạnh khi PO2 < 60 mmHg.",
+        "C, D": "Không kích thích hô hấp."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 28)"
+    }
+  },
+  {
+    "id": "PHYS_2025_RESP_022",
+    "question_number": 22,
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 30",
+    "question": "Đường cong phân ly Oxy - Hemoglobin (Đường cong Barcroft) bị lệch TỰ DO VỀ BÊN PHẢI trong trường hợp nào sau đây?",
+    "options": {
+      "A": "Giảm nhiệt độ cơ thể",
+      "B": "Giảm nồng độ 2,3-DPG",
+      "C": "Tăng nồng độ H+ (giảm pH), tăng PCO2 hoặc tăng nhiệt độ (Hiệu ứng Bohr)",
+      "D": "Tăng pH máu (kiềm máu)"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đường cong Barcroft lệch phải phản ánh ái lực của Hemoglobin với Oxy giảm, giúp Hb dễ giải phóng O2 cho mô. Các yếu tố làm lệch phải gồm: tăng PCO2, tăng nồng độ H+ (pH giảm - Hiệu ứng Bohr), tăng nhiệt độ mô và tăng nồng độ 2,3-DPG.",
+      "wrong_options_analysis": {
+        "A, B, D": "Đều làm đường cong lệch TÁI (tăng ái lực Hb với O2, giảm nhả O2 cho mô)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 30)"
+    }
+  }
+]

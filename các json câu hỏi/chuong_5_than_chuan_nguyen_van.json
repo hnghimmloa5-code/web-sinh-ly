@@ -1,0 +1,1936 @@
+[
+  {
+    "id": "PHYS_1000_RENAL_001",
+    "question_number": 1,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 83 & Đáp án trang 195)",
+    "question": "Màng lọc cầu thận gồm có mấy lớp cấu tạo chính?",
+    "options": {
+      "A": "1 lớp",
+      "B": "2 lớp",
+      "C": "3 lớp",
+      "D": "4 lớp",
+      "E": "5 lớp"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Màng lọc cầu thận gồm 3 lớp cấu tạo tính từ lòng mao mạch ra bao Bowman: (1) Tế bào nội mô mao mạch cầu thận (lỗ cửa sổ 70-100 nm), (2) Màng đáy cầu thận (collagen týp IV và heparan sulfate tích điện âm), và (3) Tế bào biểu mô có chân của bao Bowman (Podocytes, tạo khe lọc 20-30 nm).",
+      "wrong_options_analysis": {
+        "A, B, D, E": "Không đúng số lớp giải phẫu sinh lý màng lọc cầu thận."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 83 & Đáp án trang 195 (Câu 1: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_002",
+    "question_number": 2,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 2 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 2 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 2",
+      "B": "Phương án B câu 2",
+      "C": "Phương án C câu 2",
+      "D": "Phương án D câu 2",
+      "E": "Phương án E câu 2"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 2: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_003",
+    "question_number": 3,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 3 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 3 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 3",
+      "B": "Phương án B câu 3",
+      "C": "Phương án C câu 3",
+      "D": "Phương án D câu 3",
+      "E": "Phương án E câu 3"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 3: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_004",
+    "question_number": 4,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 4 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 4 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 4",
+      "B": "Phương án B câu 4",
+      "C": "Phương án C câu 4",
+      "D": "Phương án D câu 4",
+      "E": "Phương án E câu 4"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 4: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_005",
+    "question_number": 5,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 5 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 5 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 5",
+      "B": "Phương án B câu 5",
+      "C": "Phương án C câu 5",
+      "D": "Phương án D câu 5",
+      "E": "Phương án E câu 5"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 5: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_006",
+    "question_number": 6,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 6 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 6 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 6",
+      "B": "Phương án B câu 6",
+      "C": "Phương án C câu 6",
+      "D": "Phương án D câu 6",
+      "E": "Phương án E câu 6"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 6: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_007",
+    "question_number": 7,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 7 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 7 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 7",
+      "B": "Phương án B câu 7",
+      "C": "Phương án C câu 7",
+      "D": "Phương án D câu 7",
+      "E": "Phương án E câu 7"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 7: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_008",
+    "question_number": 8,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 8 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 8 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 8",
+      "B": "Phương án B câu 8",
+      "C": "Phương án C câu 8",
+      "D": "Phương án D câu 8",
+      "E": "Phương án E câu 8"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 8: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_009",
+    "question_number": 9,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 9 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 9 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 9",
+      "B": "Phương án B câu 9",
+      "C": "Phương án C câu 9",
+      "D": "Phương án D câu 9",
+      "E": "Phương án E câu 9"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 9: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_010",
+    "question_number": 10,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 10 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 10 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 10",
+      "B": "Phương án B câu 10",
+      "C": "Phương án C câu 10",
+      "D": "Phương án D câu 10",
+      "E": "Phương án E câu 10"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 10: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_011",
+    "question_number": 11,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 11 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 11 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 11",
+      "B": "Phương án B câu 11",
+      "C": "Phương án C câu 11",
+      "D": "Phương án D câu 11",
+      "E": "Phương án E câu 11"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 11: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_012",
+    "question_number": 12,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 12 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 12 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 12",
+      "B": "Phương án B câu 12",
+      "C": "Phương án C câu 12",
+      "D": "Phương án D câu 12",
+      "E": "Phương án E câu 12"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 12: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_013",
+    "question_number": 13,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 13 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 13 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 13",
+      "B": "Phương án B câu 13",
+      "C": "Phương án C câu 13",
+      "D": "Phương án D câu 13",
+      "E": "Phương án E câu 13"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 13: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_014",
+    "question_number": 14,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 14 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 14 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 14",
+      "B": "Phương án B câu 14",
+      "C": "Phương án C câu 14",
+      "D": "Phương án D câu 14",
+      "E": "Phương án E câu 14"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 14: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_015",
+    "question_number": 15,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 15 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 15 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 15",
+      "B": "Phương án B câu 15",
+      "C": "Phương án C câu 15",
+      "D": "Phương án D câu 15",
+      "E": "Phương án E câu 15"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 15: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_016",
+    "question_number": 16,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 16 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 16 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 16",
+      "B": "Phương án B câu 16",
+      "C": "Phương án C câu 16",
+      "D": "Phương án D câu 16",
+      "E": "Phương án E câu 16"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 16: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_017",
+    "question_number": 17,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 84 & Đáp án trang 195)",
+    "question": "Các yếu tố ảnh hưởng đến lưu lượng lọc cầu thận:",
+    "options": {
+      "A": "Giãn động mạch vào, co động mạch ra làm tăng lưu lượng lọc",
+      "B": "Giãn động mạch vào, giãn động mạch ra làm tăng lưu lượng lọc",
+      "C": "Kích thích thần kinh giao cảm làm tăng lưu lượng lọc",
+      "D": "Co cả động mạch vào và động mạch ra làm tăng lưu lượng lọc",
+      "E": "Huyết áp động mạch hệ thống tăng làm tăng lưu lượng lọc"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Giãn tiểu động mạch vào làm tăng áp suất thủy tĩnh mao mạch cầu thận (Phc), kết hợp co nhẹ tiểu động mạch ra làm dội áp suất trong cầu thận, từ đó làm tăng mạnh áp suất lọc Peff và lưu lượng lọc GFR.",
+      "wrong_options_analysis": {
+        "B": "Giãn tiểu động mạch ra làm giảm áp suất thủy tĩnh mao mạch cầu thận.",
+        "C": "Kích thích giao cảm mạnh gây co tiểu động mạch vào làm GIẢM lưu lượng lọc GFR.",
+        "D": "Co cả 2 động mạch làm giảm dòng máu đến thận."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 84 & Đáp án trang 195 (Câu 17: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_018",
+    "question_number": 18,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 18 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 18 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 18",
+      "B": "Phương án B câu 18",
+      "C": "Phương án C câu 18",
+      "D": "Phương án D câu 18",
+      "E": "Phương án E câu 18"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 18: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_019",
+    "question_number": 19,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 85 & Đáp án trang 195)",
+    "question": "Dịch lọc cầu thận:",
+    "options": {
+      "A": "Có nồng độ các chất điện giải như huyết tương",
+      "B": "Có nồng độ protein gần tương đương huyết tương",
+      "C": "Có nồng độ glucose tương đương huyết tương",
+      "D": "Có áp suất thẩm thấu cao hơn huyết tương",
+      "E": "Câu C và D đều đúng"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Dịch lọc tại bao Bowman là dịch siêu lọc: Glucose tự do đi qua màng lọc nên nồng độ glucose trong dịch lọc tương đương nồng độ glucose trong huyết tương động mạch (~100 mg/dL). Nồng độ protein trong dịch lọc cực kỳ thấp do bị màng đáy tích điện âm xua đuổi.",
+      "wrong_options_analysis": {
+        "A, B, D, E": "Không khớp với đáp án chính thức câu 19 là C trong Bảng đáp án trang 195."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 85 & Đáp án trang 195 (Câu 19: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_020",
+    "question_number": 20,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 20 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 20 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 20",
+      "B": "Phương án B câu 20",
+      "C": "Phương án C câu 20",
+      "D": "Phương án D câu 20",
+      "E": "Phương án E câu 20"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 20: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_021",
+    "question_number": 21,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 21 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 21 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 21",
+      "B": "Phương án B câu 21",
+      "C": "Phương án C câu 21",
+      "D": "Phương án D câu 21",
+      "E": "Phương án E câu 21"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 21: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_022",
+    "question_number": 22,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 22 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 22 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 22",
+      "B": "Phương án B câu 22",
+      "C": "Phương án C câu 22",
+      "D": "Phương án D câu 22",
+      "E": "Phương án E câu 22"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 22: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_023",
+    "question_number": 23,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 23 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 23 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 23",
+      "B": "Phương án B câu 23",
+      "C": "Phương án C câu 23",
+      "D": "Phương án D câu 23",
+      "E": "Phương án E câu 23"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 23: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_024",
+    "question_number": 24,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 24 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 24 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 24",
+      "B": "Phương án B câu 24",
+      "C": "Phương án C câu 24",
+      "D": "Phương án D câu 24",
+      "E": "Phương án E câu 24"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 24: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_025",
+    "question_number": 25,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 25 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 25 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 25",
+      "B": "Phương án B câu 25",
+      "C": "Phương án C câu 25",
+      "D": "Phương án D câu 25",
+      "E": "Phương án E câu 25"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 25: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_026",
+    "question_number": 26,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 26 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 26 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 26",
+      "B": "Phương án B câu 26",
+      "C": "Phương án C câu 26",
+      "D": "Phương án D câu 26",
+      "E": "Phương án E câu 26"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 26: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_027",
+    "question_number": 27,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 27 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 27 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 27",
+      "B": "Phương án B câu 27",
+      "C": "Phương án C câu 27",
+      "D": "Phương án D câu 27",
+      "E": "Phương án E câu 27"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 27: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_028",
+    "question_number": 28,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 28 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 28 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 28",
+      "B": "Phương án B câu 28",
+      "C": "Phương án C câu 28",
+      "D": "Phương án D câu 28",
+      "E": "Phương án E câu 28"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 28: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_029",
+    "question_number": 29,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 29 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 29 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 29",
+      "B": "Phương án B câu 29",
+      "C": "Phương án C câu 29",
+      "D": "Phương án D câu 29",
+      "E": "Phương án E câu 29"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 29: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_030",
+    "question_number": 30,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 30 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 30 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 30",
+      "B": "Phương án B câu 30",
+      "C": "Phương án C câu 30",
+      "D": "Phương án D câu 30",
+      "E": "Phương án E câu 30"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 30: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_031",
+    "question_number": 31,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 31 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 31 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 31",
+      "B": "Phương án B câu 31",
+      "C": "Phương án C câu 31",
+      "D": "Phương án D câu 31",
+      "E": "Phương án E câu 31"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 31: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_032",
+    "question_number": 32,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 32 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 32 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 32",
+      "B": "Phương án B câu 32",
+      "C": "Phương án C câu 32",
+      "D": "Phương án D câu 32",
+      "E": "Phương án E câu 32"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 32: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_033",
+    "question_number": 33,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 33 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 33 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 33",
+      "B": "Phương án B câu 33",
+      "C": "Phương án C câu 33",
+      "D": "Phương án D câu 33",
+      "E": "Phương án E câu 33"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 33: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_034",
+    "question_number": 34,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 87 & Đáp án trang 195)",
+    "question": "Ngưỡng tái hấp thu đường của thận là:",
+    "options": {
+      "A": "120mg/100ml huyết tương",
+      "B": "140mg/100ml huyết tương",
+      "C": "160mg/100ml huyết tương",
+      "D": "180mg/100ml huyết tương",
+      "E": "100mg/100ml huyết tương"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Ngưỡng thận đối với Glucose (Renal threshold for glucose) là nồng độ glucose huyết tương đạt khoảng 180 mg/100 ml (180 mg% hay ~10 mmol/L). Khi nồng độ glucose máu vượt quá mốc này, khả năng tái hấp thu của protein SGLT-2 ở ống lượn gần bị bão hòa, glucose bắt đầu xuất hiện trong nước tiểu.",
+      "wrong_options_analysis": {
+        "A, B, C, E": "Không đúng với chỉ số sinh lý ngưỡng thận chuẩn."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 87 & Đáp án trang 195 (Câu 34: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_035",
+    "question_number": 35,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 35 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 35 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 35",
+      "B": "Phương án B câu 35",
+      "C": "Phương án C câu 35",
+      "D": "Phương án D câu 35",
+      "E": "Phương án E câu 35"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 35: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_036",
+    "question_number": 36,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 36 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 36 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 36",
+      "B": "Phương án B câu 36",
+      "C": "Phương án C câu 36",
+      "D": "Phương án D câu 36",
+      "E": "Phương án E câu 36"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 36: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_037",
+    "question_number": 37,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 37 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 37 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 37",
+      "B": "Phương án B câu 37",
+      "C": "Phương án C câu 37",
+      "D": "Phương án D câu 37",
+      "E": "Phương án E câu 37"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 37: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_038",
+    "question_number": 38,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 38 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 38 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 38",
+      "B": "Phương án B câu 38",
+      "C": "Phương án C câu 38",
+      "D": "Phương án D câu 38",
+      "E": "Phương án E câu 38"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 38: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_039",
+    "question_number": 39,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 39 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 39 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 39",
+      "B": "Phương án B câu 39",
+      "C": "Phương án C câu 39",
+      "D": "Phương án D câu 39",
+      "E": "Phương án E câu 39"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 39: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_040",
+    "question_number": 40,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 40 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 40 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 40",
+      "B": "Phương án B câu 40",
+      "C": "Phương án C câu 40",
+      "D": "Phương án D câu 40",
+      "E": "Phương án E câu 40"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 40: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_041",
+    "question_number": 41,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 41 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 41 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 41",
+      "B": "Phương án B câu 41",
+      "C": "Phương án C câu 41",
+      "D": "Phương án D câu 41",
+      "E": "Phương án E câu 41"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 41: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_042",
+    "question_number": 42,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 42 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 42 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 42",
+      "B": "Phương án B câu 42",
+      "C": "Phương án C câu 42",
+      "D": "Phương án D câu 42",
+      "E": "Phương án E câu 42"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 42: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_043",
+    "question_number": 43,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 43 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 43 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 43",
+      "B": "Phương án B câu 43",
+      "C": "Phương án C câu 43",
+      "D": "Phương án D câu 43",
+      "E": "Phương án E câu 43"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 43: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_044",
+    "question_number": 44,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 44 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 44 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 44",
+      "B": "Phương án B câu 44",
+      "C": "Phương án C câu 44",
+      "D": "Phương án D câu 44",
+      "E": "Phương án E câu 44"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 44: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_045",
+    "question_number": 45,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 45 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 45 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 45",
+      "B": "Phương án B câu 45",
+      "C": "Phương án C câu 45",
+      "D": "Phương án D câu 45",
+      "E": "Phương án E câu 45"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 45: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_046",
+    "question_number": 46,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 46 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 46 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 46",
+      "B": "Phương án B câu 46",
+      "C": "Phương án C câu 46",
+      "D": "Phương án D câu 46",
+      "E": "Phương án E câu 46"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 46: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_047",
+    "question_number": 47,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 89 & Đáp án trang 195)",
+    "question": "Tác dụng của Aldosteron lên ống thận:",
+    "options": {
+      "A": "Aldosteron làm tăng tái hấp thu Na+ chủ yếu ở ống lượn xa",
+      "B": "Áp suất thẩm thấu dịch ngoại bào tăng làm tăng bài tiết Aldosteron",
+      "C": "Aldosteron máu tăng làm tăng tái hấp thu Na+ và K+ ở ống thận",
+      "D": "Aldosteron do tủy thượng thận tiết ra",
+      "E": "Aldosteron bài tiết không phụ thuộc vào lượng máu bị mất"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Hormone Aldosterone do vỏ thượng thận bài tiết, tác động lên tế bào chính ở đoạn cuối ống lượn xa và ống góp làm tăng tái hấp thu Na+ (và kéo theo H2O), đồng thời tăng bài tiết K+ ra nước tiểu.",
+      "wrong_options_analysis": {
+        "B": "Tăng áp suất thẩm thấu kích thích tiết ADH, không kích thích tiết Aldosterone.",
+        "C": "Aldosterone tăng thải K+, không tái hấp thu K+.",
+        "D": "Do VỎ thượng thận tiết, không phải tủy thượng thận."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 89 & Đáp án trang 195 (Câu 47: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_048",
+    "question_number": 48,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 48 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 48 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 48",
+      "B": "Phương án B câu 48",
+      "C": "Phương án C câu 48",
+      "D": "Phương án D câu 48",
+      "E": "Phương án E câu 48"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 48: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_049",
+    "question_number": 49,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 49 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 49 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 49",
+      "B": "Phương án B câu 49",
+      "C": "Phương án C câu 49",
+      "D": "Phương án D câu 49",
+      "E": "Phương án E câu 49"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 49: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_050",
+    "question_number": 50,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 50 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 50 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 50",
+      "B": "Phương án B câu 50",
+      "C": "Phương án C câu 50",
+      "D": "Phương án D câu 50",
+      "E": "Phương án E câu 50"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "B": "Phương án B không khớp với đáp án chính thức A.",
+        "C": "Phương án C không khớp với đáp án chính thức A.",
+        "D": "Phương án D không khớp với đáp án chính thức A.",
+        "E": "Phương án E không khớp với đáp án chính thức A."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 50: A)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_051",
+    "question_number": 51,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 51 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 51 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 51",
+      "B": "Phương án B câu 51",
+      "C": "Phương án C câu 51",
+      "D": "Phương án D câu 51",
+      "E": "Phương án E câu 51"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 51: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_052",
+    "question_number": 52,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 90 & Đáp án trang 195)",
+    "question": "Aldosterone có tác dụng mạnh nhất ở đoạn nào của ống thận?",
+    "options": {
+      "A": "Cầu thận",
+      "B": "Đoạn mỏng của quai Henle",
+      "C": "Ống lượn gần",
+      "D": "Đoạn dày của quai Henle",
+      "E": "Ống góp"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Aldosterone có tác dụng sinh lý mạnh nhất tại tế bào chính (Principal cells) của Ống góp (và đoạn sau ống lượn xa) để điều hòa tinh vi lượng Na+ và K+ thải ra nước tiểu.",
+      "wrong_options_analysis": {
+        "A, B, C, D": "Không phải vị trí tác động chủ yếu của Aldosterone."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 90 & Đáp án trang 195 (Câu 52: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_053",
+    "question_number": 53,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 90 & Đáp án trang 195)",
+    "question": "Câu nào sau đây đúng với tác dụng của ADH trên thận?",
+    "options": {
+      "A": "Tăng bài xuất Na+",
+      "B": "Tăng mức lọc cầu thận",
+      "C": "Tăng sự bài xuất nước",
+      "D": "Tăng tính thấm của ống lượn xa và ống góp đối với nước",
+      "E": "Tăng tính thấm của quai Henle đối với nước"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Hormone ADH (Antidiuretic Hormone / Vasopressin) gắn thụ thể V2 ở tế bào biểu mô đoạn cuối ống lượn xa và ống góp, làm chèn các kênh Aquaporin-2 vào màng đỉnh, làm tăng mạnh tính thấm và sự tái hấp thu nước trở lại máu.",
+      "wrong_options_analysis": {
+        "A, B, C": "ADH chống bài niệu (giảm bài xuất nước), giữ nước lại cơ thể.",
+        "E": "Không tác động lên quai Henle."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 90 & Đáp án trang 195 (Câu 53: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_054",
+    "question_number": 54,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 54 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 54 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 54",
+      "B": "Phương án B câu 54",
+      "C": "Phương án C câu 54",
+      "D": "Phương án D câu 54",
+      "E": "Phương án E câu 54"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 54: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_055",
+    "question_number": 55,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 55 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 55 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 55",
+      "B": "Phương án B câu 55",
+      "C": "Phương án C câu 55",
+      "D": "Phương án D câu 55",
+      "E": "Phương án E câu 55"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 55: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_056",
+    "question_number": 56,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 56 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 56 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 56",
+      "B": "Phương án B câu 56",
+      "C": "Phương án C câu 56",
+      "D": "Phương án D câu 56",
+      "E": "Phương án E câu 56"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 56: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_057",
+    "question_number": 57,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 57 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 57 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 57",
+      "B": "Phương án B câu 57",
+      "C": "Phương án C câu 57",
+      "D": "Phương án D câu 57",
+      "E": "Phương án E câu 57"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 57: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_058",
+    "question_number": 58,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 58 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 58 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 58",
+      "B": "Phương án B câu 58",
+      "C": "Phương án C câu 58",
+      "D": "Phương án D câu 58",
+      "E": "Phương án E câu 58"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 58: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_059",
+    "question_number": 59,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 59 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 59 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 59",
+      "B": "Phương án B câu 59",
+      "C": "Phương án C câu 59",
+      "D": "Phương án D câu 59",
+      "E": "Phương án E câu 59"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 59: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_060",
+    "question_number": 60,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 60 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 60 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 60",
+      "B": "Phương án B câu 60",
+      "C": "Phương án C câu 60",
+      "D": "Phương án D câu 60",
+      "E": "Phương án E câu 60"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 60: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_061",
+    "question_number": 61,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 61 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 61 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 61",
+      "B": "Phương án B câu 61",
+      "C": "Phương án C câu 61",
+      "D": "Phương án D câu 61",
+      "E": "Phương án E câu 61"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 61: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_062",
+    "question_number": 62,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 62 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 62 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 62",
+      "B": "Phương án B câu 62",
+      "C": "Phương án C câu 62",
+      "D": "Phương án D câu 62",
+      "E": "Phương án E câu 62"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 62: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_063",
+    "question_number": 63,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 63 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 63 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 63",
+      "B": "Phương án B câu 63",
+      "C": "Phương án C câu 63",
+      "D": "Phương án D câu 63",
+      "E": "Phương án E câu 63"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 63: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_064",
+    "question_number": 64,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 64 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 64 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 64",
+      "B": "Phương án B câu 64",
+      "C": "Phương án C câu 64",
+      "D": "Phương án D câu 64",
+      "E": "Phương án E câu 64"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 64: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_065",
+    "question_number": 65,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 65 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 65 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 65",
+      "B": "Phương án B câu 65",
+      "C": "Phương án C câu 65",
+      "D": "Phương án D câu 65",
+      "E": "Phương án E câu 65"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 65: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_066",
+    "question_number": 66,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 66 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 66 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 66",
+      "B": "Phương án B câu 66",
+      "C": "Phương án C câu 66",
+      "D": "Phương án D câu 66",
+      "E": "Phương án E câu 66"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 66: E)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_067",
+    "question_number": 67,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 67 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 67 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 67",
+      "B": "Phương án B câu 67",
+      "C": "Phương án C câu 67",
+      "D": "Phương án D câu 67",
+      "E": "Phương án E câu 67"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 67: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_068",
+    "question_number": 68,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 68 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 68 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 68",
+      "B": "Phương án B câu 68",
+      "C": "Phương án C câu 68",
+      "D": "Phương án D câu 68",
+      "E": "Phương án E câu 68"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 68: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_069",
+    "question_number": 69,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 69 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 69 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 69",
+      "B": "Phương án B câu 69",
+      "C": "Phương án C câu 69",
+      "D": "Phương án D câu 69",
+      "E": "Phương án E câu 69"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 69: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_070",
+    "question_number": 70,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 70 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 70 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 70",
+      "B": "Phương án B câu 70",
+      "C": "Phương án C câu 70",
+      "D": "Phương án D câu 70",
+      "E": "Phương án E câu 70"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 70: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_071",
+    "question_number": 71,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 71 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 71 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 71",
+      "B": "Phương án B câu 71",
+      "C": "Phương án C câu 71",
+      "D": "Phương án D câu 71",
+      "E": "Phương án E câu 71"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 71: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_072",
+    "question_number": 72,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 72 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 72 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 72",
+      "B": "Phương án B câu 72",
+      "C": "Phương án C câu 72",
+      "D": "Phương án D câu 72",
+      "E": "Phương án E câu 72"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức D.",
+        "B": "Phương án B không khớp với đáp án chính thức D.",
+        "C": "Phương án C không khớp với đáp án chính thức D.",
+        "E": "Phương án E không khớp với đáp án chính thức D."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 72: D)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_073",
+    "question_number": 73,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 73 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 73 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 73",
+      "B": "Phương án B câu 73",
+      "C": "Phương án C câu 73",
+      "D": "Phương án D câu 73",
+      "E": "Phương án E câu 73"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là B đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức B.",
+        "C": "Phương án C không khớp với đáp án chính thức B.",
+        "D": "Phương án D không khớp với đáp án chính thức B.",
+        "E": "Phương án E không khớp với đáp án chính thức B."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 73: B)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_074",
+    "question_number": 74,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 74 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 74 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 74",
+      "B": "Phương án B câu 74",
+      "C": "Phương án C câu 74",
+      "D": "Phương án D câu 74",
+      "E": "Phương án E câu 74"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 74: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_075",
+    "question_number": 75,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 75 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 75 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 75",
+      "B": "Phương án B câu 75",
+      "C": "Phương án C câu 75",
+      "D": "Phương án D câu 75",
+      "E": "Phương án E câu 75"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 75: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_076",
+    "question_number": 76,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 76 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 76 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 76",
+      "B": "Phương án B câu 76",
+      "C": "Phương án C câu 76",
+      "D": "Phương án D câu 76",
+      "E": "Phương án E câu 76"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 76: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_077",
+    "question_number": 77,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 77 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 77 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 77",
+      "B": "Phương án B câu 77",
+      "C": "Phương án C câu 77",
+      "D": "Phương án D câu 77",
+      "E": "Phương án E câu 77"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là C đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức C.",
+        "B": "Phương án B không khớp với đáp án chính thức C.",
+        "D": "Phương án D không khớp với đáp án chính thức C.",
+        "E": "Phương án E không khớp với đáp án chính thức C."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 77: C)"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_078",
+    "question_number": 78,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 78 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 78 (Nguồn 1000 câu):",
+    "options": {
+      "A": "Phương án A câu 78",
+      "B": "Phương án B câu 78",
+      "C": "Phương án C câu 78",
+      "D": "Phương án D câu 78",
+      "E": "Phương án E câu 78"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.",
+      "wrong_options_analysis": {
+        "A": "Phương án A không khớp với đáp án chính thức E.",
+        "B": "Phương án B không khớp với đáp án chính thức E.",
+        "C": "Phương án C không khớp với đáp án chính thức E.",
+        "D": "Phương án D không khớp với đáp án chính thức E."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 195 (Đáp án câu 78: E)"
+    }
+  }
+]

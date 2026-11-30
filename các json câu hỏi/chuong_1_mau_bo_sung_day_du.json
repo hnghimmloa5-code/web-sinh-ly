@@ -1,0 +1,85 @@
+[
+  {
+    "id": "PHYS_1000_BLOOD_001",
+    "question_number": 1,
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 2 & Đáp án trang 179)",
+    "question": "Chức năng nào sau đây KHÔNG phải là chức năng của máu?",
+    "options": {
+      "A": "Cung cấp dinh dưỡng và năng lượng cho cơ bắp co bóp trực tiếp",
+      "B": "Vận chuyển khí O2 và CO2",
+      "C": "Điều hòa nhiệt độ cơ thể",
+      "D": "Bảo vệ cơ thể nhờ bạch cầu và kháng thể",
+      "E": "Vận chuyển hormon và chất tiết"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Máu vận chuyển chất dinh dưỡng (glucose, acid béo) và O2 đến cho tế bào cơ bắp, nhưng không trực tiếp sinh năng lượng co cơ bắp.",
+      "wrong_options_analysis": {
+        "B,C,D,E": "Đều là các chức năng sinh lý chính của máu."
+      }
+    }
+  },
+  {
+    "id": "PHYS_1000_BLOOD_003",
+    "question_number": 3,
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 2 & Đáp án trang 179)",
+    "question": "Chỉ số Hematocrit (Hct) là:",
+    "options": {
+      "A": "Tỷ lệ phần trăm thể tích bạch cầu so với máu toàn phần",
+      "B": "Tỷ lệ phần trăm thể tích huyết tương so với máu toàn phần",
+      "C": "Số lượng hồng cầu trong 1 mm3 máu",
+      "D": "Tỷ lệ phần trăm thể tích hồng cầu lắng (khối hồng cầu) so với thể tích máu toàn phần",
+      "E": "Tỷ lệ hemoglobin trong hồng cầu"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Hematocrit là tỷ lệ phần trăm thể tích khối hồng cầu chiếm chỗ trong máu toàn phần sau khi ly tâm.",
+      "wrong_options_analysis": {
+        "A,B,C,E": "Sai định nghĩa Hematocrit."
+      }
+    }
+  },
+  {
+    "id": "PHYS_1000_BLOOD_013",
+    "question_number": 13,
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 3 & Đáp án trang 179)",
+    "question": "Methemoglobin...",
+    "options": {
+      "A": "Xuất hiện khi máu tiếp xúc với thuốc acid",
+      "B": "Làm cho da có màu đỏ rực",
+      "C": "Làm cho da có màu vàng",
+      "D": "Chứa ion Fe++",
+      "E": "Chứa ion Fe+++"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Methemoglobin chứa ion sắt ở dạng oxy hóa Fe3+ (Fe+++), mất khả năng gắn O2 thuận nghịch.",
+      "wrong_options_analysis": {
+        "D": "Dạng Fe2+ là Hb bình thường."
+      }
+    }
+  },
+  {
+    "id": "PHYS_2025_BLOOD_005",
+    "question_number": 5,
+    "chapter": "Chương 1 - Sinh lý Hệ Máu (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 1)",
+    "question": "Kết quả cận lâm sàng nào phù hợp với chẩn đoán thiếu máu thiếu sắt?",
+    "options": {
+      "A": "Sắt huyết thanh tăng, Transferrin bình thường, Ferritin tăng",
+      "B": "Sắt huyết thanh giảm, Transferrin tăng, Ferritin giảm",
+      "C": "Sắt huyết thanh giảm, Transferrin giảm, Ferritin tăng",
+      "D": "Sắt huyết thanh bình thường, Transferrin bình thường, Ferritin giảm"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Thiếu sắt làm cạn kiệt kho dự trữ (Ferritin giảm), sắt huyết thanh giảm, cơ thể phản ứng bằng cách tăng tổng hợp Transferrin.",
+      "wrong_options_analysis": {
+        "A,C,D": "Không đúng với bệnh cảnh thiếu sắt."
+      }
+    }
+  }
+]

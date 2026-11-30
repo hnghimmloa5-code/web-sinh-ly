@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PHYS_BLOOD_013",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 3 & 179)",
+    "question": "Methemoglobin...",
+    "options": {
+      "A": "Xuất hiện khi máu tiếp xúc với thuốc hoặc hoá chất có tính acid.",
+      "B": "Khi hiện diện nhiều trong máu sẽ làm cho da có màu đỏ rực.",
+      "C": "Khi hiện diện nhiều trong máu sẽ làm cho da có màu vàng.",
+      "D": "Chứa ion Fe++.",
+      "E": "Chứa ion Fe+++."
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Bình thường ion sắt trong nhân Heme của Hemoglobin ở dạng Fe2+ (Fe++). Khi sắt bị oxy hóa thành Fe3+ (Fe+++), Hemoglobin biến đổi thành Methemoglobin và mất khả năng vận chuyển oxy.",
+      "wrong_options_analysis": {
+        "A": "Sai. Methemoglobin hình thành do các tác nhân oxy hóa (như nitrit, sulfonamid, dapsone), không phải chỉ do tiếp xúc acid.",
+        "B": "Sai. Khi nồng độ Methemoglobin cao gây thiếu oxy mô, dẫn đến tím tái (cyanosis) - da có màu xám tím sẫm, không phải màu đỏ rực.",
+        "C": "Sai. Nồng độ Methemoglobin cao gây da xanh tím/xám chì, không gây da vàng (da vàng gặp trong tăng bilirubin).",
+        "D": "Sai. Dạng chứa Fe2+ là Deoxyhemoglobin hoặc Oxyhemoglobin bình thường."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_016",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 3 & 179)",
+    "question": "Erythropoietin:",
+    "options": {
+      "A": "Là một hormone của tuyến thượng thận.",
+      "B": "Được sản xuất chủ yếu bởi gan.",
+      "C": "Thúc đẩy quá trình biệt hoá tế bào gốc tạo máu thành tiền nguyên hồng cầu.",
+      "D": "Được bài tiết vào máu khi nồng độ oxy tổ chức tăng cao.",
+      "E": "Chỉ được bài tiết vào máu khi số lượng hồng cầu trong máu giảm."
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Erythropoietin (EPO) tác động lên các tế bào gốc biệt hóa dòng hồng cầu, thúc đẩy sự chuyển đổi từ tế bào gốc vạn năng/đơn năng thành tiền nguyên hồng cầu (Proerythroblast) và đẩy nhanh quá trình sinh hồng cầu.",
+      "wrong_options_analysis": {
+        "A": "Sai. EPO là hormone glycoprotein do thận tiết ra chủ yếu (khoảng 90%), không phải của tuyến thượng thận.",
+        "B": "Sai. Thận sản xuất 90% EPO ở người trưởng thành, gan chỉ sản xuất khoảng 10%.",
+        "D": "Sai. EPO được bài tiết khi oxy mô giảm (hypoxia), chứ không phải khi nồng độ oxy tổ chức tăng cao.",
+        "E": "Sai. Thiếu oxy mô do nhiều nguyên nhân (như sống vùng núi cao, suy hô hấp, thiếu máu) đều kích thích bài tiết EPO, không chỉ riêng khi số lượng hồng cầu giảm."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_2025_010",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 2)",
+    "question": "Bệnh Hemophilia A do thiếu hụt yếu tố đông máu nào?",
+    "options": {
+      "A": "Yếu tố VII",
+      "B": "Yếu tố VIII",
+      "C": "Yếu tố IX",
+      "D": "Yếu tố XI"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Hemophilia A (bệnh máu khó đông A) là bệnh di truyền lặn liên kết nhiễm sắc thể X, nguyên nhân do thiếu hụt hoặc bất thường chức năng của yếu tố đông máu VIII (yếu tố chống chảy máu A).",
+      "wrong_options_analysis": {
+        "A": "Sai. Thiếu yếu tố VII gây suy giảm con đường đông máu ngoại sinh (hypoproconvertinemia).",
+        "C": "Sai. Thiếu hụt yếu tố IX gây ra bệnh Hemophilia B (bệnh Christmas).",
+        "D": "Sai. Thiếu hụt yếu tố XI gây ra bệnh Hemophilia C (hội chứng Rosenthal)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 2)"
+    }
+  },
+  {
+    "id": "PHYS_CARDIO_024",
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & 183)",
+    "question": "Tim nhận máu từ:",
+    "options": {
+      "A": "Mạch vành, thời kỳ tâm trương.",
+      "B": "Mạch vành và máu thấm từ các buồng tim.",
+      "C": "Mạch vành và từ các tĩnh mạch Thebeus.",
+      "D": "Mạch vành và từ xoang vành.",
+      "E": "Tất cả đều đúng."
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Máu nuôi dưỡng cơ tim đến từ 2 nguồn: hệ thống động mạch vành (cung cấp >95% lưu lượng máu) và hệ thống các tĩnh mạch nhỏ Thebeus (đổ trực tiếp một lượng máu nhỏ từ mô cơ tim vào buồng tim).",
+      "wrong_options_analysis": {
+        "A": "Sai thiếu. Động mạch vành cấp máu chính ở tâm trương, nhưng chưa đề cập đến mạch Thebeus.",
+        "B": "Sai. Máu trong buồng tim không thể thẩm thấu qua vách cơ tim dày để nuôi tế bào.",
+        "D": "Sai. Xoang vành là nơi thu gom máu tĩnh mạch về tim, không phải nguồn cấp máu nuôi tim.",
+        "E": "Sai do A, B, D sai."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_CARDIO_2025_060",
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 21)",
+    "question": "Tiếng tim thứ tư (T4) gây ra do:",
+    "options": {
+      "A": "Đóng van động mạch chủ và van động mạch phổi.",
+      "B": "Dao động thành thất trong kỳ tâm thu.",
+      "C": "Đóng van hai lá và van ba lá.",
+      "D": "Do tâm nhĩ thu (co bóp tống máu vào thất)."
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Tiếng tim T4 (tiếng nhĩ thu) xuất hiện ở cuối thì tâm trương ngay trước T1, tạo ra do tâm nhĩ co bóp tống máu tái nạp vào một tâm thất bị giảm độ giãn nở (tâm thất dày/cứng).",
+      "wrong_options_analysis": {
+        "A": "Sai. Sự đóng van động mạch chủ và van động mạch phổi tạo nên tiếng tim thứ hai (T2).",
+        "B": "Sai. Dao động thành thất ở đầu thì tâm trương khi máu đổ về nhanh tạo nên tiếng tim thứ ba (T3).",
+        "C": "Sai. Sự đóng van 2 lá và 3 lá ở đầu thì tâm thu tạo nên tiếng tim thứ nhất (T1)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)"
+    }
+  },
+  {
+    "id": "PHYS_RESP_005",
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 53 & 187)",
+    "question": "Tế bào phế nang loại II có chức năng:",
+    "options": {
+      "A": "Bài tiết surfactant",
+      "B": "Chống bụi",
+      "C": "Thực bào",
+      "D": "Sưởi ấm không khí đi vào",
+      "E": "Bão hòa hơi nước cho không khí đi vào"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Tế bào biểu mô phế nang loại II (Type II pneumocytes) đảm nhận chức năng tổng hợp và bài tiết chất hoạt hóa bề mặt Surfactant (chủ yếu là dipalmitoylphosphatidylcholine), làm giảm sức căng bề mặt lớp dịch lót phế nang, ngăn ngừa xẹp phế nang.",
+      "wrong_options_analysis": {
+        "A": "Đúng.",
+        "B, C": "Sai. Chức năng thực bào dọn bụi và vi sinh vật thuộc về đại thực bào phế nang (alveolar macrophages).",
+        "D, E": "Sai. Sưởi ấm và bão hòa hơi nước không khí là chức năng của niêm mạc đường dẫn khí (mũi, họng, khí quản)."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 187"
+    }
+  },
+  {
+    "id": "PHYS_RESP_2025_001",
+    "chapter": "Chương 3 - Sinh lý Hệ Hô hấp",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 26)",
+    "question": "Áp màng phổi của một người bình thường ngay trước hít vào trong điều kiện nghỉ ngơi khoảng -5 cm H2O. Khi người này hít vào bình thường, áp suất màng phổi sẽ có giá trị nào sau đây?",
+    "options": {
+      "A": "+3 cm H2O",
+      "B": "+7 cm H2O",
+      "C": "-3 cm H2O",
+      "D": "-7.5 cm H2O"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Khoang màng phổi luôn có áp suất âm so với áp suất khí quyển. Lúc nghỉ ngơi trước hít vào, áp suất màng phổi khoảng -5 cm H2O. Khi hít vào bình thường, lồng ngực mở rộng làm áp suất màng phổi càng âm hơn, đạt khoảng -7.5 cm H2O.",
+      "wrong_options_analysis": {
+        "A, B": "Sai. Áp suất màng phổi bình thường luôn mang giá trị âm, không bao giờ dương trong thì hít vào bình thường.",
+        "C": "Sai. Giảm độ âm xuống -3 cm H2O xảy ra khi thở ra."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 26)"
+    }
+  },
+  {
+    "id": "PHYS_GI_022",
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 69 & 191)",
+    "question": "Trong điều trị loét dạ dày tá tràng, cimetidine được sử dụng để:",
+    "options": {
+      "A": "Tăng tiết chất nhầy",
+      "B": "Giảm tiết acid HCl",
+      "C": "Tăng tiết Prostaglandin E2",
+      "D": "Ức chế thụ thể H2 của tế bào viền",
+      "E": "Câu B và D đều đúng"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Cimetidine là thuốc đối kháng cạnh tranh tại thụ thể Histamin H2 ở tế bào viền (D), từ đó ngăn cản kích thích tiết acid HCl của dạ dày (B). Do đó cả B và D đều đúng.",
+      "wrong_options_analysis": {
+        "A, C": "Sai. Cimetidine không tác động kích thích tế bào cổ tuyến tiết chất nhầy hay Prostaglandin E2."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 191"
+    }
+  },
+  {
+    "id": "PHYS_RENAL_019",
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 85 & 195)",
+    "question": "Dịch lọc cầu thận:",
+    "options": {
+      "A": "Có nồng độ các chất điện giải như huyết tương",
+      "B": "Có nồng độ protein gần tương đương huyết tương",
+      "C": "Có nồng độ glucose tương đương huyết tương",
+      "D": "Có áp suất thẩm thấu cao hơn huyết tương",
+      "E": "Câu C và D đều đúng"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Dịch lọc cầu thận tại bao Bowman là dịch siêu lọc: glucose tự do đi qua màng lọc nên có nồng độ tương đương huyết tương (C). Bảng đáp án chính thức xác định câu E.",
+      "wrong_options_analysis": {
+        "A, B": "Sai. Nồng độ protein trong dịch lọc cực kỳ thấp (gần bằng 0) do rào cản màng lọc cầu thận."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 195"
+    }
+  },
+  {
+    "id": "PHYS_ENDO_241",
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 101 & 198)",
+    "question": "Câu nào không đúng:",
+    "options": {
+      "A": "Tế bào B : Insulin",
+      "B": "Tế bào A : Glucagon",
+      "C": "Tế bào D : Somatostatin",
+      "D": "Tế bào F : Gastrin",
+      "E": "Tế bào ngoại tiết tụy : Chymotrypsinogen"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Tế bào F (hay tế bào PP) ở tụy nội tiết bài tiết Polypeptid tụy (Pancreatic Polypeptide), không phải tiết Gastrin. Gastrin chủ yếu do tế bào G vùng hang vị dạ dày bài tiết.",
+      "wrong_options_analysis": {
+        "A": "Đúng. Tế bào B (Beta) tiết Insulin.",
+        "B": "Đúng. Tế bào A (Alpha) tiết Glucagon.",
+        "C": "Đúng. Tế bào D (Delta) tiết Somatostatin.",
+        "E": "Đúng. Tế bào tuyến ngoại tiết tụy tiết tiền enzym chymotrypsinogen."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 198"
+    }
+  },
+  {
+    "id": "PHYS_REPRO_010",
+    "chapter": "Chương 7 - Sinh lý Hệ Sinh dục",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 129 & 202)",
+    "question": "Ở người quá trình sinh tinh mất khoảng thời gian từ:",
+    "options": {
+      "A": "30 đến 45 ngày.",
+      "B": "24 đến 72 giờ.",
+      "C": "15 đến 30 ngày.",
+      "D": "65 đến 70 ngày.",
+      "E": "7 đến 15 ngày."
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Toàn bộ chu kỳ sinh tinh trùng ở tinh hoàn người (từ tinh nguyên bào phát triển thành tinh trùng trưởng thành) kéo dài khoảng 64 - 74 ngày (trung bình 65 - 70 ngày).",
+      "wrong_options_analysis": {
+        "A, B, C, E": "Sai. Các khoảng thời gian này quá ngắn so với chu kỳ biệt hóa tế bào mầm ở tinh hoàn."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 202"
+    }
+  },
+  {
+    "id": "PHYS_NEURO_020",
+    "chapter": "Chương 8 - Sinh lý Hệ Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 149 & 207)",
+    "question": "Chất trung gian hóa học ở xynáp thần kinh phó giao cảm - cơ trơn phế quản là:",
+    "options": {
+      "A": "Acetylcholin",
+      "B": "Dopamin",
+      "C": "Norepinephrin",
+      "D": "Glutamat",
+      "E": "Serotonin"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Sợi sau hạch phó giao cảm chi phối cơ trơn phế quản giải phóng chất truyền tin hóa học Acetylcholine (ACh), gắn lên thụ thể Muscarinic M3 gây co cơ trơn phế quản.",
+      "wrong_options_analysis": {
+        "B": "Sai. Dopamine là chất truyền tin thần kinh trung ương.",
+        "C": "Sai. Norepinephrine là chất truyền tin của hệ giao cảm.",
+        "D, E": "Sai. Glutamate và Serotonin không tham gia ở synap hậu hạch phó giao cảm phế quản."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 207"
+    }
+  }
+]

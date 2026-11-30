@@ -1,0 +1,602 @@
+[
+  {
+    "id": "MAU_001",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 1",
+    "question": "Dựa trên kết quả nghiệm pháp huyết thanh: Hồng cầu mẫu A (-), Hồng cầu mẫu B (+), Hồng cầu mẫu O (-). Hãy cho biết bệnh nhân mang nhóm máu gì?",
+    "options": [
+      "Nhóm máu A",
+      "Nhóm máu B",
+      "Nhóm máu AB",
+      "Nhóm máu O"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Nghiệm pháp huyết thanh (Simonin) dùng hồng cầu mẫu đã biết kháng nguyên để tìm kháng thể trong huyết thanh bệnh nhân. Huyết thanh làm ngưng kết hồng cầu mẫu B chứng tỏ có <strong>anti-B</strong> → Bệnh nhân thuộc <strong>nhóm máu A</strong>.</li><li><strong>Loại B:</strong> Nhóm máu B có anti-A nên ngưng kết hồng cầu mẫu A.</li><li><strong>Loại C:</strong> Nhóm máu AB không có anti-A và anti-B nên âm tính cả 3 mẫu.</li><li><strong>Loại D:</strong> Nhóm máu O có cả anti-A và anti-B nên dương tính với cả mẫu A và B.</li></ul>"
+  },
+  {
+    "id": "MAU_002",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 2",
+    "question": "Trong nghiệm pháp hồng cầu (Beth-Vincent), mẫu máu của bệnh nhân ngưng kết với huyết thanh mẫu anti-A (+), anti-B (+), anti-AB (+). Bệnh nhân mang nhóm máu nào?",
+    "options": [
+      "Nhóm máu A",
+      "Nhóm máu B",
+      "Nhóm máu AB",
+      "Nhóm máu O"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Nghiệm pháp hồng cầu dùng kháng thể mẫu đã biết để tìm kháng nguyên trên màng hồng cầu bệnh nhân. Hồng cầu ngưng kết với cả anti-A và anti-B chứng tỏ trên màng hồng cầu có đủ cả hai <strong>kháng nguyên A và B</strong> → <strong>Nhóm máu AB</strong>.</li><li><strong>Loại A, B, D:</strong> Nhóm A chỉ ngưng kết với anti-A và anti-AB; nhóm B chỉ ngưng kết với anti-B và anti-AB; nhóm O không ngưng kết với cả ba.</li></ul>"
+  },
+  {
+    "id": "MAU_003",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 3",
+    "question": "Kháng thể tự nhiên của hệ nhóm máu ABO (anti-A, anti-B) có bản chất immunoglobulin thuộc lớp nào là chủ yếu?",
+    "options": [
+      "IgG",
+      "IgM",
+      "IgA",
+      "IgE"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Kháng thể tự nhiên của hệ ABO chủ yếu thuộc lớp <strong>IgM</strong> có kích thước phân tử lớn (pentamer), hoạt hóa mạnh bổ thể gây tan máu nội mạch khi truyền nhầm nhóm máu và <strong>không qua được nhau thai</strong>.</li><li><strong>Loại A:</strong> IgG là kháng thể miễn dịch (thường gặp trong hệ Rh hoặc nhóm máu O sinh kháng thể miễn dịch), qua được nhau thai.</li><li><strong>Loại C & D:</strong> IgA chủ yếu ở dịch tiết niêm mạc; IgE tham gia phản ứng dị ứng và chống ký sinh trùng.</li></ul>"
+  },
+  {
+    "id": "MAU_004",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 4",
+    "question": "Bất đồng nhóm máu Rh giữa mẹ và thai nhi gây tan máu ở trẻ sơ sinh (bệnh Erythroblastosis fetalis) thường xảy ra trong trường hợp nào?",
+    "options": [
+      "Mẹ Rh+, con Rh- ở lần mang thai đầu tiên",
+      "Mẹ Rh-, con Rh+ từ lần mang thai thứ hai trở đi",
+      "Mẹ Rh+, con Rh+ ở lần mang thai thứ hai",
+      "Mẹ Rh-, con Rh- ở mọi lần mang thai"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi <strong>mẹ Rh- mang thai con Rh+ lần đầu</strong>, máu con lọt qua nhau thai lúc chuyển dạ kích thích cơ thể mẹ tạo kháng thể miễn dịch <strong>anti-D (bản chất IgG)</strong>. Đến <strong>lần mang thai thứ hai nếu con tiếp tục Rh+</strong>, kháng thể IgG anti-D từ mẹ xuyên qua nhau thai phá hủy hồng cầu thai nhi.</li><li><strong>Loại A, C, D:</strong> Mẹ Rh+ đã có kháng nguyên D nên không sinh anti-D; con Rh- không có kháng nguyên D trên hồng cầu để bị tấn công.</li></ul>"
+  },
+  {
+    "id": "MAU_005",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Biện pháp dự phòng hiệu quả nhất để ngăn ngừa tai biến bất đồng nhóm máu Rh cho những lần mang thai sau ở sản phụ Rh(-) vừa sinh con Rh(+) lần đầu là gì?",
+    "options": [
+      "Truyền máu toàn phần nhóm O Rh(+) cho mẹ ngay sau sinh",
+      "Tiêm huyết thanh kháng D (Anti-D immunoglobulin / RhoGAM) cho mẹ trong vòng 72 giờ sau sinh",
+      "Cho mẹ uống thuốc ức chế miễn dịch Corticoid suốt thai kỳ sau",
+      "Thay máu cho trẻ sơ sinh ngay lập tức dù trẻ khỏe mạnh"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tiêm <strong>Anti-D globulin miễn dịch (RhoGAM)</strong> cho mẹ Rh(-) trong vòng <strong>72 giờ sau sinh</strong> giúp trung hòa và dọn sạch các hồng cầu Rh(+) của con lọt vào máu mẹ trước khi hệ miễn dịch của mẹ kịp nhận diện và tạo trí nhớ miễn dịch sinh kháng thể anti-D.</li><li><strong>Loại A:</strong> Truyền máu Rh(+) làm mẹ sinh kháng thể anti-D mạnh hơn.</li><li><strong>Loại C & D:</strong> Sai phác đồ dự phòng sản khoa.</li></ul>"
+  },
+  {
+    "id": "MAU_006",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Trong truyền máu cấp cứu tối khẩn cấp (khi chưa kịp định nhóm máu và chỉ truyền một lượng nhỏ < 250 mL khối hồng cầu rửa), nhóm máu nào được coi là nhóm máu 'chuyên cho' phổ thông?",
+    "options": [
+      "Nhóm máu AB, Rh(+)",
+      "Nhóm máu O, Rh(-)",
+      "Nhóm máu O, Rh(+)",
+      "Nhóm máu A, Rh(-)"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Hồng cầu <strong>O, Rh(-)</strong> không mang kháng nguyên A, kháng nguyên B lẫn kháng nguyên D (Rh) trên bề mặt màng hồng cầu nên không bị kháng thể trong huyết thanh người nhận làm ngưng kết.</li><li><strong>Loại A:</strong> Nhóm AB, Rh(+) có đủ cả 3 kháng nguyên A, B, D nên là nhóm 'chuyên nhận', chỉ truyền được cho người cùng nhóm AB, Rh(+).</li><li><strong>Loại C & D:</strong> Có mang kháng nguyên D hoặc kháng nguyên A.</li></ul>"
+  },
+  {
+    "id": "MAU_007",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 6",
+    "question": "Yếu tố nào tham gia kiểm soát trực tiếp lượng sắt được hấp thu từ tế bào biểu mô ruột vào máu?",
+    "options": [
+      "Ferritin",
+      "Erythropoietin",
+      "Hepcidin",
+      "Transferrin"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> <strong>Hepcidin</strong> do gan tiết ra gắn vào kênh xuất sắt <em>ferroportin</em> trên màng đáy bên của tế bào ruột và đại thực bào, gây thoái hóa kênh này nên ức chế hấp thu sắt vào máu.</li><li><strong>Loại A:</strong> Ferritin là protein dự trữ sắt trong tế bào.</li><li><strong>Loại B:</strong> Erythropoietin (EPO) kích thích tủy xương sinh hồng cầu.</li><li><strong>Loại D:</strong> Transferrin là protein vận chuyển sắt trong huyết tương.</li></ul>"
+  },
+  {
+    "id": "MAU_008",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 7",
+    "question": "Sắt trong thức ăn được hấp thu chủ yếu ở đoạn nào của ống tiêu hóa và dưới dạng ion nào?",
+    "options": [
+      "Dạ dày; dạng Fe3+",
+      "Tá tràng và đoạn đầu hỗng tràng; dạng Fe2+",
+      "Hồi tràng; dạng Fe3+",
+      "Đại tràng lên; dạng gắn với Ferritin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Sắt được hấp thu chủ yếu ở <strong>tá tràng và đầu hỗng tràng</strong> dưới dạng ion sắt hóa trị II (<strong>$Fe^{2+}$</strong>) nhờ kênh vận chuyển DMT1 (Divalent Metal Transporter 1). Acid HCl dạ dày và vitamin C giúp khử $Fe^{3+}$ thành $Fe^{2+}$ để dễ hấp thu.</li><li><strong>Loại A, C, D:</strong> Sai vị trí hấp thu chính và dạng ion vận chuyển qua màng đỉnh tế bào ruột.</li></ul>"
+  },
+  {
+    "id": "MAU_009",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Trong huyết tương, sắt được vận chuyển đến tủy xương và các mô dưới dạng gắn kết với protein nào?",
+    "options": [
+      "Ferritin",
+      "Hemosiderin",
+      "Transferrin",
+      "Haptoglobin"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Sau khi qua kênh ferroportin vào máu, $Fe^{2+}$ được ceruloplasmin oxy hóa thành $Fe^{3+}$ và gắn với <strong>Transferrin</strong> (beta-globulin do gan tổng hợp) để vận chuyển trong huyết tương.</li><li><strong>Loại A & B:</strong> Ferritin và Hemosiderin là dạng dự trữ sắt nội bào.</li><li><strong>Loại D:</strong> Haptoglobin gắn Hemoglobin tự do khi tan máu nội mạch.</li></ul>"
+  },
+  {
+    "id": "MAU_010",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 8",
+    "question": "Nguồn gốc chủ yếu sản xuất hormone Erythropoietin (EPO) ở người trưởng thành là ở đâu?",
+    "options": [
+      "Tế bào nhu mô gan (90%)",
+      "Tế bào kẽ quanh ống thận ở vỏ thận (85-90%)",
+      "Tủy xương đỏ",
+      "Tế bào nội mô mao mạch phổi"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Ở người trưởng thành, khoảng <strong>85-90% Erythropoietin</strong> được tổng hợp tại <strong>tế bào kẽ quanh ống thận</strong> (vùng vỏ thận) khi có tình trạng thiếu oxy mô; phần còn lại (~10-15%) do gan sản xuất.</li><li><strong>Loại A:</strong> Gan chỉ là nguồn sản xuất EPO chính trong thời kỳ bào thai.</li><li><strong>Loại C & D:</strong> Tủy xương là cơ quan đích của EPO, không phải nơi tiết EPO.</li></ul>"
+  },
+  {
+    "id": "MAU_011",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Kích thích trực tiếp và mạnh mẽ nhất làm thận tăng bài tiết Erythropoietin (EPO) là gì?",
+    "options": [
+      "Tăng nồng độ sắt huyết thanh",
+      "Tình trạng giảm phân áp Oxy tại mô thận (Hypoxia)",
+      "Tăng huyết áp động mạch hệ thống",
+      "Tăng nồng độ Bilirubin gián tiếp"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Bất kỳ nguyên nhân nào gây <strong>thiếu oxy mô</strong> (thiếu máu, sống ở vùng núi cao, suy tim, bệnh phổi mạn tính) đều hoạt hóa yếu tố cảm ứng thiếu oxy (HIF-1α) tại tế bào kẽ quanh ống thận, kích thích tăng tổng hợp <strong>EPO</strong>.</li><li><strong>Loại A, C, D:</strong> Không phải yếu tố điều hòa bài tiết EPO.</li></ul>"
+  },
+  {
+    "id": "MAU_012",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 9",
+    "question": "Yếu tố nội tại (Intrinsic Factor) cần thiết cho sự hấp thu Vitamin B12 ở hồi tràng do tế bào nào tiết ra?",
+    "options": [
+      "Tế bào chính tuyến đáy vị",
+      "Tế bào viền (tế bào thành) tuyến đáy vị",
+      "Tế bào G vùng hang vị",
+      "Tế bào Paneth ruột non"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Tế bào viền (parietal cell)</strong> ở tuyến đáy vị dạ dày tiết ra đồng thời acid HCl và <strong>yếu tố nội tại</strong>. Phức hợp Vitamin B12 - yếu tố nội tại chống lại sự tiêu hủy của enzym tiêu hóa và gắn thụ thể đặc hiệu ở hồi tràng để hấp thu.</li><li><strong>Loại A:</strong> Tế bào chính tiết pepsinogen.</li><li><strong>Loại C:</strong> Tế bào G tiết gastrin.</li><li><strong>Loại D:</strong> Tế bào Paneth tiết lysozyme và defensin bảo vệ niêm mạc ruột.</li></ul>"
+  },
+  {
+    "id": "MAU_013",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 10",
+    "question": "Thiếu Vitamin B12 hoặc Acid Folic gây ra loại thiếu máu nào sau đây?",
+    "options": [
+      "Thiếu máu hồng cầu nhỏ, nhược sắc",
+      "Thiếu máu hồng cầu to (nguyên hồng cầu khổng lồ - Megaloblastic anemia)",
+      "Thiếu máu hồng cầu hình liềm",
+      "Thiếu máu tán huyết tự miễn"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Vitamin B12 và Acid Folic là coenzyme thiết yếu cho quá trình <strong>tổng hợp DNA</strong>. Thiếu hụt làm chậm phân chia nhân trong khi bào tương vẫn phát triển bình thường, tạo ra các <strong>hồng cầu kích thước to bất thường (MCV > 100 fL)</strong>, dễ vỡ.</li><li><strong>Loại A:</strong> Gặp trong thiếu sắt hoặc Thalassemia.</li><li><strong>Loại C:</strong> Do đột biến gen chuỗi beta-globin (thay Acid glutamic bằng Valin ở vị trí số 6).</li><li><strong>Loại D:</strong> Do tự kháng thể phá hủy hồng cầu.</li></ul>"
+  },
+  {
+    "id": "MAU_014",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Điểm khác biệt lâm sàng quan trọng nhất giữa thiếu máu do thiếu Vitamin B12 và thiếu máu do thiếu Acid Folic là gì?",
+    "options": [
+      "Thiếu Vitamin B12 gây thiếu máu hồng cầu nhỏ còn thiếu Acid Folic gây hồng cầu to",
+      "Thiếu Vitamin B12 gây tổn thương thoái hóa bao myelin thần kinh (tê bì, mất cảm giác sâu), còn thiếu Acid Folic không gây tổn thương thần kinh",
+      "Thiếu Acid Folic gây vàng da nặng hơn",
+      "Thiếu Vitamin B12 chỉ gặp ở người ăn nhiều thịt đỏ"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Vitamin B12 ngoài vai trò tổng hợp DNA còn là cofactor chuyển methylmalonyl-CoA thành succinyl-CoA tham gia <strong>tổng hợp myelin thần kinh</strong>. Do đó thiếu B12 gây <strong>rối loạn thần kinh ngoại biên và tủy sống</strong>, trong khi thiếu Acid Folic chỉ gây thiếu máu hồng cầu to đơn thuần.</li><li><strong>Loại A:</strong> Cả hai đều gây thiếu máu hồng cầu to.</li><li><strong>Loại C & D:</strong> Sai về bệnh sinh và dinh dưỡng (Vitamin B12 có nhiều trong thực phẩm nguồn gốc động vật).</li></ul>"
+  },
+  {
+    "id": "MAU_015",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Đời sống trung bình của hồng cầu trưởng thành trong máu ngoại vi người bình thường là bao nhiêu ngày?",
+    "options": [
+      "30 ngày",
+      "60 ngày",
+      "120 ngày",
+      "180 ngày"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Hồng cầu trưởng thành không có nhân và ty thể, sống trung bình khoảng <strong>120 ngày</strong> trong tuần hoàn trước khi bị đại thực bào ở lách, gan và tủy xương thực bào.</li><li><strong>Loại A, B, D:</strong> Sai giá trị sinh lý chuẩn.</li></ul>"
+  },
+  {
+    "id": "MAU_016",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Vì sao hồng cầu trưởng thành không có ty thể nhưng vẫn có năng lượng ATP để duy trì hoạt động của bơm Na+/K+-ATPase trên màng?",
+    "options": [
+      "Nhờ quá trình phosphoryl hóa oxy hóa tại lưới nội chất",
+      "Nhờ quá trình đường phân yếm khí (con đường Embden-Meyerhof) chuyển Glucose thành Lactat",
+      "Nhờ oxy hóa trực tiếp acid béo",
+      "Hồng cầu không cần sử dụng năng lượng ATP"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Do không có ty thể nên hồng cầu không tự tiêu thụ lượng oxy mà nó vận chuyển; thay vào đó nó tạo ATP thông qua <strong>con đường đường phân yếm khí (Embden-Meyerhof)</strong> và tạo NADPH bảo vệ màng chống oxy hóa qua con đường Pentose Phosphat (G6PD).</li><li><strong>Loại A, C, D:</strong> Hồng cầu trưởng thành không có lưới nội chất, không có ty thể và vẫn cần ATP để giữ hình dạng đĩa lõm.</li></ul>"
+  },
+  {
+    "id": "MAU_017",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Thiếu hụt enzym Glucose-6-phosphate dehydrogenase (G6PD) di truyền liên kết NST X làm hồng cầu dễ bị vỡ (tan máu) khi tiếp xúc với thuốc oxy hóa hoặc đậu tằm vì lý do nào?",
+    "options": [
+      "Giảm tổng hợp Hemoglobin A",
+      "Giảm tạo NADPH nên không tái tạo được Glutathione khử (GSH) để trung hòa các gốc oxy hóa (H2O2), gây biến tính Hemoglobin thành thể Heinz",
+      "Tăng hoạt động bơm Na+/K+-ATPase quá mức",
+      "Làm hồng cầu biến thành hình cầu di truyền"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Enzym <strong>G6PD</strong> khởi đầu nhánh Pentose Phosphat giúp tạo <strong>NADPH</strong> duy trì <strong>Glutathione dạng khử (GSH)</strong>. Khi thiếu G6PD, các gốc tự do oxy hóa nhóm -SH của Hemoglobin làm kết tủa tạo <strong>thể Heinz</strong> bám màng hồng cầu và bị đại thực bào lách phá hủy gây tan máu.</li><li><strong>Loại A, C, D:</strong> Sai cơ chế sinh hóa của thiếu men G6PD.</li></ul>"
+  },
+  {
+    "id": "MAU_018",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Hình dạng đĩa lõm hai mặt của hồng cầu mang lại lợi ích sinh lý quan trọng nào sau đây?",
+    "options": [
+      "Tăng diện tích bề mặt trao đổi khí thêm ~30% và dễ biến dạng khi chui qua mao mạch hẹp",
+      "Chứa nhiều nhân và ty thể để tự tổng hợp Hemoglobin",
+      "Tăng sức bền thẩm thấu chống lại môi trường ưu trương",
+      "Giúp hồng cầu tự di chuyển xuyên mạch bằng chân giả"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Cấu trúc đĩa lõm hai mặt giúp <strong>tăng tỷ lệ diện tích bề mặt trên thể tích</strong> để khuếch tán khí nhanh, đồng thời màng hồng cầu dư thừa diện tích nên <strong>dễ dàng uốn cong, biến dạng</strong> khi đi qua các mao mạch có đường kính nhỏ hơn hồng cầu (3-4 µm).</li><li><strong>Loại B:</strong> Hồng cầu trưởng thành không có nhân và ty thể.</li><li><strong>Loại C:</strong> Hình đĩa lõm giúp hồng cầu trương phồng được trong môi trường nhược trương nhẹ mà không vỡ ngay, không phải ưu trương.</li><li><strong>Loại D:</strong> Chỉ bạch cầu mới có khả năng xuyên mạch bằng vận động amip.</li></ul>"
+  },
+  {
+    "id": "MAU_019",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Chỉ số hồng cầu lưới (Reticulocyte) tăng cao trong máu ngoại vi phản ánh ý nghĩa sinh lý gì?",
+    "options": [
+      "Tủy xương đang suy giảm chức năng tạo máu",
+      "Tủy xương đang tăng cường hoạt động sinh hồng cầu để bù đắp (ví dụ sau mất máu cấp, tan máu hoặc đang điều trị thiếu máu có đáp ứng)",
+      "Bệnh nhân đang bị nhiễm trùng vi khuẩn nặng",
+      "Giảm nồng độ Erythropoietin trong máu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Hồng cầu lưới</strong> là giai đoạn chuyển tiếp cuối cùng từ tủy xương ra máu ngoại vi (còn sót lại lưới RNA ribosom trong 24-48 giờ đầu). Số lượng hồng cầu lưới tăng chứng tỏ <strong>tủy xương đang tăng sinh hồng cầu mạnh mẽ</strong>.</li><li><strong>Loại A, C, D:</strong> Suy tủy hoặc giảm EPO sẽ làm hồng cầu lưới giảm thấp.</li></ul>"
+  },
+  {
+    "id": "MAU_020",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Loại Hemoglobin chiếm tỷ lệ chủ yếu (>96%) ở người trưởng thành bình thường (HbA) có cấu trúc gồm các chuỗi globin nào?",
+    "options": [
+      "2 chuỗi alpha và 2 chuỗi gamma",
+      "2 chuỗi alpha và 2 chuỗi beta",
+      "2 chuỗi alpha và 2 chuỗi delta",
+      "2 chuỗi beta và 2 chuỗi gamma"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>HbA (HbA1)</strong> chiếm 96-98% lượng Hb ở người trưởng thành, cấu tạo gồm <strong>2 chuỗi $\u0007lpha$ và 2 chuỗi $\beta$ ($\u0007lpha_2\beta_2$)</strong>.</li><li><strong>Loại A:</strong> $\u0007lpha_2\\gamma_2$ là cấu trúc của <strong>HbF</strong> (Hemoglobin bào thai).</li><li><strong>Loại C:</strong> $\u0007lpha_2\\delta_2$ là cấu trúc của <strong>HbA2</strong> (chiếm ~2% ở người lớn).</li><li><strong>Loại D:</strong> Không phải cấu trúc chuẩn của Hb sinh lý.</li></ul>"
+  },
+  {
+    "id": "MAU_021",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Hemoglobin bào thai (HbF - $\\alpha_2\\gamma_2$) có ái lực với Oxy cao hơn Hemoglobin người trưởng thành (HbA - $\\alpha_2\\beta_2$) chủ yếu do nguyên nhân nào?",
+    "options": [
+      "HbF chứa sắt hóa trị III thay vì sắt hóa trị II",
+      "Chuỗi gamma của HbF gắn kết yếu với chất 2,3-BPG (2,3-bisphosphoglycerate) hơn chuỗi beta của HbA",
+      "HbF có 8 nhân Hem thay vì 4 nhân Hem",
+      "pH máu thai nhi luôn cao hơn pH máu mẹ"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Chất <strong>2,3-BPG</strong> trong hồng cầu gắn vào chuỗi $\beta$ của HbA để đẩy oxy ra. Do chuỗi $\\gamma$ của <strong>HbF ít gắn với 2,3-BPG</strong> nên HbF giữ chặt oxy hơn (đường cong phân ly dịch trái), giúp thai nhi lấy oxy hiệu quả từ máu mẹ qua nhau thai.</li><li><strong>Loại A, C, D:</strong> Sai cấu trúc và cơ chế ái lực của HbF.</li></ul>"
+  },
+  {
+    "id": "MAU_022",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Trong phân tử Hemoglobin, nguyên tử sắt ở nhân Hem phải ở trạng thái hóa trị mấy thì mới có khả năng gắn thuận nghịch với phân tử Oxy?",
+    "options": [
+      "Fe2+ (Sắt II)",
+      "Fe3+ (Sắt III)",
+      "Fe0 (Sắt nguyên tử)",
+      "Cả Fe2+ và Fe3+ đều gắn được Oxy"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Chỉ khi sắt ở dạng <strong>$Fe^{2+}$ (Ferrous)</strong> mới gắn lỏng lẻo, thuận nghịch với $O_2$ tạo Oxyhemoglobin.</li><li><strong>Loại B:</strong> Khi $Fe^{2+}$ bị oxy hóa thành <strong>$Fe^{3+}$ (Ferric)</strong> sẽ tạo thành <strong>Methemoglobin</strong> không còn khả năng vận chuyển oxy.</li><li><strong>Loại C & D:</strong> Sai về cơ chế hóa sinh của nhân Hem.</li></ul>"
+  },
+  {
+    "id": "MAU_023",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Ái lực của khí Carbon monoxide (CO) đối với Hemoglobin cao gấp khoảng bao nhiêu lần so với Oxy?",
+    "options": [
+      "Gấp 20 lần",
+      "Gấp 50 lần",
+      "Gấp 210 - 250 lần",
+      "Gấp 1000 lần"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Khí <strong>CO</strong> gắn vào cùng vị trí với $O_2$ trên nhân Hem với ái lực mạnh gấp khoảng <strong>210 - 250 lần</strong> so với $O_2$, tạo thành <em>Carboxyhemoglobin (HbCO)</em> rất bền vững và làm đường cong phân ly $Hb-O_2$ của các nhóm Hem còn lại dịch chuyển sang trái, ngăn nhả oxy cho mô.</li><li><strong>Loại A, B, D:</strong> Sai giá trị ái lực thực nghiệm.</li></ul>"
+  },
+  {
+    "id": "MAU_024",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Khi hồng cầu già bị đại thực bào tiêu hủy, nhân Hem của Hemoglobin được thoái giáng theo trình tự chuyển hóa nào?",
+    "options": [
+      "Hem → Bilirubin trực tiếp → Biliverdin → Urobilinogen",
+      "Hem → Biliverdin → Bilirubin tự do (gián tiếp) → Liên hợp tại gan thành Bilirubin trực tiếp",
+      "Hem → Ferritin → Transferrin → Stercobilin",
+      "Hem → Acid uric → Thải qua thận"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Enzym <em>Heme oxygenase</em> mở vòng Hem tạo <strong>Biliverdin</strong> (màu xanh), sau đó khử thành <strong>Bilirubin tự do (gián tiếp)</strong> không tan trong nước, gắn Albumin về gan liên hợp với acid glucuronic tạo <strong>Bilirubin liên hợp (trực tiếp)</strong> bài tiết theo mật xuống ruột.</li><li><strong>Loại A, C, D:</strong> Sai trình tự chuyển hóa sắc tố mật.</li></ul>"
+  },
+  {
+    "id": "MAU_025",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 18",
+    "question": "Protein huyết tương nào đóng vai trò chính tạo nên áp suất keo (oncotic pressure) giữ nước trong lòng mạch?",
+    "options": [
+      "Albumin",
+      "Alpha-globulin",
+      "Beta-globulin",
+      "Fibrinogen"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> <strong>Albumin</strong> chiếm khoảng 55-60% tổng lượng protein huyết tương và có trọng lượng phân tử nhỏ nhất (~69 kDa) nên có số lượng phân tử lớn nhất, quyết định tới <strong>75-80% áp suất keo</strong> của huyết tương.</li><li><strong>Loại B, C, D:</strong> Có trọng lượng phân tử lớn và nồng độ mol thấp hơn nhiều so với Albumin nên đóng góp ít vào áp suất keo.</li></ul>"
+  },
+  {
+    "id": "MAU_026",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 20",
+    "question": "Sự khác biệt cơ bản giữa Huyết tương (Plasma) và Huyết thanh (Serum) là gì?",
+    "options": [
+      "Huyết thanh không chứa Albumin còn huyết tương có Albumin",
+      "Huyết thanh là huyết tương đã bị loại bỏ Fibrinogen và các yếu tố đông máu tiêu thụ",
+      "Huyết thanh chứa tiểu cầu còn huyết tương không chứa tiểu cầu",
+      "Huyết thanh chỉ có ở máu động mạch"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi để máu đông tự nhiên rồi ly tâm, <strong>Fibrinogen</strong> đã chuyển thành mạng lưới Fibrin giữ các tế bào máu lại tạo cục máu đông, phần dịch vàng nhạt nổi lên trên gọi là <strong>Huyết thanh (Serum = Huyết tương - Fibrinogen)</strong>.</li><li><strong>Loại A, C, D:</strong> Sai định nghĩa sinh lý máu.</li></ul>"
+  },
+  {
+    "id": "MAU_027",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Thứ tự tỷ lệ phần trăm giảm dần của các loại bạch cầu trong máu ngoại vi người trưởng thành bình thường (công thức bạch cầu) là:",
+    "options": [
+      "Neutrophil > Lymphocyte > Monocyte > Eosinophil > Basophil",
+      "Lymphocyte > Neutrophil > Eosinophil > Monocyte > Basophil",
+      "Neutrophil > Monocyte > Lymphocyte > Basophil > Eosinophil",
+      "Monocyte > Neutrophil > Lymphocyte > Eosinophil > Basophil"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Công thức bạch cầu chuẩn ở người lớn (quy tắc ghi nhớ <em>Never Let Monkeys Eat Bananas</em>): <strong>Neutrophil (55-70%) > Lymphocyte (20-30%) > Monocyte (4-8%) > Eosinophil (1-4%) > Basophil (0-1%)</strong>.</li><li><strong>Loại B, C, D:</strong> Sai thứ tự tỷ lệ sinh lý bình thường.</li></ul>"
+  },
+  {
+    "id": "MAU_028",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Đặc tính sinh lý nào giúp bạch cầu hạt trung tính (Neutrophil) và đại thực bào di chuyển chính xác tới ổ viêm nơi có vi khuẩn xâm nhập?",
+    "options": [
+      "Tính hóa hướng động (Chemotaxis) theo bậc thang nồng độ chất hấp dẫn hóa học (C5a, LTB4, IL-8, độc tố vi khuẩn)",
+      "Tính ngưng kết hồng cầu",
+      "Tính dẫn truyền nhảy cóc",
+      "Tính co đẳng tích"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Các sản phẩm của vi khuẩn, bổ thể <strong>C5a</strong>, Leukotriene B4 và cytokine <strong>IL-8</strong> tạo bậc thang nồng độ thu hút bạch cầu xuyên mạch và vận động bằng chân giả tới ổ viêm gọi là <strong>hóa hướng động</strong>.</li><li><strong>Loại B, C, D:</strong> Không phải đặc tính vận động của bạch cầu.</li></ul>"
+  },
+  {
+    "id": "MAU_029",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Câu 24",
+    "question": "Bạch cầu nào có vai trò chủ yếu trong đáp ứng miễn dịch chống ký sinh trùng và điều hòa phản ứng dị ứng thông qua giải phóng histaminase?",
+    "options": [
+      "Bạch cầu trung tính",
+      "Bạch cầu ưa acid (Eosinophil)",
+      "Bạch cầu ưa base",
+      "Bạch cầu mono"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Bạch cầu ưa acid (Eosinophil)</strong> tiết các hạt protein độc (MBP) phá hủy ấu trùng giun sán và tiết <em>histaminase</em> phân hủy histamin để kìm hãm phản ứng dị ứng quá mức.</li><li><strong>Loại A:</strong> Thực bào vi khuẩn sinh mủ cấp tính.</li><li><strong>Loại C:</strong> Tiết histamin và heparin gây dị ứng.</li><li><strong>Loại D:</strong> Biệt hóa thành đại thực bào tại mô.</li></ul>"
+  },
+  {
+    "id": "MAU_030",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Loại bạch cầu nào có chức năng tương đồng với dưỡng bào (Mast cell) ở mô, giải phóng Histamin và Heparin khi kháng nguyên gắn vào IgE trên bề mặt màng?",
+    "options": [
+      "Bạch cầu trung tính",
+      "Bạch cầu ưa acid",
+      "Bạch cầu ưa base (Basophil)",
+      "Tế bào Lympho B"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> <strong>Bạch cầu ưa base (Basophil)</strong> lưu hành trong máu mang thụ thể ái lực cao với Fc của <strong>IgE</strong>; khi kháng nguyên bắc cầu 2 phân tử IgE sẽ gây thoát hạt giải phóng <strong>Histamin</strong> (giãn mạch, tăng tính thấm) và <strong>Heparin</strong> (chống đông tại chỗ).</li><li><strong>Loại A, B, D:</strong> Sai chức năng giải phóng hạt histamin/heparin.</li></ul>"
+  },
+  {
+    "id": "MAU_031",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Giai đoạn cầm máu ban đầu (tạo nút chặn tiểu cầu) diễn ra theo trình tự 3 bước nào?",
+    "options": [
+      "Ngưng tập tiểu cầu → Kết dính tiểu cầu → Giải phóng hạt",
+      "Kết dính tiểu cầu → Hoạt hóa & Giải phóng hạt → Ngưng tập tiểu cầu",
+      "Co mạch → Tạo mạng lưới Fibrin → Co cục máu",
+      "Hoạt hóa yếu tố XII → Tạo Thrombin → Kết dính tiểu cầu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi thành mạch tổn thương bộc lộ collagen dưới nội mô: (1) Tiểu cầu <strong>kết dính</strong> vào collagen nhờ yếu tố von Willebrand (vWF) và thụ thể GpIb; (2) Tiểu cầu <strong>hoạt hóa & giải phóng</strong> ADP, Thromboxane A2; (3) Các tiểu cầu <strong>ngưng tập</strong> với nhau qua cầu nối Fibrinogen và thụ thể GpIIb/IIIa.</li><li><strong>Loại A:</strong> Sai trình tự.</li><li><strong>Loại C & D:</strong> Thuộc giai đoạn đông máu huyết tương (cầm máu duy trì).</li></ul>"
+  },
+  {
+    "id": "MAU_032",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Bệnh von Willebrand gây chảy máu niêm mạc kéo dài là do thiếu hụt hoặc bất thường yếu tố von Willebrand (vWF), làm rối loạn trực tiếp bước nào của quá trình cầm máu?",
+    "options": [
+      "Tiểu cầu kết dính vào lớp collagen dưới nội mô qua thụ thể GpIb",
+      "Chuyển Prothrombin thành Thrombin",
+      "Tiêu sợi huyết qua Plasmin",
+      "Tổng hợp các yếu tố phụ thuộc Vitamin K"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Yếu tố <strong>vWF</strong> đóng vai trò cầu nối bắt buộc giúp tiểu cầu bám dính (<strong>kết dính</strong>) vào sợi collagen bộc lộ tại vị trí tổn thương thành mạch thông qua thụ thể màng <strong>GpIb</strong>, đồng thời vWF còn mang và bảo vệ yếu tố VIII trong huyết tương.</li><li><strong>Loại B, C, D:</strong> Sai vai trò sinh lý của vWF.</li></ul>"
+  },
+  {
+    "id": "MAU_033",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Vitamin K cần thiết cho quá trình tổng hợp nhóm yếu tố đông máu nào tại gan?",
+    "options": [
+      "Yếu tố I, V, VIII, XIII",
+      "Yếu tố II, VII, IX, X",
+      "Yếu tố III, IV, XI, XII",
+      "Chỉ yếu tố VIII và IX"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Vitamin K là cofactor cho enzym gamma-glutamyl carboxylase tại gan để hoàn thiện cấu trúc của 4 yếu tố đông máu: <strong>II (Prothrombin), VII, IX, X</strong> (cùng với Protein C và Protein S).</li><li><strong>Loại A, C, D:</strong> Không phụ thuộc Vitamin K.</li></ul>"
+  },
+  {
+    "id": "MAU_034",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Con đường đông máu ngoại sinh được khởi phát khi yếu tố tổ chức (Tissue Factor - yếu tố III) giải phóng từ mô tổn thương kết hợp với yếu tố đông máu nào?",
+    "options": [
+      "Yếu tố XII",
+      "Yếu tố VII (cùng ion Ca2+)",
+      "Yếu tố IX",
+      "Yếu tố XI"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Con đường ngoại sinh diễn ra rất nhanh (10-15 giây, đánh giá bằng xét nghiệm PT/INR): <strong>Yếu tố III (Tissue Factor)</strong> hoạt hóa trực tiếp <strong>yếu tố VII thành VIIa</strong> (cần $Ca^{2+}$), phức hợp TF-VIIa sau đó hoạt hóa yếu tố X thành Xa.</li><li><strong>Loại A, C, D:</strong> Thuộc con đường đông máu nội sinh (đánh giá bằng xét nghiệm aPTT).</li></ul>"
+  },
+  {
+    "id": "MAU_035",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Chất chống đông tự nhiên nào do tế bào nội mô mạch máu tiết ra có tác dụng ức chế kết tập tiểu cầu và làm giãn mạch mạnh?",
+    "options": [
+      "Thromboxane A2 (TXA2)",
+      "Prostacyclin (PGI2) và Nitric Oxide (NO)",
+      "Endothelin-1",
+      "Yếu tố von Willebrand (vWF)"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tế bào nội mô nguyên vẹn tiết <strong>Prostacyclin ($PGI_2$)</strong> và <strong>NO</strong> giúp giãn mạch và ngăn tiểu cầu bám dính vào thành mạch bình thường.</li><li><strong>Loại A:</strong> $TXA_2$ do tiểu cầu tiết ra, có tác dụng ngược lại (co mạch và kích thích ngưng tập tiểu cầu).</li><li><strong>Loại C:</strong> Endothelin-1 gây co mạch mạnh.</li><li><strong>Loại D:</strong> vWF giúp tiểu cầu kết dính vào collagen nơi tổn thương.</li></ul>"
+  },
+  {
+    "id": "MAU_036",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Bệnh ưa chảy máu Hemophilia A là do thiếu hụt bẩm sinh yếu tố đông máu nào?",
+    "options": [
+      "Yếu tố VIII",
+      "Yếu tố IX",
+      "Yếu tố XI",
+      "Yếu tố VII"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> <strong>Hemophilia A</strong> (chiếm ~85% các ca Hemophilia) là bệnh di truyền lặn liên kết nhiễm sắc thể X gây thiếu hụt <strong>yếu tố VIII</strong>.</li><li><strong>Loại B:</strong> Thiếu yếu tố IX gây bệnh <strong>Hemophilia B</strong> (bệnh Christmas).</li><li><strong>Loại C:</strong> Thiếu yếu tố XI gây Hemophilia C.</li><li><strong>Loại D:</strong> Thiếu yếu tố VII thuộc con đường ngoại sinh.</li></ul>"
+  },
+  {
+    "id": "MAU_037",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Enzym nào chịu trách nhiệm chính trong quá trình tiêu sợi huyết (làm tan cục máu đông sau khi thành mạch đã lành)?",
+    "options": [
+      "Thrombin",
+      "Plasmin",
+      "Kallikrein",
+      "Urokinase"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Chất hoạt hóa plasminogen mô (t-PA) chuyển tiền enzym Plasminogen thành <strong>Plasmin</strong>. Plasmin cắt các sợi Fibrin thành các mảnh thoái giáng (FDP, D-dimer) làm tan cục máu đông.</li><li><strong>Loại A:</strong> Thrombin chuyển Fibrinogen thành Fibrin (tạo cục đông).</li><li><strong>Loại C:</strong> Kallikrein tham gia hoạt hóa yếu tố XII và tạo bradykinin.</li><li><strong>Loại D:</strong> Urokinase là chất hoạt hóa plasminogen, không trực tiếp cắt sợi fibrin.</li></ul>"
+  },
+  {
+    "id": "MAU_038",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Yếu tố đông máu nào đóng vai trò tạo liên kết chéo đồng hóa trị giúp ổn định mạng lưới sợi Fibrin không hòa tan?",
+    "options": [
+      "Yếu tố X",
+      "Yếu tố XI",
+      "Yếu tố XII",
+      "Yếu tố XIII"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> <strong>Yếu tố XIII (Fibrin stabilizing factor)</strong> được hoạt hóa bởi Thrombin (cùng ion $Ca^{2+}$) tạo các cầu nối đồng hóa trị bền vững giữa các phân tử fibrin đơn phân.</li><li><strong>Loại A, B, C:</strong> Nằm ở các bước phía trên trước khi hình thành mạng lưới fibrin.</li></ul>"
+  },
+  {
+    "id": "MAU_039",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Thuốc chống đông Heparin phát huy tác dụng chống đông máu thông qua cơ chế chính nào?",
+    "options": [
+      "Ức chế tổng hợp các yếu tố đông máu phụ thuộc Vitamin K ở gan",
+      "Tăng cường hoạt tính của Antithrombin III lên gấp 1000 lần để bất hoạt Thrombin và yếu tố Xa",
+      "Tạo phức hợp chelat hóa ion Ca2+ trong máu",
+      "Ức chế trực tiếp enzym COX-1 của tiểu cầu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Heparin</strong> gắn vào <strong>Antithrombin III</strong> làm thay đổi cấu hình phân tử này, tăng tốc độ bất hoạt Thrombin (IIa), yếu tố Xa và IXa lên gấp hàng trăm đến 1000 lần.</li><li><strong>Loại A:</strong> Là cơ chế của nhóm kháng Vitamin K (Warfarin, Acenocoumarol).</li><li><strong>Loại C:</strong> Là cơ chế của Natri citrat hoặc EDTA dùng chống đông trong ống nghiệm.</li><li><strong>Loại D:</strong> Là cơ chế của Aspirin (chống kết tập tiểu cầu).</li></ul>"
+  },
+  {
+    "id": "MAU_040",
+    "chapter": "MAU",
+    "chapterName": "Chương I: Sinh lý Hệ Máu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Máu",
+    "question": "Thuốc Aspirin liều thấp (75-81 mg/ngày) giúp dự phòng huyết khối động mạch thông qua cơ chế tác dụng nào trên tiểu cầu?",
+    "options": [
+      "Ức chế không thuận nghịch enzym Cyclooxygenase-1 (COX-1) của tiểu cầu, ngăn tổng hợp Thromboxane A2 (TXA2)",
+      "Hoạt hóa Antithrombin III",
+      "Ức chế tổng hợp Fibrinogen ở gan",
+      "Phân hủy trực tiếp mạng lưới Fibrin"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Aspirin acetyl hóa không thuận nghịch enzym <strong>COX-1</strong> của tiểu cầu; vì tiểu cầu không có nhân nên không thể tổng hợp mới COX-1 trong suốt đời sống 7-10 ngày, làm giảm mạnh <strong>$TXA_2$</strong> và ức chế ngưng tập tiểu cầu.</li><li><strong>Loại B, C, D:</strong> Sai cơ chế tác dụng của Aspirin.</li></ul>"
+  }
+]

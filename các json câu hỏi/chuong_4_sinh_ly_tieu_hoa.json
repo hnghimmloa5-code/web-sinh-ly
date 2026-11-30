@@ -1,0 +1,302 @@
+[
+  {
+    "id": "TIEU_HOA_001",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Sóng điện chậm (Slow waves - nhịp điện cơ bản BER) của cơ trơn ống tiêu hóa được khởi phát từ cấu trúc nào?",
+    "options": [
+      "Tế bào kẽ Cajal (Interstitial cells of Cajal - ICC)",
+      "Đám rối thần kinh dưới niêm mạc Meissner",
+      "Tế bào chính tuyến đáy vị",
+      "Tế bào đài tiết nhầy"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> <strong>Tế bào kẽ Cajal</strong> nằm giữa các lớp cơ trơn ống tiêu hóa đóng vai trò là tế bào tạo nhịp (pacemaker), tạo ra các sóng chậm lan truyền qua liên kết khe. Tần số sóng chậm thay đổi theo vùng: dạ dày ~3 lần/phút, tá tràng ~12 lần/phút, hồi tràng ~8-9 lần/phút.</li><li><strong>Loại B:</strong> Đám rối Meissner chủ yếu điều hòa bài tiết và lưu lượng máu tại chỗ.</li><li><strong>Loại C & D:</strong> Là các tế bào biểu mô ngoại tiết.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_002",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Trong hệ thần kinh ruột (Enteric Nervous System), sự khác biệt chức năng chính giữa đám rối Auerbach (đám rối cơ ruột) và đám rối Meissner (đám rối dưới niêm mạc) là gì?",
+    "options": [
+      "Đám rối Auerbach điều hòa bài tiết dịch tiêu hóa; đám rối Meissner điều hòa co bóp cơ trơn",
+      "Đám rối Auerbach (nằm giữa lớp cơ dọc và cơ vòng) điều hòa chủ yếu hoạt động vận động/co bóp của ống tiêu hóa; đám rối Meissner điều hòa chủ yếu bài tiết dịch tiêu hóa và lưu lượng máu tại chỗ",
+      "Cả hai đám rối chỉ thuộc hệ thần kinh giao cảm",
+      "Đám rối Meissner nằm ở thanh mạc thực quản"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Đám rối Auerbach (myenteric plexus)</strong> chi phối vận động tăng trương lực và tốc độ co bóp ống tiêu hóa; còn <strong>đám rối Meissner (submucosal plexus)</strong> kiểm soát sự bài tiết của biểu mô niêm mạc và hấp thu tại chỗ.</li><li><strong>Loại A, C, D:</strong> Sai vị trí giải phẫu và chức năng sinh lý của hai đám rối nội tại.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_003",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Enzym tiêu hóa tinh bột có trong nước bọt (Alpha-amylase nước bọt / Ptyalin) có đặc điểm hoạt động nào sau đây?",
+    "options": [
+      "Thủy phân hoàn toàn tinh bột thành Glucose tự do ngay tại khoang miệng",
+      "Thủy phân tinh bột chín thành Maltose, Maltotriose và Alpha-dextrin giới hạn ở pH tối ưu ~6,7 - 7,0; bị bất hoạt khi xuống dạ dày gặp pH < 4,0",
+      "Tiêu hóa mạnh nhất ở môi trường acid đậm đặc pH = 1,5",
+      "Do tế bào viền dạ dày bài tiết"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Alpha-amylase nước bọt</strong> (chủ yếu từ tuyến mang tai) cắt liên kết $\\alpha$-1,4-glycosidic của tinh bột đã nấu chín ở pH trung tính (~6,7-7,0). Khi thức ăn xuống dạ dày trộn lẫn với HCl làm pH giảm dưới 4,0 thì enzym này bị bất hoạt.</li><li><strong>Loại A, C, D:</strong> Sai sản phẩm thủy phân, pH tối ưu và nguồn gốc bài tiết.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_004",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Tế bào viền (tế bào thành - Parietal cell) ở tuyến đáy vị dạ dày bài tiết acid HCl thông qua bơm vận chuyển tích cực nguyên phát nào ở màng đỉnh?",
+    "options": [
+      "Bơm Na+/K+-ATPase",
+      "Bơm H+/K+-ATPase (bơm proton)",
+      "Bơm Ca2+-ATPase",
+      "Kênh đồng vận chuyển Na+/Glucose (SGLT1)"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tế bào viền sử dụng <strong>bơm $H^+/K^+$-ATPase</strong> ở màng đỉnh để bơm ion $H^+$ ngược bậc thang nồng độ gấp hàng triệu lần vào lòng dạ dày (pH dịch vị ~0,8 - 1,5) đổi lấy $K^+$ đi vào, đồng thời đẩy $HCO_3^-$ ra máu tĩnh mạch dạ dày tạo hiện tượng <em>thủy triều kiềm (alkaline tide)</em> sau bữa ăn.</li><li><strong>Loại A, C, D:</strong> Sai tên bơm proton đặc hiệu của tế bào viền (đích tác dụng của nhóm thuốc ức chế bơm proton PPI như Omeprazol).</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_005",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Ba chất kích thích trực tiếp tế bào viền (tế bào thành) của dạ dày tăng bài tiết acid HCl là gì?",
+    "options": [
+      "Secretin, Somatostatin và Prostaglandin E2",
+      "Acetylcholin (thụ thể M3), Gastrin (thụ thể CCK-B) và Histamin (thụ thể H2)",
+      "Cholecystokinin (CCK), GIP và VIP",
+      "Insulin, Glucagon và Cortisol"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tế bào viền có 3 thụ thể kích thích tiết HCl: (1) <strong>Acetylcholin</strong> từ dây X gắn thụ thể $M_3$ (tăng $Ca^{2+}$); (2) <strong>Gastrin</strong> từ tế bào G gắn thụ thể $CCK_B$ (tăng $Ca^{2+}$); (3) <strong>Histamin</strong> từ tế bào ưa crom (ECL) gắn thụ thể <strong>$H_2$</strong> (tăng cAMP và hiệp đồng tăng cường mạnh tác dụng của ACh và Gastrin).</li><li><strong>Loại A:</strong> Là các yếu tố ức chế tiết acid HCl.</li><li><strong>Loại C & D:</strong> Không phải 3 chất kích thích trực tiếp tế bào viền.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_006",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Tiền enzym Pepsinogen do tế bào chính (Chief cell) của tuyến đáy vị tiết ra được hoạt hóa thành enzym tiêu protein Pepsin nhờ yếu tố nào?",
+    "options": [
+      "Enzym Enterokinase ở bờ bàn chải tá tràng",
+      "Môi trường acid HCl của dạ dày (pH < 5, tối ưu ở pH 1,8 - 3,5) và chính phân tử Pepsin tự hoạt hóa (tự xúc tác)",
+      "Muối mật và Lecithin",
+      "Ion Bicarbonat (HCO3-) của dịch tụy"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Acid HCl</strong> cắt đoạn peptid ức chế biến <em>Pepsinogen</em> thành <strong>Pepsin</strong> hoạt động; sau đó Pepsin tiếp tục tự hoạt hóa các phân tử Pepsinogen khác theo cơ chế điều hòa ngược dương tính. Pepsin tiêu hóa khoảng 10-20% protein thức ăn (đặc biệt là collagen) và bị bất hoạt khi xuống tá tràng có pH kiềm.</li><li><strong>Loại A:</strong> Enterokinase hoạt hóa Trypsinogen ở tá tràng.</li><li><strong>Loại C & D:</strong> Hoạt động ở ruột non.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_007",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Giai đoạn bài tiết dịch vị nào chiếm tỷ trọng lớn nhất (~60% tổng lượng dịch vị bài tiết trong một bữa ăn) và được kích thích chủ yếu do thức ăn làm căng thành dạ dày cùng các peptid/acid amin kích thích tế bào G?",
+    "options": [
+      "Giai đoạn tâm linh (Cephalic phase)",
+      "Giai đoạn dạ dày (Gastric phase)",
+      "Giai đoạn ruột (Intestinal phase)",
+      "Giai đoạn thực quản"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Bài tiết dịch vị gồm 3 pha: (1) <em>Pha tâm linh</em> (~30%): do nhìn, ngửi, nếm qua dây X; (2) <strong><em>Pha dạ dày</em> (~60%)</strong>: thức ăn vào dạ dày gây phản xạ dây X-dây X, phản xạ ruột tại chỗ và kích thích tế bào G hang vị tiết <strong>Gastrin</strong>; (3) <em>Pha ruột</em> (~10%).</li><li><strong>Loại A, C, D:</strong> Sai tỷ trọng và cơ chế của pha dạ dày.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_008",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Khi nhũ trấp acid (pH < 4,5) từ dạ dày đi xuống tá tràng, tế bào S ở niêm mạc tá tràng bài tiết hormone nào để kích thích tế bào ống bài xuất của tuyến tụy tiết dịch giàu Bicarbonat ($HCO_3^-$)?",
+    "options": [
+      "Gastrin",
+      "Secretin",
+      "Cholecystokinin (CCK)",
+      "Motilin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Secretin</strong> (do tế bào S tá tràng tiết khi pH tá tràng giảm < 4,5) kích thích tế bào ống tụy và ống mật tiết nhiều nước và <strong>$HCO_3^-$</strong> để trung hòa acid HCl từ dạ dày, tạo pH tối ưu (~7,5 - 8,0) cho enzym tụy hoạt động, đồng thời ức chế tiết acid dạ dày.</li><li><strong>Loại A:</strong> Gastrin kích thích tiết HCl dạ dày.</li><li><strong>Loại C:</strong> CCK kích thích tế bào nang tụy tiết enzym tiêu hóa và gây co túi mật.</li><li><strong>Loại D:</strong> Motilin khởi phát phức hợp vận động di chuyển (MMC) lúc đói.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_009",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Hormone Cholecystokinin (CCK) do tế bào I ở niêm mạc tá tràng và hỗng tràng tiết ra khi có mặt của acid béo và acid amin có tác dụng sinh lý nào sau đây?",
+    "options": [
+      "Giãn túi mật và co thắt cơ vòng Oddi",
+      "Co bóp túi mật tống mật xuống tá tràng, làm giãn cơ vòng Oddi và kích thích tế bào nang tụy bài tiết dịch tụy giàu enzym tiêu hóa",
+      "Tăng tốc độ tháo rỗng dạ dày nhanh hơn",
+      "Kích thích tế bào viền tiết HCl mạnh"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>CCK</strong> phối hợp nhịp nhàng để tiêu hóa lipid và protein: làm <strong>co túi mật</strong>, <strong>mở cơ vòng Oddi</strong>, kích thích <strong>nang tụy tiết enzym</strong> (lipase, protease, amylase) và làm <strong>chậm tháo rỗng dạ dày</strong> để tá tràng có đủ thời gian tiêu hóa mỡ.</li><li><strong>Loại A, C, D:</strong> Ngược lại với tác dụng sinh lý của CCK.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_010",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Trong dịch tụy, tiền enzym Trypsinogen được hoạt hóa thành enzym Trypsin hoạt động ở tá tràng nhờ enzym nào?",
+    "options": [
+      "Pepsin",
+      "Enterokinase (Enteropeptidase) nằm trên bờ bàn chải của tế bào biểu mô tá tràng",
+      "Lipase tụy",
+      "Alpha-amylase"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Các enzym tiêu protein của tụy (Trypsinogen, Chymotrypsinogen, Procarboxypeptidase) được tiết dưới dạng tiền enzym bất hoạt để tránh tự tiêu hủy tuyến tụy. Khi vào tá tràng, <strong>Enterokinase</strong> ở bờ bàn chải ruột non cắt hoạt hóa <strong>Trypsinogen thành Trypsin</strong>, sau đó Trypsin hoạt hóa hàng loạt các tiền enzym còn lại.</li><li><strong>Loại A, C, D:</strong> Sai enzym khởi phát dòng thác hoạt hóa protease tụy.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_011",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Thành phần duy nhất trong dịch mật có vai trò sinh lý trực tiếp trong quá trình tiêu hóa và hấp thu lipid tại ruột non là gì?",
+    "options": [
+      "Bilirubin liên hợp",
+      "Muối mật (Bile salts) và Phospholipid (Lecithin)",
+      "Cholesterol tự do",
+      "Enzym Lipase mật"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Dịch mật <strong>không chứa enzym tiêu hóa</strong>. Chỉ có <strong>muối mật</strong> (hợp chất lưỡng cực từ acid mật nguyên phát liên hợp với glycin/taurin) mới có tác dụng: (1) <strong>Nhũ tương hóa</strong> các giọt mỡ lớn thành các giọt nhỏ tăng diện tích tiếp xúc cho Lipase tụy; (2) Tạo <strong>hạt Mixen (Micelles)</strong> hòa tan đưa acid béo, monoglycerid và vitamin tan trong dầu (A, D, E, K) tới bờ bàn chải để hấp thu.</li><li><strong>Loại A & C:</strong> Là chất bài tiết/đào thải qua mật.</li><li><strong>Loại D:</strong> Dịch mật không có enzym lipase.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_012",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Phần lớn muối mật (~94-95%) sau khi thực hiện xong chức năng hấp thu lipid ở ruột non sẽ được tái hấp thu trở lại máu theo chu trình gan - ruột ở đoạn ruột nào?",
+    "options": [
+      "Dạ dày",
+      "Tá tràng",
+      "Hồi tràng đoạn cuối (Terminal ileum) qua kênh đồng vận chuyển Na+/muối mật (ASBT)",
+      "Đại tràng xuống"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Khoảng <strong>95% muối mật</strong> được tái hấp thu tích cực ở <strong>hồi tràng đoạn cuối</strong> theo tĩnh mạch cửa về gan để tái bài tiết (chu trình gan - ruột lặp lại 2-3 lần trong một bữa ăn). Cắt đoạn hồi tràng cuối sẽ gây kém hấp thu mỡ và thiếu vitamin tan trong dầu (A, D, E, K).</li><li><strong>Loại A, B, D:</strong> Sai vị trí tái hấp thu muối mật.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_013",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Cơ chế hấp thu Glucose và Galactose qua màng đỉnh (bờ bàn chải) của tế bào biểu mô ruột non vào bên trong tế bào diễn ra như thế nào?",
+    "options": [
+      "Khuếch tán đơn thuần qua lớp lipid kép",
+      "Vận chuyển tích cực thứ phát đồng vận chuyển với ion Na+ qua kênh SGLT1 (Sodium-Glucose Linked Transporter 1)",
+      "Khuếch tán được thuận hóa qua kênh GLUT5",
+      "Nhập bào qua trung gian thụ thể"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Glucose và Galactose</strong> đi qua màng đỉnh vào tế bào ruột nhờ kênh đồng vận chuyển <strong>SGLT1</strong> (sử dụng thế năng bậc thang nồng độ $Na^+$ do bơm $Na^+/K^+$-ATPase ở màng đáy bên tạo ra — đây là cơ sở sinh lý của dung dịch bù nước đường uống <strong>Oresol</strong>). Sau đó cả 3 monosaccharid thoát qua màng đáy bên vào máu nhờ kênh <strong>GLUT2</strong>.</li><li><strong>Loại C:</strong> Kênh <strong>GLUT5</strong> chỉ vận chuyển <strong>Fructose</strong> qua màng đỉnh theo cơ chế khuếch tán thuận hóa (không phụ thuộc $Na^+$).</li><li><strong>Loại A & D:</strong> Sai cơ chế hấp thu monosaccharid.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_014",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Sau khi được hấp thu vào tế bào biểu mô ruột non, các acid béo chuỗi dài (> 10-12 carbon) và 2-monoglycerid được tái tổng hợp thành Triglycerid và đóng gói thành cấu trúc nào để đi vào mạch bạch huyết trung tâm nhung mao (Lacteal)?",
+    "options": [
+      "Hạt Mixen (Micelles)",
+      "Chylomicron (hạt dưỡng trấp)",
+      "HDL (High-Density Lipoprotein)",
+      "Albumin phức hợp"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Trong lưới nội chất trơn của tế bào ruột, acid béo chuỗi dài và monoglycerid tái tạo thành Triglycerid, kết hợp với cholesterol ester, phospholipid và apoprotein B-48 tạo thành hạt <strong>Chylomicron</strong> xuất bào qua màng đáy bên. Do kích thước quá lớn không chui qua khe mao mạch máu, Chylomicron đi vào <strong>mạch bạch huyết (ống dưỡng chấp)</strong> rồi đổ về ống ngực vào tĩnh mạch dưới đòn trái.</li><li><strong>Loại A:</strong> Hạt Mixen vận chuyển lipid từ lòng ruột tới màng đỉnh tế bào ruột.</li><li><strong>Loại C & D:</strong> Acid béo chuỗi ngắn (< 10C) đi thẳng vào tĩnh mạch cửa gắn Albumin.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_015",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Hormone GIP (Glucose-dependent Insulinotropic Peptide / Gastric Inhibitory Peptide) do tế bào K ở tá tràng và hỗng tràng tiết ra khi có Glucose và lipid trong lòng ruột đóng vai trò chính là gì?",
+    "options": [
+      "Ức chế bài tiết Insulin của tuyến tụy",
+      "Kích thích tế bào beta đảo tụy tăng bài tiết Insulin ngay khi Glucose mới được hấp thu ở ruột (hiệu ứng Incretin)",
+      "Kích thích co bóp túi mật",
+      "Tăng bài tiết HCl dạ dày"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>GIP</strong> (cùng với GLP-1) là hormone thuộc nhóm <strong>Incretin</strong>, kích thích tế bào beta tụy tiết <strong>Insulin</strong> sớm và mạnh hơn khi uống glucose so với tiêm truyền tĩnh mạch cùng lượng glucose đó, đồng thời ức chế nhẹ tiết acid và nhu động dạ dày.</li><li><strong>Loại A, C, D:</strong> Sai tác dụng sinh lý chính của GIP.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_016",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Phức hợp vận động di chuyển (Migrating Motor Complex - MMC) xuất hiện ở dạ dày và ruột non trong giai đoạn nhịn ăn (giữa các bữa ăn, lặp lại mỗi 90-120 phút) được điều hòa bởi hormone nào?",
+    "options": [
+      "Gastrin",
+      "Motilin",
+      "Secretin",
+      "Somatostatin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Motilin</strong> do tế bào M ở tá tràng và hỗng tràng tiết ra theo chu kỳ ~90 phút lúc đói, khởi phát sóng nhu động <strong>MMC</strong> ('người quét dọn đường tiêu hóa') quét sạch thức ăn thừa, tế bào bong tróc và ngăn vi khuẩn đại tràng trào ngược lên ruột non.</li><li><strong>Loại A, C, D:</strong> Không phải hormone điều hòa sóng MMC lúc đói.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_017",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Mỗi ngày ống tiêu hóa nhận khoảng 9 Lít dịch (gồm ~2 Lít từ ăn uống và ~7 Lít từ các tuyến tiêu hóa). Phần lớn lượng nước này (~80-85%) được hấp thu ở đoạn nào của ống tiêu hóa?",
+    "options": [
+      "Dạ dày",
+      "Ruột non (chủ yếu ở hỗng tràng và hồi tràng)",
+      "Đại tràng sigma",
+      "Trực tràng"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Ruột non</strong> hấp thu khoảng <strong>7,5 - 8,0 Lít nước/ngày</strong> theo cơ chế thẩm thấu thụ động đi theo sự hấp thu tích cực của các chất điện giải ($Na^+, Cl^-$) và chất dinh dưỡng; đại tràng hấp thu nốt ~1,0 - 1,3 Lít còn lại, chỉ thải khoảng 100-150 mL nước qua phân.</li><li><strong>Loại A:</strong> Dạ dày hầu như không hấp thu nước (chỉ hấp thu một ít rượu và aspirin).</li><li><strong>Loại C & D:</strong> Chỉ hấp thu lượng nhỏ còn lại.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_018",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Độc tố vi khuẩn tả (Vibrio cholerae) gây tiêu chảy cấp mất nước nghiêm trọng thông qua cơ chế tác động trực tiếp lên kênh ion nào của tế bào biểu mô ruột non?",
+    "options": [
+      "Ức chế bơm Na+/K+-ATPase ở màng đáy bên",
+      "Hoạt hóa không thuận nghịch protein Gs → Tăng cAMP nội bào → Mở liên tục kênh bài tiết Cl- (kênh CFTR) ở màng đỉnh kéo theo Na+ và nước ồ ạt vào lòng ruột",
+      "Phá hủy hoàn toàn kênh SGLT1",
+      "Kích thích tiết quá mức Aldosterone"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Độc tố tả gắn vĩnh viễn vào tiểu đơn vị $\\alpha_s$ của protein $G_s$ làm <strong>cAMP tăng vọt</strong>, mở toang <strong>kênh CFTR</strong> ở tế bào hẻm tuyến Lieberkühn bài tiết ồ ạt $Cl^-$ kéo theo $Na^+$ và nước ra lòng ruột. Đặc biệt, <strong>kênh đồng vận chuyển SGLT1 vẫn hoạt động bình thường</strong> nên uống dung dịch Oresol (Glucose + Na+) vẫn hấp thu được nước cứu sống bệnh nhân.</li><li><strong>Loại A, C, D:</strong> Sai cơ chế sinh lý bệnh của độc tố tả.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_019",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Hoạt động cơ học đặc trưng của đại tràng (ruột già) giúp đẩy khối phân đi một đoạn dài (20-30 cm) hướng về trực tràng, thường xảy ra 1-3 lần/ngày (mạnh nhất sau bữa ăn sáng nhờ phản xạ dạ dày - đại tràng) được gọi là gì?",
+    "options": [
+      "Cử động nhào trộn (Segmentation)",
+      "Cử động co bóp khối (Mass movements)",
+      "Phức hợp vận động di chuyển (MMC)",
+      "Phản xạ ruột - ruột ức chế"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Ngoài cử động nhào trộn (haustration) giúp hấp thu nước và điện giải, đại tràng có các đợt <strong>co bóp khối (Mass movements)</strong> kéo dài ~30 giây dồn phân xuống trực tràng gây căng thành trực tràng và khởi phát phản xạ đại tiện.</li><li><strong>Loại A, C, D:</strong> Sai tên gọi hoạt động tống đẩy đặc trưng của đại tràng.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_020",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Hệ vi khuẩn chí (Microbiota) bình thường ở đại tràng mang lại lợi ích sinh lý quan trọng nào cho cơ thể người?",
+    "options": [
+      "Tổng hợp Vitamin K và một số Vitamin nhóm B (B1, B2, B12, acid folic), đồng thời lên men chất xơ tạo acid béo chuỗi ngắn (SCFA) nuôi dưỡng niêm mạc đại tràng",
+      "Tiêu hóa toàn bộ protein động vật",
+      "Sản xuất muối mật nguyên phát",
+      "Bài tiết enzym Pepsin và Trypsin"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Vi khuẩn chí đại tràng tổng hợp <strong>Vitamin K</strong> (nguồn cung cấp quan trọng bên cạnh thức ăn) và các vitamin nhóm B, lên men carbohydrat không tiêu hóa được tạo các <strong>acid béo chuỗi ngắn (butyrat, propionat, acetat)</strong> cung cấp năng lượng chính cho tế bào biểu mô đại tràng và chuyển Bilirubin trực tiếp thành Urobilinogen/Stercobilin.</li><li><strong>Loại B, C, D:</strong> Sai chức năng của hệ vi khuẩn đại tràng.</li></ul>"
+  }
+]

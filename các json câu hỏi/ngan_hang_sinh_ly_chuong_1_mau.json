@@ -1,0 +1,357 @@
+[
+  {
+    "id": "PHYS_BLOOD_1000_013",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 3 & Đáp án trang 179)",
+    "question": "Methemoglobin...",
+    "options": {
+      "A": "Xuất hiện khi máu tiếp xúc với thuốc hoặc hoá chất có tính acid.",
+      "B": "Khi hiện diện nhiều trong máu sẽ làm cho da có màu đỏ rực.",
+      "C": "Khi hiện diện nhiều trong máu sẽ làm cho da có màu vàng.",
+      "D": "Chứa ion Fe++.",
+      "E": "Chứa ion Fe+++."
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Ion sắt trong nhân Heme của Hb bình thường ở dạng Fe2+ (Fe++). Khi bị oxy hóa thành Fe3+ (Fe+++), Hb biến thành Methemoglobin và mất khả năng gắn O2.",
+      "wrong_options_analysis": {
+        "A": "Sai. Methemoglobin do các chất oxy hóa gây ra (nitrit, sulfonamid, dapsone), không phải do acid.",
+        "B, C": "Sai. Nồng độ Methemoglobin cao gây thiếu oxy mô nặng làm da xanh tím sẫm (tím tái/cyanosis), không phải đỏ rực hay vàng.",
+        "D": "Sai. Dạng chứa Fe2+ là Deoxyhemoglobin hoặc Oxyhemoglobin bình thường."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_1000_014",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 3 & Đáp án trang 179)",
+    "question": "Nói về sự vận chuyển CO2 của hemoglobin, câu nào sau đây đúng:",
+    "options": {
+      "A": "Đây là hình thức vận chuyển CO2 chủ yếu trong máu.",
+      "B": "Khi kết hợp với CO2, hemoglobin trở thành dạng carbaminohemoglobin.",
+      "C": "CO2 được gắn với Fe++ của nhân heme.",
+      "D": "CO2 được gắn với nhóm NH2 của vòng porphyrin.",
+      "E": "Ái lực của hemoglobin đối với CO2 gấp hơn 200 lần đối với oxy."
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "CO2 gắn trực tiếp với nhóm amin (NH2) tự do của chuỗi globin tạo thành Carbaminohemoglobin (HbCO2).",
+      "wrong_options_analysis": {
+        "A": "Sai. Dạng vận chuyển CO2 chủ yếu trong máu là muối Bicarbonate HCO3- trong huyết tương (khoảng 70%).",
+        "C": "Sai. CO2 gắn vào nhóm amin của globin, không gắn vào Fe++ của nhân Heme (O2 mới gắn Fe++).",
+        "D": "Sai. Nhóm NH2 gắn CO2 nằm ở chuỗi Globin (protein), không nằm ở vòng Porphyrin.",
+        "E": "Sai. Ái lực cao gấp 200-250 lần đối với Hb là của khí độc CO (Carboxyhemoglobin), không phải CO2."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_1000_015",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 3 & Đáp án trang 179)",
+    "question": "Trong quá trình biệt hoá dòng hồng cầu:",
+    "options": {
+      "A": "Nguyên hồng cầu ưa kiềm là tế bào đầu tiên chúng ta có thể nhận dạng được.",
+      "B": "Tất cả các tiền nguyên hồng cầu và nguyên hồng cầu đều không có nhân.",
+      "C": "Sự tổng hợp hemoglobin bắt đầu xảy ra ở giai đoạn nguyên hồng cầu ưa acid.",
+      "D": "Toàn bộ quá trình biệt hoá từ tiền nguyên hồng cầu đến hồng cầu trưởng thành đều xảy ra trong tuỷ xương.",
+      "E": "Ở giai đoạn hồng cầu lưới, các bào quan đã bị thoái hoá và chỉ còn lại vết tích."
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Ở giai đoạn Hồng cầu lưới (Reticulocyte), tế bào đã đẩy nhân ra ngoài, các bào quan (lưới nội chất, ti thể) thoái hóa chỉ còn sót lại mạng lưới nơtron ARN nhuộm màu ưa kiềm.",
+      "wrong_options_analysis": {
+        "A": "Sai. Tiền nguyên hồng cầu (Proerythroblast) mới là tế bào dòng hồng cầu đầu tiên nhận dạng được dưới kính hiển vi.",
+        "B": "Sai. Tiền nguyên hồng cầu và các nguyên hồng cầu đều CÓ nhân; chỉ đến hồng cầu lưới mới mất nhân.",
+        "C": "Sai. Hemoglobin bắt đầu được tổng hợp từ giai đoạn nguyên hồng cầu ưa kiềm và tích tụ mạnh ở nguyên hồng cầu da sắc.",
+        "D": "Sai. Giai đoạn hồng cầu lưới đi ra máu ngoại vi và hoàn thiện thành hồng cầu trưởng thành tại máu ngoại vi."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_1000_016",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 3 & Đáp án trang 179)",
+    "question": "Erythropoietin:",
+    "options": {
+      "A": "Là một hormone của tuyến thượng thận.",
+      "B": "Được sản xuất chủ yếu bởi gan.",
+      "C": "Thúc đẩy quá trình biệt hoá tế bào gốc tạo máu thành tiền nguyên hồng cầu.",
+      "D": "Được bài tiết vào máu khi nồng độ oxy tổ chức tăng cao.",
+      "E": "Chỉ được bài tiết vào máu khi số lượng hồng cầu trong máu giảm."
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "EPO kích thích sự phân bào và biệt hóa từ tế bào gốc vạn năng dòng tủy thành tiền nguyên hồng cầu (Proerythroblast).",
+      "wrong_options_analysis": {
+        "A": "Sai. EPO là hormone glycoprotein bài tiết chủ yếu từ tế bào mô kẽ quanh ống thận (90%).",
+        "B": "Sai. Thận sản xuất 90%, gan chỉ sản xuất khoảng 10% ở người trưởng thành.",
+        "D": "Sai. EPO được tiết ra khi áp suất riêng phần O2 ở mô giảm (hypoxia).",
+        "E": "Sai. Tất cả các tình trạng giảm cung cấp O2 mô (thiếu máu, suy hô hấp, tim bẩm sinh, sống núi cao) đều kích thích bài tiết EPO."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_1000_017",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 3 & Đáp án trang 179)",
+    "question": "Các chất cần thiết cho sự tạo hồng cầu gồm các chất sau đây, NGOẠI TRỪ:",
+    "options": {
+      "A": "Vitamin B12.",
+      "B": "Acid folic.",
+      "C": "Sắt.",
+      "D": "Protein.",
+      "E": "Vitamin D."
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Vitamin D tham gia điều hòa chuyển hóa Calci và Phốt pho ở xương, không trực tiếp tham gia quá trình sinh tạo hồng cầu.",
+      "wrong_options_analysis": {
+        "A, B": "Cần thiết cho tổng hợp ADN và sự nhân đôi tế bào trong quá trình chín của hồng cầu.",
+        "C": "Cần thiết cho tổng hợp nhân Heme của Hemoglobin.",
+        "D": "Cần thiết cho tổng hợp các chuỗi Polypeptid Globin."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_1000_021",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 4 & Đáp án trang 179)",
+    "question": "Bạch cầu có những đặc tính sau đây, NGOẠI TRỪ:",
+    "options": {
+      "A": "Xuyên mạch.",
+      "B": "Vận động bằng chân giả.",
+      "C": "Tạo áp suất keo.",
+      "D": "Hoá ứng động.",
+      "E": "Thực bào."
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Tạo áp suất keo của máu là chức năng của các Protein huyết tương (đặc biệt là Albumin), không phải đặc tính của tế bào bạch cầu.",
+      "wrong_options_analysis": {
+        "A, B, D, E": "Đều là 4 đặc tính sinh lý cơ bản của bạch cầu giúp di chuyển đến vùng viêm và tiêu diệt tác nhân gây bệnh."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_1000_023",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 4 & Đáp án trang 179)",
+    "question": "Bạch cầu hạt ưa kiềm chứa các loại hoá chất sau đây, NGOẠI TRỪ:",
+    "options": {
+      "A": "Heparin.",
+      "B": "Histamine.",
+      "C": "Plasminogen.",
+      "D": "Serotonin.",
+      "E": "Bradykinin."
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Plasminogen là tiền enzym phân giải Fibrin lưu hành trong huyết tương do gan tổng hợp, không phải chất chứa trong hạt bạch cầu ưa kiềm.",
+      "wrong_options_analysis": {
+        "A, B, D, E": "Đều là các chất trung gian hóa học bài tiết từ hạt của bạch cầu ưa kiềm (Basophil) và Dưỡng bào (Mast cell) tham gia phản ứng dị ứng và chống đông."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_1000_025",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 5 & Đáp án trang 179)",
+    "question": "Khi cơ thể bị nhiễm sán máng, chủ yếu bạch cầu nào sau đây sẽ tăng:",
+    "options": {
+      "A": "Bạch cầu hạt trung tính.",
+      "B": "Bạch cầu hạt ưa acid.",
+      "C": "Bạch cầu hạt ưa kiềm.",
+      "D": "Bạch cầu lympho.",
+      "E": "Bạch cầu mono."
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Bạch cầu hạt ưa acid (Eosinophil) giải phóng các enzym đặc hiệu (như Major Basic Protein - MBP) tiêu diệt Ký sinh trùng (sán máng, giun đũa, giun kim).",
+      "wrong_options_analysis": {
+        "A": "Sai. Bạch cầu trung tính tăng trong nhiễm trùng vi khuẩn cấp tính.",
+        "C": "Sai. Bạch cầu ưa kiềm tăng trong phản ứng dị ứng.",
+        "D": "Sai. Lympho tăng trong nhiễm virus hoặc phản ứng miễn dịch mãn tính.",
+        "E": "Sai. Bạch cầu mono tăng trong nhiễm khuẩn mãn tính (như lao)."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Đáp án trang 179"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_2025_006",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 1)",
+    "question": "Yếu tố nào tham gia kiểm soát lượng sắt được hấp thu vào cơ thể?",
+    "options": {
+      "A": "Ferritin",
+      "B": "Erythropoietin",
+      "C": "Hepcidin",
+      "D": "Transferrin"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Hepcidin (hormone do gan sản xuất) là yếu tố chính điều hòa âm tính sự hấp thu sắt bằng cách phân hủy kênh vận chuyển Ferroportin ở tế bào niêm mạc ruột.",
+      "wrong_options_analysis": {
+        "A": "Sai. Ferritin là dạng protein dự trữ sắt trong tế bào.",
+        "B": "Sai. EPO kích thích tủy xương sinh hồng cầu.",
+        "D": "Sai. Transferrin là protein vận chuyển sắt trong huyết tương."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 1)"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_2025_007",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 2)",
+    "question": "Tiểu cầu gắn được với yếu tố von Willebrand (vWF) nhờ phân tử nào?",
+    "options": {
+      "A": "Acid sialic",
+      "B": "Glycoprotein Ib",
+      "C": "Glycoprotein IIa",
+      "D": "Phospholipid màng"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Khi thành mạch tổn thương, tiểu cầu bám dính vào lớp collagen thông qua yếu tố vWF nối với thụ thể Glycoprotein Ib (GpIb) trên màng tiểu cầu.",
+      "wrong_options_analysis": {
+        "A": "Sai. Acid sialic tạo điện tích âm màng tế bào.",
+        "C": "Sai. Phức hợp GpIIb/IIIa mới tham gia kết tập tiểu cầu qua Fibrinogen.",
+        "D": "Sai. Phospholipid màng cung cấp yếu tố 3 tiểu cầu (PF3)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 2)"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_2025_008",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 2)",
+    "question": "Yếu tố đông máu nào KHÔNG do gan sản xuất?",
+    "options": {
+      "A": "Yếu tố I (Fibrinogen)",
+      "B": "Yếu tố II (Prothrombin)",
+      "C": "Yếu tố III (Thromboplastin mô)",
+      "D": "Yếu tố IV (Ion Ca++)"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Yếu tố III (Thromboplastin mô) được giải phóng từ các mô bị tổn thương ngoại vi, không phải do gan tổng hợp.",
+      "wrong_options_analysis": {
+        "A, B": "Đều do tế bào gan tổng hợp và giải phóng vào máu.",
+        "D": "Ion Ca++ là chất điện giải hấp thu từ thực phẩm và điều hòa bởi xương/thận."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 2)"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_2025_010",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 2)",
+    "question": "Bệnh Hemophilia A do thiếu hụt yếu tố đông máu nào?",
+    "options": {
+      "A": "Yếu tố VII",
+      "B": "Yếu tố VIII",
+      "C": "Yếu tố IX",
+      "D": "Yếu tố XI"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Hemophilia A là bệnh di truyền lặn liên kết nhiễm sắc thể X do thiếu hụt yếu tố đông máu VIII.",
+      "wrong_options_analysis": {
+        "A": "Sai. Thiếu yếu tố VII gây suy giảm con đường ngoại sinh.",
+        "C": "Sai. Thiếu yếu tố IX gây ra Hemophilia B.",
+        "D": "Sai. Thiếu yếu tố XI gây ra Hemophilia C."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 2)"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_2025_056",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 7)",
+    "question": "Dưỡng bào (mast cell) và basophil sản xuất chất chống đông nào?",
+    "options": {
+      "A": "Antithrombin",
+      "B": "Antithromboplastin",
+      "C": "Heparin",
+      "D": "Serotonin"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Dưỡng bào và Bạch cầu hạt ưa kiềm bài tiết chất Heparin có tác dụng chống đông máu tự nhiên mạnh bằng cách tăng cường hoạt tính của Antithrombin III.",
+      "wrong_options_analysis": {
+        "A": "Sai. Antithrombin do gan sản xuất lưu hành trong huyết tương.",
+        "D": "Sai. Serotonin gây co mạch, không phải chất chống đông."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 7)"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_2025_057",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 7)",
+    "question": "Natri citrate có tác dụng chống đông thông qua cơ chế nào?",
+    "options": {
+      "A": "Ngăn cản tác dụng của Ca++",
+      "B": "Ngăn cản thành lập fibrin",
+      "C": "Ngăn cản thành lập thrombin",
+      "D": "Ức chế sự tạo thành phức hợp men prothrombinase"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Gốc Citrate kết hợp với ion Ca2+ tự do trong máu tạo thành muối Calci citrate không phân ly, làm mất ion Ca2+ tự do vốn là cofactor bắt buộc ở hầu hết các bước đông máu.",
+      "wrong_options_analysis": {
+        "B, C, D": "Là hệ quả của việc ngưng trệ chuỗi đông máu do thiếu Ca2+, không phải cơ chế tác động trực tiếp của Citrate."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 7)"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_2025_064",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 8)",
+    "question": "Mỗi phân tử Hemoglobin có khả năng gắn chở được bao nhiêu nguyên tử oxy?",
+    "options": {
+      "A": "2 nguyên tử oxy",
+      "B": "4 nguyên tử oxy",
+      "C": "8 nguyên tử oxy",
+      "D": "16 nguyên tử oxy"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Một phân tử Hemoglobin gồm 4 nhân Heme. Mỗi nhân Heme chứa 1 Fe2+ gắn với 1 phân tử O2 (2 nguyên tử O). Do đó 4 nhân Heme vận chuyển tổng cộng 4 phân tử O2 hay 8 nguyên tử oxy.",
+      "wrong_options_analysis": {
+        "B": "Sai. 4 là số phân tử O2, không phải số nguyên tử O.",
+        "A, D": "Sai về số lượng phân tử toán học."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 8)"
+    }
+  },
+  {
+    "id": "PHYS_BLOOD_2025_068",
+    "chapter": "Chương 1 - Sinh lý Hệ Máu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 8)",
+    "question": "Chức năng nào sau đây là của Transferrin?",
+    "options": {
+      "A": "Chuyên chở chất sắt trong huyết tương",
+      "B": "Chuyên chở chất đồng trong huyết tương",
+      "C": "Chuyên chở cholesterol trong huyết tương",
+      "D": "Bảo vệ cơ thể"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Transferrin là bêta-1 globulin do gan bài tiết, đảm nhận chức năng vận chuyển sắt Fe3+ trong dòng máu đến tủy xương và mô dự trữ.",
+      "wrong_options_analysis": {
+        "B": "Sai. Vận chuyển đồng là chức năng của Ceruloplasmin (alpha-2 globulin).",
+        "C": "Sai. Vận chuyển cholesterol là chức năng của các Lipoprotein (HDL, LDL).",
+        "D": "Sai. Bảo vệ cơ thể là chức năng của Gamma Globulin (kháng thể)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 8)"
+    }
+  }
+]

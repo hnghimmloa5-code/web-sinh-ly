@@ -1,0 +1,488 @@
+[
+  {
+    "id": "TIEU_HOA_001",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Khi nhũ trấp acid (pH < 4,5) từ dạ dày đi xuống tá tràng, tế bào S ở niêm mạc tá tràng bài tiết hormone nào để kích thích tế bào ống bài xuất của tuyến tụy tiết dịch giàu Bicarbonat ($HCO_3^-$)?",
+    "options": [
+      "Gastrin",
+      "Secretin",
+      "Cholecystokinin (CCK)",
+      "Motilin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Secretin</strong> (do tế bào S tá tràng tiết khi pH tá tràng giảm < 4,5) kích thích tế bào ống tụy và ống mật tiết nhiều nước và <strong>$HCO_3^-$</strong> để trung hòa acid HCl từ dạ dày, tạo pH tối ưu (~7,5 - 8,0) cho enzym tụy hoạt động, đồng thời ức chế tiết acid dạ dày.</li><li><strong>Loại A:</strong> Gastrin kích thích tiết HCl dạ dày.</li><li><strong>Loại C:</strong> CCK kích thích tế bào nang tụy tiết enzym tiêu hóa và gây co túi mật.</li><li><strong>Loại D:</strong> Motilin khởi phát phức hợp vận động di chuyển (MMC) lúc đói.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_002",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Thành phần duy nhất trong dịch mật có vai trò sinh lý trực tiếp trong quá trình tiêu hóa và hấp thu lipid tại ruột non là gì?",
+    "options": [
+      "Bilirubin liên hợp",
+      "Muối mật (Bile salts) và Phospholipid (Lecithin)",
+      "Cholesterol tự do",
+      "Enzym Lipase mật"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Dịch mật <strong>không chứa enzym tiêu hóa</strong>. Chỉ có <strong>muối mật</strong> (hợp chất lưỡng cực từ acid mật nguyên phát liên hợp với glycin/taurin) mới có tác dụng: (1) <strong>Nhũ tương hóa</strong> các giọt mỡ lớn thành các giọt nhỏ tăng diện tích tiếp xúc cho Lipase tụy; (2) Tạo <strong>hạt Mixen (Micelles)</strong> hòa tan đưa acid béo, monoglycerid và vitamin tan trong dầu (A, D, E, K) tới bờ bàn chải để hấp thu.</li><li><strong>Loại A & C:</strong> Là chất bài tiết/đào thải qua mật.</li><li><strong>Loại D:</strong> Dịch mật không có enzym lipase.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_003",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 71 & Đáp án trang 191)",
+    "question": "Chymotrypsinogen chuyển thành chymotrypsin là nhờ:",
+    "options": [
+      "Enteropeptidase",
+      "Carboxypeptidase",
+      "Trypsin",
+      "Pepsin",
+      "Lipase"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Enteropeptidase của niêm mạc tá tràng biến Trypsinogen thành Trypsin. Sau đó, chính Trypsin đóng vai trò cắt chuỗi polypeptid biến tiền enzym Chymotrypsinogen thành Chymotrypsin hoạt động.</li><li><strong>Loại A:</strong> Enteropeptidase hoạt hóa Trypsinogen thành Trypsin.</li><li><strong>Loại D:</strong> Pepsin là enzym tiêu hóa protein ở dạ dày.</li><li><strong>Loại B, E:</strong> Carboxypeptidase và Lipase không cắt được tiền enzym Chymotrypsinogen.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_004",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 75 & Đáp án trang 191)",
+    "question": "Pepsinogen chuyển thành pepsin nhờ:",
+    "options": [
+      "Trypsin",
+      "Acid HCl",
+      "Lipase",
+      "Pepton",
+      "Proteose"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Pepsinogen do tế bào chính dịch vị tiết ra ở dạng tiền enzym. Môi trường acid HCl của dạ dày (pH 1.5 - 3.5) cắt bỏ một đoạn trung tâm ức chế để biến Pepsinogen thành Pepsin hoạt động (sau đó Pepsin hoạt hóa dây chuyền Pepsinogen khác).</li><li><strong>Loại A:</strong> Trypsin là enzym tụy hoạt động ở ruột non (pH kiềm).</li><li><strong>Loại C, D, E:</strong> Lipase, Pepton, Proteose không có tác dụng cắt hoạt hóa Pepsinogen.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_005",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 39",
+    "question": "Hormone Gastrin được bài tiết bởi tế bào nào và ở vùng nào của ống tiêu hóa?",
+    "options": [
+      "Tế bào I ở tá tràng",
+      "Tế bào S ở hỗng tràng",
+      "Tế bào G ở vùng hang vị dạ dày và tá tràng",
+      "Tế bào K ở hồi tràng"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Hormone Gastrin được bài tiết chủ yếu bởi tế bào G nằm ở niêm mạc vùng hang vị (antrum) dạ dày và một phần nhỏ ở tá tràng, có tác dụng kích thích tế bào viền bài tiết HCl mạnh mẽ.</li><li><strong>Loại A:</strong> Tế bào I bài tiết Cholecystokinin (CCK).</li><li><strong>Loại B:</strong> Tế bào S bài tiết Secretin.</li><li><strong>Loại D:</strong> Tế bào K bài tiết GIP (Glucose-dependent insulinotropic peptide).</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_006",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 43",
+    "question": "Cholecystokinin (CCK) được bài tiết từ niêm mạc ruột non có tác dụng chính nào sau đây?",
+    "options": [
+      "Ức chế bài tiết enzym tụy",
+      "Kích thích co bóp túi mật tống mật vào tá tràng và kích thích bài tiết dịch tụy giàu enzym tiêu hóa",
+      "Giãn cơ vòng Oddi và giảm nhu động ruột",
+      "Kích thích tế bào viền dạ dày tăng tiết HCl"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Cholecystokinin (CCK) được tiết từ tế bào I ở tá tràng và hỗng tràng khi có sản phẩm tiêu hóa mỡ và protein. CCK có tác dụng kích thích co bóp cơ thành túi mật, giãn cơ vòng Oddi và kích thích tế bào nang tuyến tụy tiết dịch tụy giàu enzym.</li><li><strong>Loại A:</strong> CCK KÍCH THÍCH tiết enzym tụy, không ức chế.</li><li><strong>Loại C:</strong> CCK làm tăng nhu động ruột non.</li><li><strong>Loại D:</strong> CCK ức chế nhẹ sự bài tiết acid dạ dày.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_007",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 45",
+    "question": "Muối mật (Bile salts) đóng vai trò quan trọng nhất trong quá trình tiêu hóa mỡ nhờ khả năng nào?",
+    "options": [
+      "Trực tiếp thủy phân triglyceride thành acid béo tự do",
+      "Nhũ tương hóa mỡ (tạo các hạt mỡ nhỏ) và tạo các hạt micelle giúp vận chuyển acid béo/monoglyceride tới bờ bàn chải tế bào niêm mạc ruột",
+      "Biến đổi cholesterol thành phospholipid",
+      "Ức chế hoạt tính của lipase tụy"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Muối mật không phải là enzym (không cắt liên kết hóa học) mà là chất diện hoạt có 2 cực: cực ưa nước và cực ưa mỡ. Muối mật giúp nhũ tương hóa hạt mỡ lớn thành vô số hạt mỡ cực nhỏ cho Lipase thủy phân, đồng thời tạo hạt Micelle vận chuyển sản phẩm mỡ đến màng tế bào ruột để hấp thu.</li><li><strong>Loại A:</strong> Thủy phân triglyceride là vai trò của enzym Lipase tụy.</li><li><strong>Loại C, D:</strong> Muối mật làm tăng hoạt tính xúc tác của lipase, không ức chế.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_008",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 46",
+    "question": "Glucose được hấp thu từ lòng ruột non vào tế bào biểu mô niêm mạc ruột theo cơ chế nào?",
+    "options": [
+      "Khuếch tán đơn thuần",
+      "Khuếch tán được hỗ trợ qua kênh GLUT2",
+      "Đồng vận chuyển tích cực thứ phát với ion Na+ (qua protein SGLT-1)",
+      "Vận chuyển tích cực nguyên phát nhờ phân giải ATP trực tiếp"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Ở bờ tự do (bờ bàn chải) tế bào niêm mạc ruột, Glucose và Galactose được hấp thu qua màng bằng cơ chế đồng vận chuyển tích cực thứ phát với ion Na+ thông qua protein SGLT-1 (Sodium-Glucose Cotransporter-1), nhờ gradient nồng độ Na+ do bơm Na+-K+ ATPase ở bờ bên đáy duy trì.</li><li><strong>Loại A:</strong> Glucose không tự khuếch tán qua lớp đôi mỡ.</li><li><strong>Loại B:</strong> GLUT2 vận chuyển Glucose ở bờ đáy bên từ tế bào vào máu.</li><li><strong>Loại D:</strong> SGLT-1 sử dụng năng lượng gián tiếp từ gradient Na+, là vận chuyển tích cực thứ phát.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_009",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Sóng điện chậm (Slow waves - nhịp điện cơ bản BER) của cơ trơn ống tiêu hóa được khởi phát từ cấu trúc nào?",
+    "options": [
+      "Tế bào kẽ Cajal (Interstitial cells of Cajal - ICC)",
+      "Đám rối thần kinh dưới niêm mạc Meissner",
+      "Tế bào chính tuyến đáy vị",
+      "Tế bào đài tiết nhầy"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Sóng điện chậm (slow waves) của cơ trơn ống tiêu hóa được khởi phát bởi các tế bào kẽ Cajal (Interstitial Cells of Cajal – ICC), chúng tạo ra các điện thế tự phát và truyền tới các sợi cơ trơn, điều hòa nhịp co bóp.</li><li><strong>Loại B, C, D:</strong> B – Đám rối thần kinh dưới niêm mạc Meissner chủ yếu điều hòa tiết dịch và cảm giác, không sinh ra slow waves. C – Tế bào chính tuyến đáy vị (goblet cells) sản xuất mucus, không có chức năng điện. D – Tế bào đài tiết nhầy (mucous cells) cũng không tham gia vào sinh điện.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_010",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Trong hệ thần kinh ruột (Enteric Nervous System), sự khác biệt chức năng chính giữa đám rối Auerbach (đám rối cơ ruột) và đám rối Meissner (đám rối dưới niêm mạc) là gì?",
+    "options": [
+      "Đám rối Auerbach điều hòa bài tiết dịch tiêu hóa; đám rối Meissner điều hòa co bóp cơ trơn",
+      "Đám rối Auerbach (nằm giữa lớp cơ dọc và cơ vòng) điều hòa chủ yếu hoạt động vận động/co bóp của ống tiêu hóa; đám rối Meissner điều hòa chủ yếu bài tiết dịch tiêu hóa và lưu lượng máu tại chỗ",
+      "Cả hai đám rối chỉ thuộc hệ thần kinh giao cảm",
+      "Đám rối Meissner nằm ở thanh mạc thực quản"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Đám rối Auerbach (myenteric plexus) nằm giữa lớp cơ dọc và vòng, điều hòa chủ yếu hoạt động vận động/co bóp của ống tiêu hóa; trong khi đám rối Meissner (submucosal plexus) nằm dưới niêm mạc, chịu trách nhiệm điều hòa bài tiết dịch tiêu hóa, lưu lượng máu và môi trường nội mô.</li><li><strong>Loại A, C, D:</strong> A – Mô tả ngược lại chức năng; Auerbach không điều hòa tiết dịch. C – Cả hai đám rối không chỉ thuộc giao cảm; chúng bao gồm cả giao cảm và phó giao cảm. D – Đám rối Meissner không nằm ở thanh mạc thực quản; nó nằm trong lớp submucosa của toàn bộ ống tiêu hóa.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_011",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Enzym tiêu hóa tinh bột có trong nước bọt (Alpha-amylase nước bọt / Ptyalin) có đặc điểm hoạt động nào sau đây?",
+    "options": [
+      "Thủy phân hoàn toàn tinh bột thành Glucose tự do ngay tại khoang miệng",
+      "Thủy phân tinh bột chín thành Maltose, Maltotriose và Alpha-dextrin giới hạn ở pH tối ưu ~6,7 - 7,0; bị bất hoạt khi xuống dạ dày gặp pH < 4,0",
+      "Tiêu hóa mạnh nhất ở môi trường acid đậm đặc pH = 1,5",
+      "Do tế bào viền dạ dày bài tiết"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Alpha‑amylase trong nước bọt (ptyalin) thủy phân tinh bột thành maltose, maltotriose và alpha‑dextrin ở pH tối ưu khoảng 6,7‑7,0; enzyme bị bất hoạt khi tới dạ dày do môi trường axit (pH <4).</li><li><strong>Loại A, C, D:</strong> A – Enzyme không thủy phân hoàn toàn thành glucose mà chỉ tạo ra oligosaccharide ngắn. C – Amylase hoạt động kém nhất trong môi trường axit mạnh (pH 1,5). D – Enzyme được tiết bởi tế bào tuyến trong miệng, không phải tế bào viền dạ dày.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_012",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Tế bào viền (tế bào thành - Parietal cell) ở tuyến đáy vị dạ dày bài tiết acid HCl thông qua bơm vận chuyển tích cực nguyên phát nào ở màng đỉnh?",
+    "options": [
+      "Bơm Na+/K+-ATPase",
+      "Bơm H+/K+-ATPase (bơm proton)",
+      "Bơm Ca2+-ATPase",
+      "Kênh đồng vận chuyển Na+/Glucose (SGLT1)"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1]:</strong> Bơm H<sup>+</sup>/K<sup>+</sup>-ATPase (proton pump) nằm ở màng đỉnh tế bào viền, vận chuyển ion H<sup>+</sup> ra lumen dạ dày và K<sup>+</sup> vào tế bào, tạo môi trường axit mạnh cho tiêu hoá.</li><li><strong>Loại [0]:</strong> Bơm Na<sup>+</sup>/K<sup>+</sup>-ATPase chỉ hoạt động ở màng basolateral, duy trì gradient Na<sup>+</sup>/K<sup>+</sup> nội bào, không tham gia trực tiếp vào bài tiết HCl.</li><li><strong>Loại [2]:</strong> Bơm Ca<sup>2+</sup>-ATPase chủ yếu xuất hiện ở tế bào thần kinh và cơ, chịu trách nhiệm đưa Ca<sup>2+</sup> vào reticulum nội chất, không liên quan tới tiết axit dạ dày.</li><li><strong>Loại [3]:</strong> Kênh đồng vận chuyển Na<sup>+</sup>/Glucose (SGLT1) nằm ở tế bào niêm mạc ruột để hấp thu glucose, không có chức năng trong tế bào viền dạ dày.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_013",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Ba chất kích thích trực tiếp tế bào viền (tế bào thành) của dạ dày tăng bài tiết acid HCl là gì?",
+    "options": [
+      "Secretin, Somatostatin và Prostaglandin E2",
+      "Acetylcholin (thụ thể M3), Gastrin (thụ thể CCK-B) và Histamin (thụ thể H2)",
+      "Cholecystokinin (CCK), GIP và VIP",
+      "Insulin, Glucagon và Cortisol"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1]:</strong> Acetylcholin (thụ thể M3), Gastrin (thụ thể CCK‑B) và Histamin (thụ thể H2) là ba chất kích thích trực tiếp lên tế bào viền, kích hoạt Ca<sup>2+</sup> nội bào và tăng hoạt động của bơm H<sup>+</sup>/K<sup>+</sup>-ATPase, làm tăng tiết HCl.</li><li><strong>Loại [0]:</strong> Secretin, Somatostatin và Prostaglandin E2 là các yếu tố ức chế hoặc điều chỉnh tiêu hoá, trong đó somatostatin và PGE2 giảm bài tiết axit.</li><li><strong>Loại [2]:</strong> CCK, GIP và VIP chủ yếu tác động lên tế bào chủ (chief) và tế bào G hoặc làm giảm hoạt động dạ dày; chúng không kích thích trực tiếp tế bào viền.</li><li><strong>Loại [3]:</strong> Insulin, Glucagon và Cortisol là hormone hệ thống, ảnh hưởng tới chuyển hoá glucose và stress, không có tác dụng kích thích trực tiếp tế bào viền.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_014",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Tiền enzym Pepsinogen do tế bào chính (Chief cell) của tuyến đáy vị tiết ra được hoạt hóa thành enzym tiêu protein Pepsin nhờ yếu tố nào?",
+    "options": [
+      "Enzym Enterokinase ở bờ bàn chải tá tràng",
+      "Môi trường acid HCl của dạ dày (pH < 5, tối ưu ở pH 1,8 - 3,5) và chính phân tử Pepsin tự hoạt hóa (tự xúc tác)",
+      "Muối mật và Lecithin",
+      "Ion Bicarbonat (HCO3-) của dịch tụy"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1]:</strong> Môi trường axit mạnh (pH <5, tối ưu 1,8‑3,5) do HCl tạo ra làm Pepsinogen tự cắt thành Pepsin; Pepsin tự xúc tác tiếp tục chuyển đổi các phân tử Pepsinogen còn lại, tạo vòng phản hồi dương.</li><li><strong>Loại [0]:</strong> Enterokinase (Enteropeptidase) hoạt động ở tá tràng để kích hoạt Trypsinogen, không liên quan tới Pepsinogen.</li><li><strong>Loại [2]:</strong> Muối mật và Lecithin tham gia tiêu hoá chất béo trong ruột, không ảnh hưởng tới hoạt hoá Pepsinogen.</li><li><strong>Loại [3]:</strong> Ion Bicarbonat (HCO<sub>3</sub><sup>-</sup>) của dịch tụy trung hòa axit, ngược lại với môi trường cần thiết cho việc kích hoạt Pepsinogen.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_015",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Giai đoạn bài tiết dịch vị nào chiếm tỷ trọng lớn nhất (~60% tổng lượng dịch vị bài tiết trong một bữa ăn) và được kích thích chủ yếu do thức ăn làm căng thành dạ dày cùng các peptid/acid amin kích thích tế bào G?",
+    "options": [
+      "Giai đoạn tâm linh (Cephalic phase)",
+      "Giai đoạn dạ dày (Gastric phase)",
+      "Giai đoạn ruột (Intestinal phase)",
+      "Giai đoạn thực quản"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1]:</strong> Giai đoạn dạ dày (gastric phase) chiếm khoảng 60% tổng dịch vị trong một bữa ăn; nó được kích hoạt bởi sự giãn dạ dày và các peptide/acid amin kích thích tế bào G, đồng thời gastrin, ACh và histamin tăng cường tiết dịch.</li><li><strong>Loại [0]:</strong> Giai đoạn tâm linh (cephalic phase) chỉ chiếm một phần nhỏ, do kích thích thần kinh trung ương trước khi thực phẩm vào dạ dày.</li><li><strong>Loại [2]:</strong> Giai đoạn ruột (intestinal phase) xảy ra sau khi dịch dạ dày vào tá tràng, chịu ảnh hưởng của hormone như CCK, secretin; lượng dịch dạ dày giảm.</li><li><strong>Loại [3]:</strong> Giai đoạn thực quản không phải là một giai đoạn tiêu hoá dạ dày; nó chỉ liên quan tới việc truyền thực phẩm tới dạ dày.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_016",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Hormone Cholecystokinin (CCK) do tế bào I ở niêm mạc tá tràng và hỗng tràng tiết ra khi có mặt của acid béo và acid amin có tác dụng sinh lý nào sau đây?",
+    "options": [
+      "Giãn túi mật và co thắt cơ vòng Oddi",
+      "Co bóp túi mật tống mật xuống tá tràng, làm giãn cơ vòng Oddi và kích thích tế bào nang tụy bài tiết dịch tụy giàu enzym tiêu hóa",
+      "Tăng tốc độ tháo rỗng dạ dày nhanh hơn",
+      "Kích thích tế bào viền tiết HCl mạnh"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1]:</strong> CCK gây co bóp túi mật để đẩy mật vào tá tràng, đồng thời làm giãn cơ vòng Oddi và kích thích tế bào nang tụy tiết dịch tụy giàu enzyme tiêu hoá, chuẩn bị cho tiêu hoá chất béo và protein.</li><li><strong>Loại [0]:</strong> CCK không làm giãn túi mật; ngược lại, nó gây co bóp túi mật. Ngoài ra, nó làm giãn cơ vòng Oddi, không co thắt.</li><li><strong>Loại [2]:</strong> CCK thực tế làm chậm tốc độ rỗng dạ dày để tăng thời gian tiếp xúc của thực phẩm với dịch tiêu hoá, không tăng tốc độ rỗng.</li><li><strong>Loại [3]:</strong> CCK không kích thích tế bào viền tiết HCl; tác động chính của nó là lên túi mật và tụy.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_017",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Trong dịch tụy, tiền enzym Trypsinogen được hoạt hóa thành enzym Trypsin hoạt động ở tá tràng nhờ enzym nào?",
+    "options": [
+      "Pepsin",
+      "Enterokinase (Enteropeptidase) nằm trên bờ bàn chải của tế bào biểu mô tá tràng",
+      "Lipase tụy",
+      "Alpha-amylase"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1]:</strong> Enterokinase (Enteropeptidase) nằm trên bờ bàn chải của tế bào biểu mô tá tràng cắt peptide đặc trưng của Trypsinogen, biến nó thành Trypsin – enzyme chính trong tiêu hoá protein ở tá tràng.</li><li><strong>Loại [0]:</strong> Pepsin hoạt động trong dạ dày, không có khả năng kích hoạt Trypsinogen.</li><li><strong>Loại [2]:</strong> Lipase tụy tiêu hoá chất béo, không có chức năng cắt Trypsinogen.</li><li><strong>Loại [3]:</strong> Alpha‑amylase tiêu hoá tinh bột, không liên quan tới việc kích hoạt Trypsinogen.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_018",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Phần lớn muối mật (~94-95%) sau khi thực hiện xong chức năng hấp thu lipid ở ruột non sẽ được tái hấp thu trở lại máu theo chu trình gan - ruột ở đoạn ruột nào?",
+    "options": [
+      "Dạ dày",
+      "Tá tràng",
+      "Hồi tràng đoạn cuối (Terminal ileum) qua kênh đồng vận chuyển Na+/muối mật (ASBT)",
+      "Đại tràng xuống"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn [C] (Đúng):</strong> Ở đoạn hồi tràng cuối (terminal ileum) các tế bào biểu mô có kênh đồng vận chuyển Na⁺/muối mật (ASBT) hấp thu lại khoảng 94‑95% muối mật đã được giải phóng vào lumen sau quá trình nhũ hoá. ASBT đồng thời vận chuyển Na⁺ vào tế bào, tạo gradient điện thế giúp muối mật được vận chuyển vào máu qua các bơm xuất tế bào (OSTα/OSTβ) rồi quay lại gan trong chu trình gan‑ruột. </li><li><strong>Loại [A]:</strong> Dạ dày không có cơ chế tái hấp thu muối mật; muối mật chỉ được giải phóng ở đoạn đầu của ruột non. <strong>Loại [B]:</strong> Tá tràng có một phần hấp thu một số muối mật, nhưng lượng hấp thu chỉ khoảng 10‑15%, không đủ giải thích cho 94‑95% tổng lượng. <strong>Loại [D]:</strong> Đại tràng chủ yếu hấp thu nước và một số ion, không tham gia vào tái hấp thu muối mật.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_019",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Cơ chế hấp thu Glucose và Galactose qua màng đỉnh (bờ bàn chải) của tế bào biểu mô ruột non vào bên trong tế bào diễn ra như thế nào?",
+    "options": [
+      "Khuếch tán đơn thuần qua lớp lipid kép",
+      "Vận chuyển tích cực thứ phát đồng vận chuyển với ion Na+ qua kênh SGLT1 (Sodium-Glucose Linked Transporter 1)",
+      "Khuếch tán được thuận hóa qua kênh GLUT5",
+      "Nhập bào qua trung gian thụ thể"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Glucose và galactose được vận chuyển vào tế bào biểu mô ruột non qua bộ chuyển vận đồng vận Na⁺‑glucose (SGLT1). Đây là cơ chế vận chuyển tích cực thứ phát: Na⁺ chảy vào tế bào theo gradient điện thế tạo ra bởi Na⁺/K⁺‑ATPase, đồng thời kéo glucose/galactose vào trong. </li><li><strong>Loại [A]:</strong> Khuếch tán đơn thuần qua lớp lipid kép không xảy ra vì glucose và galactose là phân tử kỵ lipid và mang điện tích. <strong>Loại [C]:</strong> GLUT5 là kênh vận chuyển fructose, không vận chuyển glucose hay galactose. <strong>Loại [D]:</strong> Nhập bào qua thụ thể không phải là cơ chế chính cho các monosaccharide đơn giản; chúng không cần vesicle để vào tế bào.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_020",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Sau khi được hấp thu vào tế bào biểu mô ruột non, các acid béo chuỗi dài (> 10-12 carbon) và 2-monoglycerid được tái tổng hợp thành Triglycerid và đóng gói thành cấu trúc nào để đi vào mạch bạch huyết trung tâm nhung mao (Lacteal)?",
+    "options": [
+      "Hạt Mixen (Micelles)",
+      "Chylomicron (hạt dưỡng trấp)",
+      "HDL (High-Density Lipoprotein)",
+      "Albumin phức hợp"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Các acid béo chuỗi dài và 2‑monoglycerid sau khi được tái tổng hợp thành triglycerid trong lưới nội bào, được gói thành hạt chylomicron (lipoprotein có mật độ thấp). Chylomicron được bào tử vào bạch huyết (lacteal) và sau đó vào hệ tuần hoàn. </li><li><strong>Loại [A]:</strong> Micelles là các cấu trúc nhũ hoá trong lumen, không phải dạng vận chuyển nội bào. <strong>Loại [C]:</strong> HDL được sản xuất ở gan và ruột non nhưng không chứa triglycerid từ thực phẩm; chức năng chính là thu hồi cholesterol. <strong>Loại [D]:</strong> Albumin là protein huyết tương, không đóng gói triglycerid để vận chuyển qua bạch huyết.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_021",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Hormone GIP (Glucose-dependent Insulinotropic Peptide / Gastric Inhibitory Peptide) do tế bào K ở tá tràng và hỗng tràng tiết ra khi có Glucose và lipid trong lòng ruột đóng vai trò chính là gì?",
+    "options": [
+      "Ức chế bài tiết Insulin của tuyến tụy",
+      "Kích thích tế bào beta đảo tụy tăng bài tiết Insulin ngay khi Glucose mới được hấp thu ở ruột (hiệu ứng Incretin)",
+      "Kích thích co bóp túi mật",
+      "Tăng bài tiết HCl dạ dày"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> GIP được tiết ra từ tế bào K của tá tràng và hồi tràng khi có glucose và lipid trong lumen. GIP kích thích tế bào beta của tụy giải phóng insulin (hiệu ứng incretin) ngay sau khi glucose được hấp thu, tăng cường phản ứng insulin so với mức glucose máu đơn thuần. </li><li><strong>Loại [A]:</strong> GIP không ức chế insulin; ngược lại nó tăng cường. <strong>Loại [C]:</strong> GIP không ảnh hưởng trực tiếp tới co bóp túi mật; hormone chính là CCK. <strong>Loại [D]:</strong> GIP không kích thích tiết HCl; hormone này chịu trách nhiệm là gastrin và histamine.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_022",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Phức hợp vận động di chuyển (Migrating Motor Complex - MMC) xuất hiện ở dạ dày và ruột non trong giai đoạn nhịn ăn (giữa các bữa ăn, lặp lại mỗi 90-120 phút) được điều hòa bởi hormone nào?",
+    "options": [
+      "Gastrin",
+      "Motilin",
+      "Secretin",
+      "Somatostatin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Migrating Motor Complex (MMC) được kích hoạt chủ yếu bởi hormone motilin, được tiết ra từ tế bào M ở dạ dày và phần trên của ruột non trong giai đoạn nhịn ăn. Motilin kích thích các bộ phận trơn của dạ dày‑ruột tạo ra các đợt co thắt mạnh, làm sạch lumen. </li><li><strong>Loại [A]:</strong> Gastrin chủ yếu kích thích tiết axit dạ dày và tăng vận động dạ dày, không phải là chất điều hòa MMC. <strong>Loại [C]:</strong> Secretin điều hòa tiết bicarbonate và enzyme tụy, không liên quan tới MMC. <strong>Loại [D]:</strong> Somatostatin ức chế nhiều hormone tiêu hoá, không kích hoạt MMC.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_023",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Mỗi ngày ống tiêu hóa nhận khoảng 9 Lít dịch (gồm ~2 Lít từ ăn uống và ~7 Lít từ các tuyến tiêu hóa). Phần lớn lượng nước này (~80-85%) được hấp thu ở đoạn nào của ống tiêu hóa?",
+    "options": [
+      "Dạ dày",
+      "Ruột non (chủ yếu ở hỗng tràng và hồi tràng)",
+      "Đại tràng sigma",
+      "Trực tràng"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Khoảng 80‑85% nước tiêu hoá được hấp thu ở ruột non, đặc biệt ở đoạn hỗng tràng và hồi tràng. Các tế bào biểu mô có các kênh và bơm Na⁺/Cl⁻, GLUT, và các kênh aquaporin tạo ra gradient osmotic kéo nước vào huyết tương. </li><li><strong>Loại [A]:</strong> Dạ dày chỉ hấp thu khoảng 10‑15% nước, không đủ để giải thích phần lớn. <strong>Loại [C]:</strong> Đại tràng hấp thu khoảng 10‑15% nước còn lại, không phải là phần lớn. <strong>Loại [D]:</strong> Trực tràng hấp thu ít nước, chủ yếu lưu trữ và loại bỏ chất thải.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_024",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiêu hóa",
+    "question": "Độc tố vi khuẩn tả (Vibrio cholerae) gây tiêu chảy cấp mất nước nghiêm trọng thông qua cơ chế tác động trực tiếp lên kênh ion nào của tế bào biểu mô ruột non?",
+    "options": [
+      "Ức chế bơm Na+/K+-ATPase ở màng đáy bên",
+      "Hoạt hóa không thuận nghịch protein Gs → Tăng cAMP nội bào → Mở liên tục kênh bài tiết Cl- (kênh CFTR) ở màng đỉnh kéo theo Na+ và nước ồ ạt vào lòng ruột",
+      "Phá hủy hoàn toàn kênh SGLT1",
+      "Kích thích tiết quá mức Aldosterone"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại A:</strong> Ức chế bơm Na+/K+-ATPase ở màng đáy bên không phải là cơ chế của độc tố cholera; bơm này vẫn hoạt động để duy trì gradient ion cần thiết cho việc hấp thu Na+ và nước.</li><li><strong>Chọn B (Đúng):</strong> Cholera toxin kích hoạt Gs một cách không thuận nghịch, làm tăng nồng độ cAMP nội bào. cAMP kích hoạt PKA, dẫn đến mở liên tục kênh CFTR (kênh Cl‑) ở màng đỉnh tế bào biểu mô ruột non, gây tiết Cl‑ mạnh, Na+ và nước theo osmosis chảy vào lumen, tạo ra tiêu chảy nước nặng.</li><li><strong>Loại C:</strong> Phá hủy hoàn toàn kênh SGLT1 không liên quan; SGLT1 chịu trách nhiệm tái hấp thu glucose và Na+ ở đoạn đầu ruột non, không bị tác động bởi độc tố cholera.</li><li><strong>Loại D:</strong> Kích thích tiết quá mức aldosterone làm tăng tái hấp thu Na+ và K+ ở thận, không phải là cơ chế gây tiêu chảy do Vibrio cholerae.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_025",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Hoạt động cơ học đặc trưng của đại tràng (ruột già) giúp đẩy khối phân đi một đoạn dài (20-30 cm) hướng về trực tràng, thường xảy ra 1-3 lần/ngày (mạnh nhất sau bữa ăn sáng nhờ phản xạ dạ dày - đại tràng) được gọi là gì?",
+    "options": [
+      "Cử động nhào trộn (Segmentation)",
+      "Cử động co bóp khối (Mass movements)",
+      "Phức hợp vận động di chuyển (MMC)",
+      "Phản xạ ruột - ruột ức chế"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại A:</strong> Cử động nhào trộn (segmentation) chủ yếu nhằm trộn và tăng thời gian tiếp xúc của nội dung với enzym, không tạo chuyển động dài dọc ruột.</li><li><strong>Chọn B (Đúng):</strong> Cử động co bóp khối (mass movements) là các co thắt mạnh, đồng thời dọc đoạn dài (20‑30 cm) của đại tràng, xảy ra 1‑3 lần/ngày, mạnh nhất sau bữa sáng nhờ phản xạ dạ dày‑đại tràng, đẩy phân về phía trực tràng.</li><li><strong>Loại C:</strong> Phức hợp vận động di chuyển (MMC) là chu kỳ co thắt toàn bộ ruột trong trạng thái nhịn ăn, không đặc trưng cho chuyển động dài trong đại tràng sau bữa ăn.</li><li><strong>Loại D:</strong> Phản xạ ruột‑ruột ức chế là cơ chế giảm hoạt động tiêu hoá, không phải là chuyển động đẩy khối phân.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_026",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiêu hóa",
+    "question": "Hệ vi khuẩn chí (Microbiota) bình thường ở đại tràng mang lại lợi ích sinh lý quan trọng nào cho cơ thể người?",
+    "options": [
+      "Tổng hợp Vitamin K và một số Vitamin nhóm B (B1, B2, B12, acid folic), đồng thời lên men chất xơ tạo acid béo chuỗi ngắn (SCFA) nuôi dưỡng niêm mạc đại tràng",
+      "Tiêu hóa toàn bộ protein động vật",
+      "Sản xuất muối mật nguyên phát",
+      "Bài tiết enzym Pepsin và Trypsin"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Microbiota đại tràng tổng hợp vitamin K và một số vitamin nhóm B (B1, B2, B12, axit folic). Ngoài ra, chúng lên men chất xơ tạo ra axit béo chuỗi ngắn (SCFA) như acetate, propionate, butyrate, cung cấp năng lượng cho tế bào niêm mạc và duy trì độ pH, bảo vệ khỏi vi khuẩn gây bệnh.</li><li><strong>Loại B:</strong> Tiêu hóa toàn bộ protein động vật chủ yếu diễn ra ở dạ dày và ruột non nhờ pepsin và enzym trypsin; microbiota không có khả năng tiêu hoá protein hoàn toàn.</li><li><strong>Loại C:</strong> Sản xuất muối mật nguyên phát là chức năng của gan và túi mật, không liên quan tới vi khuẩn đường ruột.</li><li><strong>Loại D:</strong> Bài tiết enzym pepsin và trypsin là quá trình do tế bào dạ dày và tụy thực hiện, không phải do microbiota.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_027",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 69 & Đáp án trang 191)",
+    "question": "Trong điều trị loét dạ dày tá tràng, cimetidine được sử dụng để:",
+    "options": [
+      "Tăng tiết chất nhầy",
+      "Giảm tiết acid HCl",
+      "Tăng tiết Prostaglandin E2",
+      "Ức chế thụ thể H2 của tế bào viền",
+      "Câu B và D đều đúng"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Loại A:</strong> Cimetidine không tăng tiết chất nhầy; tác dụng chính là chặn thụ thể H2.</li><li><strong>Chọn B:</strong> Giảm tiết acid HCl là một trong các hiệu quả của cimetidine do chặn thụ thể H2, làm giảm kích hoạt bơm H+/K+ ATPase.</li><li><strong>Loại C:</strong> Tăng tiết prostaglandin E2 không phải cơ chế của cimetidine; prostaglandin E2 được sinh ra qua COX và có tác dụng bảo vệ niêm mạc nhưng không liên quan tới thuốc này.</li><li><strong>Chọn D:</strong> Ức chế thụ thể H2 của tế bào viền là cơ chế trực tiếp của cimetidine, ngăn G‑protein kích hoạt bơm H+/K+ ATPase.</li><li><strong>Chọn E (Đúng):</strong> Vì cả B và D đều đúng, nên đáp án “Câu B và D đều đúng” là lựa chọn chính xác.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_028",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 67 & Đáp án trang 191)",
+    "question": "Sự nuốt là một phản xạ:",
+    "options": [
+      "Hoàn toàn tự động không theo ý muốn",
+      "Khởi đầu theo ý muốn, sau đó là phản xạ tự động",
+      "Hoàn toàn theo ý muốn",
+      "Khởi đầu tự động, sau đó theo ý muốn",
+      "Tất cả đều sai"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Quá trình nuốt bắt đầu bằng ý muốn (động tác đưa thức ăn vào miệng, nhai), sau đó các cảm biến trong hầu họng và thanh quản kích hoạt phản xạ nuốt tự động để bảo vệ đường thở.</li><li><strong>Loại A:</strong> Không hoàn toàn tự động; có thành phần ý muốn ở giai đoạn đầu.</li><li><strong>Loại C:</strong> Không hoàn toàn theo ý muốn; phản xạ nuốt tự động tham gia sau khi thức ăn chạm vào vùng cảm giác.</li><li><strong>Loại D:</strong> Khởi đầu tự động, sau đó theo ý muốn là ngược lại.</li><li><strong>Loại E:</strong> “Tất cả đều sai” không đúng vì có đáp án đúng.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_029",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 67 & Đáp án trang 191)",
+    "question": "Tế bào viền (parietal cells) của tuyến dạ dày bài tiết chất nào sau đây?",
+    "options": [
+      "Pepsinogen và HCl",
+      "Pepsinogen và yếu tố nội",
+      "Chất nhầy và HCO3-",
+      "Acid HCl và yếu tố nội (Intrinsic factor)",
+      "Gastrin và Histamin"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Loại A:</strong> Pepsinogen được tiết bởi tế bào chủ (chief cells), không phải tế bào viền; HCl do tế bào viền tiết.</li><li><strong>Loại B:</strong> Pepsinogen và yếu tố nội không đồng thời được tiết bởi tế bào viền; yếu tố nội (intrinsic factor) mới được tiết cùng HCl.</li><li><strong>Loại C:</strong> Chất nhầy và HCO3‑ được tiết bởi tế bào goblet và tế bào dọc, không phải tế bào viền.</li><li><strong>Chọn D (Đúng):</strong> Tế bào viền tiết acid HCl và yếu tố nội (intrinsic factor) cần cho hấp thu vitamin B12.</li><li><strong>Loại E:</strong> Gastrin được tiết bởi G‑cell ở dạ dày, histamin bởi tế bào ECL; không phải sản phẩm của tế bào viền.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_030",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 68 & Đáp án trang 191)",
+    "question": "Enzym ptyalin (amylase nước bọt) có tác dụng tiêu hóa chất nào và ở pH thích hợp nào?",
+    "options": [
+      "Tiêu hóa lipid ở pH = 2.0",
+      "Tiêu hóa protein ở pH = 7.0",
+      "Thủy phân tinh bột chín thành đường đôi maltose ở pH trung tính (6.8 - 7.0)",
+      "Tiêu hóa tinh bột sống ở pH acid (2.0 - 3.0)",
+      "Phân giải xenluloza ở pH kiềm (8.0)"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> ptyalin không tiêu hóa lipid; lipase tiêu hóa lipid ở môi trường axit dạ dày hoặc enzym lipase mật; pH 2.0 quá thấp cho amylase.</li><li><strong>Loại [1]:</strong> ptyalin không tiêu hóa protein; protease như pepsin hoạt động ở pH 1-3.</li><li><strong>Chọn [2] (Đúng):</strong> ptyalin là amylase nước bọt, thủy phân tinh bột (amylose, amylopectin) thành maltose và dextrin ở pH trung tính (6.8‑7.0).</li><li><strong>Loại [3]:</strong> ptyalin không hoạt động ở pH axit; môi trường axit làm amylase mất cấu trúc.</li><li><strong>Loại [4]:</strong> ptyalin không phân giải xenluloza; cellulase (không có trong người) hoạt động ở pH kiềm.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_031",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 41",
+    "question": "Hormone Secretin được bài tiết khi pH của dưỡng trác đi xuống tá tràng giảm xuống dưới bao nhiêu?",
+    "options": [
+      "pH < 6.5",
+      "pH < 5.5",
+      "pH < 4.5",
+      "pH < 3.0"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> Secretin không được kích thích ở pH <6.5; mức này vẫn trong phạm vi trung tính của duodenum.</li><li><strong>Loại [1]:</strong> pH <5.5 là mức nhẹ acid, nhưng secretin phản ứng mạnh hơn khi pH còn thấp hơn.</li><li><strong>Chọn [2] (Đúng):</strong> Khi pH duodenal giảm dưới ~4.5, các tế bào S‑cell của duodenum giải phóng secretin để kích thích tiết bicarbonate từ tụy và mật, trung hòa axit.</li><li><strong>Loại [3]:</strong> pH <3.0 là quá thấp, thường kích hoạt gastrin hơn là secretin.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_032",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 48",
+    "question": "Vitamin B12 được hấp thu chủ yếu ở đoạn nào của ống tiêu hóa?",
+    "options": [
+      "Dạ dày",
+      "Tá tràng",
+      "Hống tràng",
+      "Đoạn cuối hồi tràng (Terminal ileum)"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> Vitamin B12 không hấp thu ở dạ dày; ở đó chỉ gắn với protein và được giải phóng bởi acid và pepsin.</li><li><strong>Loại [1]:</strong> Tá tràng không là vị trí chính; B12 đã được giải phóng và gắn với intrinsic factor trước khi tới đây.</li><li><strong>Loại [2]:</strong> Hống tràng (jejunum) hấp thu nhiều dưỡng chất nhưng B12 cần intrinsic factor để được hấp thu.</li><li><strong>Chọn [3] (Đúng):</strong> Complex B12‑intrinsic factor được nhận diện bởi receptor cubilin ở đoạn cuối hồi tràng (terminal ileum), nơi hấp thu chính.</li></ul>"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "HO_HAP_001",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Hô hấp",
+    "question": "Chất hoạt diện phế nang (Surfactant) do tế bào nào tiết ra và có bản chất hóa học chủ yếu là gì?",
+    "options": [
+      "Tế bào biểu mô phế nang loại I; bản chất là Protein sợi",
+      "Tế bào biểu mô phế nang loại II; bản chất là Phospholipid (chủ yếu là Dipalmitoylphosphatidylcholine - DPPC) và Apoprotein",
+      "Đại thực bào phế nang; bản chất là Glycogen",
+      "Tế bào nội mô mao mạch phổi; bản chất là Acid hyaluronic"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Surfactant</strong> do <strong>tế bào phế nang loại II</strong> tiết ra từ tuần thứ 24-28 của thai kỳ, thành phần chính là <strong>DPPC</strong> (Dipalmitoylphosphatidylcholine) cùng ion $Ca^{2+}$ và các protein surfactant (SP-A, B, C, D).</li><li><strong>Loại A:</strong> Tế bào phế nang loại I chiếm 95% diện tích bề mặt phế nang, đảm nhiệm trao đổi khí.</li><li><strong>Loại C & D:</strong> Sai nguồn gốc và bản chất hóa học.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_002",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Tác dụng sinh lý quan trọng nhất của chất hoạt diện (Surfactant) đối với hoạt động của phế nang là gì?",
+    "options": [
+      "Làm tăng sức căng bề mặt của lớp dịch lót phế nang",
+      "Làm giảm sức căng bề mặt phế nang, giúp phế nang không bị xẹp ở cuối thì thở ra (đặc biệt ở các phế nang nhỏ) và tăng độ giãn nở (compliance) của phổi",
+      "Kích thích co thắt cơ trơn tiểu phế quản",
+      "Tăng áp suất thủy tĩnh trong mao mạch phổi"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Theo định luật Laplace ($P = 2T/r$), phế nang có bán kính $r$ càng nhỏ thì áp suất xu hướng gây xẹp $P$ càng lớn. Surfactant làm <strong>giảm sức căng bề mặt $T$</strong> (và giảm mạnh hơn ở phế nang nhỏ vì mật độ phân tử surfactant dày hơn), giúp <strong>ổn định các phế nang kích thước khác nhau</strong>, giảm công hô hấp và ngăn phù phổi.</li><li><strong>Loại A, C, D:</strong> Ngược lại với vai trò của surfactant.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_003",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Áp suất âm trong khoang màng phổi (Intrapleural pressure) có giá trị bình thường ở cuối thì thở ra bình thường và cuối thì hít vào bình thường lần lượt là bao nhiêu?",
+    "options": [
+      "Cuối thở ra: -4 mmHg (-5 cmH2O); Cuối hít vào: -7 mmHg (-8 đến -10 cmH2O)",
+      "Cuối thở ra: +4 mmHg; Cuối hít vào: +8 mmHg",
+      "Cuối thở ra: 0 mmHg; Cuối hít vào: -2 mmHg",
+      "Luôn dương (+10 mmHg) trong suốt chu kỳ hô hấp"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khoang màng phổi luôn có áp suất âm so với áp suất khí quyển do hai lực đối kháng: tính đàn hồi co rút vào trong của phổi và xu hướng bung nở ra ngoài của lồng ngực. Cuối thì thở ra bình thường áp suất khoang màng phổi khoảng <strong>-4 mmHg (-5 cmH2O)</strong>, khi hít vào lồng ngực giãn rộng làm áp suất càng âm hơn (<strong>-7 mmHg</strong>).</li><li><strong>Loại B, C, D:</strong> Sai giá trị áp suất khoang màng phổi sinh lý.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_004",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Ý nghĩa sinh lý quan trọng của áp suất âm trong khoang màng phổi là gì?",
+    "options": [
+      "Giúp lá thành và lá tạng luôn áp sát nhau để phổi di chuyển theo cử động lồng ngực, đồng thời làm giảm áp suất tâm nhĩ phải giúp hút máu tĩnh mạch về tim dễ dàng",
+      "Ngăn không cho khí oxy khuếch tán vào mao mạch phổi",
+      "Làm tăng sức cản đường dẫn khí khi hít vào",
+      "Ép xẹp tĩnh mạch chủ dưới"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Áp suất âm khoang màng phổi vừa giữ <strong>phổi luôn nở sát thành ngực</strong>, vừa tạo hiệu ứng <strong>bơm hô hấp</strong> (khi hít vào áp suất lồng ngực giảm sâu giúp hút máu tĩnh mạch đổ về tim phải nhiều hơn và giảm sức cản mạch máu ngoài phế nang).</li><li><strong>Loại B, C, D:</strong> Sai tác dụng sinh lý.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_005",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Hô hấp",
+    "question": "Thể tích khí lưu thông (Tidal Volume - VT) ở người trưởng thành khỏe mạnh lúc nghỉ ngơi bình thường có giá trị khoảng bao nhiêu?",
+    "options": [
+      "150 mL",
+      "500 mL",
+      "1.200 mL",
+      "3.000 mL"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Thể tích khí lưu thông ($V_T$)</strong> là lượng khí hít vào hoặc thở ra trong một nhịp thở bình thường lúc nghỉ, có giá trị chuẩn khoảng <strong>500 mL</strong> (trong đó ~350 mL vào tới phế nang tham gia trao đổi khí và ~150 mL nằm ở khoảng chết giải phẫu).</li><li><strong>Loại A:</strong> 150 mL là thể tích khoảng chết giải phẫu.</li><li><strong>Loại C:</strong> 1.200 mL là thể tích khí cặn (RV).</li><li><strong>Loại D:</strong> 3.000 mL là thể tích khí dự trữ hít vào (IRV).</li></ul>"
+  },
+  {
+    "id": "HO_HAP_006",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Hô hấp",
+    "question": "Dung tích cặn chức năng (Functional Residual Capacity - FRC) được tính bằng tổng của hai thể tích hô hấp nào và có ý nghĩa sinh lý gì?",
+    "options": [
+      "FRC = VT + IRV; giúp đánh giá sức mạnh cơ hít vào",
+      "FRC = ERV + RV (~2.300 - 2.400 mL); giúp duy trì ổn định phân áp O2 và CO2 trong phế nang giữa các nhịp thở",
+      "FRC = IRV + ERV + VT; là lượng khí tối đa thở ra được",
+      "FRC = RV + IRV; không thể đo được bằng phế dung kế"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>$FRC = ERV (1.100\text{ mL}) + RV (1.200\text{ mL}) \u0007pprox 2.300\text{ mL}$</strong> là lượng khí còn lại trong phổi sau khi thở ra bình thường. Nhờ có FRC mà thành phần khí phế nang không bị biến động đột ngột mỗi khi hít vào hay thở ra. (Lưu ý: Vì chứa RV nên FRC không đo trực tiếp được bằng phế dung kế thông thường mà phải đo bằng phương pháp pha loãng khí Heli hoặc thể tích ký toàn thân).</li><li><strong>Loại A, C, D:</strong> Sai công thức tính FRC.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_007",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Một người trưởng thành có thể tích khí lưu thông VT = 500 mL, thể tích khoảng chết giải phẫu VD = 150 mL và tần số hô hấp f = 14 lần/phút. Lưu lượng thông khí phế nang (Alveolar Ventilation - VA) của người này là bao nhiêu?",
+    "options": [
+      "7.000 mL/phút",
+      "4.900 mL/phút",
+      "2.100 mL/phút",
+      "6.300 mL/phút"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Công thức tính thông khí phế nang: $V_A = (V_T - V_D) \\times f = (500 - 150) \\times 14 = 350 \\times 14 = 4.900\text{ mL/phút}$ (4,9 Lít/phút).</li><li><strong>Loại A:</strong> 7.000 mL/phút ($500 \\times 14$) là thông khí phút toàn phần ($V_E$).</li><li><strong>Loại C:</strong> 2.100 mL/phút ($150 \\times 14$) là thông khí khoảng chết.</li><li><strong>Loại D:</strong> Sai phép tính.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_008",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Hô hấp",
+    "question": "Trong đo chức năng hô hấp (Spirometry), chỉ số Tiffeneau (FEV1/FVC) giảm rõ rệt (< 70%) là dấu hiệu đặc trưng của nhóm rối loạn thông khí nào?",
+    "options": [
+      "Rối loạn thông khí hạn chế (xơ phổi, gù vẹo cột sống)",
+      "Rối loạn thông khí tắc nghẽn (hen phế quản, COPD)",
+      "Người bình thường sau vận động gắng sức",
+      "Thiếu máu thiếu sắt"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Trong <strong>hội chứng tắc nghẽn</strong> (hen, COPD), đường thở bị hẹp làm tốc độ tống khí trong giây đầu tiên (<strong>$FEV_1$</strong>) giảm mạnh hơn nhiều so với dung tích sống gắng sức ($FVC$), khiến tỷ số <strong>$FEV_1/FVC < 70\\%$</strong>.</li><li><strong>Loại A:</strong> Trong hội chứng hạn chế (xơ phổi), cả $FEV_1$ và $FVC$ đều giảm tương xứng nên tỷ số $FEV_1/FVC$ bình thường hoặc tăng (> 80%).</li><li><strong>Loại C & D:</strong> Không làm giảm tỷ số Tiffeneau.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_009",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Cơ hô hấp chính đóng vai trò quan trọng nhất (tạo ra ~70-75% sự thay đổi thể tích lồng ngực) trong động tác hít vào bình thường là cơ nào?",
+    "options": [
+      "Cơ thẳng bụng và cơ liên sườn trong",
+      "Cơ hoành (chi phối bởi dây thần kinh hoành xuất phát từ C3 - C5)",
+      "Cơ ức đòn chũm và cơ bậc thang",
+      "Cơ chéo bụng ngoài"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi <strong>cơ hoành</strong> co, vòm hoành hạ thấp xuống làm tăng đường kính dọc của lồng ngực, kết hợp với cơ liên sườn ngoài nâng xương sườn lên tạo động tác hít vào bình thường.</li><li><strong>Loại A & D:</strong> Là các cơ thở ra gắng sức.</li><li><strong>Loại C:</strong> Là các cơ hít vào gắng sức (cơ hô hấp phụ).</li></ul>"
+  },
+  {
+    "id": "HO_HAP_010",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Áp suất riêng phần của Oxy ($PO_2$) và Carbon dioxide ($PCO_2$) trong khí phế nang bình thường ở mực nước biển là bao nhiêu?",
+    "options": [
+      "PO2 = 159 mmHg; PCO2 = 0,3 mmHg",
+      "PO2 = 100 - 104 mmHg; PCO2 = 40 mmHg",
+      "PO2 = 40 mmHg; PCO2 = 46 mmHg",
+      "PO2 = 95 mmHg; PCO2 = 40 mmHg"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khí khô hít vào ($PO_2 = 159\text{ mmHg}$) sau khi được làm ẩm bởi hơi nước ($PH_2O = 47\text{ mmHg}$) và trộn lẫn với khí cặn giàu $CO_2$ trong phế nang sẽ đạt cân bằng ở mức <strong>$PAO_2 \u0007pprox 100 - 104\text{ mmHg}$ và $PACO_2 \u0007pprox 40\text{ mmHg}$</strong>.</li><li><strong>Loại A:</strong> Là phân áp khí quyển khô.</li><li><strong>Loại C:</strong> Là phân áp trong máu tĩnh mạch trộn (động mạch phổi).</li><li><strong>Loại D:</strong> Là phân áp trong máu động mạch hệ thống (do có shunt sinh lý 1-2%).</li></ul>"
+  },
+  {
+    "id": "HO_HAP_011",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Vận tốc khuếch tán qua màng phế nang - mao mạch của khí $CO_2$ nhanh gấp khoảng 20 lần so với khí $O_2$ (dù chênh lệch phân áp của $CO_2$ nhỏ hơn nhiều) chủ yếu do yếu tố nào?",
+    "options": [
+      "Trọng lượng phân tử của CO2 nhỏ hơn O2",
+      "Độ hòa tan (hệ số hòa tan) của CO2 trong nước và màng sinh học cao gấp khoảng 24 lần so với O2",
+      "Màng phế nang - mao mạch mỏng hơn đối với CO2",
+      "CO2 được vận chuyển tích cực qua màng bằng bơm ATPase"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Theo định luật khuếch tán Fick, hệ số khuếch tán tỷ lệ thuận với độ hòa tan của khí ($S$) và tỷ lệ nghịch với căn bậc hai trọng lượng phân tử ($\\sqrt{MW}$). Do <strong>$CO_2$ hòa tan trong dịch cao gấp ~24 lần $O_2$</strong> nên khả năng khuếch tán qua màng của $CO_2$ gấp ~20 lần $O_2$.</li><li><strong>Loại A:</strong> Trọng lượng phân tử $CO_2$ (44) lớn hơn $O_2$ (32).</li><li><strong>Loại C & D:</strong> Sai cơ chế khuếch tán thụ động qua màng hô hấp.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_012",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Hô hấp",
+    "question": "Ở tư thế đứng thẳng, tỷ số thông khí/tưới máu (V/Q) thay đổi như thế nào từ đỉnh phổi xuống đáy phổi?",
+    "options": [
+      "V/Q bằng nhau (đều bằng 0,8) ở mọi vùng của phổi",
+      "V/Q cao nhất ở đỉnh phổi (~3,0 - 3,3) và thấp nhất ở đáy phổi (~0,6)",
+      "V/Q thấp nhất ở đỉnh phổi và cao nhất ở đáy phổi",
+      "Đỉnh phổi được tưới máu nhiều hơn đáy phổi"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Do tác dụng của trọng lực, cả thông khí ($V$) và tưới máu ($Q$) đều tăng dần từ đỉnh xuống đáy phổi, nhưng <strong>tưới máu ($Q$) tăng nhanh hơn nhiều so với thông khí ($V$)</strong>. Vì vậy tại <strong>đỉnh phổi $V/Q$ cao (~3,0)</strong> (dư thông khí), còn tại <strong>đáy phổi $V/Q$ thấp (~0,6)</strong> (dư tưới máu); trung bình toàn phổi $V/Q \u0007pprox 0,8$.</li><li><strong>Loại A, C, D:</strong> Sai phân bố vùng của thông khí và tưới máu phổi.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_013",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Phản ứng co mạch phổi do thiếu oxy (Hypoxic Pulmonary Vasoconstriction) tại các phế nang bị thông khí kém mang lại lợi ích sinh lý gì?",
+    "options": [
+      "Làm tăng dòng máu chảy qua vùng phổi không có oxy để gây shunt phải - trái",
+      "Chuyển hướng dòng máu từ các phế nang thiếu oxy sang các phế nang được thông khí tốt hơn, giúp tối ưu hóa tỷ số thông khí/tưới máu (V/Q)",
+      "Gây giãn toàn bộ động mạch phổi để hạ huyết áp phổi",
+      "Kích thích tiết chất hoạt diện surfactant"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khác với mạch máu hệ thống (giãn khi thiếu oxy), tiểu động mạch phổi sẽ <strong>co lại khi phân áp $PO_2$ phế nang giảm</strong>. Cơ chế tự điều hòa tại chỗ này giúp điều hướng máu tới các vùng phổi giàu oxy để duy trì trao đổi khí hiệu quả.</li><li><strong>Loại A, C, D:</strong> Sai tác dụng và ý nghĩa của phản xạ co mạch phổi do thiếu oxy.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_014",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Hô hấp",
+    "question": "Trong máu động mạch bình thường, Oxy được vận chuyển chủ yếu dưới dạng nào?",
+    "options": [
+      "Hòa tan vật lý trong huyết tương (~97%) và gắn với Hemoglobin (~3%)",
+      "Gắn thuận nghịch với Hemoglobin tạo Oxyhemoglobin (~97-98,5%) và hòa tan vật lý trong huyết tương (~1,5-3%)",
+      "Dưới dạng ion Bicarbonat (HCO3-)",
+      "Gắn với Albumin huyết tương"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khoảng <strong>98,5% Oxy</strong> trong máu được vận chuyển dưới dạng kết hợp lỏng lẻo với nguyên tử $Fe^{2+}$ của <strong>Hemoglobin</strong> (1 gam Hb bão hòa tối đa gắn được 1,34 - 1,39 mL $O_2$), chỉ có ~1,5% ở dạng hòa tan tạo nên phân áp $PaO_2$.</li><li><strong>Loại A, C, D:</strong> Sai tỷ lệ và dạng vận chuyển oxy.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_015",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Hô hấp",
+    "question": "Đường cong phân ly Oxy - Hemoglobin (đường cong Barcroft) có hình chữ S (sigmoid) mang lại ý nghĩa sinh lý quan trọng nào?",
+    "options": [
+      "Phần dốc đứng ở vùng PO2 thấp (20-40 mmHg) giúp Hemoglobin nhả ra một lượng lớn Oxy cho mô chỉ với một mức giảm nhỏ của PO2 tại mô",
+      "Phần nằm ngang ở vùng PO2 cao (70-100 mmHg) khiến độ bão hòa SaO2 tụt giảm nghiêm trọng ngay khi lên độ cao nhẹ",
+      "Giúp Hemoglobin không bao giờ nhả Oxy ở mô",
+      "Làm giảm khả năng gắn Oxy tại phổi"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Hình dạng chữ S do tính hợp tác dị lập thể (allosteric cooperativity) của 4 tiểu đơn vị Hb: (1) <strong>Đoạn cao nguyên phẳng ($PO_2$ 70-100 mmHg)</strong> bảo vệ độ bão hòa $SaO_2 > 90\\%$ ngay cả khi $PaO_2$ giảm nhẹ; (2) <strong>Đoạn dốc đứng ($PO_2$ 15-40 mmHg)</strong> giúp Hb giải phóng oxy ồ ạt tại các mô đang hoạt động chuyển hóa mạnh.</li><li><strong>Loại B, C, D:</strong> Ngược lại với đặc điểm của đường cong chữ S.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_016",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Những yếu tố nào sau đây làm đường cong phân ly Oxy - Hemoglobin DỊCH CHUYỂN SANG PHẢI (giảm ái lực của Hb với $O_2$, tăng nhả $O_2$ cho mô)?",
+    "options": [
+      "Giảm nhiệt độ, tăng pH (kiềm máu), giảm PCO2 và giảm 2,3-BPG",
+      "Tăng nhiệt độ, giảm pH (toan máu - hiệu ứng Bohr), tăng PCO2 và tăng 2,3-BPG",
+      "Ngộ độc khí CO và tăng tỷ lệ HbF",
+      "Giảm chuyển hóa tại mô nghỉ ngơi"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tại các mô đang hoạt động mạnh (cơ đang co), <strong>nhiệt độ tăng, $PCO_2$ tăng, pH giảm (tăng $H^+$) và 2,3-BPG tăng</strong> làm thay đổi cấu hình Hb sang dạng T (tense), làm đường cong <strong>dịch phải</strong> (tăng chỉ số $P_{50}$) để tăng cường giải phóng $O_2$ cho mô.</li><li><strong>Loại A & C:</strong> Làm đường cong dịch trái (tăng ái lực giữ chặt oxy).</li><li><strong>Loại D:</strong> Không gây dịch phải.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_017",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Trong máu tĩnh mạch, khí Carbon dioxide ($CO_2$) được vận chuyển từ mô về phổi chủ yếu dưới dạng nào?",
+    "options": [
+      "Dạng hòa tan trực tiếp trong huyết tương (~70%)",
+      "Dạng ion Bicarbonat ($HCO_3^-$) trong huyết tương (~70%), dạng Carbaminohemoglobin (~20-23%) và dạng hòa tan (~7-10%)",
+      "Dạng gắn vào nguyên tử sắt Fe2+ của nhân Hem (~90%)",
+      "Dạng khí tự do bám trên màng tiểu cầu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>70% $CO_2$</strong> khuếch tán vào hồng cầu, được enzym <em>Carbonic Anhydrase (CA)</em> xúc tác kết hợp với $H_2O$ tạo $H_2CO_3$ phân ly thành $H^+$ và <strong>$HCO_3^-$</strong> (sau đó $HCO_3^-$ khuếch tán ra huyết tương trao đổi với $Cl^-$ qua hiện tượng <em>dịch chuyển ion Clo - Hamburger shift</em>). Khoảng 20-23% gắn vào nhóm amin ($-NH_2$) của chuỗi globin tạo Carbaminohemoglobin, và 7-10% hòa tan.</li><li><strong>Loại A, C, D:</strong> Sai tỷ lệ và vị trí gắn kết của $CO_2$.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_018",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Hô hấp",
+    "question": "Hiệu ứng Haldane (Haldane effect) mô tả hiện tượng sinh lý nào tại mao mạch phổi và mao mạch mô?",
+    "options": [
+      "Sự gắn kết của Oxy với Hemoglobin ở phổi làm giảm ái lực của Hemoglobin với CO2 và H+, thúc đẩy giải phóng CO2 ra phế nang",
+      "Sự tăng PCO2 làm tăng ái lực của Hemoglobin với Oxy",
+      "Sự giảm pH làm tăng tổng hợp Surfactant",
+      "Sự co thắt phế quản khi hít phải không khí lạnh"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> <strong>Hiệu ứng Haldane</strong>: Khi máu tới phổi, $O_2$ gắn vào Hb biến Hb thành dạng acid mạnh hơn, đẩy ion $H^+$ và giải phóng $CO_2$ từ dạng carbaminohemoglobin, đồng thời $H^+$ kết hợp với $HCO_3^-$ tạo $CO_2$ thải ra ngoài. Ngược lại ở mô, Hb nhả $O_2$ (Deoxyhemoglobin) trở nên dễ gắn $H^+$ và $CO_2$ hơn.</li><li><strong>Loại B, C, D:</strong> Sai định nghĩa hiệu ứng Haldane.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_019",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Hô hấp",
+    "question": "Trung tâm hô hấp chịu trách nhiệm phát xung nhịp cơ bản điều khiển động tác hít vào bình thường (nhóm neuron hô hấp lưng - DRG) nằm ở cấu trúc nào của thân não?",
+    "options": [
+      "Vỏ não vận động sơ cấp",
+      "Hành não (Medulla oblongata)",
+      "Tiểu não",
+      "Đồi thị"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Nhóm neuron hô hấp lưng (DRG)</strong> nằm ở nhân bó đơn độc của <strong>hành não</strong> phát xung theo kiểu dốc tăng dần (ramp signal) tới cơ hoành và cơ liên sườn ngoài tạo nhịp hít vào cơ bản. Cầu não có trung tâm điều chỉnh thở (pneumotaxic center) giúp giới hạn thời gian hít vào và điều hòa tần số thở.</li><li><strong>Loại A, C, D:</strong> Không phải trung tâm phát nhịp hô hấp tự động.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_020",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Hô hấp",
+    "question": "Kích thích hóa học mạnh mẽ nhất làm tăng thông khí phế nang ở người bình thường tác động lên trung tâm nhận cảm hóa học trung ương ở mặt bụng hành não là yếu tố nào?",
+    "options": [
+      "Giảm trực tiếp phân áp O2 trong dịch não tủy",
+      "Tăng nồng độ ion H+ trong dịch não tủy (do khí CO2 máu động mạch khuếch tán dễ dàng qua hàng rào máu - não rồi thủy hóa tạo H+ và HCO3-)",
+      "Giảm nồng độ ion K+ huyết tương",
+      "Tăng áp suất keo huyết tương"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Ion $H^+$ trong máu rất khó qua hàng rào máu - não, nhưng phân tử khí <strong>$CO_2$ đi qua rất nhanh</strong>, kết hợp với nước tạo $H_2CO_3 \\rightarrow H^+ + HCO_3^-$. Chính <strong>ion $H^+$ tại chỗ</strong> kích thích trực tiếp các thụ thể hóa học trung ương ở hành não làm tăng thông khí mạnh mẽ (tăng $PaCO_2$ chỉ 5 mmHg đã làm thông khí tăng gấp đôi).</li><li><strong>Loại A:</strong> Giảm $PaO_2$ (< 60 mmHg) chủ yếu kích thích các thụ thể hóa học ngoại biên (thể cảnh và thể động mạch chủ).</li><li><strong>Loại C & D:</strong> Sai kích thích hô hấp.</li></ul>"
+  }
+]

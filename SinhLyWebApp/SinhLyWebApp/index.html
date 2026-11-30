@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhysioLab</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div id="app">
+    <section id="screen-explore" class="screen active">
+      <header class="topbar">
+        <div class="brand"><span class="dot"></span><strong>PHYSIOLAB</strong> <span class="muted">/ ANATOMY LAB</span></div>
+        <div id="hdr-chap" class="pill-accent">CHƯƠNG 01</div>
+      </header>
+      <main class="explore-grid">
+        <aside class="panel">
+          <div class="p-head"><span>CHUYÊN ĐỀ</span><span class="pill">08</span></div>
+          <div id="chap-list" class="chap-list"></div>
+        </aside>
+        <section class="panel panel-center">
+          <div class="watermark" id="watermark">BLOOD SYSTEM</div>
+          <div class="anatomy-wrap">
+            <svg class="torso-svg" viewBox="50 45 540 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Minh họa giải phẫu thân trên và hệ tim mạch">
+                            <defs>
+                                <linearGradient id="bodyGradient" x1="0" x2="1" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#c5a59b"/>
+                                    <stop offset=".45" stop-color="#927873"/>
+                                    <stop offset="1" stop-color="#48434a"/>
+                                </linearGradient>
+                                <linearGradient id="boneGradient" x1="0" x2="0" y1="0" y2="1">
+                                    <stop offset="0" stop-color="#e4e6d9"/>
+                                    <stop offset="1" stop-color="#829398"/>
+                                </linearGradient>
+                                <radialGradient id="heartGradient">
+                                    <stop offset="0" stop-color="#ff857b"/>
+                                    <stop offset=".65" stop-color="#e94d59"/>
+                                    <stop offset="1" stop-color="#8f263b"/>
+                                </radialGradient>
+                                <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+                                    <feGaussianBlur stdDeviation="9" result="blur"/>
+                                    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                                </filter>
+                                <pattern id="stageGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+                                    <path d="M32 0H0V32" fill="none" stroke="#8bb1b6" stroke-opacity=".055" stroke-width="1"/>
+                                </pattern>
+                            </defs>
+                            <rect width="640" height="610" fill="url(#stageGrid)"/>
+                            <ellipse cx="320" cy="300" rx="204" ry="260" fill="#184149" opacity=".14"/>
+                            <path d="M273 36c-4 34-12 48-31 60-27 4-52 14-76 30-28 18-51 26-75 34-20 7-30 20-30 39 0 16 13 27 32 30l31 5c-17 42-26 83-27 126-1 67 18 131 30 180 9 36 24 56 48 67 30 14 74 20 145 20s115-6 145-20c24-11 39-31 48-67 12-49 31-113 30-180-1-43-10-84-27-126l31-5c19-3 32-14 32-30 0-19-10-32-30-39-24-8-47-16-75-34-24-16-49-26-76-30-19-12-27-26-31-60z" fill="url(#bodyGradient)" opacity=".82"/>
+                            <path d="M256 68c-16 17-28 34-32 58-5 24-3 46 7 67l24-11 17-94zm128 0c16 17 28 34 32 58 5 24 3 46-7 67l-24-11-17-94z" fill="#d2a092" opacity=".38"/>
+                            <g fill="#ecc0b2" opacity=".17">
+                                <path d="M204 137c28-16 69-11 105 10-10 24-27 43-52 48-27 5-54-12-68-35 1-9 6-17 15-23z"/>
+                                <path d="M436 137c-28-16-69-11-105 10 10 24 27 43 52 48 27 5 54-12 68-35-1-9-6-17-15-23z"/>
+                            </g>
+                            <path d="M218 114c33 13 67 18 102 18s69-5 102-18" fill="none" stroke="url(#boneGradient)" stroke-width="9" stroke-linecap="round" opacity=".92"/>
+                            <path d="M311 125v242" fill="none" stroke="url(#boneGradient)" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+                            <path d="M329 125v242" fill="none" stroke="#596b70" stroke-width="3" stroke-linecap="round" opacity=".72"/>
+                            <g fill="#b95e67" opacity=".38">
+                                <path d="M296 171c-27-15-56-6-72 23-19 35-26 81-14 112 9 23 32 28 51 9 20-20 27-48 32-76z"/>
+                                <path d="M344 171c27-15 56-6 72 23 19 35 26 81 14 112-9 23-32 28-51 9-20-20-27-48-32-76z"/>
+                            </g>
+                            <g fill="none" stroke="url(#boneGradient)" stroke-linecap="round" opacity=".82">
+                                <path d="M307 159c-38-31-90-34-129-13-24 13-38 34-35 55 4 25 36 39 87 40 27 1 50-7 75-23" stroke-width="8"/>
+                                <path d="M333 159c38-31 90-34 129-13 24 13 38 34 35 55-4 25-36 39-87 40-27 1-50-7-75-23" stroke-width="8"/>
+                                <path d="M307 194c-37-22-81-23-117-8-24 10-39 27-37 45 3 22 32 35 77 37 29 1 52-7 77-20" stroke-width="7"/>
+                                <path d="M333 194c37-22 81-23 117-8 24 10 39 27 37 45-3 22-32 35-77 37-29 1-52-7-77-20" stroke-width="7"/>
+                                <path d="M307 231c-34-18-73-18-106-5-23 9-37 24-35 41 2 20 29 32 70 34 29 1 50-5 71-17" stroke-width="6"/>
+                                <path d="M333 231c34-18 73-18 106-5 23 9 37 24 35 41-2 20-29 32-70 34-29 1-50-5-71-17" stroke-width="6"/>
+                                <path d="M307 266c-30-14-63-13-92-2-20 8-33 21-31 36 2 17 25 28 60 29 25 1 46-4 63-14" stroke-width="6"/>
+                                <path d="M333 266c30-14 63-13 92-2 20 8 33 21 31 36-2 17-25 28-60 29-25 1-46-4-63-14" stroke-width="6"/>
+                                <path d="M307 297c-24-10-50-9-73-1-17 6-27 17-25 29 1 14 20 23 48 24 21 1 37-3 50-11" stroke-width="5"/>
+                                <path d="M333 297c24-10 50-9 73-1 17 6 27 17 25 29-1 14-20 23-48 24-21 1-37-3-50-11" stroke-width="5"/>
+                            </g>
+                            <g fill="#cfaa9c" opacity=".62">
+                                <path d="M181 122c-33 11-68 30-88 54-10 12-8 25 2 31 11 7 24 1 38-9l66-50z"/>
+                                <path d="M459 122c33 11 68 30 88 54 10 12 8 25-2 31-11 7-24 1-38-9l-66-50z"/>
+                            </g>
+                            <g fill="#b8c2bd" opacity=".82">
+                                <circle cx="320" cy="141" r="5"/><circle cx="320" cy="169" r="5"/>
+                                <circle cx="320" cy="197" r="5"/><circle cx="320" cy="225" r="5"/>
+                                <circle cx="320" cy="253" r="5"/><circle cx="320" cy="281" r="5"/>
+                                <circle cx="320" cy="309" r="5"/><circle cx="320" cy="337" r="5"/>
+                            </g>
+                            <g fill="none" stroke="#e7b6aa" stroke-opacity=".24" stroke-width="3" stroke-linecap="round">
+                                <path d="M253 376c20 11 42 17 67 18s47-7 67-18M263 407c17 9 36 14 57 15s40-6 57-15M270 439c15 8 31 12 50 13s35-5 50-13M280 470c12 6 26 9 40 9s28-3 40-9"/>
+                                <path d="M286 379v23m-11 7v24m7 7v30m76-91v23m11 7v24m-7 7v30"/>
+                            </g>
+                            <path d="M340 197c-14-15-39-9-42 11-4 23 25 48 50 61 19-17 38-43 30-61-8-17-29-20-38-11z" fill="url(#heartGradient)" stroke="#ffaaa0" stroke-width="2" filter="url(#softGlow)"/>
+                            <path d="M340 198c-1-20 7-34 22-44m-18 46c-15-18-17-34-12-48m9 52c10-4 23-2 31 6" fill="none" stroke="#ef9a91" stroke-width="7" stroke-linecap="round"/>
+                            <path d="M369 223c24-16 48-22 76-20" fill="none" stroke="#55c3c8" stroke-width="2" stroke-dasharray="5 6"/>
+                            <circle cx="370" cy="223" r="6" fill="#59d3d5" filter="url(#softGlow)"/>
+                            <circle cx="445" cy="203" r="5" fill="#59d3d5"/>
+                            <text x="458" y="199" fill="#9ce8e7" font-size="12" font-family="sans-serif" letter-spacing="2">HEART</text>
+                            <text x="458" y="217" fill="#66888d" font-size="9" font-family="sans-serif" letter-spacing="1.5">CARDIOVASCULAR</text>
+                            <path d="M208 408c40 18 76 27 112 27s72-9 112-27" fill="none" stroke="#d09c8b" stroke-opacity=".3" stroke-width="3"/>
+                        </svg>
+            <button class="hotspot" data-ch="THAN_KINH" style="top:12%;left:50%">Thần kinh</button>
+            <button class="hotspot" data-ch="NOI_TIET" style="top:23%;left:26%">Nội tiết</button>
+            <button class="hotspot" data-ch="HO_HAP" style="top:34%;left:31%">Hô hấp</button>
+            <button class="hotspot" data-ch="TIM_MACH" style="top:41%;left:66%">Tim mạch / Tuần hoàn</button>
+            <button class="hotspot" data-ch="MAU" style="top:49%;left:25%">Hệ Máu</button>
+            <button class="hotspot" data-ch="TIEU_HOA" style="top:57%;left:50%">Tiêu hóa</button>
+            <button class="hotspot" data-ch="TIET_NIEU" style="top:66%;left:70%">Tiết niệu</button>
+            <button class="hotspot" data-ch="SINH_DUC" style="top:78%;left:50%">Sinh dục</button>
+          </div>
+        </section>
+        <aside class="panel">
+          <div class="sum-wrap">
+            <div>
+              <span id="sum-tag" class="tag">CHƯƠNG I</span>
+              <h1 id="sum-title">Sinh lý Hệ Máu</h1>
+              <p id="sum-desc"></p>
+              <div class="stats-box">
+                <div class="s-row"><span>Ngân hàng</span><strong id="sum-cnt">0 câu</strong></div>
+                <div class="s-row"><span>Giải thích</span><strong>Cơ chế từng ý A-E</strong></div>
+                <div class="s-row"><span>Thi thử</span><strong>20 câu / 15 phút</strong></div>
+              </div>
+            </div>
+            <div class="btns">
+              <button id="btn-study" class="btn btn-pri">Bắt đầu Học</button>
+              <button id="btn-exam" class="btn btn-sec">Thi thử</button>
+            </div>
+          </div>
+        </aside>
+      </main>
+    </section>
+
+    <section id="screen-quiz" class="screen">
+      <header class="topbar">
+        <button id="btn-back" class="btn-ghost">← Quay lại mô hình</button>
+        <div class="q-hdr"><span id="mode-tag" class="m-tag">HỌC</span><strong id="q-chap">Chương I</strong></div>
+        <div id="timer" class="timer hidden">15:00</div>
+      </header>
+      <div class="q-stage">
+        <div class="q-card">
+          <div class="p-track"><div id="p-fill" class="p-fill"></div></div>
+          <div class="q-body">
+            <div class="q-meta"><span id="q-num" class="q-num">Câu 01 / 20</span><span id="q-src" class="muted"></span></div>
+            <h2 id="q-text" class="q-title"></h2>
+            <div id="q-opts" class="opts"></div>
+            <div id="q-exp" class="exp hidden">
+              <div class="exp-t">Phân tích cơ chế sinh lý:</div>
+              <div id="q-exp-b"></div>
+            </div>
+          </div>
+          <div class="q-foot">
+            <button id="btn-prev" class="btn-ghost">← Câu trước</button>
+            <button id="btn-next" class="btn btn-pri">Câu tiếp theo →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-result" class="screen">
+      <div class="res-box">
+        <span class="tag">KẾT QUẢ</span>
+        <h2 id="res-chap"></h2>
+        <div class="ring"><strong id="res-score">0.0</strong><span>ĐIỂM</span></div>
+        <div class="res-grid">
+          <div class="r-item ok"><strong id="res-ok">0</strong><span>Đúng</span></div>
+          <div class="r-item err"><strong id="res-err">0</strong><span>Sai</span></div>
+          <div class="r-item"><strong id="res-time">00:00</strong><span>Thời gian</span></div>
+        </div>
+        <div class="btns">
+          <button id="btn-retry" class="btn btn-pri">Làm lại chuyên đề</button>
+          <button id="btn-home" class="btn btn-sec">Quay lại mô hình giải phẫu</button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

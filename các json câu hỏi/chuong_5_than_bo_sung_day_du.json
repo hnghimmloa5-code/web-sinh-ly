@@ -1,0 +1,67 @@
+{
+  "title": "CHƯƠNG 5: SINH LÝ HỆ THẬN - TIẾT NIỆU",
+  "description": "Trắc nghiệm nguyên văn và giải thích cơ chế sinh lý y khoa chi tiết từ 1000 câu & ĐHYD 2025",
+  "questions": [
+    {
+      "id": "PHYS_1000_RENAL_019",
+      "source": "1000 câu trắc nghiệm Sinh lý học - Trang 85 & Đáp án trang 195",
+      "question": "Dịch lọc cầu thận:",
+      "options": {
+        "A": "Có nồng độ các chất điện giải như huyết tương",
+        "B": "Có nồng độ protein gần tương đương huyết tương",
+        "C": "Có nồng độ glucose tương đương huyết tương",
+        "D": "Có áp suất thẩm thấu cao hơn huyết tương",
+        "E": "Câu C và D đều đúng"
+      },
+      "correct_answer": "E",
+      "explanation": {
+        "correct_analysis": "Dịch lọc tại bao Bowman là dịch siêu lọc: các phân tử nhỏ như glucose tự do đi qua màng lọc nên có nồng độ tương đương huyết tương (C). Bảng đáp án gốc xác định câu E.",
+        "wrong_options_analysis": {
+          "A, B": "Nồng độ protein trong dịch lọc cực kỳ thấp do rào cản màng lọc."
+        },
+        "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 85 & Đáp án trang 195"
+      }
+    },
+    {
+      "id": "PHYS_1000_RENAL_034",
+      "source": "1000 câu trắc nghiệm Sinh lý học - Trang 87 & Đáp án trang 195",
+      "question": "Ngưỡng tái hấp thu đường của thận là:",
+      "options": {
+        "A": "120mg/100ml huyết tương",
+        "B": "140mg/100ml huyết tương",
+        "C": "160mg/100ml huyết tương",
+        "D": "180mg/100ml huyết tương",
+        "E": "100mg/100ml huyết tương"
+      },
+      "correct_answer": "D",
+      "explanation": {
+        "correct_analysis": "Ngưỡng thận đối với Glucose (Renal threshold for glucose) là khoảng 180 mg/100 ml (hoặc 180 mg/dL hay 10 mmol/L). Khi glucose huyết tương vượt quá ngưỡng này, khả năng tái hấp thu ở ống lượn gần bị bão hòa và glucose xuất hiện trong nước tiểu.",
+        "wrong_options_analysis": {
+          "A, B, C, E": "Không khớp với chỉ số ngưỡng thận chuẩn."
+        },
+        "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 87 & Đáp án trang 195"
+      }
+    },
+    {
+      "id": "PHYS_2025_RENAL_028",
+      "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 47",
+      "question": "Chất nào sau đây được xem là tiêu chuẩn vàng của một chất “đánh dấu cầu thận” (để đo GFR)?",
+      "options": {
+        "A": "PAH",
+        "B": "Inulin",
+        "C": "Creatinine",
+        "D": "Ure"
+      },
+      "correct_answer": "B",
+      "explanation": {
+        "correct_analysis": "Inulin là tiêu chuẩn vàng vì nó được lọc tự do qua cầu thận, hoàn toàn không bị tái hấp thu hay bài tiết thêm ở ống thận, không gắn protein và không bị chuyển hóa.",
+        "wrong_options_analysis": {
+          "A": "PAH dùng đo lưu lượng huyết tương qua thận (RPF).",
+          "C": "Creatinine dùng ước tính GFR lâm sàng nhưng có một phần nhỏ được bài tiết thêm ở ống thận.",
+          "D": "Ure bị tái hấp thu nhiều ở ống thận."
+        },
+        "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 47)"
+      }
+    }
+  ]
+}

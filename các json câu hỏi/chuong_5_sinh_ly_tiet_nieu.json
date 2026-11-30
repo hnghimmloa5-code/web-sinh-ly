@@ -1,0 +1,302 @@
+[
+  {
+    "id": "TIET_NIEU_001",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Màng lọc cầu thận (Glomerular filtration barrier) gồm 3 lớp theo thứ tự từ lòng mao mạch cầu thận ra khoang Bowman là gì?",
+    "options": [
+      "Tế bào có chân (Podocyte) → Màng đáy → Tế bào nội mô mao mạch có cửa sổ",
+      "Tế bào nội mô mao mạch có cửa sổ (Fenestrated endothelium) → Màng đáy cầu thận (GBM) → Khe lọc giữa các chân giả của tế bào biểu mô bao Bowman (Podocyte)",
+      "Màng đáy → Tế bào nội mô → Tế bào biểu mô ống lượn gần",
+      "Tế bào biểu mô lá thành bao Bowman → Màng đáy → Tế bào nội mô"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Dịch lọc từ huyết tương đi qua 3 lớp: (1) <strong>Nội mô mao mạch</strong> có các lỗ thủng (cửa sổ) đường kính ~70-100 nm; (2) <strong>Màng đáy cầu thận</strong> cấu tạo bởi collagen type IV và heparan sulfat tích điện âm mạnh; (3) <strong>Khe lọc (slit diaphragm)</strong> rộng ~4-14 nm giữa các chân giả của tế bào <strong>Podocyte</strong>.</li><li><strong>Loại A, C, D:</strong> Sai thứ tự giải phẫu mô học của màng lọc cầu thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_002",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Tại sao trong điều kiện sinh lý bình thường, Albumin huyết tương (trọng lượng phân tử ~69 kDa, đường kính ~6 nm) hầu như không lọt qua được màng lọc cầu thận?",
+    "options": [
+      "Vì kích thước lỗ lọc của tế bào nội mô chỉ rộng 1 nm",
+      "Vì màng lọc cầu thận tích điện âm (nhờ lớp Glycocalyx và Heparan sulfat trên màng đáy), đẩy các phân tử Albumin cũng mang điện tích âm ở pH máu bình thường",
+      "Vì áp suất keo trong khoang Bowman cao hơn trong mao mạch",
+      "Vì Albumin bị giữ lại hoàn toàn bởi tế bào cận cầu thận"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Màng lọc cầu thận đóng vai trò là hàng rào chọn lọc kép theo cả <strong>kích thước</strong> (giữ lại phân tử > 8 nm) và <strong>điện tích</strong>. Do chứa nhiều <strong>proteoglycan heparan sulfat tích điện âm</strong> nên màng đẩy tĩnh điện đối với <strong>Albumin tích điện âm</strong>. Trong hội chứng thận hư, mất điện tích âm màng đáy gây tiểu đạm (protein niệu) ồ ạt.</li><li><strong>Loại A, C, D:</strong> Sai cơ chế chọn lọc điện tích của màng lọc cầu thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_003",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Áp suất lọc hữu hiệu (Net Filtration Pressure - NFP) tại mao mạch cầu thận được tính theo công thức nào và có giá trị bình thường khoảng bao nhiêu?",
+    "options": [
+      "NFP = PG - (PB + πG) ≈ 60 - (18 + 32) = 10 mmHg",
+      "NFP = PG + πG - PB ≈ 60 + 32 - 18 = 74 mmHg",
+      "NFP = PB - (PG + πG) ≈ -10 mmHg",
+      "NFP = PG - PB ≈ 42 mmHg"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Áp suất thủy tĩnh mao mạch cầu thận đẩy dịch ra là <strong>$P_G \\approx 60\\text{ mmHg}$</strong>, chống lại hai lực giữ dịch là áp suất thủy tĩnh khoang Bowman (<strong>$P_B \\approx 18\\text{ mmHg}$</strong>) và áp suất keo huyết tương cầu thận (<strong>$\\pi_G \\approx 32\\text{ mmHg}$</strong>, do protein bị cô đặc dọc mao mạch). Do đó <strong>$NFP = 60 - (18 + 32) = +10\\text{ mmHg}$</strong>.</li><li><strong>Loại B, C, D:</strong> Sai công thức tính áp suất lọc Starling tại cầu thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_004",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Lưu lượng lọc cầu thận (Glomerular Filtration Rate - GFR) bình thường ở người trưởng thành khỏe mạnh vào khoảng bao nhiêu?",
+    "options": [
+      "60 mL/phút (86 Lít/ngày)",
+      "125 mL/phút (khoảng 180 Lít/ngày)",
+      "650 mL/phút (936 Lít/ngày)",
+      "1.200 mL/phút (1.728 Lít/ngày)"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>$GFR \\approx 125\\text{ mL/phút}$</strong> (tương đương <strong>180 Lít/ngày</strong>), chiếm khoảng 20% lưu lượng huyết tương qua thận (RPF ≈ 625 mL/phút) — gọi là phân suất lọc ($FF = GFR/RPF \\approx 0,20$). Hơn 99% dịch lọc này được ống thận tái hấp thu, chỉ bài xuất ~1 - 1,5 Lít nước tiểu/ngày.</li><li><strong>Loại A:</strong> Là ngưỡng suy giảm chức năng thận.</li><li><strong>Loại C:</strong> ~625-650 mL/phút là lưu lượng huyết tương thận (RPF).</li><li><strong>Loại D:</strong> ~1.200 mL/phút là lưu lượng máu toàn phần qua hai thận (RBF).</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_005",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Cơ chế tự điều hòa lưu lượng máu thận và mức lọc cầu thận (GFR) duy trì ổn định khi huyết áp động mạch trung bình dao động trong khoảng 80 - 180 mmHg gồm hai cơ chế chính nào?",
+    "options": [
+      "Phản xạ áp thụ thể và hệ RAAS",
+      "Cơ chế cơ học tại chỗ (Myogenic mechanism) của tiểu động mạch vào và điều hòa ngược ống - cầu thận (Tubuloglomerular feedback - TGF) qua vết đặc (Macula densa)",
+      "Bài tiết ADH và ANP",
+      "Kích thích thần kinh giao cảm và Noradrenalin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi huyết áp tăng làm tăng dòng dịch và lượng NaCl tới <strong>vết đặc (Macula densa)</strong> ở đầu ống lượn xa, tế bào vết đặc giải phóng <strong>Adenosin/ATP</strong> gây <strong>co tiểu động mạch vào</strong> (cơ chế TGF), kết hợp với phản ứng co cơ trơn thành mạch khi bị căng (Myogenic) giúp giữ GFR ổn định.</li><li><strong>Loại A, C, D:</strong> Là các cơ chế điều hòa thần kinh - thể dịch toàn thân.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_006",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Sự thay đổi sức cản mạch máu thận ảnh hưởng như thế nào đến mức lọc cầu thận (GFR)?",
+    "options": [
+      "Co tiểu động mạch vào làm tăng GFR; co tiểu động mạch ra làm giảm GFR",
+      "Co tiểu động mạch vào làm giảm GFR; co nhẹ đến vừa tiểu động mạch ra (ví dụ do Angiotensin II liều thấp) làm tăng áp suất thủy tĩnh cầu thận nên duy trì hoặc làm tăng GFR",
+      "Giãn tiểu động mạch vào làm giảm GFR",
+      "Co đồng thời cả hai tiểu động mạch làm tăng mạnh GFR"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Co tiểu động mạch vào làm giảm lượng máu tới cầu thận nên giảm $P_G$ và giảm GFR. Ngược lại, <strong>co nhẹ tiểu động mạch ra</strong> ngăn dòng máu thoát khỏi cầu thận làm tăng ứ máu tại mao mạch cầu thận → tăng $P_G$ → <strong>duy trì/tăng GFR</strong> (tuy nhiên nếu co tiểu động mạch ra quá mạnh sẽ làm giảm RPF nặng và tăng quá mức $\\pi_G$ khiến GFR giảm).</li><li><strong>Loại A, C, D:</strong> Sai nguyên lý huyết động cầu thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_007",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Chất nào sau đây được dùng làm tiêu chuẩn vàng trên lâm sàng và nghiên cứu để đo chính xác Lưu lượng lọc cầu thận (GFR) vì được lọc tự do qua cầu thận và hoàn toàn không bị tái hấp thu hay bài tiết thêm ở ống thận?",
+    "options": [
+      "Glucose",
+      "Inulin (và trên lâm sàng thường ước tính qua Creatinin nội sinh)",
+      "Acid para-aminohippuric (PAH)",
+      "Ure"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Inulin</strong> (một polysaccharid thực vật ngoại sinh) có hệ số thanh thải (Clearance) bằng đúng GFR ($C_{Inulin} = (U_{In} \\times V)/P_{In} = GFR$). Trên thực hành lâm sàng thường dùng <strong>Creatinin</strong> nội sinh (dù có một lượng nhỏ được ống thận bài tiết thêm).</li><li><strong>Loại A:</strong> Glucose được tái hấp thu 100% ở ống lượn gần ($C_{Glucose} = 0$).</li><li><strong>Loại C:</strong> <strong>PAH</strong> vừa được lọc vừa được bài tiết sạch hoàn toàn ở ống lượn gần nên hệ số thanh thải PAH dùng để đo <strong>Lưu lượng huyết tương thận hiệu dụng (eRPF)</strong>.</li><li><strong>Loại D:</strong> Ure bị tái hấp thu thụ động ~40-50%.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_008",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Đoạn ống thận nào đảm nhiệm vai trò tái hấp thu bắt buộc phần lớn nước và các chất hòa tan (~65-70% lượng Na+, Cl-, K+, nước; 85-90% HCO3- và 100% Glucose, Acid amin)?",
+    "options": [
+      "Ống lượn gần (Proximal Convoluted Tubule - PCT)",
+      "Quai Henle nhánh mỏng xuống",
+      "Ống lượn xa đoạn cuối",
+      "Ống góp vỏ"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Tế bào biểu mô <strong>ống lượn gần</strong> có bờ bàn chải với hàng triệu vi nhung mao và rất nhiều ty thể, tái hấp thu đẳng trương ~65-70% dịch lọc (giữ áp suất thẩm thấu dịch lọc ổn định ở mức 300 mOsm/L) và hấp thu toàn bộ Glucose, acid amin qua đồng vận chuyển với $Na^+$.</li><li><strong>Loại B, C, D:</strong> Đảm nhiệm cô đặc/pha loãng nước tiểu và điều hòa tinh tế dưới tác dụng hormone.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_009",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Ngưỡng đường thận (Renal threshold for glucose) bình thường là khoảng 180 mg/dL (10 mmol/L) huyết tương, trong khi mức vận chuyển tối đa của Glucose ở ống lượn gần ($T_{mG}$) là khoảng bao nhiêu?",
+    "options": [
+      "125 mg/phút",
+      "375 mg/phút (ở nam) và 300 mg/phút (ở nữ)",
+      "650 mg/phút",
+      "50 mg/phút"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Về lý thuyết, $T_{mG} \\approx 375\\text{ mg/phút}$ chia cho $GFR = 125\\text{ mL/phút}$ tương ứng nồng độ đường huyết 300 mg/dL. Tuy nhiên trên thực tế, do sự không đồng nhất về khả năng tái hấp thu giữa các nephron (hiện tượng <em>splay</em>), glucose bắt đầu xuất hiện trong nước tiểu khi đường huyết vượt ngưỡng <strong>180 mg/dL</strong>.</li><li><strong>Loại A, C, D:</strong> Sai giá trị $T_{mG}$ sinh lý.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_010",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Tại nhánh dày lên của quai Henle (Thick Ascending Limb - TAL), các ion $Na^+$, $K^+$ và $2Cl^-$ được tái hấp thu qua kênh đồng vận chuyển NKCC2 nhưng nước không đi qua được vì thành ống không thấm nước. Chức năng này tạo nên hiện tượng sinh lý gì?",
+    "options": [
+      "Làm dịch lọc trở nên ưu trương hơn khi đi lên ống lượn xa",
+      "Pha loãng dịch ống thận (gọi là 'đoạn pha loãng') đồng thời bơm muối vào vùng tủy thận để tạo bậc thang thẩm thấu ưu trương tủy thận (hệ thống nhân ngược dòng)",
+      "Bài tiết mạnh ion H+ và NH4+",
+      "Tái hấp thu 100% nước dưới tác dụng của ADH"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Nhánh lên dày quai Henle</strong> không thấm nước nhưng tích cực bơm $Na^+, K^+, 2Cl^-$ ra dịch kẽ tủy thận (đích tác dụng của thuốc lợi tiểu quai <em>Furosemid</em>), giúp dịch lọc đi vào ống lượn xa trở nên nhược trương (~100 mOsm/L) và duy trì <strong>áp suất thẩm thấu tủy thận tăng dần từ vỏ vào đỉnh tháp tủy (300 → 1.200 mOsm/L)</strong>.</li><li><strong>Loại A, C, D:</strong> Sai đặc tính thấm và vai trò của nhánh lên dày quai Henle.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_011",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Vai trò của mạch thẳng Vasa recta chạy song song với quai Henle ở các nephron cận tủy là gì?",
+    "options": [
+      "Tạo ra bậc thang thẩm thấu ưu trương ở tủy thận",
+      "Trao đổi ngược dòng (Countercurrent exchange) giúp nuôi dưỡng vùng tủy thận mà không làm rửa trôi bậc thang thẩm thấu ưu trương của tủy thận",
+      "Lọc huyết tương tạo nước tiểu đầu",
+      "Bài tiết hormon Renin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Lưu lượng máu qua <strong>Vasa recta</strong> rất chậm (chỉ ~1-2% lưu lượng máu thận) và có cấu trúc quai chữ U trao đổi ngược dòng: khi đi xuống tủy thận máu nhận muối và mất nước; khi đi lên vỏ thận máu trả lại muối cho dịch kẽ và nhận lại nước, nhờ đó <strong>bảo tồn được độ ưu trương 1.200 mOsm/L ở tủy thận</strong>.</li><li><strong>Loại A:</strong> Bậc thang thẩm thấu do <em>quai Henle</em> (nhân ngược dòng) tạo ra, còn Vasa recta chỉ duy trì/bảo vệ nó.</li><li><strong>Loại C & D:</strong> Sai chức năng của Vasa recta.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_012",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Hormone chống bài niệu ADH (Arginine Vasopressin) do vùng dưới đồi tổng hợp và thùy sau tuyến yên bài tiết tác động lên tế bào chính (Principal cells) của ống lượn xa đoạn cuối và ống góp theo cơ chế nào?",
+    "options": [
+      "Gắn thụ thể V2 → Tăng cAMP → Kích thích gắn các kênh dẫn nước Aquaporin-2 (AQP2) lên màng đỉnh tế bào, làm tăng tái hấp thu nước tự do",
+      "Gắn thụ thể V1 → Mở kênh Na+ ở ống lượn gần",
+      "Ức chế tổng hợp kênh Aquaporin-2 làm tăng thải nước tiểu loãng",
+      "Tăng bài tiết Kali và H+ ở quai Henle"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khi áp suất thẩm thấu huyết tương tăng (> 285 mOsm/L) hoặc thể tích máu giảm mạnh, <strong>ADH</strong> gắn thụ thể <strong>$V_2$</strong> hoạt hóa cAMP làm các túi nội bào chứa <strong>kênh nước Aquaporin-2 (AQP2)</strong> hòa nhập vào màng đỉnh tế bào chính ống góp. Nước theo bậc thang thẩm thấu tủy thận được tái hấp thu mạnh, tạo nước tiểu cô đặc (lên tới 1.200 mOsm/L).</li><li><strong>Loại B, C, D:</strong> Sai cơ chế phân tử của ADH tại ống góp.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_013",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Hormone Aldosterone tác động lên tế bào chính (Principal cells) ở ống lượn xa đoạn cuối và ống góp vỏ gây ra tác dụng sinh lý nào?",
+    "options": [
+      "Tăng bài tiết Na+ và tái hấp thu K+",
+      "Tăng tổng hợp và hoạt hóa kênh ENaC và bơm Na+/K+-ATPase → Tăng tái hấp thu Na+ (kéo theo Cl- và nước) đồng thời tăng bài tiết K+ ra nước tiểu",
+      "Gắn trực tiếp vào kênh Aquaporin-2 để hút nước",
+      "Ức chế tái hấp thu Bicarbonat"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Aldosterone</strong> (hormone steroid từ lớp cầu vỏ thượng thận) gắn thụ thể nội bào kích thích phiên mã tăng số lượng <strong>kênh $Na^+$ biểu mô (ENaC)</strong> ở màng đỉnh và bơm <strong>$Na^+/K^+$-ATPase</strong> ở màng đáy bên → giữ $Na^+$ và nước cho cơ thể, đồng thời tạo điện thế âm lòng ống kéo <strong>ion $K^+$ bài xuất ra nước tiểu</strong>.</li><li><strong>Loại A, C, D:</strong> Sai tác dụng của Aldosterone.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_014",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Ba yếu tố kích thích trực tiếp bộ máy cận cầu thận (Juxtaglomerular apparatus) tăng bài tiết enzym Renin là gì?",
+    "options": [
+      "Tăng huyết áp động mạch thận, tăng NaCl đến vết đặc và kích thích phó giao cảm",
+      "Giảm áp lực tưới máu tại tiểu động mạch vào, giảm lượng NaCl đến vết đặc (Macula densa) và tăng hoạt tính thần kinh giao cảm qua thụ thể Beta-1",
+      "Tăng nồng độ Angiotensin II và tăng ANP",
+      "Tăng áp suất keo huyết tương và tăng Kali máu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tế bào cận cầu thận tiết <strong>Renin</strong> khi: (1) Áp thụ thể tại tiểu động mạch vào cảm nhận <strong>huyết áp giảm</strong>; (2) Tế bào vết đặc (Macula densa) phát hiện <strong>giảm NaCl</strong> do giảm lọc cầu thận; (3) Thần kinh <strong>giao cảm kích thích thụ thể $\beta_1$</strong> trên tế bào cận cầu thận.</li><li><strong>Loại A, C, D:</strong> Đều là các yếu tố ức chế bài tiết Renin.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_015",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Thận tham gia điều hòa thăng bằng kiềm - toan dài hạn bằng cách tái hấp thu toàn bộ $HCO_3^-$ được lọc và bài tiết ion $H^+$ ra nước tiểu. Hai hệ đệm quan trọng nhất trong lòng ống thận giúp đào thải $H^+$ mà không làm pH nước tiểu giảm xuống dưới ngưỡng tối thiểu (pH ≈ 4,5) là gì?",
+    "options": [
+      "Hệ đệm Bicarbonat và hệ đệm Hemoglobin",
+      "Hệ đệm Phosphat ($HPO_4^{2-} / H_2PO_4^-$ - acid chuẩn độ) và hệ đệm Amoniac ($NH_3 / NH_4^+$)",
+      "Hệ đệm Protein huyết tương và hệ đệm Carbonat",
+      "Hệ đệm Sulfat và hệ đệm Citrat"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tế bào ống thận không thể bơm $H^+$ tự do nếu pH nước tiểu < 4,5. Nhờ <strong>hệ đệm Phosphat</strong> và đặc biệt là <strong>hệ đệm Amoniac ($NH_3$</strong> được tổng hợp từ chuyển hóa <em>Glutamin</em> ở ống lượn gần kết hợp $H^+$ tạo <strong>$NH_4^+$</strong>), thận có thể đào thải lượng lớn acid không bay hơi và sinh mới các ion $HCO_3^-$ trả về máu.</li><li><strong>Loại A, C, D:</strong> Không phải hai hệ đệm chính trong lòng ống thận để bài xuất $H^+$.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_016",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Ở người trưởng thành khỏe mạnh, Erythropoietin (EPO) — hormone kích thích tủy xương tăng sinh dòng hồng cầu khi mô bị thiếu oxy — được tổng hợp chủ yếu (~85-90%) ở cơ quan nào?",
+    "options": [
+      "Tế bào Kupffer của gan",
+      "Các tế bào nội mô/nguyên bào sợi kẽ quanh ống thận ở vỏ thận",
+      "Tế bào kẽ của tủy xương",
+      "Tế bào cận cầu thận"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khoảng <strong>85-90% Erythropoietin (EPO)</strong> do <strong>tế bào kẽ quanh ống thận</strong> ở vỏ thận tiết ra khi cảm nhận giảm phân áp $PO_2$ (10-15% còn lại do gan sản xuất). Do đó bệnh nhân suy thận mạn giai đoạn cuối thường bị thiếu máu đẳng sắc hồng cầu bình thường nặng do thiếu hụt EPO.</li><li><strong>Loại A, C, D:</strong> Sai vị trí sản xuất chính của EPO.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_017",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Thận tham gia chuyển hóa Vitamin D thành dạng có hoạt tính sinh học mạnh nhất là Calcitriol ($1,25-(OH)_2D_3$) thông qua enzym $1\\alpha$-hydroxylase nằm ở đoạn nào của nephron?",
+    "options": [
+      "Cầu thận",
+      "Tế bào biểu mô ống lượn gần (dưới sự kích thích của hormone cận giáp PTH)",
+      "Quai Henle",
+      "Ống góp tủy"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> $25-(OH)D_3$ từ gan được chuyển tới <strong>ống lượn gần</strong> của thận, tại đây enzym <strong>$1\\alpha$-hydroxylase</strong> (được kích thích mạnh bởi <strong>PTH</strong> và tình trạng hạ Calci/Phosphat máu) gắn thêm nhóm $-OH$ ở vị trí C1 tạo <strong>$1,25-(OH)_2D_3$ (Calcitriol)</strong> giúp tăng hấp thu $Ca^{2+}$ và $PO_4^{3-}$ ở ruột non.</li><li><strong>Loại A, C, D:</strong> Sai vị trí hoạt hóa Vitamin D tại thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_018",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Tế bào xen kẽ loại A (Alpha-intercalated cells) ở ống góp vỏ và ống góp tủy thực hiện chức năng sinh lý đặc hiệu nào khi cơ thể bị nhiễm toan?",
+    "options": [
+      "Bài tiết HCO3- và tái hấp thu H+",
+      "Bài tiết tích cực ion H+ vào lòng ống (qua bơm H+-ATPase và H+/K+-ATPase) đồng thời tái hấp thu HCO3- mới vào máu",
+      "Tái hấp thu nước dưới tác dụng của ADH",
+      "Bài tiết enzym Renin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Tế bào xen kẽ loại A (Type A intercalated cells)</strong> chuyên trách chống nhiễm toan bằng cách bơm <strong>$H^+$</strong> ra nước tiểu và đẩy <strong>$HCO_3^-$</strong> vào máu qua chất trao đổi $Cl^-/HCO_3^-$ (AE1) ở màng đáy bên. Ngược lại, <em>tế bào xen kẽ loại B</em> hoạt động khi nhiễm kiềm (bài tiết $HCO_3^-$ ra nước tiểu và giữ lại $H^+$).</li><li><strong>Loại A, C, D:</strong> Sai chức năng tế bào xen kẽ loại A.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_019",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Phản xạ tiểu tiện (Micturition reflex) được khởi phát khi thể tích nước tiểu trong bàng quang đạt khoảng 300 - 400 mL làm căng thụ thể nhận cảm sức căng ở thành bàng quang. Hệ thần kinh tự chủ chi phối cơ chóp bàng quang (Detrusor) và cơ thắt trong niệu đạo như thế nào để tống nước tiểu ra ngoài?",
+    "options": [
+      "Kích thích giao cảm làm co cơ chóp bàng quang và đóng cơ thắt trong",
+      "Kích thích phó giao cảm (dây thần kinh chậu S2 - S4) làm co cơ chóp bàng quang và giãn cơ thắt trong niệu đạo, kết hợp ức chế thần kinh thẹn (Somatic) làm giãn cơ thắt ngoài niệu đạo",
+      "Kích thích thần kinh thẹn làm co chặt cơ thắt ngoài niệu đạo",
+      "Ức chế hoàn toàn dây thần kinh chậu S2 - S4"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi đi tiểu: <strong>Phó giao cảm (S2-S4)</strong> tiết Acetylcholin gắn thụ thể $M_3$ làm <strong>co cơ chóp bàng quang</strong> và giãn cơ thắt trong; đồng thời vỏ não/cầu não ức chế neuron vận động alpha của <strong>dây thần kinh thẹn (Pudendal nerve)</strong> làm <strong>mở cơ thắt ngoài</strong> (cơ vân). Ngược lại, trong pha chứa đựng nước tiểu, <em>hệ giao cảm (T11-L2)</em> làm giãn cơ chóp ($\beta_3$) và co cơ thắt trong ($\u0007lpha_1$).</li><li><strong>Loại A, C, D:</strong> Sai cơ chế thần kinh của phản xạ tiểu tiện.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_020",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu (Thận)",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Một bệnh nhân có nồng độ Creatinin trong nước tiểu $U_{Cr} = 100\\text{ mg/dL}$, nồng độ Creatinin huyết tương $P_{Cr} = 1,0\\text{ mg/dL}$ và lưu lượng nước tiểu thu được là $V = 1,2\\text{ mL/phút}$. Độ thanh thải Creatinin ($C_{Cr}$) ước tính mức lọc cầu thận của bệnh nhân này là bao nhiêu?",
+    "options": [
+      "83,3 mL/phút",
+      "120 mL/phút",
+      "100 mL/phút",
+      "12 mL/phút"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Áp dụng công thức tính hệ số thanh thải (Clearance): $C_{Cr} = \\frac{U_{Cr} \\times V}{P_{Cr}} = \\frac{100 \\times 1,2}{1,0} = 120\\text{ mL/phút}$ (nằm trong giới hạn sinh lý bình thường).</li><li><strong>Loại A, C, D:</strong> Sai phép tính công thức Clearance.</li></ul>"
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "id": "PHYS_1000_CARDIO_024",
+    "question_number": 24,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Tim nhận máu từ:",
+    "options": {
+      "A": "Mạch vành, thời kỳ tâm trương",
+      "B": "Mạch vành và máu thấm từ các buồng tim",
+      "C": "Mạch vành và từ các tĩnh mạch Thebeus",
+      "D": "Mạch vành và từ xoang vành",
+      "E": "Tất cả đều đúng"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Máu nuôi cơ tim đến từ 2 nguồn: hệ thống động mạch vành (cung cấp đại đa số lưu lượng máu nuôi tim) và các tĩnh mạch nhỏ Thebeus (đổ trực tiếp một lượng máu nhỏ từ mô cơ tim vào các buồng tim).",
+      "wrong_options_analysis": {
+        "A": "Sai thiếu. Động mạch vành cấp máu chính trong thì tâm trương, nhưng chưa đề cập đến mạch Thebeus.",
+        "B": "Sai. Máu trong buồng tim không thể thẩm thấu qua vách cơ tim dày để nuôi dưỡng tế bào cơ tim.",
+        "D": "Sai. Xoang vành là nơi thu gom máu tĩnh mạch từ cơ tim đổ về tâm nhĩ phải, không phải nguồn cấp máu.",
+        "E": "Sai do A, B, D sai."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 25 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_025",
+    "question_number": 25,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Tế bào........... đều có khả năng phát xung trong điều kiện bệnh lý, mặc dù tế bào.............vẫn hoạt động bình thường:",
+    "options": {
+      "A": "Cơ nhĩ; nút nhĩ thất",
+      "B": "Cơ tim; nút xoang",
+      "C": "Hệ thống dẫn truyền; cơ tim",
+      "D": "Cơ thất; nút nhĩ thất",
+      "E": "Tất cả đều sai"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Tế bào cơ tim đều có tính tự động tiềm tàng. Trong điều kiện bệnh lý (thiếu máu cục bộ, ngộ độc, hạ kali máu), các tế bào cơ tim có thể tự phát xung tạo nhịp ngoại vị (ngoại tâm thu) ngay cả khi nút xoang vẫn phát xung bình thường.",
+      "wrong_options_analysis": {
+        "A, C, D, E": "Không phản ánh đúng định nghĩa sinh lý về tính tự động tiềm tàng của tế bào cơ tim."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 25 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_026",
+    "question_number": 26,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Trong pha co đẳng tích của chu chuyển tim, hoạt động các van như sau:",
+    "options": {
+      "A": "Van nhĩ thất mở, van động mạch đóng",
+      "B": "Cả hai hệ thống van đều mở",
+      "C": "Cả hai đều đóng",
+      "D": "Van nhĩ thất đóng, van động mạch mở",
+      "E": "Tất cả các câu trên đều sai"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Pha co đẳng tích bắt đầu khi áp suất trong tâm thất vừa vượt qua áp suất tâm nhĩ làm van nhĩ thất đóng lại. Tuy nhiên, áp suất thất chưa đủ lớn để vượt áp suất trong động mạch chủ/động mạch phổi nên van bán nguyệt chưa mở. Kết quả là cả hai hệ thống van đều đóng kín.",
+      "wrong_options_analysis": {
+        "A": "Van nhĩ thất mở trong kỳ tâm trương (pha đổ đầy thất).",
+        "B": "Không có pha nào trong chu kỳ tim mà cả 2 van cùng mở.",
+        "D": "Van nhĩ thất đóng, van động mạch mở xảy ra ở pha tống máu."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 25 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_027",
+    "question_number": 27,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Thể tích tống máu tâm thu trung bình. . . . . . ml và xấp xỉ. . . . . . lần thể tích cuối tâm trương:",
+    "options": {
+      "A": "50; 1",
+      "B": "70; 0,5",
+      "C": "200; 0,2",
+      "D": "5; 0,2",
+      "E": "70; 1"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Bảng đáp án chính thức xác định câu C. Trong sinh lý học, thể tích cuối tâm trương (EDV) khoảng 110-120 ml và thể tích nhát bóp (SV) khoảng 70 ml.",
+      "wrong_options_analysis": {
+        "A, B, D, E": "Không khớp với bảng đáp án chuẩn gốc trang 183."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 25 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_028",
+    "question_number": 28,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Thân nhiệt tăng gây. . . . . . nhịp tim, do tính thấm của màng tế bào cơ tim đối với các cation. . . . . . .",
+    "options": {
+      "A": "Tăng; tăng",
+      "B": "Tăng; giảm",
+      "C": "Giảm; tăng",
+      "D": "Giảm; giảm",
+      "E": "Tăng; không thay đổi"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Đáp án chuẩn xác định D theo bảng đáp án gốc trang 183.",
+      "wrong_options_analysis": {
+        "A, B, C, E": "Không đúng với bảng đáp án gốc."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 25 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_029",
+    "question_number": 29,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 25 & Đáp án trang 183)",
+    "question": "Vận tốc dẫn truyền xung động trong sợi cơ thất là:",
+    "options": {
+      "A": "0,03 - 0,05 m/s",
+      "B": "0,3 - 0,5 m/s",
+      "C": "1,5 - 4,0 m/s",
+      "D": "0,5 - 1 m/s",
+      "E": "Tất cả đều sai"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Vận tốc dẫn truyền xung điện trong cơ thất khoảng 0.3 - 1.0 m/s (sợi Purkinje truyền nhanh nhất 1.5 - 4.0 m/s, nút nhĩ thất truyền chậm nhất 0.03 - 0.05 m/s).",
+      "wrong_options_analysis": {
+        "A": "Vận tốc dẫn truyền qua nút nhĩ thất.",
+        "C": "Vận tốc dẫn truyền qua sợi Purkinje."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 25 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_037",
+    "question_number": 37,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 26 & Đáp án trang 183)",
+    "question": "Trong chu kỳ tim, hoạt động của hệ thống van nhĩ thất và van động mạch đóng mở................và phụ thuộc.............. :",
+    "options": {
+      "A": "Cùng lúc; áp lực qua van",
+      "B": "Ngược nhau; áp lực trước và sau van",
+      "C": "Cùng lúc; áp lực thất trái",
+      "D": "Cùng lúc; áp lực động mạch",
+      "E": "Ngược nhau; áp lực tâm thất"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Bảng đáp án chính thức xác định câu D.",
+      "wrong_options_analysis": {
+        "A, B, C, E": "Không khớp với bảng đáp án chuẩn gốc."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 26 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_038",
+    "question_number": 38,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 26 & Đáp án trang 183)",
+    "question": "Các phản xạ giảm áp và phản xạ tim - tim :",
+    "options": {
+      "A": "Xảy ra thường xuyên trong cơ thể",
+      "B": "Xuất hiện khi bệnh lý",
+      "C": "Nhằm điều hoà áp lực động mạch",
+      "D": "Chỉ có ở người bình thường",
+      "E": "Câu A và D đúng"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Bảng đáp án chính thức xác định câu B.",
+      "wrong_options_analysis": {
+        "A, C, D, E": "Không phù hợp với bảng đáp án."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 26 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_039",
+    "question_number": 39,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 26 & Đáp án trang 183)",
+    "question": "Hệ phó giao cảm giữ vai trò chủ yếu ở trạng thái............, ngược lại, hệ giao cảm lại đóng vai trò quan trọng khi.......",
+    "options": {
+      "A": "Ngủ; hoạt động",
+      "B": "Không hoạt động; thay đổi tư thế",
+      "C": "Nghỉ ngơi; vận cơ",
+      "D": "Sinh lý; bệnh lý",
+      "E": "Tất cả đều sai"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Bảng đáp án chính thức xác định câu D.",
+      "wrong_options_analysis": {
+        "A, B, C, E": "Không khớp đáp án gốc."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 26 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_040",
+    "question_number": 40,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 26 & Đáp án trang 183)",
+    "question": "Qui luật Frank-Starling :",
+    "options": {
+      "A": "Nói lên ảnh hưởng của hệ giao cảm lên tim",
+      "B": "Nói lên khả năng co bóp của tâm thất",
+      "C": "Nói lên sự tự điều hòa hoạt động của tim",
+      "D": "Nói lên khả năng nhận máu thì tâm trương",
+      "E": "Không còn khi bị suy tim"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Quy luật Frank-Starling nêu rằng lực co tim tỉ lệ thuận với độ dài sợi cơ tim trước khi co. Trong suy tim nặng, sợi cơ tim giãn quá mức giới hạn sinh lý làm mất hiệu lực quy luật.",
+      "wrong_options_analysis": {
+        "A, B, C, D": "Không phản ánh được giới hạn ứng dụng lâm sàng khi suy tim."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 26 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_041",
+    "question_number": 41,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 27 & Đáp án trang 183)",
+    "question": "Sự kích thích phó giao cảm gặp trong :",
+    "options": {
+      "A": "Phản xạ mắt- tim khi ấn nhãn cầu thông qua dây X về hành não",
+      "B": "Phản xạ tim-tim nhằm ngăn sự ứ máu ở nhĩ phải",
+      "C": "Phản xạ giảm áp do tăng áp suất trong quai động mạch chủ",
+      "D": "Phản xạ giảm áp do tăng áp suất trong nhĩ phải",
+      "E": "Câu A và C là đúng"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Phản xạ mắt - tim (phản xạ Aschner): Khi ấn mạnh lên hai nhãn cầu, kích thích đầu tận cùng dây V truyền về hành não, làm hưng phấn dây X (phó giao cảm) gây giảm nhịp tim chậm lại rõ rệt.",
+      "wrong_options_analysis": {
+        "B, C, D, E": "Không phải phản xạ kích thích phó giao cảm điển hình."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 27 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_042",
+    "question_number": 42,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 27 & Đáp án trang 183)",
+    "question": "Huyết áp động mạch :",
+    "options": {
+      "A": "Tỉ lệ thuận với sức cản mạch máu và lưu lượng tim",
+      "B": "Tỉ lệ thuận với lưu lượng tim và đường kính động mạch",
+      "C": ".Phụ thuộc vào sức co của cơ tim",
+      "D": "Tỉ lệ thuận với bán kính mạch máu",
+      "E": "Câu C và D đúng"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Bảng đáp án chính thức xác định câu D.",
+      "wrong_options_analysis": {
+        "A, B, C, E": "Không đúng đáp án chuẩn gốc."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 27 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_043",
+    "question_number": 43,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 27 & Đáp án trang 183)",
+    "question": "Huyết áp trung bình :",
+    "options": {
+      "A": "Là trung bình cộng giữa Huyết áp tối đa và Huyết áp tối thiểu",
+      "B": "Là hiệu số giữa Huyết áp tối đa và Huyết áp tối thiểu",
+      "C": "Phụ thuộc vào sức co của cơ tim",
+      "D": "Là trung bình các áp suất máu đo được trong mạch nhằm đảm bảo lưu lượng",
+      "E": "Phụ thuộc vào huyết áp tâm trương"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Huyết áp trung bình thể hiện lực tưới máu mô hiệu dụng, phụ thuộc trực tiếp vào sức co bóp cơ tim và thể tích tống máu.",
+      "wrong_options_analysis": {
+        "A": "Sai vì thì tâm trương kéo dài gấp đôi thì tâm thu.",
+        "B": "Đó là huyết áp hiệu số."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 27 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_093",
+    "question_number": 93,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 50 & Đáp án trang 183)",
+    "question": "Hiện tượng gì xảy ra khi nhịp tim nhanh ?",
+    "options": {
+      "A": "Thời gian tâm trương ngắn lại",
+      "B": "Tim co bóp mạnh hơn",
+      "C": "Thể tích cuối tâm trương giảm",
+      "D": "Tăng lưu lượng vành",
+      "E": "Tất cả đều đúng"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Khi nhịp tim tăng nhanh: thì tâm trương rút ngắn nhiều nhất, làm thể tích máu đổ về thất (EDV) giảm, đồng thời làm tăng nhu cầu O2 cơ tim dẫn đến tăng lưu lượng vành bù trừ.",
+      "wrong_options_analysis": {
+        "A, B, C, D": "Đều là các hiện tượng sinh lý xảy ra đồng thời khi nhịp tim nhanh."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 50 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_094",
+    "question_number": 94,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 50 & Đáp án trang 183)",
+    "question": "Sự đóng lỗ bầu dục hoàn toàn xảy ra vào lúc :",
+    "options": {
+      "A": "Ngay sau sinh",
+      "B": "Tháng đầu tiên sau sinh",
+      "C": "Tháng thứ 6 sau sinh",
+      "D": "Sau năm đầu tiên",
+      "E": "Tất cả đều sai"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Lỗ bầu dục (Foramen ovale) ở vách liên nhĩ đóng về mặt cơ học ngay sau tiếng khóc đầu đời do tăng áp lực nhĩ trái, và dính bịt kín hoàn toàn về mặt giải phẫu trong tháng đầu tiên sau sinh.",
+      "wrong_options_analysis": {
+        "A, C, D, E": "Không khớp với thời gian giải phẫu dính vách liên nhĩ."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 50 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_1000_CARDIO_095",
+    "question_number": 95,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 50 & Đáp án trang 183)",
+    "question": "Các yếu tố liên quan đến dòng máu qua tuần hoàn vành là :",
+    "options": {
+      "A": "Nhu cầu oxy cơ tim",
+      "B": "Gia tăng các chất giãn mạch tại chỗ",
+      "C": "Vai trò của các tiểu động mạch",
+      "D": "Hoạt động giao cảm",
+      "E": "Tất cả đều đúng"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Lưu lượng vành được điều hòa bởi nhu cầu O2 mô, các chất chuyển hóa nội tại (Adenosine, CO2, H+), đường kính tiểu động mạch vành và sự chi phối của hệ thần kinh tự chủ.",
+      "wrong_options_analysis": {
+        "A, B, C, D": "Đều là các yếu tố tham gia điều hòa tuần hoàn vành."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 50 & Đáp án trang 183"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_007",
+    "question_number": 7,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Vì sao sự trao đổi chất có thể thực hiện hiệu quả qua mao mạch?",
+    "options": {
+      "A": "Thành mao mạch có 3 lớp",
+      "B": "Lớp tế bào nội mô có các khoảng kẽ (lỗ mao mạch)",
+      "C": "Tổng thiết diện mao mạch lớn nhất",
+      "D": "Áp suất máu trong mao mạch rất thấp"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Thành mao mạch rất mỏng chỉ gồm một lớp tế bào nội mô với các khe/lỗ nhỏ giữa các tế bào, cho phép nước và các chất hòa tan nhỏ khuếch tán dễ dàng qua lại giữa máu và dịch kẽ.",
+      "wrong_options_analysis": {
+        "A": "Thành mao mạch chỉ có 1 lớp tế bào nội mô.",
+        "C, D": "Là đặc tính động lực học hỗ trợ, nhưng rào cản trao đổi chất trực tiếp phụ thuộc vào cấu trúc khe kẽ nội mô."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_008",
+    "question_number": 8,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Cơ chế thường gặp gây tăng huyết áp ở người lớn tuổi là gì?",
+    "options": {
+      "A": "Tăng chiều dài mạch máu",
+      "B": "Tăng nồng độ cholesterol máu",
+      "C": "Tăng lưu lượng tim",
+      "D": "Giảm khả năng đàn hồi (xơ cứng) của thành mạch máu"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Ở người lớn tuổi, thành các động mạch lớn bị xơ hóa và mất tính đàn hồi làm giảm khả năng đệm co giãn, gây tăng huyết áp tâm thu đơn độc.",
+      "wrong_options_analysis": {
+        "A, B, C": "Không phải nguyên nhân thay đổi sinh lý thành mạch chính gây tăng huyết áp ở tuổi già."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_009",
+    "question_number": 9,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Thể tích nhát bóp (SV) tăng trong điều kiện nào sau đây?",
+    "options": {
+      "A": "Giảm sức cản ngoại biên toàn bộ",
+      "B": "Tăng áp suất tâm nhĩ phải (tăng thể tích máu về tim)",
+      "C": "Tăng hoạt động thần kinh giao cảm",
+      "D": "Tăng dẫn truyền nhĩ thất"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Thần kinh giao cảm giải phóng Norepinephrine gắn lên thụ thể Beta-1 ở tế bào cơ tim làm tăng dòng Ca2+ nội bào, kích thích lực co bóp cơ tim mạnh hơn, từ đó làm tăng thể tích nhát bóp.",
+      "wrong_options_analysis": {
+        "A, B, D": "Không trực tiếp làm tăng lực co bóp cơ tim bằng giao cảm."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_010",
+    "question_number": 10,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Điều gì xảy ra khi kích thích phản xạ thụ thể áp suất ở thất?",
+    "options": {
+      "A": "Tăng nhịp tim và tăng kháng lực ngoại biên",
+      "B": "Giảm nhịp tim và tăng kháng lực ngoại biên",
+      "C": "Tăng nhịp tim và giảm kháng lực ngoại biên",
+      "D": "Giảm nhịp tim và giảm kháng lực ngoại biên"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Phản xạ thụ thể áp suất (Baroreceptor reflex) khi bị kích thích bởi áp suất cao sẽ truyền xung về trung tâm tim mạch hành não, gây ức chế giao cảm và kích thích phó giao cảm => Giảm nhịp tim và giãn mạch làm giảm kháng lực ngoại biên.",
+      "wrong_options_analysis": {
+        "A, B, C": "Không đúng chiều hướng phản xạ giảm áp."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_011",
+    "question_number": 11,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Nút xoang bình thường là nút tạo nhịp chủ cho toàn tim vì lý do nào?",
+    "options": {
+      "A": "Gần nút nhĩ - thất",
+      "B": "Tạo các xung thần kinh",
+      "C": "Nhịp xung tự phát cao hơn các nơi khác",
+      "D": "Chịu sự kiểm soát của hệ thần kinh thực vật"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Nút xoang có tần số phát xung tự động cao nhất (70-80 lần/phút). Điện thế động từ nút xoang lan truyền dập tắt tính phát nhịp chậm hơn của các nút khác.",
+      "wrong_options_analysis": {
+        "A": "Nằm ở tâm nhĩ phải.",
+        "B": "Điện thế màng cơ tim biệt hóa, không phải xung thần kinh."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_014",
+    "question_number": 14,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 15",
+    "question": "Sự lan truyền điện thế động trong tim nhanh nhất ở nơi nào sau đây?",
+    "options": {
+      "A": "Nút xoang",
+      "B": "Cơ thất",
+      "C": "Bó His",
+      "D": "Sợi Purkinje"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Sợi Purkinje có kích thước đường kính tế bào lớn và mật độ đĩa nối gap junction cao nhất, cho tốc độ dẫn truyền xung động điện đạt 1.5 - 4.0 m/s (nhanh nhất trong tim).",
+      "wrong_options_analysis": {
+        "A": "Dẫn truyền qua nút rất chậm (~0.03-0.05 m/s).",
+        "B": "Dẫn truyền cơ thất ~0.3-1.0 m/s."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 15)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_059",
+    "question_number": 59,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Tính tự động của tim thể hiện ở đâu?",
+    "options": {
+      "A": "Hoạt động của nút xoang",
+      "B": "Hoạt động của hệ dẫn truyền nhĩ-thất",
+      "C": "Hoạt động của tế bào cơ nhĩ và cơ thất",
+      "D": "Toàn bộ trái tim"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Tính tự động sinh lý bình thường của tim thể hiện ở khả năng tự phát ra các xung động nhịp nhàng của nút xoang (SA node) duy trì nhịp đập cho tim mà không cần kích thích từ bên ngoài.",
+      "wrong_options_analysis": {
+        "B, C, D": "Không đại diện cho trung tâm phát nhịp tự động sinh lý chuẩn."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_060",
+    "question_number": 60,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Tiếng tim thứ tư (T4) gây ra do:",
+    "options": {
+      "A": "Đóng van động mạch chủ và van động mạch phổi.",
+      "B": "Dao động thành thất trong kỳ tâm thu.",
+      "C": "Đóng van hai lá và van ba lá.",
+      "D": "Do tâm nhĩ thu tống máu vào thất."
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Tiếng T4 (tiếng nhĩ thu) tạo nên khi tâm nhĩ co bóp đẩy máu tái nạp vào một tâm thất cứng giảm độ tuân thủ ở cuối thì tâm trương.",
+      "wrong_options_analysis": {
+        "A": "Đóng van bán nguyệt tạo tiếng T2.",
+        "C": "Đóng van nhĩ thất đầu tâm thu tạo tiếng T1."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_061",
+    "question_number": 61,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Tim nhận máu từ đâu?",
+    "options": {
+      "A": "Mạch vành, thời kỳ tâm trương",
+      "B": "Mạch vành và máu thấm từ các buồng tim",
+      "C": "Mạch vành và từ các tĩnh mạch Thebeus",
+      "D": "Mạch vành và từ xoang vành"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Cơ tim được nuôi dưỡng chủ yếu từ hệ thống động mạch vành và các tĩnh mạch nhỏ Thebeus đổ trực tiếp vào buồng tim.",
+      "wrong_options_analysis": {
+        "A, B, D": "Không phản ánh đủ 2 nguồn nuôi cơ tim sinh lý."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_064",
+    "question_number": 64,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Pha 4 trong điện thế hoạt động của tế bào nút xoang được sinh ra bởi yếu tố nào sau đây?",
+    "options": {
+      "A": "Sự tăng dòng Natri đi vào tế bào (dòng If)",
+      "B": "Sự tăng hoạt động của bơm Na+-K+ ATPase",
+      "C": "Sự giảm dòng chlorua ra khỏi tế bào",
+      "D": "Sự giảm hoạt động của bơm Na+-K+ ATPase"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Pha 4 khử cực chậm tự phát ở tế bào nút xoang xảy ra nhờ sự đi vào tự động của dòng ion Na+ qua kênh 'funny' (dòng If) khi điện thế màng ở mức âm sâu.",
+      "wrong_options_analysis": {
+        "B, C, D": "Không phải cơ chế ion chính tạo ra pha 4 tự phát."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_065",
+    "question_number": 65,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Sự mở kênh Ca2+ type L (long-lasting) ở màng tế bào cơ tim diễn ra ở giai đoạn nào?",
+    "options": {
+      "A": "Khử cực (pha 0)",
+      "B": "Tái cực (pha 3)",
+      "C": "Điện thế màng lúc nghỉ (pha 4)",
+      "D": "Bình nguyên (pha 2)"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Pha bình nguyên (pha 2) ở tế bào cơ tim đáp ứng nhanh được duy trì nhờ dòng Ca2+ đi chậm vào tế bào qua kênh Ca2+ týp L kéo dài, cân bằng với dòng K+ đi ra ngoài.",
+      "wrong_options_analysis": {
+        "A": "Pha 0 do mở kênh Na+ nhanh.",
+        "B": "Pha 3 do đóng kênh Ca2+ và dòng K+ ra ngoài chiếm ưu thế."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_067",
+    "question_number": 67,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 21",
+    "question": "Điều nào sau đây đúng về ý nghĩa của quy luật Frank-Starling?",
+    "options": {
+      "A": "Nói lên ảnh hưởng của hệ giao cảm trên tim",
+      "B": "Nói lên khả năng co bóp của tâm thất phụ thuộc độ kéo giãn sợi cơ tim trước khi co"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Quy luật Frank-Starling chứng minh lực co bóp của tâm thất tỉ lệ thuận với độ dài sợi cơ tim ở cuối kỳ tâm trương (tiền tải).",
+      "wrong_options_analysis": {
+        "A": "Là cơ chế tự điều hòa nội tại, không phụ thuộc hệ thần kinh giao cảm."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 21)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_094",
+    "question_number": 94,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Huyết áp lớn nhất ở đâu trong hệ tuần hoàn?",
+    "options": {
+      "A": "Cung động mạch chủ",
+      "B": "Động mạch phổi",
+      "C": "Tĩnh mạch chủ",
+      "D": "Mao mạch hệ thống"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Huyết áp cao nhất ở gốc/cung động mạch chủ ngay khi máu tống ra từ thất trái (~120 mmHg) và giảm dần qua các động mạch, mao mạch đến tĩnh mạch.",
+      "wrong_options_analysis": {
+        "B": "Động mạch phổi áp suất thấp hơn nhiều (~25/10 mmHg).",
+        "C": "Tĩnh mạch chủ áp suất thấp nhất (~0-4 mmHg)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 25)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_096",
+    "question_number": 96,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Các yếu tố sau đều làm tăng huyết áp động mạch, NGOẠI TRỪ:",
+    "options": {
+      "A": "Cung lượng tim tăng",
+      "B": "Kháng lực ngoại biên tăng",
+      "C": "Tổng thể tích máu tăng",
+      "D": "Sức đàn hồi thành mạch tăng"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Thành mạch máu có tính đàn hồi tốt giúp làm giảm biên độ biến động huyết áp và hạ huyết áp tâm thu; khi tính đàn hồi giảm (xơ cứng mạch) thì huyết áp mới tăng.",
+      "wrong_options_analysis": {
+        "A, B, C": "Đều trực tiếp làm tăng huyết áp động mạch theo phương trình HATB = Q x R."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 25)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_098",
+    "question_number": 98,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Thụ thể hóa học (chemoreceptors) bị kích thích khi huyết áp giảm xuống dưới mức nào?",
+    "options": {
+      "A": "Dưới 50 mmHg",
+      "B": "Dưới 70 mmHg",
+      "C": "Dưới 80 mmHg",
+      "D": "Dưới 90 mmHg"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Các thụ thể hóa học ở xoang động mạch cảnh và quai động mạch chủ nhạy cảm với sự thiếu O2 mô, tăng CO2 và H+ khi huyết áp trung bình giảm xuống dưới 80 mmHg.",
+      "wrong_options_analysis": {
+        "A, B, D": "Không khớp với ngưỡng kích thích 80 mmHg."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 25)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_099",
+    "question_number": 99,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Tiền tải (Preload) của cơ tim là gì?",
+    "options": {
+      "A": "Sức căng của sợi cơ tim khi co",
+      "B": "Sức căng của sợi cơ tim trước khi co (thể tích/áp suất cuối tâm trương)",
+      "C": "Thể tích máu trong tâm thất trái cuối kỳ tâm thu",
+      "D": "Áp suất trong tâm thất trái cuối kỳ tâm thu"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Tiền tải là mức độ kéo giãn sợi cơ tim trước khi co, đại diện bởi thể tích hoặc áp suất máu ở cuối kỳ tâm trương.",
+      "wrong_options_analysis": {
+        "A": "Sức cản tống máu là Hậu tải (Afterload)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 25)"
+    }
+  },
+  {
+    "id": "PHYS_2025_CARDIO_100",
+    "question_number": 100,
+    "chapter": "Chương 2 - Sinh lý Hệ Tim mạch (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 25",
+    "question": "Trong giai đoạn bơm máu, độ sai biệt áp suất là nhỏ nhất giữa hai nơi nào sau đây?",
+    "options": {
+      "A": "Động mạch phổi và nhĩ trái",
+      "B": "Thất phải và nhĩ phải",
+      "C": "Thất trái và động mạch chủ",
+      "D": "Thất trái và nhĩ trái"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Trong giai đoạn tống máu (bơm máu), van động mạch chủ mở rộng nên áp suất trong tâm thất trái và trong động mạch chủ gần như cân bằng nhau (độ chênh lệch áp suất là nhỏ nhất).",
+      "wrong_options_analysis": {
+        "A, B, D": "Có sự chênh lệch áp suất lớn hơn nhiều."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 25)"
+    }
+  }
+]

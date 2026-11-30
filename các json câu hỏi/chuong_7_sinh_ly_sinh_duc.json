@@ -1,0 +1,302 @@
+[
+  {
+    "id": "SINH_DUC_001",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Sinh sản",
+    "question": "Trong tinh hoàn, hai loại tế bào nội tiết và nâng đỡ quan trọng nhất chịu tác dụng trực tiếp của LH và FSH là gì?",
+    "options": [
+      "Tế bào Sertoli chịu tác dụng của LH tiết Testosterone; tế bào Leydig chịu tác dụng của FSH tiết Inhibin",
+      "Tế bào Leydig (tế bào kẽ) chịu tác dụng của LH tiết Testosterone; tế bào Sertoli chịu tác dụng của FSH tiết Inhibin B và protein gắn Androgen (ABP)",
+      "Tinh nguyên bào chịu tác dụng trực tiếp của LH; tế bào Leydig tiết Estrogen là chính",
+      "Tế bào Sertoli tiết GnRH; tế bào Leydig tiết Progesterone"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>LH</strong> kích thích <strong>tế bào Leydig</strong> ở mô kẽ tinh hoàn tổng hợp và bài tiết <strong>Testosterone</strong>. <strong>FSH</strong> kích thích <strong>tế bào Sertoli</strong> trong ống sinh tinh sản xuất <strong>ABP</strong> (giữ nồng độ Testosterone cao tại chỗ để nuôi dưỡng quá trình sinh tinh) và tiết <strong>Inhibin B</strong> điều hòa ngược âm tính ức chế FSH.</li><li><strong>Loại A, C, D:</strong> Sai chức năng và hormone chi phối tế bào Leydig và Sertoli.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_002",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Tại các mô đích ngoại biên như tuyến tiền liệt, túi tinh, da vùng sinh dục và nang lông, Testosterone được chuyển hóa thành dạng Androgen có hoạt tính sinh học mạnh gấp nhiều lần là Dihydrotestosterone (DHT) nhờ enzym nào?",
+    "options": [
+      "Enzym Aromatase (CYP19)",
+      "Enzym 5α-reductase",
+      "Enzym 21-hydroxylase",
+      "Enzym Thyroid Peroxidase"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Enzym <strong>5α-reductase</strong> khử Testosterone thành <strong>DHT</strong> (ái lực với thụ thể Androgen cao gấp 2-5 lần Testosterone), đóng vai trò quyết định sự biệt hóa cơ quan sinh dục ngoài nam giới thời kỳ bào thai, phát triển tuyến tiền liệt và mọc râu/hói đầu kiểu nam (đích tác dụng của thuốc <em>Finasteride</em>).</li><li><strong>Loại A:</strong> <strong>Aromatase</strong> chuyển Testosterone thành Estradiol ($E_2$) ở mô mỡ, xương và não.</li><li><strong>Loại C & D:</strong> Sai tên enzym.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_003",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Toàn bộ quá trình sinh tinh (Spermatogenesis) từ tinh nguyên bào (Spermatogonia) cho đến khi tạo thành tinh trùng trưởng thành về mặt hình thái trong ống sinh tinh mất khoảng bao nhiêu ngày?",
+    "options": [
+      "14 ngày",
+      "28 ngày",
+      "Khoảng 64 - 74 ngày (khoảng 10 tuần)",
+      "120 ngày"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Quá trình sinh tinh diễn ra liên tục trong ống sinh tinh ở nhiệt độ thấp hơn thân nhiệt 2-3°C (~34-35°C), kéo dài khoảng <strong>64 - 74 ngày</strong>, sau đó tinh trùng tiếp tục di chuyển qua mào tinh hoàn (~12-14 ngày) để hoàn thiện khả năng vận động.</li><li><strong>Loại A, B, D:</strong> Sai mốc thời gian sinh lý sinh tinh.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_004",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Sinh sản",
+    "question": "Hiện tượng cương dương vật (Erection) được khởi phát chủ yếu bởi sự kích thích hệ thần kinh phó giao cảm (S2 - S4) thông qua chất trung gian hóa học nào làm giãn cơ trơn động mạch xoắn và thể hang?",
+    "options": [
+      "Noradrenalin gắn thụ thể Alpha-1",
+      "Oxit Nitric (NO) hoạt hóa enzym Guanylate cyclase làm tăng cGMP nội bào, gây giảm Ca2+ và giãn cơ trơn thể hang",
+      "Endothelin-1 gây co mạch",
+      "Angiotensin II"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tận cùng thần kinh phó giao cảm và tế bào nội mô mạch máu thể hang giải phóng <strong>Nitric Oxide (NO)</strong>, khuếch tán vào tế bào cơ trơn kích thích tạo <strong>cGMP</strong> làm giãn cơ trơn mạch máu dồn máu vào xoang hang (thuốc <em>Sildenafil</em> ức chế enzym PDE5 phân hủy cGMP nên duy trì sự cương).</li><li><strong>Loại A, C, D:</strong> Đều là các chất gây co mạch (giao cảm chi phối hiện tượng phóng tinh - ejaculation).</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_005",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Sinh sản",
+    "question": "Theo thuyết 'Hai tế bào - Hai gonadotropin' trong quá trình sinh tổng hợp Estrogen tại nang noãn buồng trứng, sự phối hợp giữa tế bào vỏ trong (Theca interna) và tế bào hạt (Granulosa) diễn ra như thế nào?",
+    "options": [
+      "LH kích thích tế bào vỏ trong tổng hợp Androgen (Androstenedione/Testosterone) từ Cholesterol; sau đó Androgen khuếch tán sang tế bào hạt và được enzym Aromatase (dưới kích thích của FSH) chuyển hóa thành Estradiol (E2)",
+      "FSH kích thích tế bào vỏ trong tiết trực tiếp Estrogen",
+      "LH kích thích tế bào hạt tổng hợp Progesterone từ Androgen",
+      "Tế bào hạt không có enzym Aromatase"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Tế bào vỏ trong có thụ thể <strong>LH</strong> nhưng thiếu enzym Aromatase nên chỉ tạo ra <strong>Androgen</strong>. Tế bào hạt có thụ thể <strong>FSH</strong> và giàu enzym <strong>Aromatase</strong> nên nhận Androgen từ tế bào vỏ sang để thơm hóa thành <strong>17β-Estradiol ($E_2$)</strong>.</li><li><strong>Loại B, C, D:</strong> Sai phân công chức năng giữa hai loại tế bào nang noãn.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_006",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Sinh sản",
+    "question": "Sự kiện nội tiết then chốt nào kích hoạt trực tiếp hiện tượng phóng noãn (rụng trứng - Ovulation) vào khoảng ngày thứ 14 của chu kỳ kinh nguyệt chuẩn 28 ngày?",
+    "options": [
+      "Nồng độ Progesterone đạt đỉnh cao nhất",
+      "Nồng độ Estrogen tăng cao duy trì trên ngưỡng (> 200 pg/mL trong 36-48 giờ) tạo hiệu ứng điều hòa ngược DƯƠNG TÍNH (Positive feedback) lên hạ đồi - tuyến yên gây ra 'đỉnh LH' (LH surge)",
+      "Sự tụt giảm đột ngột của cả Estrogen và Progesterone",
+      "Tăng tiết Prolactin và Inhibin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khác với nửa đầu pha nang noãn (Estrogen thấp gây điều hòa ngược âm tính), vào cuối pha nang noãn, nang noãn trưởng thành tiết lượng lớn <strong>Estradiol duy trì ở mức cao</strong> làm đảo chiều sang <strong>điều hòa ngược dương tính</strong>, kích hoạt tuyến yên phóng thích ồ ạt <strong>đỉnh LH</strong> (kèm đỉnh nhỏ FSH), gây phóng noãn sau đỉnh LH khoảng 10-12 giờ (hoặc sau khởi phát tăng LH ~34-36 giờ).</li><li><strong>Loại A, C, D:</strong> Sai cơ chế khởi phát phóng noãn.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_007",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Sau khi phóng noãn, cấu trúc nào được hình thành từ phần còn lại của nang noãn dưới tác dụng của LH và đóng vai trò chủ đạo bài tiết Progesterone trong nửa sau chu kỳ kinh nguyệt (pha hoàng thể)?",
+    "options": [
+      "Nang noãn nguyên thủy",
+      "Hoàng thể (Corpus luteum)",
+      "Tuyến Bartholin",
+      "Màng rụng đáy"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Dưới tác dụng của đỉnh LH, các tế bào hạt và tế bào vỏ còn lại hoàng thể hóa tạo thành <strong>Hoàng thể (Corpus luteum)</strong>, tiết lượng lớn <strong>Progesterone</strong> (và một lượng Estrogen) để biến đổi nội mạc tử cung sang giai đoạn chế tiết chuẩn bị cho phôi làm tổ.</li><li><strong>Loại A, C, D:</strong> Sai cấu trúc nội tiết pha sau phóng noãn.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_008",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Dấu hiệu thân nhiệt cơ sở tăng nhẹ khoảng 0,3 - 0,5°C trong nửa sau chu kỳ kinh nguyệt (pha hoàng thể) là do tác dụng sinh nhiệt của hormone nào lên trung tâm điều nhiệt vùng dưới đồi?",
+    "options": [
+      "Estrogen",
+      "Progesterone",
+      "FSH",
+      "Oxytocin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Progesterone</strong> do hoàng thể tiết ra sau phóng noãn làm tăng điểm đặt nhiệt độ (set-point) của vùng dưới đồi lên khoảng <strong>0,3 - 0,5°C</strong> cho đến trước khi hành kinh (ứng dụng theo dõi thân nhiệt cơ sở để xác định ngày rụng trứng).</li><li><strong>Loại A, C, D:</strong> Estrogen có xu hướng làm giảm nhẹ thân nhiệt trước rụng trứng.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_009",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Sinh sản",
+    "question": "Trong thai kỳ sớm (8 - 10 tuần đầu), hormone nào do hợp bào nuôi (Syncytiotrophoblast) của phôi/rau thai tiết ra có cấu trúc tương tự LH giúp duy trì hoạt động của hoàng thể thai nghén tiết Progesterone và Estrogen?",
+    "options": [
+      "hPL (Human Placental Lactogen)",
+      "hCG (Human Chorionic Gonadotropin)",
+      "Relaxin",
+      "Prolactin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>hCG</strong> có tiểu đơn vị $\\beta$ đặc hiệu (cơ sở của que thử thai nhanh từ ngày 8-10 sau thụ tinh) và tiểu đơn vị $\\alpha$ giống LH, gắn vào thụ thể LH của hoàng thể ngăn hoàng thể thoái hóa trong 3 tháng đầu cho đến khi <strong>rau thai</strong> đủ trưởng thành tự đảm nhiệm tiết Progesterone và Estrogen.</li><li><strong>Loại A:</strong> hPL giúp điều hòa chuyển hóa mẹ - thai (tăng kháng insulin nhẹ ở mẹ để dành glucose cho thai).</li><li><strong>Loại C & D:</strong> Sai hormone duy trì hoàng thể thai kỳ.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_010",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Sự phân biệt chức năng giữa hai hormone Prolactin và Oxytocin trong quá trình tiết sữa và nuôi con bằng sữa mẹ là gì?",
+    "options": [
+      "Prolactin gây co tế bào cơ biểu mô tống sữa ra ngoài; Oxytocin kích thích tế bào nang tuyến vú tổng hợp sữa",
+      "Prolactin kích thích tế bào nang tuyến vú tổng hợp và bài tiết sữa (milk production); Oxytocin kích thích co bóp tế bào cơ biểu mô quanh nang sữa gây phản xạ phóng/tống sữa (milk ejection) khi trẻ bú",
+      "Cả hai đều được tiết ra từ thùy trước tuyến yên",
+      "Oxytocin ức chế bài tiết Prolactin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Động tác mút núm vú của trẻ kích thích phản xạ thần kinh - nội tiết: (1) Ức chế Dopamin vùng dưới đồi làm thùy trước tuyến yên tiết <strong>Prolactin</strong> tạo sữa mới; (2) Kích thích thùy sau tuyến yên giải phóng <strong>Oxytocin</strong> làm co tế bào cơ biểu mô đẩy sữa từ nang sữa ra ống dẫn sữa.</li><li><strong>Loại A, C, D:</strong> Sai vai trò của Prolactin và Oxytocin.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_011",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Cơ chế tránh thai chủ yếu của viên thuốc tránh thai kết hợp (chứa Estrogen tổng hợp và Progestin) là gì?",
+    "options": [
+      "Gây sảy thai sớm sau khi phôi đã làm tổ",
+      "Điều hòa ngược âm tính ức chế vùng dưới đồi tiết GnRH và tuyến yên tiết FSH, LH → Ngăn chặn đỉnh LH giữa chu kỳ nên ức chế phóng noãn, đồng thời làm đặc chất nhầy cổ tử cung",
+      "Kích thích buồng trứng phóng nhiều noãn cùng lúc",
+      "Tăng nhu động vòi tử cung đẩy trứng gặp tinh trùng nhanh hơn"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Việc duy trì nồng độ ổn định của Estrogen và Progestin ngoại sinh gây <strong>ức chế ngược âm tính liên tục</strong> làm mất xung GnRH và triệt tiêu <strong>đỉnh LH</strong> nên không xảy ra phóng noãn, đồng thời Progestin làm chất nhầy cổ tử cung đặc quánh ngăn tinh trùng xâm nhập và làm mỏng nội mạc tử cung.</li><li><strong>Loại A, C, D:</strong> Sai cơ chế tác dụng của thuốc tránh thai nội tiết.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_012",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Sinh sản",
+    "question": "Hiện tượng thụ tinh (Fertilization) bình thường xảy ra ở vị trí giải phẫu nào của đường sinh dục nữ?",
+    "options": [
+      "Buồng tử cung",
+      "Đoạn bóng (1/3 ngoài) của vòi tử cung (ống dẫn trứng)",
+      "Cổ tử cung",
+      "Âm đạo"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Sau khi tinh trùng trải qua quá trình <em>khả năng hóa (capacitation)</em> và <em>phản ứng cực đầu (acrosome reaction)</em>, sự thụ tinh diễn ra tại <strong>đoạn bóng (ampulla - 1/3 ngoài) của vòi tử cung</strong> trong vòng 12 - 24 giờ sau phóng noãn.</li><li><strong>Loại A, C, D:</strong> Sai vị trí thụ tinh sinh lý.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_013",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Trong giai đoạn thai kỳ, rau thai không có đầy đủ hệ thống enzym để tự tổng hợp Estriol ($E_3$) từ Cholesterol mà phải phối hợp với tuyến thượng thận và gan của thai nhi (khái niệm 'Đơn vị thai - rau'). Tiền chất DHEA-S được sản xuất chủ yếu ở đâu?",
+    "options": [
+      "Vùng thai của vỏ tuyến thượng thận thai nhi (Fetal adrenal cortex)",
+      "Tuyến giáp của mẹ",
+      "Hoàng thể buồng trứng",
+      "Tuyến yên của thai nhi"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> <strong>Vỏ thượng thận thai nhi</strong> tạo ra lượng lớn <strong>DHEA-S</strong>, sau đó được gan thai nhi 16α-hydroxyl hóa và chuyển sang <strong>rau thai</strong> để enzym sulfatase và aromatase chuyển thành <strong>Estriol ($E_3$)</strong> — estrogen chiếm ưu thế nhất trong thai kỳ.</li><li><strong>Loại B, C, D:</strong> Sai nguồn gốc tiền chất của Estriol thai kỳ.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_014",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Hội chứng Turner (45, XO) ở nữ giới có đặc điểm nội tiết sinh sản đặc trưng nào sau đây?",
+    "options": [
+      "Nồng độ Estrogen tăng cao và FSH, LH giảm rất thấp",
+      "Buồng trứng thoái hóa dạng dải xơ (suy buồng trứng nguyên phát) → Nồng độ Estrogen rất thấp, mất điều hòa ngược âm tính làm FSH và LH huyết thanh tăng rất cao",
+      "Tăng tiết Testosterone vượt mức nam giới",
+      "Phóng noãn đều đặn hàng tháng"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Trong <strong>hội chứng Turner (45, XO)</strong>, tuyến sinh dục không phát triển (suy sinh dục nguyên phát / hypergonadotropic hypogonadism) nên <strong>Estrogen rất thấp</strong>, vô kinh nguyên phát và tuyến yên tăng tiết bù trừ làm <strong>FSH, LH tăng rất cao</strong>.</li><li><strong>Loại A, C, D:</strong> Sai đặc điểm nội tiết của hội chứng Turner.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_015",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Giai đoạn mãn kinh (Menopause) ở phụ nữ đặc trưng bởi sự thay đổi nội tiết nào sau đây?",
+    "options": [
+      "Tăng mạnh Estrogen và Inhibin, giảm FSH và LH",
+      "Cạn kiệt các nang noãn đáp ứng ở buồng trứng → Giảm sâu Estradiol ($E_2$) và Inhibin B, làm mất ức chế ngược khiến FSH và LH huyết tương tăng cao kéo dài (đặc biệt FSH tăng vượt trội)",
+      "Tăng tiết Progesterone suốt đời",
+      "Tăng sản xuất hCG từ tuyến yên"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi dự trữ nang noãn cạn kiệt (trung bình quanh tuổi 50-51), buồng trứng ngừng sản xuất <strong>Estradiol và Inhibin</strong>, dẫn đến <strong>FSH và LH tăng rất cao</strong>; lượng estrogen yếu còn lại (chủ yếu là Estron $E_1$) được tạo ra từ sự thơm hóa Androstenedion ở mô mỡ ngoại biên.</li><li><strong>Loại A, C, D:</strong> Sai biến đổi nội tiết thời kỳ mãn kinh.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_016",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Sinh sản",
+    "question": "Trong chuyển dạ đẻ (Parturition), cơ chế nào tạo nên vòng xoắn điều hòa ngược DƯƠNG TÍNH (Positive feedback - phản xạ Ferguson) giúp đẩy thai nhi ra ngoài?",
+    "options": [
+      "Progesterone tăng vọt làm giãn cơ tử cung",
+      "Đầu thai nhi thúc xuống làm căng cổ tử cung → Truyền xung thần kinh hướng tâm về vùng dưới đồi kích thích thùy sau tuyến yên tiết Oxytocin → Oxytocin gây co bóp cơ tử cung mạnh hơn, đẩy đầu thai xuống căng cổ tử cung hơn nữa",
+      "Estrogen ức chế hoàn toàn thụ thể Oxytocin",
+      "Relaxin làm ngừng mọi cơn co tử cung"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Cuối thai kỳ, tỷ lệ Estrogen/Progesterone tăng cao làm tăng mật độ thụ thể Oxytocin và liên kết khe (gap junction) trên cơ trơn tử cung. Khi đầu thai chèn ép cổ tử cung sẽ khởi phát <strong>phản xạ Ferguson</strong> (điều hòa ngược dương tính với <strong>Oxytocin</strong> và Prostaglandin $F_{2\\alpha}$) tạo các cơn co tử cung tăng dần cường độ cho tới khi sổ thai.</li><li><strong>Loại A, C, D:</strong> Sai cơ chế sinh lý chuyển dạ.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_017",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Tác dụng của Estrogen lên nội mạc tử cung trong nửa đầu chu kỳ kinh nguyệt (pha tăng sinh - Proliferative phase) là gì?",
+    "options": [
+      "Làm bong lớp chức năng nội mạc tử cung gây chảy máu kinh",
+      "Kích thích tái tạo và tăng sinh mạnh tế bào biểu mô tuyến, mô đệm và mạch máu xoắn làm dày lớp nội mạc tử cung lên gấp 3 - 4 lần",
+      "Biến đổi tuyến nội mạc thành dạng ngoằn ngoèo chế tiết nhiều glycogen",
+      "Ức chế sự phát triển của cơ tử cung"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Dưới tác dụng của <strong>Estrogen</strong> trong pha nang noãn, lớp chức năng nội mạc tử cung phục hồi sau hành kinh và tăng sinh dày lên (~3-5 mm), đồng thời làm chất nhầy cổ tử cung loãng, trong và dai (dấu hiệu dương xỉ) tạo thuận lợi cho tinh trùng bơi qua.</li><li><strong>Loại A:</strong> Là do tụt giảm đột ngột cả Estrogen và Progesterone cuối pha hoàng thể.</li><li><strong>Loại C:</strong> Là tác dụng của <strong>Progesterone</strong> trong pha chế tiết (nửa sau chu kỳ).</li><li><strong>Loại D:</strong> Estrogen kích thích phát triển cơ tử cung.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_018",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Trong giai đoạn bào thai nam giới, hormone AMH (Anti-Müllerian Hormone / MIS) do tế bào Sertoli của tinh hoàn thai nhi tiết ra có vai trò gì?",
+    "options": [
+      "Kích thích ống Wolff phát triển thành mào tinh, ống dẫn tinh và túi tinh",
+      "Làm thoái triển hệ thống ống cận trung thận (ống Müller), ngăn không cho phát triển thành tử cung và vòi tử cung ở thai nam",
+      "Biệt hóa dương vật và bìu",
+      "Kích thích tinh hoàn đi xuống bìu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Ở phôi XY, gen <strong>SRY</strong> trên nhiễm sắc thể Y biệt hóa tuyến sinh dục thành tinh hoàn: <strong>tế bào Sertoli tiết AMH</strong> làm tiêu biến <em>ống Müller</em> (đường sinh dục nữ), còn <strong>tế bào Leydig tiết Testosterone</strong> kích thích <em>ống Wolff</em> phát triển thành đường dẫn tinh nam.</li><li><strong>Loại A:</strong> Là vai trò của Testosterone.</li><li><strong>Loại C:</strong> Là vai trò của Dihydrotestosterone (DHT).</li><li><strong>Loại D:</strong> Do yếu tố INSL3 (Insulin-like factor 3) và Androgen chi phối.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_019",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Sinh sản",
+    "question": "Tác dụng chuyển hóa và bảo vệ hệ cơ xương - tim mạch của Estrogen ở phụ nữ trong độ tuổi sinh sản là gì?",
+    "options": [
+      "Kích thích hủy cốt bào gây loãng xương sớm và tăng LDL-cholesterol",
+      "Ức chế hoạt động hủy cốt bào (giảm tiêu xương, giúp đóng sụn tiếp hợp và bảo vệ mật độ xương), tăng tổng hợp HDL-cholesterol và giảm nhẹ LDL-cholesterol",
+      "Gây tăng huyết áp nặng và giữ muối nước cấp tính",
+      "Làm tăng tích mỡ nội tạng vùng bụng"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Estrogen</strong> thúc đẩy sự cốt hóa sụn tiếp hợp (nên nữ giới thường ngừng cao sớm hơn nam giới sau dậy thì), bảo vệ khối lượng xương (thiếu hụt Estrogen sau mãn kinh gây loãng xương nhanh) và cải thiện bilan lipid máu (tăng HDL, giảm LDL) giúp giảm nguy cơ xơ vữa động mạch trước mãn kinh.</li><li><strong>Loại A, C, D:</strong> Sai tác dụng sinh lý của Estrogen.</li></ul>"
+  },
+  {
+    "id": "SINH_DUC_020",
+    "chapter": "SINH_DUC",
+    "chapterName": "Chương VII: Sinh lý Sinh dục – Sinh sản",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Sinh sản",
+    "question": "Dấu hiệu dậy thì đầu tiên thường gặp nhất ở bé gái (Thelarche) và ở bé trai lần lượt là gì?",
+    "options": [
+      "Bé gái: Có kinh nguyệt lần đầu (Menarche); Bé trai: Vỡ giọng",
+      "Bé gái: Phát triển chồi tuyến vú (Thelarche); Bé trai: Tăng thể tích tinh hoàn (> 4 mL)",
+      "Bé gái: Mọc lông mu; Bé trai: Mọc râu",
+      "Bé gái: Đạt chiều cao tối đa; Bé trai: Xuất tinh lần đầu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi trục Hạ đồi (xung GnRH ban đêm) – Tuyến yên – Tuyến sinh dục tái hoạt động: ở <strong>bé gái</strong> dấu hiệu sớm nhất là <strong>phát triển tuyến vú (8-13 tuổi)</strong>, sau đó mới mọc lông mu và hành kinh (Menarche thường xuất hiện muộn hơn ~2-2,5 năm); ở <strong>bé trai</strong> dấu hiệu đầu tiên là <strong>tinh hoàn to lên (> 4 mL)</strong> (9-14 tuổi).</li><li><strong>Loại A, C, D:</strong> Sai trình tự các mốc dậy thì sinh lý.</li></ul>"
+  }
+]

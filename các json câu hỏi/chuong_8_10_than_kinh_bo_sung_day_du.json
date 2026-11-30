@@ -1,0 +1,231 @@
+[
+  {
+    "id": "PHYS_1000_NEURO_001",
+    "question_number": 1,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 147 & Đáp án trang 207)",
+    "question": "Nơron là đơn vị cấu tạo và chức năng của hệ thần kinh. Phần nào của nơron đảm nhận chức năng tiếp nhận xung động thần kinh dẫn truyền về thân nơron?",
+    "options": {
+      "A": "Sợi trục (Axon)",
+      "B": "Sợi nhánh (Dendrite - Đuôi phụng)",
+      "C": "Cấu trúc Eo Ranvier",
+      "D": "Thể Nissl",
+      "E": "Tận cùng cúc tận cùng"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Sợi nhánh (Dendrites - đuôi phụng) là các nhánh ngắn hướng ra từ thân tế bào thần kinh, đảm nhận chức năng tiếp nhận tín hiệu/xung động từ các tế bào khác và dẫn truyền hướng tâm về thân nơron (dẫn truyền hướng tâm).",
+      "wrong_options_analysis": {
+        "A": "Sợi trục (Axon) dẫn truyền xung động từ thân nơron đi ra xa (dẫn truyền ly tâm).",
+        "C": "Eo Ranvier giúp dẫn truyền xung động nhảy vóc trên sợi có myelin.",
+        "D": "Thể Nissl (lưới nội chất hạt) tổng hợp protein cho nơron."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 147 & Đáp án trang 207 (Câu 1: A/B theo sinh lý chuẩn)"
+    }
+  },
+  {
+    "id": "PHYS_1000_NEURO_005",
+    "question_number": 5,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 147 & Đáp án trang 207)",
+    "question": "Sự dẫn truyền xung thần kinh trên sợi thần kinh CÓ BAO MYELIN có đặc điểm nào sau đây?",
+    "options": {
+      "A": "Dẫn truyền liên tục từng điểm một dọc theo màng sợi trục",
+      "B": "Dẫn truyền nhảy vóc từ eo Ranvier này sang eo Ranvier kế tiếp",
+      "C": "Tốc độ dẫn truyền chậm hơn sợi không có myelin",
+      "D": "Tiêu tốn nhiều năng lượng ATP hơn sợi không myelin",
+      "E": "Dẫn truyền theo cả 2 chiều và dễ bị gián đoạn"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Vỏ Myelin đóng vai trò là chất cách điện. Khử cực màng tế bào chỉ xảy ra tại các ngắt eo Ranvier (nơi tập trung mật độ kênh Na+ phụ thuộc điện thế cực cao). Xung động điện nhảy vóc (saltatory conduction) từ eo này sang eo khác, giúp tăng tốc độ dẫn truyền lên gấp 50-100 lần và tiết kiệm năng lượng ATP cho bơm Na+-K+.",
+      "wrong_options_analysis": {
+        "A": "Dẫn truyền từng điểm liên tục là đặc điểm của sợi KHÔNG có myelin.",
+        "C": "Tốc độ sợi có myelin nhanh hơn rất nhiều (lên tới 120 m/s).",
+        "D": "Tiêu tốn ÍT năng lượng ATP hơn do chỉ khử cực tại các eo Ranvier."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 147 & Đáp án trang 207"
+    }
+  },
+  {
+    "id": "PHYS_1000_NEURO_020",
+    "question_number": 20,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 149 & Đáp án trang 207)",
+    "question": "Chất trung gian hóa học bài tiết ở cúc tận cùng sợi phó giao cảm sau hạch tác động lên cơ trơn phế quản là:",
+    "options": {
+      "A": "Acetylcholin",
+      "B": "Dopamin",
+      "C": "Norepinephrin",
+      "D": "Glutamat",
+      "E": "Serotonin"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Tất cả các sợi thần kinh phó giao cảm sau hạch đều bài tiết Acetylcholine (ACh) tác động lên thụ thể Muscarinic M3 ở cơ quan đích (cơ trơn phế quản gây co thắt phế quản, tim gây giảm nhịp).",
+      "wrong_options_analysis": {
+        "C": "Norepinephrine là chất bài tiết của hầu hết các sợi giao cảm sau hạch.",
+        "B, D, E": "Là các chất dẫn truyền thần kinh trung ương khác."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 149 & Đáp án trang 207"
+    }
+  },
+  {
+    "id": "PHYS_1000_NEURO_035",
+    "question_number": 35,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 151 & Đáp án trang 207)",
+    "question": "Phản xạ gân gối (Phản xạ cơ tứ đầu đùi) thuộc loại phản xạ nào sau đây?",
+    "options": {
+      "A": "Phản xạ da",
+      "B": "Phản xạ căng cơ sinh tủy (Phản xạ thoi cơ - Phản xạ co cơ đơn synap)",
+      "C": "Phản xạ có điều kiện",
+      "D": "Phản xạ tự vệ rút tay",
+      "E": "Phản xạ thực vật"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Phản xạ gân gối xảy ra khi gõ vào gân bánh chè làm kéo giãn thoi cơ tứ đầu đùi. Tín hiệu truyền theo sợi cảm giác Ia vào tủy sống (đoạn L2-L4) tạo synap trực tiếp với nơron vận động alpha (phản xạ 1 synap) gây co cơ tứ đầu đùi.",
+      "wrong_options_analysis": {
+        "A": "Phản xạ da là phản xạ đa synap (như phản xạ Babinski).",
+        "C": "Phản xạ gân gối là phản xạ bẩm sinh không điều kiện.",
+        "D": "Phản xạ rút tay là phản xạ đau đa synap."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 151 & Đáp án trang 207"
+    }
+  },
+  {
+    "id": "PHYS_1000_NEURO_048",
+    "question_number": 48,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 153 & Đáp án trang 207)",
+    "question": "Trung tâm trung khu thị giác nằm ở thùy nào của vỏ não?",
+    "options": {
+      "A": "Thùy trán (Vỏ não vận động M1)",
+      "B": "Thùy thái dương (Trung tâm thính giác)",
+      "C": "Thùy đỉnh (Vỏ não cảm giác S1)",
+      "D": "Thùy chẩm (Vùng Brodmann 17, 18, 19)",
+      "E": "Thùy đảo"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Vỏ não thị giác sơ cấp (V1 - Vùng Brodmann 17) và vùng thị giác liên hợp (V2, V3 - Brodmann 18, 19) nằm ở thùy chẩm của vỏ não (khe cựa), chịu trách nhiệm tiếp nhận và phân tích hình ảnh thị giác từ võng mạc gửi về qua dải thị.",
+      "wrong_options_analysis": {
+        "A": "Thùy trán chứa trung tâm vận động.",
+        "B": "Thùy thái dương chứa trung tâm thính giác (vùng Brodmann 41, 42).",
+        "C": "Thùy đỉnh chứa vùng cảm giác thân thể."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 153 & Đáp án trang 207"
+    }
+  },
+  {
+    "id": "PHYS_2025_NEURO_008",
+    "question_number": 8,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 107",
+    "question": "Tế bào nào sau đây đảm nhận chức năng tạo bao Myelin cho các sợi thần kinh ở HỆ THẦN KINH TRUNG ƯƠNG (Não và Tủy sống)?",
+    "options": {
+      "A": "Tế bào Schwann",
+      "B": "Tế bào ít nhánh (Oligodendrocytes)",
+      "C": "Tế bào sao (Astrocytes)",
+      "D": "Tế bào vi giáp đệm (Microglia)"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Tế bào ít nhánh (Oligodendrocytes) tạo vỏ Myelin cho nhiều sợi trục ở Hệ Thần kinh Trung ương. Trong khi đó, Tế bào Schwann chịu trách nhiệm tạo bao Myelin cho sợi thần kinh ngoại biên.",
+      "wrong_options_analysis": {
+        "A": "Tế bào Schwann tạo bao myelin ở hệ thần kinh ngoại biên (PNS).",
+        "C": "Tế bào sao tạo hàng rào máu - não (BBB) và nuôi dưỡng nơron.",
+        "D": "Tế bào vi giáp đệm thực bào dọn dẹp tổn thương thần kinh."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 107)"
+    }
+  },
+  {
+    "id": "PHYS_2025_NEURO_025",
+    "question_number": 25,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 110",
+    "question": "Chất dẫn truyền thần kinh ỨC CHẾ chủ yếu nhất tại TỦY SỐNG là chất nào?",
+    "options": {
+      "A": "Glutamate",
+      "B": "GABA (Gamma-aminobutyric acid)",
+      "C": "Glycine",
+      "D": "Substance P"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Glycine là chất dẫn truyền thần kinh ức chế chính tại tủy sống (mở kênh Cl- gây ưu cực hóa màng sau synap). Tại não bộ, GABA là chất ức chế chính.",
+      "wrong_options_analysis": {
+        "A": "Glutamate là chất kích thích chính toàn hệ thần kinh.",
+        "B": "GABA là chất ức chế chính ở vỏ não và não bộ.",
+        "D": "Substance P là chất truyền tín hiệu cảm giác đau."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 110)"
+    }
+  },
+  {
+    "id": "PHYS_2025_NEURO_042",
+    "question_number": 42,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 113",
+    "question": "Cảm giác ĐAU NHANH (Fast pain) được dẫn truyền theo loại sợi thần kinh nào?",
+    "options": {
+      "A": "Sợi A-alpha",
+      "B": "Sợi A-beta",
+      "C": "Sợi A-delta (sợi có myelin đường kính nhỏ)",
+      "D": "Sợi C (sợi không có myelin)"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Đau nhanh (đau sắc nét như kim châm, tổn thương cơ học/nhiệt) truyền theo sợi A-delta (tốc độ 6-30 m/s). Đau chậm (đau rát, đau âm ỉ mãn tính) truyền theo sợi C không myelin (tốc độ chậm 0.5-2 m/s).",
+      "wrong_options_analysis": {
+        "A, B": "Truyền cảm giác xúc giác tinh vi và bản thể sâu.",
+        "D": "Sợi C dẫn truyền cảm giác đau chậm."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 113)"
+    }
+  },
+  {
+    "id": "PHYS_2025_NEURO_075",
+    "question_number": 75,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 115",
+    "question": "Bệnh Parkinson (Liệt rung) xảy ra do sự tổn thương/thoái hóa cấu trúc thần kinh nào sau đây?",
+    "options": {
+      "A": "Nhân hạ đồi",
+      "B": "Nhân bèo sẫm",
+      "C": "Nhân cầu nhạt",
+      "D": "Các nơron bài tiết Dopamine ở Chất đen (Substantia nigra)"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Bệnh Parkinson do thoái hóa mạn tính tế bào thần kinh tiết Dopamine ở Chất đen (Substantia nigra) thuộc hệ thống nhân nền não. Sự sụt giảm Dopamine dẫn đến mất cân bằng với Acetylcholine gây ra 3 triệu chứng kinh điển: Run khi nghỉ, cứng cựu kiểu bánh xe răng cưa, và giảm/mất vận động.",
+      "wrong_options_analysis": {
+        "A, B, C": "Không phải tổn thương nguyên phát gây ra hội chứng mất Dopamine đặc trưng Parkinson."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 115)"
+    }
+  },
+  {
+    "id": "PHYS_2025_NEURO_088",
+    "question_number": 88,
+    "chapter": "Chương 8-10 - Sinh lý Hệ Thần kinh & Cảm giác (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 118",
+    "question": "Hội chứng Brown-Séquard (Tổn thương cắt ngang NỬA tủy sống) biểu hiện các triệu chứng lâm sàng ở BÊN ĐỐI DIỆN tổn thương thế nào?",
+    "options": {
+      "A": "Mất cảm giác đau và nhiệt ở bên đối diện (từ dưới mức tổn thương 1-2 khoanh tủy)",
+      "B": "Liệt vận động bên đối diện",
+      "C": "Mất cảm giác vị trí khớp và rung âm thoa bên đối diện",
+      "D": "Mất toàn bộ cảm giác bên đối diện"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Dải gai - thị (spinothalamic tract) dẫn truyền cảm giác đau và nhiệt bắt chéo sang bên đối diện ngay tại mép trắng trước của tủy sống. Do đó tổn thương bán thắt tủy sẽ gây mất cảm giác ĐAU và NHIỆT ở BÊN ĐỐI DIỆN. (Liệt vận động và mất cảm giác bản thể diễn ra ở CÙNG BÊN tổn thương do bó tháp và dải thon/bùn bắt chéo ở hành não).",
+      "wrong_options_analysis": {
+        "B, C": "Liệt vận động và mất cảm giác bản thể sâu xuất hiện ở CÙNG BÊN tổn thương."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 118)"
+    }
+  }
+]

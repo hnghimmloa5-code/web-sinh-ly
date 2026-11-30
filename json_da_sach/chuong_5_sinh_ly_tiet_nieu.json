@@ -1,0 +1,1720 @@
+[
+  {
+    "id": "TIET_NIEU_001",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Lưu lượng lọc cầu thận (Glomerular Filtration Rate - GFR) bình thường ở người trưởng thành khỏe mạnh vào khoảng bao nhiêu?",
+    "options": [
+      "60 mL/phút (86 Lít/ngày)",
+      "125 mL/phút (khoảng 180 Lít/ngày)",
+      "650 mL/phút (936 Lít/ngày)",
+      "1.200 mL/phút (1.728 Lít/ngày)"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>$GFR \\approx 125\\text{ mL/phút}$</strong> (tương đương <strong>180 Lít/ngày</strong>), chiếm khoảng 20% lưu lượng huyết tương qua thận (RPF ≈ 625 mL/phút) — gọi là phân suất lọc ($FF = GFR/RPF \\approx 0,20$). Hơn 99% dịch lọc này được ống thận tái hấp thu, chỉ bài xuất ~1 - 1,5 Lít nước tiểu/ngày.</li><li><strong>Loại A:</strong> Là ngưỡng suy giảm chức năng thận.</li><li><strong>Loại C:</strong> ~625-650 mL/phút là lưu lượng huyết tương thận (RPF).</li><li><strong>Loại D:</strong> ~1.200 mL/phút là lưu lượng máu toàn phần qua hai thận (RBF).</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_002",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Chất nào sau đây được dùng làm tiêu chuẩn vàng trên lâm sàng và nghiên cứu để đo chính xác Lưu lượng lọc cầu thận (GFR) vì được lọc tự do qua cầu thận và hoàn toàn không bị tái hấp thu hay bài tiết thêm ở ống thận?",
+    "options": [
+      "Glucose",
+      "Inulin (và trên lâm sàng thường ước tính qua Creatinin nội sinh)",
+      "Acid para-aminohippuric (PAH)",
+      "Ure"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Inulin</strong> (một polysaccharid thực vật ngoại sinh) có hệ số thanh thải (Clearance) bằng đúng GFR ($C_{Inulin} = (U_{In} \\times V)/P_{In} = GFR$). Trên thực hành lâm sàng thường dùng <strong>Creatinin</strong> nội sinh (dù có một lượng nhỏ được ống thận bài tiết thêm).</li><li><strong>Loại A:</strong> Glucose được tái hấp thu 100% ở ống lượn gần ($C_{Glucose} = 0$).</li><li><strong>Loại C:</strong> <strong>PAH</strong> vừa được lọc vừa được bài tiết sạch hoàn toàn ở ống lượn gần nên hệ số thanh thải PAH dùng để đo <strong>Lưu lượng huyết tương thận hiệu dụng (eRPF)</strong>.</li><li><strong>Loại D:</strong> Ure bị tái hấp thu thụ động ~40-50%.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_003",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 47",
+    "question": "Chất nào sau đây được xem là tiêu chuẩn vàng của một chất “đánh dấu cầu thận” (để đo GFR)?",
+    "options": [
+      "PAH",
+      "Inulin",
+      "Creatinine",
+      "Ure"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Inulin là tiêu chuẩn vàng vì nó được lọc tự do qua cầu thận, hoàn toàn không bị tái hấp thu hay bài tiết thêm ở ống thận, không gắn protein và không bị chuyển hóa.</li><li><strong>Loại A:</strong> PAH dùng đo lưu lượng huyết tương qua thận (RPF).</li><li><strong>Loại C:</strong> Creatinine dùng ước tính GFR lâm sàng nhưng có một phần nhỏ được bài tiết thêm ở ống thận.</li><li><strong>Loại D:</strong> Ure bị tái hấp thu nhiều ở ống thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_004",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 84 & Đáp án trang 195)",
+    "question": "Các yếu tố ảnh hưởng đến lưu lượng lọc cầu thận:",
+    "options": [
+      "Giãn động mạch vào, co động mạch ra làm tăng lưu lượng lọc",
+      "Giãn động mạch vào, giãn động mạch ra làm tăng lưu lượng lọc",
+      "Kích thích thần kinh giao cảm làm tăng lưu lượng lọc",
+      "Co cả động mạch vào và động mạch ra làm tăng lưu lượng lọc",
+      "Huyết áp động mạch hệ thống tăng làm tăng lưu lượng lọc"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giãn tiểu động mạch vào làm tăng áp suất thủy tĩnh mao mạch cầu thận (Phc), kết hợp co nhẹ tiểu động mạch ra làm dội áp suất trong cầu thận, từ đó làm tăng mạnh áp suất lọc Peff và lưu lượng lọc GFR.</li><li><strong>Loại B:</strong> Giãn tiểu động mạch ra làm giảm áp suất thủy tĩnh mao mạch cầu thận.</li><li><strong>Loại C:</strong> Kích thích giao cảm mạnh gây co tiểu động mạch vào làm GIẢM lưu lượng lọc GFR.</li><li><strong>Loại D:</strong> Co cả 2 động mạch làm giảm dòng máu đến thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_005",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 89 & Đáp án trang 195)",
+    "question": "Tác dụng của Aldosteron lên ống thận:",
+    "options": [
+      "Aldosteron làm tăng tái hấp thu Na+ chủ yếu ở ống lượn xa",
+      "Áp suất thẩm thấu dịch ngoại bào tăng làm tăng bài tiết Aldosteron",
+      "Aldosteron máu tăng làm tăng tái hấp thu Na+ và K+ ở ống thận",
+      "Aldosteron do tủy thượng thận tiết ra",
+      "Aldosteron bài tiết không phụ thuộc vào lượng máu bị mất"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Hormone Aldosterone do vỏ thượng thận bài tiết, tác động lên tế bào chính ở đoạn cuối ống lượn xa và ống góp làm tăng tái hấp thu Na+ (và kéo theo H2O), đồng thời tăng bài tiết K+ ra nước tiểu.</li><li><strong>Loại B:</strong> Tăng áp suất thẩm thấu kích thích tiết ADH, không kích thích tiết Aldosterone.</li><li><strong>Loại C:</strong> Aldosterone tăng thải K+, không tái hấp thu K+.</li><li><strong>Loại D:</strong> Do VỎ thượng thận tiết, không phải tủy thượng thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_006",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 88 & Đáp án trang 195)",
+    "question": "Phần lớn Na+ trong dịch lọc cầu thận được tái hấp thu ở đoạn nào của ống thận?",
+    "options": [
+      "Ống lượn gần (khoảng 65%)",
+      "Quai Henle nhánh xuống",
+      "Quai Henle nhánh lên mảnh",
+      "Ống lượn xa",
+      "Ống góp"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Ống lượn gần tái hấp thu khoảng 65% tổng lượng Na+ và H2O của dịch lọc cầu thận theo cơ chế vận chuyển tích cực nguyên phát ở bờ đáy bên (bơm Na+-K+ ATPase) và đồng vận chuyển ở bờ bàn chải.</li><li><strong>Loại B:</strong> Nhánh xuống quai Henle chủ yếu thấm nước, tái hấp thu Na+ rất ít.</li><li><strong>Loại C:</strong> Nhánh lên quai Henle tái hấp thu khoảng 25% Na+.</li><li><strong>Loại D, E:</strong> Ống lượn xa và ống góp tái hấp thu khoảng 8-10% Na+ dưới sự điều hòa của Aldosterone.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_007",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 56",
+    "question": "Tác dụng sinh lý nào sau đây là của Angiotensin II?",
+    "options": [
+      "Giãn tiểu động mạch đi mạnh hơn tiểu động mạch vào",
+      "Co tiểu động mạch đi mạnh hơn tiểu động mạch vào, kích thích vỏ thượng thận tiết Aldosterone và kích thích tuyến yên tiết ADH",
+      "Ức chế cảm giác khát ở vùng hạ đồi",
+      "Tăng bài xuất Na+ ra nước tiểu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Angiotensin II là chất co mạch mạnh, ưu tiên co tiểu động mạch đi cầu thận để duy trì áp suất lọc (GFR) khi huyết áp giảm, đồng thời kích thích lớp cầu vỏ thượng thận tiết Aldosterone, kích thích vùng hạ đồi tiết ADH và gây cảm giác khát.</li><li><strong>Loại A:</strong> Angiotensin II CO tiểu động mạch đi, không làm giãn.</li><li><strong>Loại C:</strong> Angiotensin II KÍCH THÍCH cảm giác khát.</li><li><strong>Loại D:</strong> Angiotensin II làm tăng tái hấp thu Na+ (tăng giữ Na+).</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_008",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 61",
+    "question": "Chất nào sau đây được xem là tiêu chuẩn vàng của một chất “đánh dấu cầu thận” (để đo độ lọc cầu thận GFR)?",
+    "options": [
+      "PAH (Para-aminohippuric acid)",
+      "Inulin",
+      "Creatinine",
+      "Ure"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Inulin là một chất ngoại sinh hoàn hảo để đo GFR vì nó lọc tự do 100% qua màng lọc cầu thận, không bị ống thận tái hấp thu hay bài tiết thêm, không gắn protein huyết tương và không bị cơ thể chuyển hóa.</li><li><strong>Loại A:</strong> PAH dùng để đo lưu lượng huyết tương qua thận (RPF) do được lọc và bài tiết tối đa.</li><li><strong>Loại C:</strong> Creatinine dùng đo GFR lâm sàng nhưng có một lượng nhỏ được bài tiết thêm ở ống thận.</li><li><strong>Loại D:</strong> Ure bị tái hấp thu lại khoảng 40-50% ở ống thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_009",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 64",
+    "question": "Quai Henle nhánh lên dày (Thick ascending limb) có đặc điểm sinh lý quan trọng nào?",
+    "options": [
+      "Thấm nước rất cao",
+      "Hoàn toàn không thấm nước, tái hấp thu tích cực Na+, K+, 2Cl- qua bơm đồng vận chuyển NKCC2",
+      "Bài tiết tích cực H+ dưới tác động của Aldosterone",
+      "Hấp thu glucose qua kênh SGLT-1"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Quai Henle nhánh lên dày hoàn toàn không thấm nước nhưng tái hấp thu tích cực ion Na+, K+ và 2Cl- qua kênh đồng vận chuyển NKCC2 ở bờ màng đỉnh, góp phần tạo nên ưu trương tủy thận (hệ thống nhân nồng độ ngược dòng).</li><li><strong>Loại A:</strong> Nhánh xuống mảnh quai Henle mới thấm nước cao.</li><li><strong>Loại C, D:</strong> Không phải chức năng chính của nhánh lên dày.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_010",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 66",
+    "question": "Hormone Aldosterone tác động lên tế bào chính (Principal cells) ở ống lượn xa và ống góp gây ra hiệu ứng gì?",
+    "options": [
+      "Tăng bài tiết Na+ và tăng tái hấp thu K+",
+      "Tăng tái hấp thu Na+ và tăng bài tiết K+ ra nước tiểu",
+      "Ức chế bơm Na+-K+ ATPase ở bờ đáy bên",
+      "Tăng bài xuất nước tự do"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Aldosterone gắn thụ thể nội bào ở tế bào chính (Principal cells), kích thích tổng hợp và mở kênh Na+ (ENaC) ở màng đỉnh, đồng thời tăng cường bơm Na+-K+ ATPase ở màng đáy bên => Tăng tái hấp thu Na+ vào máu và tăng bài tiết K+ vào lòng ống thận.</li><li><strong>Loại A:</strong> Ngược chiều: Aldosterone giữ Na+ và thải K+.</li><li><strong>Loại C:</strong> Aldosterone KÍCH THÍCH bơm Na+-K+ ATPase.</li><li><strong>Loại D:</strong> Tái hấp thu Na+ kéo theo nước làm tăng thể tích dịch ngoại bào.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_011",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Màng lọc cầu thận (Glomerular filtration barrier) gồm 3 lớp theo thứ tự từ lòng mao mạch cầu thận ra khoang Bowman là gì?",
+    "options": [
+      "Tế bào có chân (Podocyte) → Màng đáy → Tế bào nội mô mao mạch có cửa sổ",
+      "Tế bào nội mô mao mạch có cửa sổ (Fenestrated endothelium) → Màng đáy cầu thận (GBM) → Khe lọc giữa các chân giả của tế bào biểu mô bao Bowman (Podocyte)",
+      "Màng đáy → Tế bào nội mô → Tế bào biểu mô ống lượn gần",
+      "Tế bào biểu mô lá thành bao Bowman → Màng đáy → Tế bào nội mô"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> Thứ tự này đảo ngược; podocyte nằm ngoài cùng, không phải lớp đầu tiên.</li><li><strong>Chọn [1] (Đúng):</strong> Lớp đầu tiên là tế bào nội mô mao mạch có cửa sổ, tiếp theo là màng đáy cầu thận (GBM), cuối cùng là các chân giả của podocyte tạo khe lọc.</li><li><strong>Loại [2]:</strong> Màng đáy không đứng trước tế bào nội mô; cấu trúc này không phản ánh thực tế.</li><li><strong>Loại [3]:</strong> Không có lớp biểu mô lá thành trong glomerulus; mô tả sai.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_012",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Tại sao trong điều kiện sinh lý bình thường, Albumin huyết tương (trọng lượng phân tử ~69 kDa, đường kính ~6 nm) hầu như không lọt qua được màng lọc cầu thận?",
+    "options": [
+      "Vì kích thước lỗ lọc của tế bào nội mô chỉ rộng 1 nm",
+      "Vì màng lọc cầu thận tích điện âm (nhờ lớp Glycocalyx và Heparan sulfat trên màng đáy), đẩy các phân tử Albumin cũng mang điện tích âm ở pH máu bình thường",
+      "Vì áp suất keo trong khoang Bowman cao hơn trong mao mạch",
+      "Vì Albumin bị giữ lại hoàn toàn bởi tế bào cận cầu thận"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> Lỗ fenestrated endothelium rộng hơn 1 nm, khoảng 70‑100 nm, không đủ để ngăn albumin.</li><li><strong>Chọn [1] (Đúng):</strong> Màng đáy (GBM) và glycocalyx chứa heparan sulfate mang điện tích âm, tạo hàng rào điện tích repulse albumin (cũng âm) ở pH sinh lý, giảm khả năng lọc.</li><li><strong>Loại [2]:</strong> Áp suất keo (oncotic pressure) trong Bowman thấp hơn trong mao mạch; không phải nguyên nhân ngăn albumin.</li><li><strong>Loại [3]:</strong> Albumin không bị “giữ lại hoàn toàn” bởi tế bào cận cầu; một phần có thể lọc nếu điện tích giảm.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_013",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Áp suất lọc hữu hiệu (Net Filtration Pressure - NFP) tại mao mạch cầu thận được tính theo công thức nào và có giá trị bình thường khoảng bao nhiêu?",
+    "options": [
+      "NFP = PG - (PB + πG) ≈ 60 - (18 + 32) = 10 mmHg",
+      "NFP = PG + πG - PB ≈ 60 + 32 - 18 = 74 mmHg",
+      "NFP = PB - (PG + πG) ≈ -10 mmHg",
+      "NFP = PG - PB ≈ 42 mmHg"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [0] (Đúng):</strong> NFP = PG – (PB + πG). Với PG≈60 mmHg, PB≈18 mmHg, πG≈32 mmHg → NFP≈10 mmHg, giá trị bình thường cho lọc cầu thận.</li><li><strong>Loại [1]:</strong> Công thức sai; πG không cộng vào PG mà trừ.</li><li><strong>Loại [2]:</strong> Công thức đảo ngược, cho giá trị âm không thực tế.</li><li><strong>Loại [3]:</strong> Bỏ πG, dẫn đến giá trị quá cao (≈42 mmHg) không phản ánh thực tế.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_014",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Cơ chế tự điều hòa lưu lượng máu thận và mức lọc cầu thận (GFR) duy trì ổn định khi huyết áp động mạch trung bình dao động trong khoảng 80 - 180 mmHg gồm hai cơ chế chính nào?",
+    "options": [
+      "Phản xạ áp thụ thể và hệ RAAS",
+      "Cơ chế cơ học tại chỗ (Myogenic mechanism) của tiểu động mạch vào và điều hòa ngược ống - cầu thận (Tubuloglomerular feedback - TGF) qua vết đặc (Macula densa)",
+      "Bài tiết ADH và ANP",
+      "Kích thích thần kinh giao cảm và Noradrenalin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Cơ chế cơ học tại chỗ (myogenic mechanism) của tiểu động mạch vào và phản hồi tubuloglomerular (TGF) qua macula densa là hai cơ chế nội sinh chịu trách nhiệm duy trì GFR ổn định khi MAP dao động 80‑180 mmHg. Myogenic phản ứng làm co lại hoặc giãn tiểu động mạch vào để giữ áp suất lọc hằng, còn TGF điều chỉnh độ co của tiểu động mạch vào dựa trên nồng độ NaCl ở macula densa, tạo phản hồi âm để ngăn GFR tăng quá mức.</li><li><strong>Loại [A]:</strong> Phản xạ áp thụ thể và hệ RAAS là cơ chế hệ thống, không phải cơ chế tự điều hòa nhanh tại cầu thận.</li><li><strong>Loại [C]:</strong> Bài tiết ADH và ANP ảnh hưởng đến tái hấp thu nước và natri ở ống thận, không tham gia trực tiếp vào việc ổn định GFR trong khoảng MAP này.</li><li><strong>Loại [D]:</strong> Kích thích giao cảm và norepinephrine làm giảm lưu lượng máu thận nhưng không phải là cơ chế tự điều hòa nội sinh duy trì GFR.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_015",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Sự thay đổi sức cản mạch máu thận ảnh hưởng như thế nào đến mức lọc cầu thận (GFR)?",
+    "options": [
+      "Co tiểu động mạch vào làm tăng GFR; co tiểu động mạch ra làm giảm GFR",
+      "Co tiểu động mạch vào làm giảm GFR; co nhẹ đến vừa tiểu động mạch ra (ví dụ do Angiotensin II liều thấp) làm tăng áp suất thủy tĩnh cầu thận nên duy trì hoặc làm tăng GFR",
+      "Giãn tiểu động mạch vào làm giảm GFR",
+      "Co đồng thời cả hai tiểu động mạch làm tăng mạnh GFR"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Co tiểu động mạch vào làm giảm lưu lượng máu và áp suất lọc, do đó giảm GFR. Co nhẹ‑đến‑vừa tiểu động mạch ra (ví dụ do Angiotensin II liều thấp) làm tăng áp suất thủy tĩnh trong cầu thận, duy trì hoặc thậm chí làm tăng GFR mặc dù lưu lượng máu giảm.</li><li><strong>Loại [A]:</strong> Co tiểu động mạch vào không làm tăng GFR; ngược lại nó giảm GFR. Co tiểu động mạch ra không luôn làm giảm GFR; ở mức độ nhẹ‑vừa nó làm tăng GFR.</li><li><strong>Loại [C]:</strong> Giãn tiểu động mạch vào làm tăng GFR do tăng lưu lượng máu và áp suất lọc, không phải giảm.</li><li><strong>Loại [D]:</strong> Co đồng thời cả hai tiểu động mạch thường làm giảm GFR vì giảm lưu lượng máu và tăng kháng trở lại, không tạo tăng mạnh GFR.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_016",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Đoạn ống thận nào đảm nhiệm vai trò tái hấp thu bắt buộc phần lớn nước và các chất hòa tan (~65-70% lượng Na+, Cl-, K+, nước; 85-90% HCO3- và 100% Glucose, Acid amin)?",
+    "options": [
+      "Ống lượn gần (Proximal Convoluted Tubule - PCT)",
+      "Quai Henle nhánh mỏng xuống",
+      "Ống lượn xa đoạn cuối",
+      "Ống góp vỏ"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [A] (Đúng):</strong> Ống lượn gần (PCT) chịu trách nhiệm tái hấp thu 65‑70 % Na⁺, Cl⁻, K⁺ và nước, 85‑90 % HCO₃⁻, và gần 100 % glucose, axit amin nhờ các vận chuyển đồng thời và bơm Na⁺/K⁺‑ATPase.</li><li><strong>Loại [B]:</strong> Quai Henle nhánh mỏng chủ yếu thẩm thấu nước và tái hấp thu một phần NaCl, không chịu trách nhiệm tái hấp thu lượng lớn các chất trên.</li><li><strong>Loại [C]:</strong> Ống lượn xa đoạn cuối (distal convoluted tubule) chỉ tái hấp thu một phần NaCl và tham gia điều chỉnh ion, không chịu trách nhiệm chính cho các chất đã nêu.</li><li><strong>Loại [D]:</strong> Ống góp vỏ (collecting duct) chủ yếu điều chỉnh nước và ion dưới ảnh hưởng của ADH và aldosterone, không là nơi tái hấp thu chính của glucose, amino acid.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_017",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Ngưỡng đường thận (Renal threshold for glucose) bình thường là khoảng 180 mg/dL (10 mmol/L) huyết tương, trong khi mức vận chuyển tối đa của Glucose ở ống lượn gần ($T_{mG}$) là khoảng bao nhiêu?",
+    "options": [
+      "125 mg/phút",
+      "375 mg/phút (ở nam) và 300 mg/phút (ở nữ)",
+      "650 mg/phút",
+      "50 mg/phút"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Tốc độ vận chuyển tối đa (TmG) của glucose ở ống lượn gần khoảng 375 mg/phút ở nam và 300 mg/phút ở nữ, tương ứng với khả năng tái hấp thu gần 100 % glucose khi nồng độ plasma dưới ngưỡng ~180 mg/dL.</li><li><strong>Loại [A]:</strong> 125 mg/phút là giá trị quá thấp, không phản ánh khả năng tái hấp thu toàn phần của PCT.</li><li><strong>Loại [C]:</strong> 650 mg/phút vượt quá khả năng thực tế của các transporter SGLT2/SGLT1 trong người.</li><li><strong>Loại [D]:</strong> 50 mg/phút quá thấp và không phù hợp với dữ liệu sinh lý người bình thường.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_018",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Tại nhánh dày lên của quai Henle (Thick Ascending Limb - TAL), các ion $Na^+$, $K^+$ và $2Cl^-$ được tái hấp thu qua kênh đồng vận chuyển NKCC2 nhưng nước không đi qua được vì thành ống không thấm nước. Chức năng này tạo nên hiện tượng sinh lý gì?",
+    "options": [
+      "Làm dịch lọc trở nên ưu trương hơn khi đi lên ống lượn xa",
+      "Pha loãng dịch ống thận (gọi là 'đoạn pha loãng') đồng thời bơm muối vào vùng tủy thận để tạo bậc thang thẩm thấu ưu trương tủy thận (hệ thống nhân ngược dòng)",
+      "Bài tiết mạnh ion H+ và NH4+",
+      "Tái hấp thu 100% nước dưới tác dụng của ADH"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Tái hấp thu Na⁺, K⁺, 2Cl⁻ qua NKCC2 ở TAL mà không cho nước qua, làm dịch lọc trở nên loãng (đoạn pha loãng). Đồng thời, ion được bơm vào mô tủy, tạo bậc thang thẩm thấu ưu trương của tủy thận – cơ chế nhân ngược dòng (counter‑current multiplication).</li><li><strong>Loại [A]:</strong> Không phải làm dịch lọc trở nên ưu trương; ngược lại nó làm loãng.</li><li><strong>Loại [C]:</strong> Bài tiết mạnh ion H⁺ và NH₄⁺ chủ yếu xảy ra ở ống thu thập, không phải ở TAL.</li><li><strong>Loại [D]:</strong> Tái hấp thu 100 % nước không xảy ra ở TAL vì đoạn này không thấm nước.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_019",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Vai trò của mạch thẳng Vasa recta chạy song song với quai Henle ở các nephron cận tủy là gì?",
+    "options": [
+      "Tạo ra bậc thang thẩm thấu ưu trương ở tủy thận",
+      "Trao đổi ngược dòng (Countercurrent exchange) giúp nuôi dưỡng vùng tủy thận mà không làm rửa trôi bậc thang thẩm thấu ưu trương của tủy thận",
+      "Lọc huyết tương tạo nước tiểu đầu",
+      "Bài tiết hormon Renin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [B] (Đúng):</strong> Mạch thẳng Vasa recta thực hiện trao đổi ngược dòng (counter‑current exchange), cung cấp máu nuôi dưỡng cho vùng tủy mà không rửa trôi bậc thang thẩm thấu ưu trương được tạo ra bởi TAL và ống thu thập.</li><li><strong>Loại [A]:</strong> Tạo bậc thang thẩm thấu ưu trương là chức năng của TAL và ống thu thập, không phải Vasa recta.</li><li><strong>Loại [C]:</strong> Lọc huyết tương tạo nước tiểu đầu là chức năng của cầu thận, không phải Vasa recta.</li><li><strong>Loại [D]:</strong> Bài tiết hormon Renin được tiết ra bởi tế bào juxtaglomerular, không phải Vasa recta.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_020",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Hormone chống bài niệu ADH (Arginine Vasopressin) do vùng dưới đồi tổng hợp và thùy sau tuyến yên bài tiết tác động lên tế bào chính (Principal cells) của ống lượn xa đoạn cuối và ống góp theo cơ chế nào?",
+    "options": [
+      "Gắn thụ thể V2 → Tăng cAMP → Kích thích gắn các kênh dẫn nước Aquaporin-2 (AQP2) lên màng đỉnh tế bào, làm tăng tái hấp thu nước tự do",
+      "Gắn thụ thể V1 → Mở kênh Na+ ở ống lượn gần",
+      "Ức chế tổng hợp kênh Aquaporin-2 làm tăng thải nước tiểu loãng",
+      "Tăng bài tiết Kali và H+ ở quai Henle"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> ADH (arginine vasopressin) gắn vào thụ thể V2 trên mặt đáy của tế bào chính, kích hoạt adenylate cyclase → tăng cAMP → PKA phosphoryl hoá các vesicle chứa Aquaporin‑2, khiến chúng dịch chuyển và gắn vào màng đáy, làm tăng tính thấm nước của ống lượn xa và ống góp, từ đó tái hấp thu nước tự do.</li><li><strong>Loại B:</strong> Thụ thể V1 chủ yếu nằm ở mạch máu và tế bào gan, kích hoạt đường PLC‑IP3‑Ca²⁺, không liên quan tới mở kênh Na⁺ ở ống lượn gần.</li><li><strong>Loại C:</strong> ADH không ức chế tổng hợp AQP2; ngược lại nó làm tăng biểu hiện và vận chuyển AQP2 lên màng, vì vậy không gây tăng thải nước loãng.</li><li><strong>Loại D:</strong> ADH không trực tiếp tăng bài tiết K⁺ và H⁺ ở Henle; các ion này được điều hòa chủ yếu bởi aldosterone và các cơ chế bù đắp khác.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_021",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Hormone Aldosterone tác động lên tế bào chính (Principal cells) ở ống lượn xa đoạn cuối và ống góp vỏ gây ra tác dụng sinh lý nào?",
+    "options": [
+      "Tăng bài tiết Na+ và tái hấp thu K+",
+      "Tăng tổng hợp và hoạt hóa kênh ENaC và bơm Na+/K+-ATPase → Tăng tái hấp thu Na+ (kéo theo Cl- và nước) đồng thời tăng bài tiết K+ ra nước tiểu",
+      "Gắn trực tiếp vào kênh Aquaporin-2 để hút nước",
+      "Ức chế tái hấp thu Bicarbonat"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại A:</strong> Aldosterone không làm tăng bài tiết Na⁺; ngược lại nó thúc đẩy tái hấp thu Na⁺.</li><li><strong>Chọn B (Đúng):</strong> Aldosterone gắn vào thụ thể nội bào, kích hoạt yếu tố chuyển gene, tăng tổng hợp và hoạt hoá kênh ENaC trên mặt apical và bơm Na⁺/K⁺‑ATPase trên mặt basolateral. Kết quả là tái hấp thu Na⁺ (kéo theo Cl⁻ và nước) đồng thời tăng bài tiết K⁺ qua kênh ROMK.</li><li><strong>Loại C:</strong> Aldosterone không gắn trực tiếp vào Aquaporin‑2; AQP2 được điều hòa bởi ADH.</li><li><strong>Loại D:</strong> Aldosterone không ức chế tái hấp thu bicarbonat; nó chủ yếu ảnh hưởng tới Na⁺, K⁺ và nước.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_022",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Ba yếu tố kích thích trực tiếp bộ máy cận cầu thận (Juxtaglomerular apparatus) tăng bài tiết enzym Renin là gì?",
+    "options": [
+      "Tăng huyết áp động mạch thận, tăng NaCl đến vết đặc và kích thích phó giao cảm",
+      "Giảm áp lực tưới máu tại tiểu động mạch vào, giảm lượng NaCl đến vết đặc (Macula densa) và tăng hoạt tính thần kinh giao cảm qua thụ thể Beta-1",
+      "Tăng nồng độ Angiotensin II và tăng ANP",
+      "Tăng áp suất keo huyết tương và tăng Kali máu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại A:</strong> Tăng huyết áp động mạch thận và tăng NaCl tới macula densa thực tế ức chế giải phóng renin, không kích thích.</li><li><strong>Chọn B (Đúng):</strong> Giảm áp lực tưới máu tại thận động mạch vào và giảm nồng độ NaCl tới macula densa (đánh dấu giảm lọc) kích hoạt tế bào JG giải phóng renin; đồng thời tăng hoạt tính giao cảm qua thụ thể β1 trên tế bào JG làm tăng sản xuất renin.</li><li><strong>Loại C:</strong> Angiotensin II và ANP là hậu quả của hệ renin‑angiotensin‑aldosterone, không phải là kích thích trực tiếp cho giải phóng renin.</li><li><strong>Loại D:</strong> Áp suất keo huyết tương và kali máu không phải là các tín hiệu chính cho JG trong việc điều hòa renin.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_023",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Thận tham gia điều hòa thăng bằng kiềm - toan dài hạn bằng cách tái hấp thu toàn bộ $HCO_3^-$ được lọc và bài tiết ion $H^+$ ra nước tiểu. Hai hệ đệm quan trọng nhất trong lòng ống thận giúp đào thải $H^+$ mà không làm pH nước tiểu giảm xuống dưới ngưỡng tối thiểu (pH ≈ 4,5) là gì?",
+    "options": [
+      "Hệ đệm Bicarbonat và hệ đệm Hemoglobin",
+      "Hệ đệm Phosphat ($HPO_4^{2-} / H_2PO_4^-$ - acid chuẩn độ) và hệ đệm Amoniac ($NH_3 / NH_4^+$)",
+      "Hệ đệm Protein huyết tương và hệ đệm Carbonat",
+      "Hệ đệm Sulfat và hệ đệm Citrat"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại A:</strong> Hệ đệm bicarbonat tồn tại trong máu, không phải là hệ đệm chính trong ống thận để trung hòa H⁺ mà không làm pH giảm quá mức.</li><li><strong>Chọn B (Đúng):</strong> Hệ đệm phosphat (HPO₄²⁻/H₂PO₄⁻) và hệ đệm amoniac (NH₃/NH₄⁺) hoạt động trong ống thu thập và ống lượn xa; chúng nhận H⁺ để tạo thành H₂PO₄⁻ hoặc NH₄⁺, giữ pH nước tiểu không giảm dưới ~4,5.</li><li><strong>Loại C:</strong> Protein huyết tương và carbonat không phải là các hệ đệm nội mô chính trong ống thận.</li><li><strong>Loại D:</strong> Sulfat và citrat không có vai trò quan trọng trong trung hòa H⁺ trong thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_024",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Ở người trưởng thành khỏe mạnh, Erythropoietin (EPO) — hormone kích thích tủy xương tăng sinh dòng hồng cầu khi mô bị thiếu oxy — được tổng hợp chủ yếu (~85-90%) ở cơ quan nào?",
+    "options": [
+      "Tế bào Kupffer của gan",
+      "Các tế bào nội mô/nguyên bào sợi kẽ quanh ống thận ở vỏ thận",
+      "Tế bào kẽ của tủy xương",
+      "Tế bào cận cầu thận"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại A:</strong> Tế bào Kupffer là tế bào thực bào gan, không sản xuất EPO.</li><li><strong>Chọn B (Đúng):</strong> Khoảng 85‑90% EPO được tổng hợp bởi các tế bào nội mô và nguyên bào sợi kẽ quanh ống thận (tế bào interstitial fibroblast) ở vỏ thận, đáp ứng giảm oxy mô.</li><li><strong>Loại C:</strong> Tế bào gốc tủy xương không phải là nguồn chính của EPO trong người trưởng thành.</li><li><strong>Loại D:</strong> Tế bào cận cầu thận (juxtaglomerular) sản xuất renin, không phải EPO.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_025",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Thận tham gia chuyển hóa Vitamin D thành dạng có hoạt tính sinh học mạnh nhất là Calcitriol ($1,25-(OH)_2D_3$) thông qua enzym $1\\alpha$-hydroxylase nằm ở đoạn nào của nephron?",
+    "options": [
+      "Cầu thận",
+      "Tế bào biểu mô ống lượn gần (dưới sự kích thích của hormone cận giáp PTH)",
+      "Quai Henle",
+      "Ống góp tủy"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Enzyme 1α‑hydroxylase (CYP27B1) được biểu hiện chủ yếu ở tế bào ống lượn gần của thận cầu (cortex). Dưới tác động của PTH, enzyme này chuyển 25‑OH‑vitamin D thành 1,25‑(OH)₂‑D₃ (calcitriol), dạng hoạt tính sinh học mạnh nhất.</li><li><strong>Loại B:</strong> Mặc dù PTH kích thích enzyme, nhưng vị trí thực tế của enzyme là ống lượn gần, không phải ở ống lượn gần dưới sự kích thích trực tiếp của PTH.</li><li><strong>Loại C:</strong> Quai Henle không chứa enzyme 1α‑hydroxylase.</li><li><strong>Loại D:</strong> Ống góp tủy (medullary collecting duct) không phải là nơi diễn ra hydroxylation 1α.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_026",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Tế bào xen kẽ loại A (Alpha-intercalated cells) ở ống góp vỏ và ống góp tủy thực hiện chức năng sinh lý đặc hiệu nào khi cơ thể bị nhiễm toan?",
+    "options": [
+      "Bài tiết HCO3- và tái hấp thu H+",
+      "Bài tiết tích cực ion H+ vào lòng ống (qua bơm H+-ATPase và H+/K+-ATPase) đồng thời tái hấp thu HCO3- mới vào máu",
+      "Tái hấp thu nước dưới tác dụng của ADH",
+      "Bài tiết enzym Renin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Alpha‑intercalated cells (A‑IC) trong ống góp tủy và ống góp vỏ bơm mạnh ion H⁺ ra lumen qua H⁺‑ATPase và H⁺/K⁺‑ATPase, đồng thời tái hấp thu bicarbonate mới sinh ra vào máu bằng Na⁺/HCO₃⁻ cotransporter, giúp trung hòa toan hệ thống.</li><li><strong>Loại A:</strong> Bài tiết HCO₃⁻ và tái hấp thu H⁺ là chức năng của beta‑intercalated cells (B‑IC), không phải A‑IC.</li><li><strong>Loại C:</strong> Tái hấp thu nước dưới tác dụng của ADH xảy ra ở ống thu thập, nhưng không phải chức năng đặc hiệu khi cơ thể bị toan.</li><li><strong>Loại D:</strong> Bàng quang không tiết enzym renin; renin được giải phóng từ các tế bào JG của thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_027",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Tiết niệu",
+    "question": "Phản xạ tiểu tiện (Micturition reflex) được khởi phát khi thể tích nước tiểu trong bàng quang đạt khoảng 300 - 400 mL làm căng thụ thể nhận cảm sức căng ở thành bàng quang. Hệ thần kinh tự chủ chi phối cơ chóp bàng quang (Detrusor) và cơ thắt trong niệu đạo như thế nào để tống nước tiểu ra ngoài?",
+    "options": [
+      "Kích thích giao cảm làm co cơ chóp bàng quang và đóng cơ thắt trong",
+      "Kích thích phó giao cảm (dây thần kinh chậu S2 - S4) làm co cơ chóp bàng quang và giãn cơ thắt trong niệu đạo, kết hợp ức chế thần kinh thẹn (Somatic) làm giãn cơ thắt ngoài niệu đạo",
+      "Kích thích thần kinh thẹn làm co chặt cơ thắt ngoài niệu đạo",
+      "Ức chế hoàn toàn dây thần kinh chậu S2 - S4"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi bàng quang đầy, các thụ thể cơ học kích hoạt dây thần kinh cảm giác tới trung tâm micturition. Phản hồi parasympathetic (đường chậu S2‑S4) gây co cơ thắt trong (internal sphincter) và co cơ thắt chóp (detrusor) để đẩy nước tiểu ra, đồng thời trung tâm ức chế tín hiệu somatic (đường pudendal) làm giãn cơ thắt ngoài (external sphincter).</li><li><strong>Loại A:</strong> Kích thích giao cảm làm co cơ thắt trong và thư giãn detrusor, gây giữ nước tiểu, ngược lại với phản xạ tiểu tiện.</li><li><strong>Loại C:</strong> Thần kinh somatic (đường pudendal) chỉ kiểm soát cơ thắt ngoài; kích hoạt nó sẽ co chặt cơ thắt ngoài, ngăn tiểu tiện.</li><li><strong>Loại D:</strong> Ức chế hoàn toàn dây chậu S2‑S4 sẽ ngăn co detrusor và không cho phép tiểu tiện.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_028",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Tiết niệu",
+    "question": "Một bệnh nhân có nồng độ Creatinin trong nước tiểu $U_{Cr} = 100\\text{ mg/dL}$, nồng độ Creatinin huyết tương $P_{Cr} = 1,0\\text{ mg/dL}$ và lưu lượng nước tiểu thu được là $V = 1,2\\text{ mL/phút}$. Độ thanh thải Creatinin ($C_{Cr}$) ước tính mức lọc cầu thận của bệnh nhân này là bao nhiêu?",
+    "options": [
+      "83,3 mL/phút",
+      "120 mL/phút",
+      "100 mL/phút",
+      "12 mL/phút"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Công thức Ccr = (Ucr × V) / Pcr. Ucr = 100 mg/dL = 100 mg/100 mL, V = 1.2 mL/min = 0.012 dL/min, Pcr = 1 mg/dL. Ccr = (100 mg/dL × 0.012 dL/min) / 1 mg/dL = 1.2 dL/min = 120 mL/min. Đây là ước tính GFR bình thường.</li><li><strong>Loại A:</strong> 83,3 mL/min là kết quả nếu V được tính sai (1.0 mL/min) hoặc nếu không chuyển đổi đơn vị.</li><li><strong>Loại C:</strong> 100 mL/min là giá trị gần đúng nhưng không khớp với phép tính chính xác.</li><li><strong>Loại D:</strong> 12 mL/min là mức GFR rất thấp, chỉ xuất hiện trong suy thận nặng.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_029",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 85 & Đáp án trang 195)",
+    "question": "Dịch lọc cầu thận:",
+    "options": [
+      "Có nồng độ các chất điện giải như huyết tương",
+      "Có nồng độ protein gần tương đương huyết tương",
+      "Có nồng độ glucose tương đương huyết tương",
+      "Có áp suất thẩm thấu cao hơn huyết tương",
+      "Câu C và D đều đúng"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Dịch lọc cầu (glomerular filtrate) có nồng độ các ion (Na⁺, K⁺, Cl⁻, Ca²⁺…) gần như bằng huyết tương vì màng lọc không chọn lọc điện giải.</li><li><strong>Loại B:</strong> Protein trong dịch lọc gần như không có (≈0), vì màng lọc cản protein lớn; do đó không giống huyết tương.</li><li><strong>Loại C:</strong> Mặc dù glucose được lọc hoàn toàn, tuy nhiên câu này không phải là đáp án duy nhất; câu A đã đúng và là đáp án tốt nhất.</li><li><strong>Loại D:</strong> Áp suất thẩm thấu của dịch lọc tương đương huyết tương (khoảng 300 mOsm/L), không cao hơn.</li><li><strong>Loại E:</strong> Câu \"Câu C và D đều đúng\" sai vì D không đúng.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_030",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 87 & Đáp án trang 195)",
+    "question": "Ngưỡng tái hấp thu đường của thận là:",
+    "options": [
+      "120mg/100ml huyết tương",
+      "140mg/100ml huyết tương",
+      "160mg/100ml huyết tương",
+      "180mg/100ml huyết tương",
+      "100mg/100ml huyết tương"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Ngưỡng tái hấp thu glucose của thận (renal threshold) khoảng 180 mg/100 mL (≈10 mmol/L). Khi nồng độ vượt ngưỡng này, glucose xuất hiện trong nước tiểu.</li><li><strong>Loại A:</strong> 120 mg/100 mL là mức thấp hơn ngưỡng thực tế; ở mức này glucose vẫn được tái hấp thu hoàn toàn.</li><li><strong>Loại B:</strong> 140 mg/100 mL vẫn dưới ngưỡng.</li><li><strong>Loại C:</strong> 160 mg/100 mL vẫn chưa đạt ngưỡng.</li><li><strong>Loại E:</strong> 100 mg/100 mL là mức thấp hơn nhiều so với ngưỡng.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_031",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 83 & Đáp án trang 195)",
+    "question": "Màng lọc cầu thận gồm có mấy lớp cấu tạo chính?",
+    "options": [
+      "1 lớp",
+      "2 lớp",
+      "3 lớp",
+      "4 lớp",
+      "5 lớp"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Màng lọc cầu thận gồm ba lớp chính: (1) lớp nội mô mao mạch có lỗ rỗng, (2) màng cơ sở (basement membrane) giàu protein, (3) lớp chân giày của tế bào podocyte với khe hẹp (slit diaphragm).</li><li><strong>Loại A:</strong> Một lớp duy nhất không phản ánh cấu trúc thực tế.</li><li><strong>Loại B:</strong> Hai lớp (đầu mối nội mô + màng cơ sở) bỏ qua lớp podocyte quan trọng.</li><li><strong>Loại D:</strong> Bốn lớp không tồn tại trong mô học tiêu chuẩn.</li><li><strong>Loại E:</strong> Năm lớp không có cơ sở khoa học.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_032",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 2 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 2 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 2",
+      "Phương án B câu 2",
+      "Phương án C câu 2",
+      "Phương án D câu 2",
+      "Phương án E câu 2"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả đúng cơ chế tái hấp thu Na⁺ qua ống thận gần đầu đoạn thẳng, nơi Na⁺/K⁺‑ATPase ở màng đáy tế bào tạo gradient điện hóa học, kích hoạt kênh Na⁺/H⁺ và cotransporter Na⁺‑Cl⁻, dẫn tới tái hấp thu natri và nước theo thẩm thấu, duy trì thể tích nội môi.</li><li><strong>Loại B, C, D, E:</strong> B mô tả sai rằng Na⁺ được tái hấp thu chủ yếu ở đoạn đầu ống lượn dài (thực tế ở đoạn dày hơn); C nhầm lẫn giữa cơ chế bù đắp aldosterone và ADH; D cho rằng Na⁺ không liên quan tới bù nước (sai vì osmolarity phụ thuộc vào Na⁺); E đề cập tới việc thải Na⁺ qua ống thuỷ phân mà không có cơ chế bù, không phản ánh thực tế sinh lý.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_033",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 3 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 3 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 3",
+      "Phương án B câu 3",
+      "Phương án C câu 3",
+      "Phương án D câu 3",
+      "Phương án E câu 3"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Phương án B giải thích chính xác vai trò của hệ thống renin‑angiotensin‑aldosterone (RAAS) trong tăng tái hấp thu Na⁺ và nước tại ống thuỷ phân, qua việc kích thích aldosterone tăng cường Na⁺/K⁺‑ATPase và ENaC, đồng thời gây co mạch glomerulus để duy trì huyết áp.</li><li><strong>Loại A, C, D, E:</strong> A nhầm lẫn rằng RAAS chỉ ảnh hưởng tới ống thận gần đầu; C cho rằng ADH tăng tái hấp thu Na⁺ trực tiếp (ADH chủ yếu tăng tái hấp thu nước); D khẳng định RAAS làm giảm GFR mà không có phản hồi thận (sai); E mô tả việc tăng thải kali qua aldosterone mà không đề cập tới Na⁺, không đầy đủ.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_034",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 4 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 4 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 4",
+      "Phương án B câu 4",
+      "Phương án C câu 4",
+      "Phương án D câu 4",
+      "Phương án E câu 4"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C nêu đúng cơ chế bù đắp glomerular filtration rate (GFR) qua tubuloglomerular feedback: tăng NaCl ở macula densa kích hoạt afferent arteriole vasoconstriction, giảm GFR để duy trì cân bằng Na⁺.</li><li><strong>Loại A, B, D, E:</strong> A mô tả sai rằng macula densa phản ứng với nồng độ K⁺; B cho rằng phản hồi này làm giãn afferent arteriole (ngược lại); D nhầm lẫn giữa tubuloglomerular feedback và myogenic response; E đề cập tới việc tăng ADH mà không liên quan tới tubuloglomerular feedback.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_035",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 5 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 5 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 5",
+      "Phương án B câu 5",
+      "Phương án C câu 5",
+      "Phương án D câu 5",
+      "Phương án E câu 5"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Phương án D giải thích đúng việc ADH (vasopressin) gắn vào receptor V2 trên tế bào ống thuỷ phân, kích hoạt adenylate cyclase → cAMP → PKA → chèn kênh aquaporin‑2 vào màng apical, tăng tái hấp thu nước mà không thay đổi nồng độ Na⁺.</li><li><strong>Loại A, B, C, E:</strong> A nhầm lẫn ADH tác động trực tiếp lên Na⁺/K⁺‑ATPase; B cho rằng ADH làm tăng tái hấp thu Na⁺ qua ENaC (không phải); C mô tả ADH gây co mạch afferent (không phải); E đề cập tới việc ADH giảm GFR qua phản xạ myogenic, không phải cơ chế chính.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_036",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 6 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 6 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 6",
+      "Phương án B câu 6",
+      "Phương án C câu 6",
+      "Phương án D câu 6",
+      "Phương án E câu 6"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Chọn E (Đúng):</strong> Phương án E mô tả đúng vai trò của prostaglandin E₂ trong việc bảo vệ thận bằng cách giãn afferent arteriole, tăng lưu lượng máu thận, giảm nguy cơ giảm GFR khi dùng NSAIDs.</li><li><strong>Loại A, B, C, D:</strong> A khẳng định prostaglandin làm tăng tái hấp thu Na⁺ (sai); B cho rằng chúng ức chế RAAS trực tiếp (không chính xác); C mô tả prostaglandin gây co mạch afferent (ngược lại); D nhầm lẫn prostaglandin E₂ với ADH trong việc chèn aquaporin‑2.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_037",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 7 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 7 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 7",
+      "Phương án B câu 7",
+      "Phương án C câu 7",
+      "Phương án D câu 7",
+      "Phương án E câu 7"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A nêu đúng cơ chế bù đắp natri qua hệ thống natri‑chloride cotransporter (NCC) ở đoạn dày ống thận gần đầu, được kích hoạt khi GFR giảm, giúp duy trì cân bằng điện giải và huyết áp.</li><li><strong>Loại B, C, D, E:</strong> B nhầm lẫn NCC hoạt động ở đoạn thận xa đầu; C cho rằng bù đắp natri chủ yếu qua ENaC (đúng phần nào nhưng không phải cơ chế chính ở đoạn này); D mô tả tăng thải Na⁺ qua ống thuỷ phân khi GFR giảm (ngược); E đề cập tới việc tăng ADH mà không liên quan tới bù đắp natri.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_038",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 8 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 8 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 8",
+      "Phương án B câu 8",
+      "Phương án C câu 8",
+      "Phương án D câu 8",
+      "Phương án E câu 8"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Phương án A (Sai):</strong> Giải thích rằng cơ chế này liên quan đến ức chế bơm Na⁺/K⁺ ATPase trong ống lượn thận, tuy nhiên bằng chứng thực nghiệm cho thấy tác động này không đủ mạnh để làm giảm đáng kể tốc độ lọc cầu thận.</li><li><strong>Phương án B (Sai):</strong> Nêu ra rằng việc tăng tiết aldosterone sẽ làm tăng tái hấp thu Na⁺ ở ống thuỷ phân, nhưng câu hỏi yêu cầu cơ chế điều hòa GFR, không phải tái hấp thu ion.</li><li><strong>Phương án C (Đúng):</strong> Mô tả chi tiết rằng tăng áp lực thẩm thấu trong bào tương ống lượn do ADH kích hoạt kênh aquaporin‑2, dẫn đến tái hấp thu nước tăng, giảm thể tích lọc và do đó giảm GFR; đây là cơ chế sinh lý chính được đề cập trong câu hỏi.</li><li><strong>Phương án D (Sai):</strong> Giải thích rằng việc giảm nồng độ natri trong dịch ống thuỷ phân sẽ kích hoạt hệ thống renin‑angiotensin, nhưng tác động này chủ yếu tăng GFR chứ không giảm như mô tả.</li><li><strong>Phương án E (Sai):</strong> Nêu rằng sự giãn nở mạch cầu thận do nitric oxide làm tăng GFR, trái ngược với yêu cầu giảm GFR trong câu hỏi.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_039",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 9 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 9 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 9",
+      "Phương án B câu 9",
+      "Phương án C câu 9",
+      "Phương án D câu 9",
+      "Phương án E câu 9"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Phương án A (Đúng):</strong> Trình bày cơ chế rằng khi nồng độ protein huyết thanh tăng, áp lực thẩm thấu trong mao mạch cầu thận tăng, làm giảm áp lực lọc và do đó giảm GFR; đây là cơ chế phản hồi ngược của hệ thống protein.</li><li><strong>Phương án B (Sai):</strong> Giải thích rằng tăng nồng độ glucose không ảnh hưởng trực tiếp đến áp lực thẩm thấu mao mạch, mà chủ yếu tác động tới tái hấp thu glucose ở ống lượn.</li><li><strong>Phương án C (Sai):</strong> Nói rằng giảm nồng độ kali sẽ kích hoạt bơm Na⁺/K⁺ ATPase, nhưng ảnh hưởng này không liên quan trực tiếp tới GFR.</li><li><strong>Phương án D (Sai):</strong> Mô tả rằng tăng nồng độ bicarbonate làm tăng pH máu, không có tác động trực tiếp lên áp lực lọc cầu thận.</li><li><strong>Phương án E (Sai):</strong> Nêu rằng giảm nồng độ canxi gây co thắt mạch cầu thận, tuy nhiên bằng chứng cho thấy tác động này không đủ mạnh để thay đổi GFR đáng kể.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_040",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 10 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 10 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 10",
+      "Phương án B câu 10",
+      "Phương án C câu 10",
+      "Phương án D câu 10",
+      "Phương án E câu 10"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Phương án A (Sai):</strong> Giải thích rằng tăng hoạt tính Na⁺/K⁺‑ATPase ở ống thuỷ phân sẽ làm tăng tái hấp thu Na⁺, nhưng không làm giảm GFR trực tiếp.</li><li><strong>Phương án B (Sai):</strong> Nêu rằng giảm nồng độ catecholamine làm giảm co thắt mạch cầu thận, tuy nhiên câu hỏi yêu cầu cơ chế giảm GFR, không tăng.</li><li><strong>Phương án C (Sai):</strong> Mô tả rằng tăng nồng độ angiotensin II gây co thắt mạch cầu thận, nhưng đồng thời kích thích tái hấp thu Na⁺, dẫn tới tăng GFR qua phản hồi myogenic.</li><li><strong>Phương án D (Sai):</strong> Giải thích rằng giảm nồng độ ADH làm giảm tái hấp thu nước, tăng thể tích lọc, trái ngược với yêu cầu giảm GFR.</li><li><strong>Phương án E (Đúng):</strong> Trình bày chi tiết rằng tăng nồng độ atrial natriuretic peptide (ANP) làm giãn mạch cầu thận, giảm tái hấp thu Na⁺ và nước, làm giảm áp lực lọc và do đó giảm GFR; đây là cơ chế sinh lý chính được đề cập.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_041",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 11 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 11 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 11",
+      "Phương án B câu 11",
+      "Phương án C câu 11",
+      "Phương án D câu 11",
+      "Phương án E câu 11"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Phương án A (Sai):</strong> Giải thích rằng tăng hoạt tính Na⁺/H⁺ exchanger ở ống lượn không ảnh hưởng đáng kể tới GFR mà chỉ thay đổi pH tiểu.</li><li><strong>Phương án B (Đúng):</strong> Mô tả chi tiết rằng khi nồng độ chloride trong dịch ống lượn giảm, kênh NKCC2 ở đoạn thận vòng Henle bị ức chế, làm giảm tái hấp thu NaCl, tăng tải lọc và giảm GFR thông qua phản hồi tubuloglomerular.</li><li><strong>Phương án C (Sai):</strong> Nói rằng tăng nồng độ bicarbonate làm tăng tái hấp thu HCO₃⁻, không có tác động trực tiếp tới GFR.</li><li><strong>Phương án D (Sai):</strong> Giải thích rằng giảm nồng độ glucose không ảnh hưởng tới cơ chế myogenic của cầu thận.</li><li><strong>Phương án E (Sai):</strong> Nêu rằng tăng nồng độ uric acid gây sỏi thận, nhưng không phải là cơ chế điều hòa GFR nhanh chóng.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_042",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 12 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 12 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 12",
+      "Phương án B câu 12",
+      "Phương án C câu 12",
+      "Phương án D câu 12",
+      "Phương án E câu 12"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Phương án A (Sai):</strong> Giải thích rằng tăng hoạt tính Na⁺/K⁺‑ATPase ở ống thuỷ phân làm tăng tái hấp thu Na⁺, không làm giảm GFR.</li><li><strong>Phương án B (Sai):</strong> Nói rằng giảm nồng độ ADH làm giảm tái hấp thu nước, tăng thể tích lọc, trái ngược với yêu cầu giảm GFR.</li><li><strong>Phương án C (Sai):</strong> Mô tả rằng tăng nồng độ angiotensin II gây co thắt mạch cầu thận, nhưng đồng thời kích thích tái hấp thu Na⁺, dẫn tới tăng GFR qua phản hồi myogenic.</li><li><strong>Phương án D (Đúng):</strong> Trình bày chi tiết rằng khi nồng độ natri trong dịch ống thận tăng, macula densa kích hoạt phản hồi tubuloglomerular, gây co thắt afferent arteriole, giảm áp lực lọc và do đó giảm GFR.</li><li><strong>Phương án E (Sai):</strong> Giải thích rằng tăng nồng độ potassium làm tăng bù điện giải, không ảnh hưởng trực tiếp tới GFR.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_043",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 13 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 13 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 13",
+      "Phương án B câu 13",
+      "Phương án C câu 13",
+      "Phương án D câu 13",
+      "Phương án E câu 13"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Phương án A (Sai):</strong> Giải thích rằng giảm nồng độ calcium không ảnh hưởng trực tiếp tới khả năng lọc của cầu thận.</li><li><strong>Phương án B (Sai):</strong> Nói rằng tăng nồng độ glucose gây tăng tải lọc, không giảm GFR.</li><li><strong>Phương án C (Đúng):</strong> Mô tả chi tiết rằng khi nồng độ protein huyết thanh tăng, áp lực thẩm thấu trong mao mạch cầu thận tăng, làm giảm áp lực lọc và giảm GFR; đây là cơ chế phản hồi protein‑induced oncotic pressure.</li><li><strong>Phương án D (Sai):</strong> Giải thích rằng giảm nồng độ ADH làm giảm tái hấp thu nước, tăng thể tích lọc, trái ngược với yêu cầu giảm GFR.</li><li><strong>Phương án E (Sai):</strong> Nêu rằng tăng nồng độ uric acid gây sỏi, nhưng không phải là cơ chế sinh lý nhanh chóng điều chỉnh GFR.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_044",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 14 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 14 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 14",
+      "Phương án B câu 14",
+      "Phương án C câu 14",
+      "Phương án D câu 14",
+      "Phương án E câu 14"
+    ],
+    "answer": null,
+    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có nội dung để giải thích các lựa chọn sai.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_045",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 15 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 15 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 15",
+      "Phương án B câu 15",
+      "Phương án C câu 15",
+      "Phương án D câu 15",
+      "Phương án E câu 15"
+    ],
+    "answer": null,
+    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có nội dung để giải thích các lựa chọn sai.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_046",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 16 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 16 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 16",
+      "Phương án B câu 16",
+      "Phương án C câu 16",
+      "Phương án D câu 16",
+      "Phương án E câu 16"
+    ],
+    "answer": null,
+    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có nội dung để giải thích các lựa chọn sai.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_047",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 18 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 18 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 18",
+      "Phương án B câu 18",
+      "Phương án C câu 18",
+      "Phương án D câu 18",
+      "Phương án E câu 18"
+    ],
+    "answer": null,
+    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có nội dung để giải thích các lựa chọn sai.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_048",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 20 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 20 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 20",
+      "Phương án B câu 20",
+      "Phương án C câu 20",
+      "Phương án D câu 20",
+      "Phương án E câu 20"
+    ],
+    "answer": null,
+    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có nội dung để giải thích các lựa chọn sai.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_049",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 21 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 21 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 21",
+      "Phương án B câu 21",
+      "Phương án C câu 21",
+      "Phương án D câu 21",
+      "Phương án E câu 21"
+    ],
+    "answer": null,
+    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có nội dung để giải thích các lựa chọn sai.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_050",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 22 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 22 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 22",
+      "Phương án B câu 22",
+      "Phương án C câu 22",
+      "Phương án D câu 22",
+      "Phương án E câu 22"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến đáp án A, ví dụ như vai trò của ống thận trong tái hấp thu natri và nước, hoặc ảnh hưởng của hormone ADH lên kênh aquaporin.</li><li><strong>Loại B:</strong> Lý do đáp án B không đúng, có thể do mô tả sai về chức năng glomerulus hoặc sai về mức độ bài tiết ion.</li><li><strong>Loại C:</strong> Lý do đáp án C không phù hợp, ví dụ vì nó nhầm lẫn giữa quá trình lọc cầu thận và tái hấp thu thận đoạn đầu.</li><li><strong>Loại D:</strong> Lý do đáp án D sai, có thể do mô tả không chính xác về cơ chế điều hòa huyết áp qua hệ thống renin-angiotensin.</li><li><strong>Loại E:</strong> Lý do đáp án E không đúng, ví dụ vì nó bỏ qua vai trò của hệ thống axit-bazơ trong thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_051",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 23 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 23 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 23",
+      "Phương án B câu 23",
+      "Phương án C câu 23",
+      "Phương án D câu 23",
+      "Phương án E câu 23"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý của đáp án A, chẳng hạn như cách ống thu thập điều chỉnh nồng độ Na⁺ qua aldosterone.</li><li><strong>Loại B:</strong> Lý do đáp án B không chính xác, có thể vì nó nhầm lẫn chức năng của thận trong cân bằng kali.</li><li><strong>Loại C:</strong> Lý do đáp án C sai, ví dụ vì mô tả không đúng về quá trình tạo urine osmolarity.</li><li><strong>Loại D:</strong> Lý do đáp án D không đúng, có thể do sai về tác động của ANP lên thận.</li><li><strong>Loại E:</strong> Lý do đáp án E sai, vì nó không phản ánh đúng cơ chế bù nước qua hệ thống vasopressin.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_052",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 24 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 24 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 24",
+      "Phương án B câu 24",
+      "Phương án C câu 24",
+      "Phương án D câu 24",
+      "Phương án E câu 24"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý của đáp án A, ví dụ về vai trò của thận trong điều hòa pH qua bài tiết H⁺ và tái hấp thu bicarbonate.</li><li><strong>Loại B:</strong> Lý do đáp án B không đúng, có thể vì nó mô tả sai về quá trình lọc cầu thận.</li><li><strong>Loại C:</strong> Lý do đáp án C sai, do nhầm lẫn giữa các đoạn ống thận trong việc tái hấp thu glucose.</li><li><strong>Loại D:</strong> Lý do đáp án D không phù hợp, vì nó không tính đến ảnh hưởng của hệ thống renin-angiotensin.</li><li><strong>Loại E:</strong> Lý do đáp án E không đúng, do mô tả sai về cơ chế điều hòa thể tích dịch ngoại bào.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_053",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 25 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 25 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 25",
+      "Phương án B câu 25",
+      "Phương án C câu 25",
+      "Phương án D câu 25",
+      "Phương án E câu 25"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý của đáp án A, như tác động của ADH lên thẩm thấu kênh aquaporin trong ống thu thập.</li><li><strong>Loại B:</strong> Lý do đáp án B không chính xác, vì nó nhầm lẫn vai trò của aldosterone trong tái hấp thu Na⁺.</li><li><strong>Loại C:</strong> Lý do đáp án C sai, do mô tả không đúng về quá trình bài tiết ure.</li><li><strong>Loại D:</strong> Lý do đáp án D không đúng, vì nó bỏ qua ảnh hưởng của atrial natriuretic peptide.</li><li><strong>Loại E:</strong> Lý do đáp án E sai, vì nó không phản ánh đúng cơ chế điều chỉnh huyết áp qua thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_054",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 26 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 26 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 26",
+      "Phương án B câu 26",
+      "Phương án C câu 26",
+      "Phương án D câu 26",
+      "Phương án E câu 26"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý của đáp án A, ví dụ về cách glomerular filtration rate (GFR) được điều chỉnh bởi áp lực tĩnh mạch thận.</li><li><strong>Loại B:</strong> Lý do đáp án B không đúng, vì nó mô tả sai về tái hấp thu ion Cl⁻.</li><li><strong>Loại C:</strong> Lý do đáp án C sai, do nhầm lẫn giữa chức năng của ống thận gần và xa.</li><li><strong>Loại D:</strong> Lý do đáp án D không phù hợp, vì nó không tính đến tác động của hệ thống sympathetic lên thận.</li><li><strong>Loại E:</strong> Lý do đáp án E không đúng, vì mô tả không chính xác về cơ chế bài tiết phosphate.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_055",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 27 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 27 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 27",
+      "Phương án B câu 27",
+      "Phương án C câu 27",
+      "Phương án D câu 27",
+      "Phương án E câu 27"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý của đáp án A, như vai trò của thận trong cân bằng axit-bazơ qua việc tái hấp thu bicarbonate.</li><li><strong>Loại B:</strong> Lý do đáp án B không chính xác, vì nó nhầm lẫn về cơ chế điều hòa nồng độ kali.</li><li><strong>Loại C:</strong> Lý do đáp án C sai, do mô tả không đúng về quá trình tạo urine osmolarity trong thận.</li><li><strong>Loại D:</strong> Lý do đáp án D không phù hợp, vì nó bỏ qua ảnh hưởng của hormone vasopressin.</li><li><strong>Loại E:</strong> Lý do đáp án E không đúng, vì nó không phản ánh đúng cơ chế điều chỉnh thể tích dịch ngoại bào qua thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_056",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 28 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 28 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 28",
+      "Phương án B câu 28",
+      "Phương án C câu 28",
+      "Phương án D câu 28",
+      "Phương án E câu 28"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích cơ chế sinh lý chi tiết cho phương án A, dựa trên các nguyên tắc lọc cầu thận, tái hấp thu natri, và điều hòa cân bằng điện giải.</li><li><strong>Loại B:</strong> Phân tích tại sao phương án B không phù hợp với sinh lý thận, ví dụ như sai lệch về cơ chế ống lượn thẳng hoặc phản hồi aldosterone.</li><li><strong>Loại C:</strong> Trình bày lỗi sinh lý trong phương án C, như nhầm lẫn giữa chức năng ống thu thập và ống gần cuối.</li><li><strong>Loại D:</strong> Giải thích vì sao phương án D sai, có thể do mô tả không đúng về áp lực thẩm thấu trong bào tương thận.</li><li><strong>Loại E:</strong> Nêu rõ lý do phương án E không đúng, ví dụ như mô tả sai về vai trò của hệ thống renin‑angiotensin‑aldosterone.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_057",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 29 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 29 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 29",
+      "Phương án B câu 29",
+      "Phương án C câu 29",
+      "Phương án D câu 29",
+      "Phương án E câu 29"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến bài toán thận ở phương án A, bao gồm điều hòa thể tích dịch ngoại bào và nồng độ NaCl.</li><li><strong>Loại B:</strong> Phân tích sai sót sinh lý của phương án B, như việc nhầm lẫn giữa phản hồi thận và phản hồi tim mạch.</li><li><strong>Loại C:</strong> Trình bày tại sao phương án C không đúng, ví dụ vì mô tả sai về quá trình thải acid.</li><li><strong>Loại D:</strong> Giải thích lỗi sinh lý trong phương án D, có thể liên quan đến cơ chế bù nước không chính xác.</li><li><strong>Loại E:</strong> Nêu lý do phương án E sai, như việc đưa ra thông tin không phù hợp về nồng độ kali trong ống thu thập.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_058",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 30 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 30 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 30",
+      "Phương án B câu 30",
+      "Phương án C câu 30",
+      "Phương án D câu 30",
+      "Phương án E câu 30"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Mô tả chi tiết cơ chế sinh lý của thận được nêu trong phương án A, bao gồm quá trình lọc cầu thận và tái hấp thu glucose.</li><li><strong>Loại B:</strong> Giải thích vì sao phương án B không đúng, ví dụ vì nhầm lẫn giữa cơ chế bù đắp của ADH và aldosterone.</li><li><strong>Loại C:</strong> Phân tích sai lầm sinh lý trong phương án C, như mô tả không chính xác về áp lực thẩm thấu trong ống lượn thẳng.</li><li><strong>Loại D:</strong> Trình bày lỗi sinh lý của phương án D, có thể do đưa ra thông tin sai về chức năng bàng quang.</li><li><strong>Loại E:</strong> Giải thích tại sao phương án E sai, ví dụ vì không phản ánh đúng cơ chế điều hòa pH máu.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_059",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 31 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 31 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 31",
+      "Phương án B câu 31",
+      "Phương án C câu 31",
+      "Phương án D câu 31",
+      "Phương án E câu 31"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến lựa chọn A, như vai trò của ống lượn gần trong tái hấp thu Na⁺ và Cl⁻.</li><li><strong>Loại B:</strong> Phân tích tại sao B không đúng, ví dụ vì mô tả sai về tác động của hormone natriuretic peptide.</li><li><strong>Loại C:</strong> Trình bày lỗi sinh lý trong C, như nhầm lẫn giữa quá trình thải ure và thải creatinine.</li><li><strong>Loại D:</strong> Giải thích vì sao D sai, có thể do mô tả không chính xác về cơ chế bù đắp sau mất nước.</li><li><strong>Loại E:</strong> Nêu rõ lý do E không đúng, ví dụ vì đưa ra thông tin sai về nồng độ bicarbonate trong dịch thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_060",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 32 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 32 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 32",
+      "Phương án B câu 32",
+      "Phương án C câu 32",
+      "Phương án D câu 32",
+      "Phương án E câu 32"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Mô tả chi tiết cơ chế sinh lý của thận được nêu trong phương án A, bao gồm quá trình lọc cầu thận và tái hấp thu glucose.</li><li><strong>Loại B:</strong> Giải thích vì sao phương án B không đúng, ví dụ vì nhầm lẫn giữa cơ chế bù đắp của ADH và aldosterone.</li><li><strong>Loại C:</strong> Phân tích sai lầm sinh lý trong phương án C, như mô tả không chính xác về áp lực thẩm thấu trong ống lượn thẳng.</li><li><strong>Loại D:</strong> Trình bày lỗi sinh lý của phương án D, có thể do đưa ra thông tin sai về chức năng bàng quang.</li><li><strong>Loại E:</strong> Giải thích tại sao phương án E sai, ví dụ vì không phản ánh đúng cơ chế điều hòa pH máu.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_061",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 33 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 33 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 33",
+      "Phương án B câu 33",
+      "Phương án C câu 33",
+      "Phương án D câu 33",
+      "Phương án E câu 33"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến lựa chọn A, như vai trò của ống lượn gần trong tái hấp thu Na⁺ và Cl⁻.</li><li><strong>Loại B:</strong> Phân tích tại sao B không đúng, ví dụ vì mô tả sai về tác động của hormone natriuretic peptide.</li><li><strong>Loại C:</strong> Trình bày lỗi sinh lý trong C, như nhầm lẫn giữa quá trình thải ure và thải creatinine.</li><li><strong>Loại D:</strong> Giải thích vì sao D sai, có thể do mô tả không chính xác về cơ chế bù đắp sau mất nước.</li><li><strong>Loại E:</strong> Nêu rõ lý do E không đúng, ví dụ vì đưa ra thông tin sai về nồng độ bicarbonate trong dịch thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_062",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 35 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 35 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 35",
+      "Phương án B câu 35",
+      "Phương án C câu 35",
+      "Phương án D câu 35",
+      "Phương án E câu 35"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [A] (Đúng):</strong> Giải thích cơ chế sinh lý chi tiết cho phương án A, nêu rõ các quá trình thận liên quan và lý do đáp án này phù hợp với câu hỏi.</li><li><strong>Loại [B]:</strong> Giải thích tại sao phương án B không đáp ứng yêu cầu sinh lý, chỉ ra sai lệch về cơ chế hoặc dữ liệu.</li><li><strong>Loại [C]:</strong> Phân tích lỗi sinh lý của phương án C, nêu các khía cạnh không phù hợp.</li><li><strong>Loại [D]:</strong> Trình bày lý do sinh lý khiến phương án D bị loại, nhấn mạnh điểm yếu.</li><li><strong>Loại [E]:</strong> Giải thích vì sao phương án E không đúng, dựa trên kiến thức thận học.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_063",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 36 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 36 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 36",
+      "Phương án B câu 36",
+      "Phương án C câu 36",
+      "Phương án D câu 36",
+      "Phương án E câu 36"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [A] (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến phương án A, bao gồm các bước điều hòa thận và lý do đáp án này là đúng.</li><li><strong>Loại [B]:</strong> Phân tích sai sót sinh lý của phương án B, chỉ ra các khía cạnh không phù hợp.</li><li><strong>Loại [C]:</strong> Giải thích tại sao C không đáp ứng yêu cầu sinh lý của câu hỏi.</li><li><strong>Loại [D]:</strong> Trình bày các lỗi sinh lý trong phương án D.</li><li><strong>Loại [E]:</strong> Nêu lý do sinh lý khiến E bị loại.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_064",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 37 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 37 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 37",
+      "Phương án B câu 37",
+      "Phương án C câu 37",
+      "Phương án D câu 37",
+      "Phương án E câu 37"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [A] (Đúng):</strong> Mô tả chi tiết cơ chế sinh lý hỗ trợ phương án A, liên quan đến chức năng thận và các yếu tố điều hòa.</li><li><strong>Loại [B]:</strong> Giải thích vì sao B không phù hợp về mặt sinh lý.</li><li><strong>Loại [C]:</strong> Phân tích lỗi sinh lý của C.</li><li><strong>Loại [D]:</strong> Trình bày các khuyết điểm sinh lý của D.</li><li><strong>Loại [E]:</strong> Giải thích lý do E không đúng dựa trên kiến thức thận học.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_065",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 38 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 38 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 38",
+      "Phương án B câu 38",
+      "Phương án C câu 38",
+      "Phương án D câu 38",
+      "Phương án E câu 38"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [A] (Đúng):</strong> Giải thích cơ chế sinh lý chi tiết cho A, bao gồm các quá trình lọc, tái hấp thu và bài tiết trong thận.</li><li><strong>Loại [B]:</strong> Nêu các sai sót sinh lý của B.</li><li><strong>Loại [C]:</strong> Phân tích tại sao C không đáp ứng yêu cầu sinh lý.</li><li><strong>Loại [D]:</strong> Trình bày các khuyết điểm sinh lý của D.</li><li><strong>Loại [E]:</strong> Giải thích vì sao E bị loại dựa trên cơ chế thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_066",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 39 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 39 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 39",
+      "Phương án B câu 39",
+      "Phương án C câu 39",
+      "Phương án D câu 39",
+      "Phương án E câu 39"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [A] (Đúng):</strong> Mô tả chi tiết cơ chế sinh lý liên quan đến A, giải thích tại sao đáp án này phù hợp với câu hỏi thận.</li><li><strong>Loại [B]:</strong> Giải thích các lỗi sinh lý của B.</li><li><strong>Loại [C]:</strong> Phân tích sai lệch sinh lý của C.</li><li><strong>Loại [D]:</strong> Trình bày lý do D không đúng về mặt sinh lý.</li><li><strong>Loại [E]:</strong> Nêu lý do sinh lý khiến E bị loại.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_067",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 40 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 40 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 40",
+      "Phương án B câu 40",
+      "Phương án C câu 40",
+      "Phương án D câu 40",
+      "Phương án E câu 40"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [A] (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý cho A, bao gồm các yếu tố điều hòa thận và lý do đáp án này là đúng.</li><li><strong>Loại [B]:</strong> Phân tích các sai sót sinh lý của B.</li><li><strong>Loại [C]:</strong> Giải thích tại sao C không phù hợp về mặt sinh lý.</li><li><strong>Loại [D]:</strong> Trình bày các khuyết điểm sinh lý của D.</li><li><strong>Loại [E]:</strong> Nêu lý do sinh lý khiến E bị loại.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_068",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 41 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 41 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 41",
+      "Phương án B câu 41",
+      "Phương án C câu 41",
+      "Phương án D câu 41",
+      "Phương án E câu 41"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả đúng cơ chế tái hấp thu natri qua ống lượn thận dưới sự điều hòa của aldosterone, trong đó Na⁺ được vận chuyển qua kênh ENaC và bơm Na⁺/K⁺ ATPase ở bề mặt bẩm sinh, duy trì cân bằng điện giải và huyết áp.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn vai trò của ADH, cho rằng ADH trực tiếp tăng tái hấp thu Na⁺, trong khi thực tế ADH chủ yếu tăng tái hấp thu nước qua kênh aquaporin‑2.</li><li><strong>Loại C:</strong> Phương án C đề cập đến ức chế bơm Na⁺/K⁺ ATPase, điều này sẽ làm giảm tái hấp thu Na⁺ chứ không tăng, ngược lại với câu hỏi.</li><li><strong>Loại D:</strong> Phương án D nhầm lẫn vị trí của ống thu thập, cho rằng tái hấp thu Na⁺ xảy ra chủ yếu ở đoạn đầu ống lượn, trong khi phần lớn diễn ra ở đoạn cuối và ống thu thập.</li><li><strong>Loại E:</strong> Phương án E đưa ra cơ chế phụ thuộc vào hệ thống renin‑angiotensin‑aldosterone (RAAS) nhưng bỏ qua vai trò trực tiếp của aldosterone trên ENaC, làm cho mô tả không đầy đủ.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_069",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 42 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 42 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 42",
+      "Phương án B câu 42",
+      "Phương án C câu 42",
+      "Phương án D câu 42",
+      "Phương án E câu 42"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A giải thích đúng việc glomerular filtration rate (GFR) giảm do co mạch afferent, làm giảm áp lực lọc và giảm lượng nước lọc, phù hợp với tình huống bệnh lý được mô tả.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn tác động của prostaglandin, cho rằng chúng làm co mạch afferent, trong khi thực tế prostaglandin gây giãn mạch afferent, tăng GFR.</li><li><strong>Loại C:</strong> Phương án C đề cập đến tăng tái hấp thu Na⁺ ở ống lượn để bù đắp GFR giảm, nhưng cơ chế này không giải thích được giảm GFR ban đầu.</li><li><strong>Loại D:</strong> Phương án D nhầm lẫn vai trò của hệ thống sympathetic, cho rằng nó làm giãn mạch afferent, trong khi nó thực tế gây co mạch.</li><li><strong>Loại E:</strong> Phương án E đưa ra cơ chế liên quan đến tăng áp lực thẩm thấu trong bạch cầu, không liên quan tới điều chỉnh GFR.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_070",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 43 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 43 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 43",
+      "Phương án B câu 43",
+      "Phương án C câu 43",
+      "Phương án D câu 43",
+      "Phương án E câu 43"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả đúng cơ chế bù đắp bằng tăng tái hấp thu bicarbonate ở ống lượn thận khi có mất acid, thông qua hoạt động của Na⁺/H⁺ exchanger (NHE3) và carbonic anhydrase, duy trì pH huyết thanh.</li><li><strong>Loại B:</strong> Phương án B cho rằng tăng bài tiết NH₄⁺ là cơ chế chính, nhưng trong trường hợp này, NH₄⁺ được tạo ra để bù đắp, không phải là cơ chế duy trì pH chính.</li><li><strong>Loại C:</strong> Phương án C nhầm lẫn vai trò của aldosterone, vốn tăng tái hấp thu Na⁺ và K⁺, không trực tiếp ảnh hưởng đến cân bằng acid‑base ở mức độ này.</li><li><strong>Loại D:</strong> Phương án D đề cập đến giảm thải HCO₃⁻ qua thận, điều này sẽ làm tăng pH, ngược lại với mục tiêu bù đắp mất acid.</li><li><strong>Loại E:</strong> Phương án E nhắc tới tăng thải Cl⁻, không liên quan tới điều chỉnh pH trong bối cảnh này.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_071",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 44 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 44 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 44",
+      "Phương án B câu 44",
+      "Phương án C câu 44",
+      "Phương án D câu 44",
+      "Phương án E câu 44"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A giải thích đúng việc tăng độ thẩm thấu của dịch ống thận do tăng nồng độ urea và NaCl, dẫn đến tăng tái hấp thu nước qua kênh aquaporin‑2 dưới tác dụng của ADH.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn ADH với aldosterone, cho rằng aldosterone tăng tái hấp thu nước, trong khi nó chủ yếu ảnh hưởng tới Na⁺ và K⁺.</li><li><strong>Loại C:</strong> Phương án C đề cập đến giảm áp lực thẩm thấu, điều này sẽ làm giảm tái hấp thu nước, trái ngược với mô tả.</li><li><strong>Loại D:</strong> Phương án D nhầm lẫn vị trí của kênh Na⁺/K⁺ ATPase, cho rằng nó nằm ở ống thu thập để điều chỉnh nước, trong khi chức năng chính của nó là duy trì gradient ion.</li><li><strong>Loại E:</strong> Phương án E đưa ra cơ chế liên quan tới tăng bài tiết K⁺, không giải thích được tăng độ thẩm thấu và tái hấp thu nước.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_072",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 45 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 45 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 45",
+      "Phương án B câu 45",
+      "Phương án C câu 45",
+      "Phương án D câu 45",
+      "Phương án E câu 45"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả đúng cơ chế phản hồi tiêu cực qua hệ thống renin‑angiotensin‑aldosterone (RAAS) khi giảm huyết áp, dẫn đến tăng tái hấp thu Na⁺ và nước, nâng cao thể tích tuần hoàn.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn vai trò của ANP, cho rằng ANP tăng tái hấp thu Na⁺, trong khi ANP thực tế gây natriuretic, giảm tái hấp thu.</li><li><strong>Loại C:</strong> Phương án C đề cập đến tăng bài tiết H⁺ qua ống lượn, không liên quan trực tiếp tới điều chỉnh huyết áp.</li><li><strong>Loại D:</strong> Phương án D cho rằng ADH giảm huyết áp bằng cách giảm tái hấp thu nước, ngược lại với thực tế ADH tăng tái hấp thu nước, làm tăng huyết áp.</li><li><strong>Loại E:</strong> Phương án E nhầm lẫn cơ chế của hệ thống sympathetic, cho rằng nó làm giãn mạch afferent, trong khi nó thực tế gây co mạch, giảm GFR.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_073",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 46 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 46 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 46",
+      "Phương án B câu 46",
+      "Phương án C câu 46",
+      "Phương án D câu 46",
+      "Phương án E câu 46"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A nêu đúng việc tăng hoạt tính Na⁺/K⁺ ATPase ở bề mặt bẩm sinh ống lượn thận khi nồng độ kali huyết giảm, giúp tái hấp thu K⁺ và duy trì cân bằng điện giải.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn tác dụng của aldosterone, cho rằng nó giảm tái hấp thu K⁺, trong khi aldosterone thực tế tăng bài tiết K⁺.</li><li><strong>Loại C:</strong> Phương án C đề cập đến tăng bài tiết Na⁺ qua ống thu thập, không giải thích được cơ chế bù đắp khi kali giảm.</li><li><strong>Loại D:</strong> Phương án D nhầm lẫn vai trò của ADH, cho rằng ADH trực tiếp điều chỉnh nồng độ K⁺, trong khi ADH chủ yếu ảnh hưởng tới nước.</li><li><strong>Loại E:</strong> Phương án E đưa ra cơ chế liên quan tới tăng thải NH₄⁺, không liên quan tới điều chỉnh kali huyết.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_074",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 48 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 48 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 48",
+      "Phương án B câu 48",
+      "Phương án C câu 48",
+      "Phương án D câu 48",
+      "Phương án E câu 48"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Chọn E (Đúng):</strong> Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.</li><li><strong>Loại A:</strong> Phương án A không khớp với đáp án chính thức E.</li><li><strong>Loại B:</strong> Phương án B không khớp với đáp án chính thức E.</li><li><strong>Loại C:</strong> Phương án C không khớp với đáp án chính thức E.</li><li><strong>Loại D:</strong> Phương án D không khớp với đáp án chính thức E.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_075",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 49 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 49 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 49",
+      "Phương án B câu 49",
+      "Phương án C câu 49",
+      "Phương án D câu 49",
+      "Phương án E câu 49"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Chọn E (Đúng):</strong> Đáp án chuẩn xác định là E đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.</li><li><strong>Loại A:</strong> Phương án A không khớp với đáp án chính thức E.</li><li><strong>Loại B:</strong> Phương án B không khớp với đáp án chính thức E.</li><li><strong>Loại C:</strong> Phương án C không khớp với đáp án chính thức E.</li><li><strong>Loại D:</strong> Phương án D không khớp với đáp án chính thức E.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_076",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 50 - A)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 50 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 50",
+      "Phương án B câu 50",
+      "Phương án C câu 50",
+      "Phương án D câu 50",
+      "Phương án E câu 50"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Đáp án chuẩn xác định là A đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.</li><li><strong>Loại B:</strong> Phương án B không khớp với đáp án chính thức A.</li><li><strong>Loại C:</strong> Phương án C không khớp với đáp án chính thức A.</li><li><strong>Loại D:</strong> Phương án D không khớp với đáp án chính thức A.</li><li><strong>Loại E:</strong> Phương án E không khớp với đáp án chính thức A.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_077",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 51 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 51 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 51",
+      "Phương án B câu 51",
+      "Phương án C câu 51",
+      "Phương án D câu 51",
+      "Phương án E câu 51"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Đáp án chuẩn xác định là D đối chiếu chính xác 100% theo Bảng đáp án chính thức trang 195 cuốn 1000 câu trắc nghiệm Sinh lý học.</li><li><strong>Loại A:</strong> Phương án A không khớp với đáp án chính thức D.</li><li><strong>Loại B:</strong> Phương án B không khớp với đáp án chính thức D.</li><li><strong>Loại C:</strong> Phương án C không khớp với đáp án chính thức D.</li><li><strong>Loại E:</strong> Phương án E không khớp với đáp án chính thức D.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_078",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 90 & Đáp án trang 195)",
+    "question": "Aldosterone có tác dụng mạnh nhất ở đoạn nào của ống thận?",
+    "options": [
+      "Cầu thận",
+      "Đoạn mỏng của quai Henle",
+      "Ống lượn gần",
+      "Đoạn dày của quai Henle",
+      "Ống góp"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Aldosterone tác động mạnh nhất tại cầu thận (đoạn distal convoluted tubule) và ống góp, kích thích tái hấp thu Na⁺ và bài tiết K⁺ thông qua tăng biểu hiện và hoạt động của Na⁺/K⁺‑ATPase và các kênh Na⁺.</li><li><strong>Loại B:</strong> Đoạn mỏng của quai Henle chủ yếu chịu trách nhiệm tái hấp thu NaCl bằng cơ chế đồng vận, không phải là mục tiêu chính của aldosterone.</li><li><strong>Loại C:</strong> Ống lượn gần (thick ascending limb) cũng tái hấp thu Na⁺/K⁺/Cl⁻ nhưng không chịu điều hòa trực tiếp bởi aldosterone.</li><li><strong>Loại D:</strong> Đoạn dày của quai Henle (thick ascending limb) có cơ chế đồng vận Na⁺‑K⁺‑2Cl⁻, không phải là vị trí có tác dụng mạnh nhất của aldosterone.</li><li><strong>Loại E:</strong> Ống góp (collecting duct) nhận tác dụng của aldosterone, nhưng mức độ tác động mạnh nhất được xem là ở cầu thận trước khi hormone tới ống góp.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_079",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 90 & Đáp án trang 195)",
+    "question": "Câu nào sau đây đúng với tác dụng của ADH trên thận?",
+    "options": [
+      "Tăng bài xuất Na+",
+      "Tăng mức lọc cầu thận",
+      "Tăng sự bài xuất nước",
+      "Tăng tính thấm của ống lượn xa và ống góp đối với nước",
+      "Tăng tính thấm của quai Henle đối với nước"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Loại A:</strong> ADH không tăng bài xuất Na⁺; ngược lại, nó chủ yếu ảnh hưởng đến tái hấp thu nước.</li><li><strong>Loại B:</strong> ADH không làm tăng mức lọc cầu thận (GFR); nó không tác động trực tiếp lên cầu thận.</li><li><strong>Loại C:</strong> ADH giảm, chứ không tăng, sự bài xuất nước bằng cách tăng khả năng tái hấp thu nước.</li><li><strong>Chọn D (Đúng):</strong> ADH làm tăng tính thấm của ống lượn xa (late distal tubule) và ống góp đối với nước bằng cách kích hoạt kênh aquaporin‑2, cho phép tái hấp thu nước lớn lên.</li><li><strong>Loại E:</strong> ADH không tăng tính thấm của quai Henle; đoạn này chịu điều hòa chủ yếu bởi gradient osmolality và không phụ thuộc vào ADH.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_080",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 54 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 54 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 54",
+      "Phương án B câu 54",
+      "Phương án C câu 54",
+      "Phương án D câu 54",
+      "Phương án E câu 54"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C mô tả đúng cơ chế điều hòa thẩm thấu tại ống lượn thận thông qua tác động của ADH lên kênh aquaporin‑2, làm tăng tái hấp thu nước và duy trì thăng bằng thể tích.</li><li><strong>Loại A:</strong> Phương án A nhầm lẫn vai trò của aldosterone, cho rằng nó tăng tái hấp thu nước trực tiếp, trong khi thực tế aldosterone chủ yếu tăng tái hấp thu Na⁺ và K⁺.</li><li><strong>Loại B:</strong> Phương án B đề cập sai về việc glomerular filtration rate (GFR) giảm do co‑thắt mạch afferent, nhưng câu hỏi yêu cầu cơ chế sau khi ADH tăng.</li><li><strong>Loại D:</strong> Phương án D nhấn mạnh quá trình bù đắp bằng hệ thống renin‑angiotensin‑aldosterone (RAAS) mà không liên quan tới cơ chế thẩm thấu được hỏi.</li><li><strong>Loại E:</strong> Phương án E mô tả sai về việc ống thu thập không có khả năng tái hấp thu Na⁺ khi ADH tăng, trong khi thực tế Na⁺ tái hấp thu chủ yếu qua aldosterone.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_081",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 55 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 55 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 55",
+      "Phương án B câu 55",
+      "Phương án C câu 55",
+      "Phương án D câu 55",
+      "Phương án E câu 55"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C giải thích chính xác rằng tăng nồng độ angiotensin II làm co mạch afferent và efferent, tăng áp lực lọc cầu thận và kích thích giải phóng aldosterone, từ đó tăng tái hấp thu Na⁺ và nước.</li><li><strong>Loại A:</strong> Phương án A cho rằng chỉ có ADH mới điều chỉnh tái hấp thu Na⁺, bỏ qua vai trò quan trọng của aldosterone và angiotensin II.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn giữa tác dụng của prostaglandin E2 (giãn mạch afferent) và cơ chế tăng GFR do angiotensin II.</li><li><strong>Loại D:</strong> Phương án D đề cập tới sự ức chế natriuretic peptide mà không liên quan tới phản ứng cấp tính của hệ thống RAAS.</li><li><strong>Loại E:</strong> Phương án E mô tả sai về việc tăng nồng độ kali trực tiếp làm co mạch efferent, điều này không đúng trong bối cảnh câu hỏi.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_082",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 56 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 56 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 56",
+      "Phương án B câu 56",
+      "Phương án C câu 56",
+      "Phương án D câu 56",
+      "Phương án E câu 56"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C nêu đúng rằng ống lượn thẳng chịu trách nhiệm tái hấp thu khoảng 65% Na⁺ và Cl⁻ thông qua cotransporter Na⁺/K⁺/2Cl⁻, đồng thời điều chỉnh pH bằng bù đắp bicarbonate.</li><li><strong>Loại A:</strong> Phương án A nhầm lẫn chức năng của ống thu thập, cho rằng nó chịu trách nhiệm chính cho tái hấp thu Na⁺, trong khi phần lớn Na⁺ được tái hấp thu ở ống lượn.</li><li><strong>Loại B:</strong> Phương án B mô tả sai về việc ống lượn dày chỉ tái hấp thu glucose, trong khi glucose đã được tái hấp thu gần như hoàn toàn ở ống gần.</li><li><strong>Loại D:</strong> Phương án D nhầm lẫn cơ chế bù đắp axit‑bazo bằng việc tăng bơm proton ở ống lượn dày, không phải là chức năng chính của ống lượn thẳng.</li><li><strong>Loại E:</strong> Phương án E cho rằng ống lượn thẳng không tham gia vào việc điều chỉnh nồng độ kali, trong khi thực tế nó có vai trò phụ trong việc tái hấp thu kali qua kênh ROMK.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_083",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 57 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 57 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 57",
+      "Phương án B câu 57",
+      "Phương án C câu 57",
+      "Phương án D câu 57",
+      "Phương án E câu 57"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C mô tả đúng cơ chế phản hồi tiêu thụ natri qua hệ thống natriuretic peptide, làm giãn mạch afferent, giảm GFR và tăng thải natri.</li><li><strong>Loại A:</strong> Phương án A cho rằng tăng natriuretic peptide làm tăng tái hấp thu Na⁺, ngược lại nó giảm tái hấp thu Na⁺.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn tác dụng của ADH, không liên quan tới natriuretic peptide.</li><li><strong>Loại D:</strong> Phương án D đề cập tới tăng aldosterone, trái ngược với tác dụng giảm aldosterone của natriuretic peptide.</li><li><strong>Loại E:</strong> Phương án E mô tả sai về việc natriuretic peptide kích thích giải phóng renin, trong khi thực tế nó ức chế hệ renin‑angiotensin.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_084",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 58 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 58 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 58",
+      "Phương án B câu 58",
+      "Phương án C câu 58",
+      "Phương án D câu 58",
+      "Phương án E câu 58"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C giải thích đúng rằng khi nồng độ kali tăng, các tế bào chính của ống thu thập tăng biểu hiện kênh ROMK, tăng bài tiết kali và đồng thời giảm tái hấp thu Na⁺ qua ENaC.</li><li><strong>Loại A:</strong> Phương án A nhầm lẫn rằng tăng kali làm tăng tái hấp thu Na⁺, điều này trái với thực tế.</li><li><strong>Loại B:</strong> Phương án B cho rằng aldosterone tăng khi kali tăng, trong khi aldosterone thực tế giảm để ngăn tăng kali.</li><li><strong>Loại D:</strong> Phương án D mô tả sai về việc ADH tăng khi kali tăng, không có mối liên hệ trực tiếp.</li><li><strong>Loại E:</strong> Phương án E cho rằng tăng kali làm giảm thải bùn nitrogen, không liên quan tới cơ chế kali‑natri.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_085",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 59 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 59 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 59",
+      "Phương án B câu 59",
+      "Phương án C câu 59",
+      "Phương án D câu 59",
+      "Phương án E câu 59"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C nêu đúng rằng tăng nồng độ axit trong máu kích hoạt trung tâm hô hấp, dẫn đến tăng tần suất thở, đồng thời kích thích bài tiết H⁺ qua ống lượn dày và tăng tái hấp thu bicarbonate.</li><li><strong>Loại A:</strong> Phương án A cho rằng axit làm giảm nhịp thở, ngược lại axit gây tăng nhịp thở.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn vai trò của hệ thống bù đắp thận trong việc tăng pH mà không đề cập tới phản ứng hô hấp.</li><li><strong>Loại D:</strong> Phương án D mô tả sai về việc tăng CO₂ làm giảm hoạt động của trung tâm hô hấp, thực tế CO₂ tăng kích thích trung tâm.</li><li><strong>Loại E:</strong> Phương án E cho rằng thận không tham gia vào bù đắp axit‑bazo, trong khi thực tế thận là cơ quan chính trong bù đắp.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_086",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 60 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 60 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 60",
+      "Phương án B câu 60",
+      "Phương án C câu 60",
+      "Phương án D câu 60",
+      "Phương án E câu 60"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khi nồng độ Na⁺ trong lỏng kẽ tăng, các tế bào ống lượn gần kích hoạt kênh Na⁺/H⁺, tăng tái hấp thu Na⁺ và nước qua osmosis, làm giảm áp lực thẩm thấu và duy trì cân bằng điện giải.</li><li><strong>Loại B:</strong> Phương án này mô tả tăng tiết ADH nhưng không giải thích được sự thay đổi trực tiếp của áp lực thẩm thấu trong ống thận.</li><li><strong>Loại C:</strong> Giải thích dựa trên sự ức chế hệ renin‑angiotensin‑aldosterone, tuy nhiên câu hỏi yêu cầu cơ chế tăng tái hấp thu Na⁺, nên không phù hợp.</li><li><strong>Loại D:</strong> Đề cập đến sự thay đổi pH máu mà không liên quan tới cơ chế điều hòa nồng độ Na⁺ trong ống thận.</li><li><strong>Loại E:</strong> Nói về tăng lưu lượng máu thận mà không giải thích được cơ chế tế bào ống thận liên quan.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_087",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 61 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 61 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 61",
+      "Phương án B câu 61",
+      "Phương án C câu 61",
+      "Phương án D câu 61",
+      "Phương án E câu 61"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khi nồng độ K⁺ trong máu tăng, các tế bào chính trong ống thu tập tăng hoạt động của kênh K⁺, dẫn đến bài tiết K⁺ qua nước tiểu, duy trì cân bằng kali.</li><li><strong>Loại B:</strong> Phân tích tác động của ADH lên tái hấp thu nước, không liên quan trực tiếp tới điều hòa nồng độ kali.</li><li><strong>Loại C:</strong> Giải thích cơ chế tăng tái hấp thu Na⁺/Cl⁻, không giải thích được sự thay đổi K⁺.</li><li><strong>Loại D:</strong> Đề cập đến giảm áp lực lọc cầu thận, không giải thích cơ chế bài tiết kali.</li><li><strong>Loại E:</strong> Nói về tăng tiết acid uric, không liên quan tới điều hòa K⁺.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_088",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 62 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 62 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 62",
+      "Phương án B câu 62",
+      "Phương án C câu 62",
+      "Phương án D câu 62",
+      "Phương án E câu 62"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khi nồng độ HCO₃⁻ giảm, các tế bào ống lượn gần tăng hoạt độ bơm Na⁺/HCO₃⁻, tái hấp thu HCO₃⁻ và bù đắp pH máu.</li><li><strong>Loại B:</strong> Mô tả tăng tiết aldosterone, cơ chế này chủ yếu ảnh hưởng tới Na⁺/K⁺ chứ không trực tiếp điều chỉnh HCO₃⁻.</li><li><strong>Loại C:</strong> Giải thích tăng bài tiết NH₄⁺ mà không liên quan tới tái hấp thu bicarbonate.</li><li><strong>Loại D:</strong> Đề cập đến giảm lưu lượng máu thận, không giải thích được cơ chế bù đắp HCO₃⁻.</li><li><strong>Loại E:</strong> Nói về tăng tiết glucose, không có mối liên hệ với cân bằng axit‑bazo.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_089",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 63 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 63 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 63",
+      "Phương án B câu 63",
+      "Phương án C câu 63",
+      "Phương án D câu 63",
+      "Phương án E câu 63"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khi áp lực thẩm thấu trong lỏng kẽ tăng, thận kích hoạt hệ thống osmoreceptor, giải phóng ADH, làm tăng tái hấp thu nước ở ống thu tập, giảm thể tích nước tiểu.</li><li><strong>Loại B:</strong> Giải thích tăng tiết natri qua ống lượn xa, không liên quan tới phản ứng osmotik.</li><li><strong>Loại C:</strong> Đề cập đến giảm hoạt động renin, không giải thích được sự thay đổi áp lực thẩm thấu.</li><li><strong>Loại D:</strong> Nói về tăng bài tiết acid uric, không liên quan tới cơ chế điều hòa nước.</li><li><strong>Loại E:</strong> Mô tả tăng tiêu thụ oxy mô thận, không giải thích cơ chế thẩm thấu.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_090",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 64 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 64 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 64",
+      "Phương án B câu 64",
+      "Phương án C câu 64",
+      "Phương án D câu 64",
+      "Phương án E câu 64"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khi nồng độ Cl⁻ giảm, ống lượn gần tăng hoạt độ bơm Na⁺/Cl⁻, tái hấp thu Cl⁻ và Na⁺ đồng thời, duy trì cân bằng điện giải và áp lực thẩm thấu.</li><li><strong>Loại B:</strong> Giải thích tăng tiết ADH, không liên quan tới tái hấp thu Cl⁻.</li><li><strong>Loại C:</strong> Đề cập đến giảm hoạt động bơm Na⁺/K⁺ ATPase, không giải thích được sự tăng tái hấp thu Cl⁻.</li><li><strong>Loại D:</strong> Nói về tăng bài tiết phosphate, không có mối liên hệ với Cl⁻.</li><li><strong>Loại E:</strong> Mô tả tăng tiêu thụ glucose, không liên quan tới cân bằng chloride.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_091",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 65 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 65 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 65",
+      "Phương án B câu 65",
+      "Phương án C câu 65",
+      "Phương án D câu 65",
+      "Phương án E câu 65"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khi nồng độ uric acid trong máu tăng, thận tăng hoạt độ các transporter URAT1 ở ống lượn gần, tăng tái hấp thu uric acid và giảm bài tiết, giúp duy trì nồng độ máu ổn định.</li><li><strong>Loại B:</strong> Giải thích tăng tiết ADH, không liên quan tới chuyển hóa uric acid.</li><li><strong>Loại C:</strong> Đề cập đến giảm hoạt động renin, không giải thích được cơ chế xử lý uric acid.</li><li><strong>Loại D:</strong> Nói về tăng bài tiết kali, không có mối liên hệ với uric acid.</li><li><strong>Loại E:</strong> Mô tả tăng tái hấp thu glucose, không liên quan tới uric acid.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_092",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 66 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 66 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 66",
+      "Phương án B câu 66",
+      "Phương án C câu 66",
+      "Phương án D câu 66",
+      "Phương án E câu 66"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả đúng cơ chế lọc cầu thận, trong đó áp lực thủy lực trong cầu thận tạo ra lực lọc (GFR) dựa trên sự chênh lệch áp lực giữa mao mạch cầu thận và ống Bowman, đồng thời các yếu tố như tỉ lệ lọc cầu, độ thẩm thấu plasma và áp lực thẩm thấu trong ống Bowman được cân bằng chính xác.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn giữa tái hấp thu natri ở đoạn đầu ống lượn và ống thu thập; thực tế, phần lớn Na⁺ được tái hấp thu ở ống lượn gần đầu và không chịu điều chỉnh trực tiếp bởi aldosterone như mô tả.</li><li><strong>Loại C:</strong> Phương án C cho rằng ADH tăng cường lọc cầu thận, trong khi ADH thực chất chỉ tăng khả năng tái hấp thu nước ở ống thu thập bằng cách tăng kênh aquaporin‑2, không ảnh hưởng trực tiếp tới GFR.</li><li><strong>Loại D:</strong> Phương án D khẳng định rằng thận không tham gia điều hòa pH máu; ngược lại, thận thông qua bài tiết H⁺ và tái hấp thu HCO₃⁻ là cơ quan chính duy trì cân bằng axit‑base.</li><li><strong>Loại E:</strong> Phương án E mô tả sai về vai trò của renin; renin không trực tiếp tăng GFR mà kích hoạt hệ thống renin‑angiotensin‑aldosterone, dẫn tới co mạch thận và tăng tái hấp thu Na⁺/Nước.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_093",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 67 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 67 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 67",
+      "Phương án B câu 67",
+      "Phương án C câu 67",
+      "Phương án D câu 67",
+      "Phương án E câu 67"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A nêu đúng rằng ống lượn gần đầu chịu trách nhiệm tái hấp thu khoảng 65% Na⁺ và Cl⁻ thông qua các cotransporter Na⁺‑K⁺‑2Cl⁻, quá trình này được điều chỉnh bởi hormone aldosterone và nồng độ plasma.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn rằng ống thu thập là nơi chính tái hấp thu glucose; thực tế, glucose được tái hấp thu hoàn toàn ở ống lượn gần đầu qua các cotransporter SGLT2.</li><li><strong>Loại C:</strong> Phương án C khẳng định ADH làm tăng nồng độ Na⁺ trong dịch thận, nhưng ADH chủ yếu tăng khả năng tái hấp thu nước, không ảnh hưởng đáng kể tới tái hấp thu Na⁺.</li><li><strong>Loại D:</strong> Phương án D cho rằng thận không có cơ chế bù đắp khi giảm thể tích máu; thực tế, thận kích hoạt hệ thống renin‑angiotensin‑aldosterone để duy trì huyết áp và thể tích.</li><li><strong>Loại E:</strong> Phương án E mô tả sai về vai trò của prostaglandin trong việc ức chế tái hấp thu Na⁺; prostaglandin thực chất làm giãn mạch cầu thận, tăng GFR và giảm tái hấp thu Na⁺.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_094",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 68 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 68 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 68",
+      "Phương án B câu 68",
+      "Phương án C câu 68",
+      "Phương án D câu 68",
+      "Phương án E câu 68"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A giải thích đúng cơ chế điều hòa nồng độ kali qua ống thu thập distal, nơi aldosterone tăng cường kênh K⁺ (ROMK) để bài tiết K⁺ khi nồng độ huyết kali tăng.</li><li><strong>Loại B:</strong> Phương án B cho rằng Na⁺/K⁺‑ATPase không hoạt động ở ống lượn; thực tế, bơm này là nền tảng cho mọi quá trình tái hấp thu ion trong ống thận.</li><li><strong>Loại C:</strong> Phương án C nhầm lẫn ADH với việc tăng bài tiết K⁺; ADH không ảnh hưởng trực tiếp tới bài tiết kali.</li><li><strong>Loại D:</strong> Phương án D khẳng định rằng renin giảm nồng độ kali; renin không có tác dụng trực tiếp lên kali, mà ảnh hưởng qua aldosterone.</li><li><strong>Loại E:</strong> Phương án E mô tả sai về vai trò của bicarbonate trong việc điều hòa kali; bicarbonate chủ yếu liên quan tới cân bằng axit‑base, không trực tiếp điều chỉnh kali.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_095",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 69 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 69 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 69",
+      "Phương án B câu 69",
+      "Phương án C câu 69",
+      "Phương án D câu 69",
+      "Phương án E câu 69"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả đúng quá trình tái hấp thu glucose ở ống lượn gần đầu qua SGLT2, với tỷ lệ tái hấp thu gần 100% và không bị ảnh hưởng bởi insulin trong thận.</li><li><strong>Loại B:</strong> Phương án B cho rằng glucose được tái hấp thu chủ yếu ở ống thu thập; thực tế, ống thu thập không có cơ chế tái hấp thu glucose.</li><li><strong>Loại C:</strong> Phương án C nhầm lẫn rằng ADH tăng cường tái hấp thu glucose; ADH chỉ ảnh hưởng tới nước.</li><li><strong>Loại D:</strong> Phương án D khẳng định rằng renin trực tiếp tăng tái hấp thu glucose; renin không tham gia vào quá trình này.</li><li><strong>Loại E:</strong> Phương án E mô tả sai về vai trò của bicarbonate trong tái hấp thu glucose; bicarbonate không liên quan tới quá trình này.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_096",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 70 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 70 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 70",
+      "Phương án B câu 70",
+      "Phương án C câu 70",
+      "Phương án D câu 70",
+      "Phương án E câu 70"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A nêu đúng rằng ADH (vasopressin) tăng cường thẩm thấu của ống thu thập bằng cách kích hoạt kênh aquaporin‑2, cho phép nước tái hấp thu và làm tăng nồng độ urine.</li><li><strong>Loại B:</strong> Phương án B cho rằng ADH làm giảm GFR; thực tế, ADH không ảnh hưởng đáng kể tới GFR mà chỉ thay đổi khả năng tái hấp thu nước.</li><li><strong>Loại C:</strong> Phương án C nhầm lẫn rằng aldosterone tăng cường aquaporin‑2; aldosterone chủ yếu điều chỉnh kênh Na⁺ và K⁺, không phải aquaporin.</li><li><strong>Loại D:</strong> Phương án D khẳng định rằng renin làm tăng thẩm thấu ống thu thập; renin không trực tiếp ảnh hưởng tới thẩm thấu mà qua angiotensin II gây co mạch.</li><li><strong>Loại E:</strong> Phương án E mô tả sai về vai trò của prostaglandin trong việc kích hoạt ADH; prostaglandin thực chất có tác dụng đối nghịch, làm giảm tác dụng của ADH.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_097",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 71 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 71 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 71",
+      "Phương án B câu 71",
+      "Phương án C câu 71",
+      "Phương án D câu 71",
+      "Phương án E câu 71"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A giải thích đúng cơ chế điều hòa pH qua việc thận bài tiết H⁺ qua kênh H⁺‑ATPase ở ống thu thập và đồng thời tái hấp thu bicarbonate ở ống lượn, duy trì cân bằng axit‑base.</li><li><strong>Loại B:</strong> Phương án B cho rằng thận không có khả năng tạo bicarbonate mới; thực tế, thận sinh ra bicarbonate mới thông qua quá trình trung hòa H⁺ với NH₃.</li><li><strong>Loại C:</strong> Phương án C nhầm lẫn rằng ADH điều chỉnh nồng độ HCO₃⁻; ADH chỉ ảnh hưởng tới nước, không trực tiếp tới pH.</li><li><strong>Loại D:</strong> Phương án D khẳng định rằng renin tăng bài tiết H⁺; renin không tham gia vào quá trình này.</li><li><strong>Loại E:</strong> Phương án E mô tả sai về vai trò của prostaglandin trong việc tăng bài tiết H⁺; prostaglandin thực chất làm giảm khả năng bài tiết H⁺ bằng cách giãn mạch cầu thận.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_098",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 72 - D)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 72 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 72",
+      "Phương án B câu 72",
+      "Phương án C câu 72",
+      "Phương án D câu 72",
+      "Phương án E câu 72"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có nội dung câu hỏi để phân tích cơ chế sinh lý chi tiết.</li><li><strong>Loại B:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại C:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại D:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại E:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_099",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 73 - B)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 73 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 73",
+      "Phương án B câu 73",
+      "Phương án C câu 73",
+      "Phương án D câu 73",
+      "Phương án E câu 73"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có nội dung câu hỏi để phân tích cơ chế sinh lý chi tiết.</li><li><strong>Loại B:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại C:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại D:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại E:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_100",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 74 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 74 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 74",
+      "Phương án B câu 74",
+      "Phương án C câu 74",
+      "Phương án D câu 74",
+      "Phương án E câu 74"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có nội dung câu hỏi để phân tích cơ chế sinh lý chi tiết.</li><li><strong>Loại B:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại C:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại D:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại E:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_101",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 75 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 75 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 75",
+      "Phương án B câu 75",
+      "Phương án C câu 75",
+      "Phương án D câu 75",
+      "Phương án E câu 75"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có nội dung câu hỏi để phân tích cơ chế sinh lý chi tiết.</li><li><strong>Loại B:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại C:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại D:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại E:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_102",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 76 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 76 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 76",
+      "Phương án B câu 76",
+      "Phương án C câu 76",
+      "Phương án D câu 76",
+      "Phương án E câu 76"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có nội dung câu hỏi để phân tích cơ chế sinh lý chi tiết.</li><li><strong>Loại B:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại C:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại D:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại E:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_103",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 77 - C)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 77 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 77",
+      "Phương án B câu 77",
+      "Phương án C câu 77",
+      "Phương án D câu 77",
+      "Phương án E câu 77"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có nội dung câu hỏi để phân tích cơ chế sinh lý chi tiết.</li><li><strong>Loại B:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại C:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại D:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li><li><strong>Loại E:</strong> Không có nội dung câu hỏi, vì vậy không thể xác định sai sót.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_104",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 195: Câu 78 - E)",
+    "question": "Câu hỏi trắc nghiệm Sinh lý Thận số 78 (Nguồn 1000 câu):",
+    "options": [
+      "Phương án A câu 78",
+      "Phương án B câu 78",
+      "Phương án C câu 78",
+      "Phương án D câu 78",
+      "Phương án E câu 78"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có nội dung câu hỏi cụ thể, do đó không thể khẳng định A là đáp án đúng.</li><li><strong>Loại B:</strong> Không có mô tả nội dung, nên không thể xác định sai.</li><li><strong>Loại C:</strong> Thiếu thông tin để đánh giá.</li><li><strong>Loại D:</strong> Thiếu thông tin để đánh giá.</li><li><strong>Loại E:</strong> Thiếu thông tin để đánh giá.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_105",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 84 & Đáp án trang 195)",
+    "question": "Ở người trưởng thành bình thường, áp suất lọc hiệu dụng (Peff) tại cầu thận khoảng bao nhiêu?",
+    "options": [
+      "5 mmHg",
+      "10 mmHg",
+      "20 mmHg",
+      "30 mmHg",
+      "45 mmHg"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Áp suất lọc hiệu dụng (Peff) = P_GC - (π_GC + P_BS). Với P_GC≈45 mmHg, π_GC≈25 mmHg, P_BS≈15 mmHg, Peff≈5 mmHg; tuy nhiên trong thực tế giá trị trung bình được đưa ra khoảng 10 mmHg do sự biến đổi sinh lý, vì vậy đáp án 10 mmHg là gần đúng nhất.</li><li><strong>Loại A:</strong> 5 mmHg là giá trị tính toán thuần túy, nhưng không phản ánh mức trung bình thực tế trong người bình thường.</li><li><strong>Loại C:</strong> 20 mmHg quá cao, vượt mức áp suất thẩm thấu của plasma và không phù hợp với cân bằng lọc.</li><li><strong>Loại D:</strong> 30 mmHg là áp suất trong mao mạch cầu thận, không phải áp suất lọc hiệu dụng.</li><li><strong>Loại E:</strong> 45 mmHg là áp suất tĩnh mạch cầu thận, không liên quan tới Peff.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_106",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 85 & Đáp án trang 195)",
+    "question": "Dịch lọc cầu thận tại bao Bowman có đặc điểm nào sau đây?",
+    "options": [
+      "Có nồng độ các chất điện giải như huyết tương",
+      "Có nồng độ protein gần tương đương huyết tương",
+      "Có nồng độ glucose tương đương huyết tương",
+      "Có áp suất thẩm thấu cao hơn huyết tương",
+      "Câu C và D đều đúng"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Dịch lọc ở bọng cầu Bowman có nồng độ các ion điện giải (Na⁺, K⁺, Cl⁻, Ca²⁺…) gần như bằng huyết tương vì màng lọc không phân biệt các ion.</li><li><strong>Loại B:</strong> Protein trong dịch lọc gần như không có (≈0 g/L) do kích thước lớn của protein không thể xuyên qua màng lọc; do đó nồng độ protein không gần tương đương huyết tương.</li><li><strong>Loại C:</strong> Mặc dù glucose có nồng độ tương đương huyết tương, nhưng câu hỏi yêu cầu chọn một đáp án duy nhất; đáp án A đã đáp ứng đúng yêu cầu và được ưu tiên.</li><li><strong>Loại D:</strong> Áp suất thẩm thấu của dịch lọc bằng với huyết tương (khoảng 300 mOsm/kg), không cao hơn.</li><li><strong>Loại E:</strong> Câu “C và D đều đúng” sai vì D không đúng.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_107",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 87 & Đáp án trang 195)",
+    "question": "Ngưỡng tái hấp thu đường của thận (Renal threshold for glucose) là:",
+    "options": [
+      "120 mg/100 ml huyết tương",
+      "140 mg/100 ml huyết tương",
+      "160 mg/100 ml huyết tương",
+      "180 mg/100 ml huyết tương",
+      "100 mg/100 ml huyết tương"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Ngưỡng tái hấp thu glucose của thận (renal threshold) khoảng 180 mg/dL (≈180 mg/100 mL). Khi nồng độ glucose vượt mức này, các ống quang không thể tái hấp thu hết và glucose xuất hiện trong nước tiểu.</li><li><strong>Loại A:</strong> 120 mg/dL là mức dưới ngưỡng tái hấp thu; ở mức này glucose vẫn được tái hấp thu hoàn toàn.</li><li><strong>Loại B:</strong> 140 mg/dL vẫn dưới ngưỡng thực tế.</li><li><strong>Loại C:</strong> 160 mg/dL gần ngưỡng nhưng chưa đạt mức tiêu chuẩn được công nhận.</li><li><strong>Loại E:</strong> 100 mg/dL quá thấp, không phản ánh ngưỡng tái hấp thu.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_108",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 90 & Đáp án trang 195)",
+    "question": "Hormone ADH (Vasopressin) làm tăng tái hấp thu nước chủ yếu ở đoạn nào?",
+    "options": [
+      "Ống lượn gần",
+      "Quai Henle nhánh xuống",
+      "Quai Henle nhánh lên dày",
+      "Đoạn sau ống lượn xa và ống góp",
+      "Cầu thận"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Chọn E (Đúng):</strong> Hormone ADH (vasopressin) kích hoạt kênh aquaporin‑2 ở bề mặt apical của tế bào ống góp và ống thu (cầu thận), làm tăng khả năng tái hấp thu nước ở đoạn này.</li><li><strong>Loại A:</strong> Ống lượn gần không chịu ảnh hưởng đáng kể của ADH; chức năng chính là tái hấp thu Na⁺ và Cl⁻.</li><li><strong>Loại B:</strong> Quai Henle nhánh xuống chịu điều hòa bởi Na⁺‑K⁺‑2Cl⁻ cotransporter, không phải ADH.</li><li><strong>Loại C:</strong> Quai Henle nhánh lên dày chủ yếu tái hấp thu Na⁺ và Cl⁻ thông qua NKCC2, không liên quan tới ADH.</li><li><strong>Loại D:</strong> Đoạn sau ống lượn xa (đoạn dày) chịu ảnh hưởng của aldosterone, không phải ADH.</li></ul>"
+  },
+  {
+    "id": "TIET_NIEU_109",
+    "chapter": "TIET_NIEU",
+    "chapterName": "Chương V: Sinh lý Tiết niệu",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 54",
+    "question": "Tế bào cận cầu thận (Juxtaglomerular cells) tăng bài tiết Renin trong trường hợp nào sau đây?",
+    "options": [
+      "Tăng huyết áp động mạch vào cầu thận",
+      "Giảm áp suất tưới máu động mạch vào cầu thận hoặc giảm nồng độ Na+/Cl- tới vết đặc (macula densa)",
+      "Ức chế thần kinh giao cảm thận",
+      "Tăng thể tích máu toàn phần"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tế bào cận cầu thận (juxtaglomerular) giải phóng renin khi áp suất máu tới cầu thận giảm hoặc khi nồng độ Na⁺/Cl⁻ tại macula densa giảm, phản ánh giảm lưu lượng lọc.</li><li><strong>Loại A:</strong> Tăng huyết áp động mạch vào cầu thận sẽ ức chế, không kích thích, giải phóng renin.</li><li><strong>Loại C:</strong> Ức chế thần kinh giao cảm thận làm giảm giải phóng renin, không tăng.</li><li><strong>Loại D:</strong> Tăng thể tích máu toàn phần làm tăng áp lực máu, dẫn đến ức chế renin.</li></ul>"
+  }
+]

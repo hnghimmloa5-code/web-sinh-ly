@@ -1,0 +1,250 @@
+[
+  {
+    "id": "PHYS_1000_ENDO_001",
+    "question_number": 1,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 98 & Đáp án trang 198)",
+    "question": "Hormone có bản chất steroid được bài tiết bởi các tuyến nội tiết nào sau đây?",
+    "options": {
+      "A": "Tuyến yên và tuyến giáp",
+      "B": "Vỏ thượng thận, tinh hoàn và buồng trứng",
+      "C": "Tủy thượng thận và tụy nội tiết",
+      "D": "Tuyến cận giáp và tuyến yên",
+      "E": "Vùng hạ đồi và tuyến giáp"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Hormone steroid có nguồn gốc chuyển hóa từ Cholesterol, bao gồm các hormone của Vỏ thượng thận (Cortisol, Aldosterone, DHEA) và Tuyến sinh dục (Testosterone ở tinh hoàn; Estrogen, Progesterone ở buồng trứng). Cấu trúc vòng cyclopentanoperhydrophenanthren giúp chúng hòa tan trong mỡ và tự do khuếch tán qua màng tế bào.",
+      "wrong_options_analysis": {
+        "A, D, E": "Hormone tuyến yên, tuyến giáp, vùng hạ đồi, tuyến cận giáp có bản chất là Peptide/Protein hoặc Amin.",
+        "C": "Tủy thượng thận tiết Catecholamine (amin), tụy tiết Insulin/Glucagon (peptide)."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 98 & Đáp án trang 198"
+    }
+  },
+  {
+    "id": "PHYS_1000_ENDO_005",
+    "question_number": 5,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 98 & Đáp án trang 198)",
+    "question": "Hormone GH (Growth Hormone) của thùy trước tuyến yên có tác dụng sinh lý nào sau đây?",
+    "options": {
+      "A": "Kích thích tăng tổng hợp protein, kích thích phát triển sụn và mô xương, tăng thoái hóa mỡ tạo năng lượng",
+      "B": "Tăng tổng hợp mỡ và giảm nồng độ đường huyết",
+      "C": "Ức chế phân giải glycogen ở gan",
+      "D": "Ức chế sự phát triển của sụn tiếp hợp",
+      "E": "Tăng thoái hóa protein ở cơ bắp"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "GH (Somatotropin) tác động gián tiếp qua Somatomedin C (IGF-1) từ gan để kích thích tăng trưởng mô xương/sụn, tăng thu nhận acid amin và tổng hợp protein ở tế bào, đồng thời kích thích mô mỡ tăng phân giải triglyceride giải phóng acid béo tự do để sinh năng lượng.",
+      "wrong_options_analysis": {
+        "B": "GH làm TĂNG đường huyết (gây đái tháo đường tuyến yên) và giảm dự trữ mỡ.",
+        "C": "GH kích thích phân giải glycogen gan thành glucose.",
+        "D, E": "GH kích thích phát triển sụn và tích tụ protein, không ức chế hay thoái hóa."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 98 & Đáp án trang 198"
+    }
+  },
+  {
+    "id": "PHYS_1000_ENDO_012",
+    "question_number": 12,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 99 & Đáp án trang 198)",
+    "question": "Hormone T3 và T4 của tuyến giáp có tác dụng sinh lý quan trọng nào?",
+    "options": {
+      "A": "Giảm chuyển hóa cơ sở và giảm nhịp tim",
+      "B": "Tăng chuyển hóa cơ sở, tăng tiêu thụ O2 hầu hết các mô, tăng nhịp tim và cần thiết cho sự phát triển não bộ ở trẻ nhỏ",
+      "C": "Giảm tổng hợp Na+-K+ ATPase ở tế bào",
+      "D": "Ức chế sự phát triển tinh thần và thể chất",
+      "E": "Hạ đường huyết"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "T3 (Triiodothyronine) và T4 (Thyroxine) gắn lên thụ thể nhân tế bào, tăng sao chép gen tổng hợp bơm Na+-K+ ATPase, làm tăng chuyển hóa cơ sở (BMR), tăng sinh nhiệt, tăng tiêu thụ O2 mô, tăng tần số và sức co bóp tim (nhạy cảm với catecholamine), đồng thời bắt buộc phải có cho sự biệt hóa tế bào thần kinh não bộ trẻ em.",
+      "wrong_options_analysis": {
+        "A, C, D": "Là triệu chứng của bệnh SUY GIÁP (Myxedema / Đần độn đái giáp).",
+        "E": "Hormone giáp làm tăng đường huyết do tăng hấp thu đường ở ruột và tăng phân giải glycogen."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 99 & Đáp án trang 198"
+    }
+  },
+  {
+    "id": "PHYS_1000_ENDO_241",
+    "question_number": 241,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 101 & Đáp án trang 198)",
+    "question": "Câu nào sau đây KHÔNG đúng khi nói về loại tế bào và hormone tương ứng của đảo tụy?",
+    "options": {
+      "A": "Tế bào B (Beta) : Insulin",
+      "B": "Tế bào A (Alpha) : Glucagon",
+      "C": "Tế bào D (Delta) : Somatostatin",
+      "D": "Tế bào F (PP) : Gastrin",
+      "E": "Tế bào ngoại tiết tụy : Chymotrypsinogen"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Tế bào F (tế bào PP) của đảo Langerhans tụy bài tiết Polypeptid tụy (Pancreatic Polypeptide), không bài tiết Gastrin. Gastrin do tế bào G vùng hang vị dạ dày tiết ra.",
+      "wrong_options_analysis": {
+        "A": "Đúng. Tế bào Beta chiếm 60-70% đảo tụy, tiết Insulin.",
+        "B": "Đúng. Tế bào Alpha chiếm 20%, tiết Glucagon.",
+        "C": "Đúng. Tế bào Delta tiết Somatostatin ức chế tại chỗ cả Insulin và Glucagon.",
+        "E": "Đúng. Nang tụy ngoại tiết bài tiết chymotrypsinogen."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 101 & Đáp án trang 198"
+    }
+  },
+  {
+    "id": "PHYS_1000_ENDO_251",
+    "question_number": 251,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 102 & Đáp án trang 198)",
+    "question": "Đặc điểm bệnh lý của Đái tháo đường týp 1 (Type 1 Diabetes Mellitus):",
+    "options": {
+      "A": "Do thiếu tương đối hoặc tuyệt đối insulin",
+      "B": "Do phản ứng tự miễn phá hủy các tế bào B (Beta) của đảo tụy",
+      "C": "Thường gặp ở trẻ em và người trẻ tuổi",
+      "D": "Có nguy cơ cao tử vong do biến chứng nhiễm toan Ceton (Ketoacidosis)",
+      "E": "Tất cả các câu trên đều đúng"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Đái tháo đường týp 1 là bệnh lý đáp ứng tự miễn dịch: các kháng thể tự sinh phá hủy hoàn toàn tế bào Beta đảo Langerhans, gây thiếu hụt Insulin tuyệt đối. Bệnh phát sinh ở lứa tuổi trẻ, có triệu chứng 4 nhiều (ăn nhiều, uống nhiều, tiểu nhiều, gầy nhanh) và rất dễ đi vào biến chứng cấp tính Nhiễm toan Ceton do phân giải mỡ ồ ạt.",
+      "wrong_options_analysis": {
+        "A, B, C, D": "Đều là các đặc tính sinh lý bệnh và lâm sàng chính xác 100% của ĐTĐ týp 1."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 102 & Đáp án trang 198"
+    }
+  },
+  {
+    "id": "PHYS_2025_ENDO_003",
+    "question_number": 3,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 69",
+    "question": "Hormone nào sau đây gắn vào thụ thể nằm TRÊN MÀNG TẾ BÀO (Membrane receptor) và sử dụng AMP vòng (cAMP) làm chất truyền tin thứ hai?",
+    "options": {
+      "A": "Cortisol",
+      "B": "Thyroxine (T4)",
+      "C": "Aldosterone",
+      "D": "ACTH và TSH"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Hormone bản chất peptide/protein (như ACTH, TSH, FSH, LH, Glucagon) không tan trong mỡ nên không qua được màng tế bào. Chúng gắn vào thụ thể bề mặt màng tế bào gắn phức hợp G-protein, kích hoạt enzym Adenylate Cyclase biến ATP thành cAMP (chất truyền tin thứ hai) để hoạt hóa Protein Kinase A.",
+      "wrong_options_analysis": {
+        "A, C": "Cortisol và Aldosterone là steroid, tan trong mỡ nên gắn vào thụ thể trong bào tương/nhân tế bào.",
+        "B": "T4 được vận chuyển chủ động vào tế bào gắn trực tiếp thụ thể trong nhân."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 69)"
+    }
+  },
+  {
+    "id": "PHYS_2025_ENDO_018",
+    "question_number": 18,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 72",
+    "question": "Bệnh Basedow (Bệnh Graves - Cường giáp tự miễn) được đặc trưng bởi cơ chế sinh lý bệnh nào?",
+    "options": {
+      "A": "Xuất hiện kháng thể tự sinh TSI (Thyroid Stimulating Immunoglobulin) gắn và kích thích liên tục thụ thể TSH ở tế bào tuyến giáp",
+      "B": "Tuyến yên bị u làm tăng bài tiết TSH quá mức",
+      "C": "Vùng hạ đồi tăng tiết TRH không kiểm soát",
+      "D": "Thiếu hụt trầm trọng iốt trong chế độ ăn"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Bệnh Basedow (Graves) là bệnh cường giáp tự miễn nguyên phát: cơ thể sinh ra tự kháng thể TSI (hoặc TRAb) có cấu hình giống TSH, gắn vào thụ thể TSH trên màng tế bào tuyến giáp và kích thích tuyến giáp tổng hợp/phóng thích T3, T4 liên tục, gây phì đại tuyến giáp (bướu cổ mạch) và nhiễm độc giáp.",
+      "wrong_options_analysis": {
+        "B, C": "Ở bệnh Basedow, nồng độ TSH và TRH trong máu bị ỨC CHẾ VỀ MỨC GẦN BẰNG 0 do cơ chế feedback âm tính của T3, T4 quá cao.",
+        "D": "Thiếu iốt gây bướu cổ đơn thuần/suy giáp, không gây Basedow."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 72)"
+    }
+  },
+  {
+    "id": "PHYS_2025_ENDO_045",
+    "question_number": 45,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 78",
+    "question": "Hormone Cortisol (Glucocorticoid) của vỏ thượng thận có các tác dụng sinh lý sau đây, NGOẠI TRỪ:",
+    "options": {
+      "A": "Kích thích tân tạo đường (gluconeogenesis) tại gan và tăng nồng độ đường huyết",
+      "B": "Chống viêm mạnh, chống dị ứng và ức chế miễn dịch",
+      "C": "Giúp cơ thể chịu đựng các tình trạng stress (chấn thương, phẫu thuật, nhiễm trùng)",
+      "D": "Tăng tổng hợp protein ở mô cơ bắp và làm tăng tạo xương"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Cortisol làm THOÁI HÓA (dị hóa) protein ở hầu hết các mô ngoại vi (đặc biệt là mô cơ, làm teo cơ nhẹ chi) và làm GIẢM tạo xương (ức chế tạo xương bào, giảm hấp thu Ca2+ ở ruột gây loãng xương). Vì vậy phương án D là sai với tác dụng của Cortisol.",
+      "wrong_options_analysis": {
+        "A, B, C": "Đều là 3 tác dụng sinh lý y khoa đặc trưng và quan trọng nhất của Cortisol."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 78)"
+    }
+  },
+  {
+    "id": "PHYS_2025_ENDO_062",
+    "question_number": 62,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 81",
+    "question": "Hội chứng Cushing (Cushing's syndrome - Cường vỏ thượng thận) có các biểu hiện lâm sàng đặc trưng nào?",
+    "options": {
+      "A": "Sụt cân nhanh, hạ đường huyết, huyết áp thấp và sạm da",
+      "B": "Béo phì trung tâm (mặt tròn như mặt trăng, bướu trâu ở cổ, bụng to), rạn da màu tím đỏ, teo cơ cơ chi, tăng đường huyết và tăng huyết áp",
+      "C": "Bướu cổ, mắt lồi, run tay, chịu nóng kém",
+      "D": "Tiểu nhiều, uống nhiều, hạ natri máu nặng"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Hội chứng Cushing do dư thừa Cortisol mãn tính: Cortisol làm tái phân bố mỡ tích tụ ở vùng mặt (moon face), gáy (buffalo hump) và bụng, nhưng làm thoái hóa protein gây teo cơ tay chân, mỏng da dòn mạch máu gây rạn da tím đỏ (striae), tăng tân tạo đường gây đái tháo đường vỏ thượng thận và giữ Na+ gây tăng huyết áp.",
+      "wrong_options_analysis": {
+        "A": "Là biểu hiện của bệnh Addison (Suy vỏ thượng thận mãn tính).",
+        "C": "Là biểu hiện của Bệnh Basedow (Cường giáp).",
+        "D": "Là biểu hiện của Đái tháo nhạt hoặc hội chứng SIADH."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 81)"
+    }
+  },
+  {
+    "id": "PHYS_2025_ENDO_088",
+    "question_number": 88,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 85",
+    "question": "Hormone Parathyroid (PTH) của tuyến cận giáp có tác dụng điều hòa nồng độ Ca2+ và PO4 3- trong máu như thế nào?",
+    "options": {
+      "A": "Làm hạ Ca2+ máu và tăng PO4 3- máu",
+      "B": "Làm TĂNG Ca2+ máu và GIẢM PO4 3- máu (nhờ huy động Ca2+ từ xương, tăng tái hấp thu Ca2+ ở ống thận và kích thích tổng hợp Vitamin D3 hoạt tính)",
+      "C": "Ức chế hủy xương bào (Osteoclasts)",
+      "D": "Tăng bài xuất Ca2+ ra nước tiểu"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "PTH là hormone sinh mạng điều hòa Canxi. Khi Ca2+ máu giảm, PTH được tiết ra để: (1) Kích thích hủy xương bào giải phóng Ca2+ và PO4 3- vào máu, (2) Tăng tái hấp thu Ca2+ và giảm tái hấp thu PO4 3- tại ống thận (giảm PO4 3- máu để tránh lắng đọng muối CaPO4), (3) Kích thích thận tổng hợp 1,25-(OH)2D3 giúp ruột tăng hấp thu Ca2+.",
+      "wrong_options_analysis": {
+        "A, C, D": "Trái ngược hoàn toàn với cơ chế tác dụng sinh lý của PTH (đó là tác dụng của Calcitonin tuyến giáp)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 85)"
+    }
+  },
+  {
+    "id": "PHYS_2025_ENDO_124",
+    "question_number": 124,
+    "chapter": "Chương 6 - Sinh lý Hệ Nội tiết (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 88",
+    "question": "Cơ chế sinh lý bệnh chính của Đái tháo đường týp 2 (Type 2 Diabetes Mellitus) là gì?",
+    "options": {
+      "A": "Hoại tử tự miễn gần như toàn bộ tế bào Beta tụy",
+      "B": "Đề kháng Insulin ở tế bào mô đích (như mô cơ, mô mỡ, gan) kết hợp với sự suy giảm tiết insulin tiến triển",
+      "C": "U tuyến yên tiết quá nhiều ACTH",
+      "D": "Thiếu hụt hoàn toàn thụ thể vận chuyển GLUT-4 bẩm sinh"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Đái tháo đường týp 2 chiếm 90-95% các trường hợp đái tháo đường, khởi phát ở người trưởng thành/béo phì. Cơ chế trung tâm là TÌNH TRẠNG ĐỀ KHÁNG INSULIN (tế bào đích giảm nhạy cảm với hiệu ứng của insulin) kết hợp với phản ứng bù trừ tiết insulin của tụy suy giảm dần theo thời gian.",
+      "wrong_options_analysis": {
+        "A": "Là cơ chế của Đái tháo đường týp 1.",
+        "C": "Là cơ chế bệnh Cushing gây đái tháo đường thứ phát."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 88)"
+    }
+  }
+]

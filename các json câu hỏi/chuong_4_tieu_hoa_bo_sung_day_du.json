@@ -1,0 +1,274 @@
+[
+  {
+    "id": "PHYS_1000_GI_001",
+    "question_number": 1,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 67 & Đáp án trang 191)",
+    "question": "Sự nuốt là một phản xạ:",
+    "options": {
+      "A": "Hoàn toàn tự động không theo ý muốn",
+      "B": "Khởi đầu theo ý muốn, sau đó là phản xạ tự động",
+      "C": "Hoàn toàn theo ý muốn",
+      "D": "Khởi đầu tự động, sau đó theo ý muốn",
+      "E": "Tất cả đều sai"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Quá trình nuốt gồm 3 giai đoạn: Giai đoạn miệng là chủ ý (co cơ lưỡi đẩy viên thức ăn vào họng); sau đó giai đoạn họng và giai đoạn quản là các phản xạ hoàn toàn tự động không theo ý muốn do trung tâm nuốt ở hành não điều khiển.",
+      "wrong_options_analysis": {
+        "A, C, D": "Không phản ánh đúng tính chất phối hợp giữa giai đoạn chủ ý (miệng) và tự động (họng, thực quản)."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 67 & Đáp án trang 191"
+    }
+  },
+  {
+    "id": "PHYS_1000_GI_004",
+    "question_number": 4,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 67 & Đáp án trang 191)",
+    "question": "Tế bào viền (parietal cells) của tuyến dạ dày bài tiết chất nào sau đây?",
+    "options": {
+      "A": "Pepsinogen và HCl",
+      "B": "Pepsinogen và yếu tố nội",
+      "C": "Chất nhầy và HCO3-",
+      "D": "Acid HCl và yếu tố nội (Intrinsic factor)",
+      "E": "Gastrin và Histamin"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Tế bào viền (tế bào thành) nằm ở thân và đáy dạ dày đảm nhận bài tiết acid HCl (qua bơm H+-K+ ATPase) và Yếu tố nội (Intrinsic factor - glycoprotein cần thiết cho sự hấp thu Vitamin B12 ở hồi tràng).",
+      "wrong_options_analysis": {
+        "A, B": "Pepsinogen do tế bào chính (chief cells) bài tiết.",
+        "C": "Chất nhầy và HCO3- do tế bào cổ tuyến và tế bào biểu mô bề mặt bài tiết.",
+        "E": "Gastrin do tế bào G vùng hang vị tiết; Histamin do tế bào ECL tiết."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 67 & Đáp án trang 191"
+    }
+  },
+  {
+    "id": "PHYS_1000_GI_008",
+    "question_number": 8,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 68 & Đáp án trang 191)",
+    "question": "Enzym ptyalin (amylase nước bọt) có tác dụng tiêu hóa chất nào và ở pH thích hợp nào?",
+    "options": {
+      "A": "Tiêu hóa lipid ở pH = 2.0",
+      "B": "Tiêu hóa protein ở pH = 7.0",
+      "C": "Thủy phân tinh bột chín thành đường đôi maltose ở pH trung tính (6.8 - 7.0)",
+      "D": "Tiêu hóa tinh bột sống ở pH acid (2.0 - 3.0)",
+      "E": "Phân giải xenluloza ở pH kiềm (8.0)"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Amylase nước bọt (ptyalin) hoạt động tối ưu ở pH trung tính (6.8 - 7.0), phân giải tinh bột chín bằng cách cắt các liên kết alpha-1,4 glucoside tạo thành maltose, maltotriose và dextrin.",
+      "wrong_options_analysis": {
+        "A, B": "Ptyalin không tiêu hóa lipid hay protein.",
+        "D": "Ptyalin bị bất hoạt hoàn toàn khi xuống dạ dày gặp môi trường acid HCl (pH < 4.0).",
+        "E": "Cơ thể người không có enzym tiêu hóa xenluloza."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 68 & Đáp án trang 191"
+    }
+  },
+  {
+    "id": "PHYS_1000_GI_022",
+    "question_number": 22,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 69 & Đáp án trang 191)",
+    "question": "Trong điều trị loét dạ dày tá tràng, cimetidine được sử dụng để:",
+    "options": {
+      "A": "Tăng tiết chất nhầy",
+      "B": "Giảm tiết acid HCl",
+      "C": "Tăng tiết Prostaglandin E2",
+      "D": "Ức chế thụ thể H2 của tế bào viền",
+      "E": "Câu B và D đều đúng"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Cimetidine gắn cạnh tranh ức chế thụ thể Histamin H2 ở màng tế bào viền dạ dày (D), ngăn cản Histamin kích thích tiết acid, từ đó làm giảm bài tiết acid HCl dịch vị (B). Do đó cả B và D đều đúng.",
+      "wrong_options_analysis": {
+        "A, C": "Cimetidine không trực tiếp tác động lên quá trình tiết chất nhầy hay Prostaglandin E2."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 69 & Đáp án trang 191"
+    }
+  },
+  {
+    "id": "PHYS_1000_GI_033",
+    "question_number": 33,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 71 & Đáp án trang 191)",
+    "question": "Chymotrypsinogen chuyển thành chymotrypsin là nhờ:",
+    "options": {
+      "A": "Enteropeptidase",
+      "B": "Carboxypeptidase",
+      "C": "Trypsin",
+      "D": "Pepsin",
+      "E": "Lipase"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Enteropeptidase của niêm mạc tá tràng biến Trypsinogen thành Trypsin. Sau đó, chính Trypsin đóng vai trò cắt chuỗi polypeptid biến tiền enzym Chymotrypsinogen thành Chymotrypsin hoạt động.",
+      "wrong_options_analysis": {
+        "A": "Enteropeptidase hoạt hóa Trypsinogen thành Trypsin.",
+        "D": "Pepsin là enzym tiêu hóa protein ở dạ dày.",
+        "B, E": "Carboxypeptidase và Lipase không cắt được tiền enzym Chymotrypsinogen."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 71 & Đáp án trang 191"
+    }
+  },
+  {
+    "id": "PHYS_1000_GI_065",
+    "question_number": 65,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 75 & Đáp án trang 191)",
+    "question": "Pepsinogen chuyển thành pepsin nhờ:",
+    "options": {
+      "A": "Trypsin",
+      "B": "Acid HCl",
+      "C": "Lipase",
+      "D": "Pepton",
+      "E": "Proteose"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Pepsinogen do tế bào chính dịch vị tiết ra ở dạng tiền enzym. Môi trường acid HCl của dạ dày (pH 1.5 - 3.5) cắt bỏ một đoạn trung tâm ức chế để biến Pepsinogen thành Pepsin hoạt động (sau đó Pepsin hoạt hóa dây chuyền Pepsinogen khác).",
+      "wrong_options_analysis": {
+        "A": "Trypsin là enzym tụy hoạt động ở ruột non (pH kiềm).",
+        "C, D, E": "Lipase, Pepton, Proteose không có tác dụng cắt hoạt hóa Pepsinogen."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 75 & Đáp án trang 191"
+    }
+  },
+  {
+    "id": "PHYS_2025_GI_002",
+    "question_number": 2,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 39",
+    "question": "Hormone Gastrin được bài tiết bởi tế bào nào và ở vùng nào của ống tiêu hóa?",
+    "options": {
+      "A": "Tế bào I ở tá tràng",
+      "B": "Tế bào S ở hỗng tràng",
+      "C": "Tế bào G ở vùng hang vị dạ dày và tá tràng",
+      "D": "Tế bào K ở hồi tràng"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Hormone Gastrin được bài tiết chủ yếu bởi tế bào G nằm ở niêm mạc vùng hang vị (antrum) dạ dày và một phần nhỏ ở tá tràng, có tác dụng kích thích tế bào viền bài tiết HCl mạnh mẽ.",
+      "wrong_options_analysis": {
+        "A": "Tế bào I bài tiết Cholecystokinin (CCK).",
+        "B": "Tế bào S bài tiết Secretin.",
+        "D": "Tế bào K bài tiết GIP (Glucose-dependent insulinotropic peptide)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 39)"
+    }
+  },
+  {
+    "id": "PHYS_2025_GI_012",
+    "question_number": 12,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 41",
+    "question": "Hormone Secretin được bài tiết khi pH của dưỡng trác đi xuống tá tràng giảm xuống dưới bao nhiêu?",
+    "options": {
+      "A": "pH < 6.5",
+      "B": "pH < 5.5",
+      "C": "pH < 4.5",
+      "D": "pH < 3.0"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Khi dưỡng chất từ dạ dày xuống tá tràng có pH giảm xuống dưới 4.5 - 5.0, tế bào S ở niêm mạc tá tràng lập tức bài tiết Secretin vào máu. Secretin kích thích tuyến tụy tiết dịch tụy giàu NaHCO3 để trung hòa acid dịch vị.",
+      "wrong_options_analysis": {
+        "A, B, D": "Không đúng ngưỡng pH kích thích bài tiết Secretin sinh lý."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 41)"
+    }
+  },
+  {
+    "id": "PHYS_2025_GI_018",
+    "question_number": 18,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 43",
+    "question": "Cholecystokinin (CCK) được bài tiết từ niêm mạc ruột non có tác dụng chính nào sau đây?",
+    "options": {
+      "A": "Ức chế bài tiết enzym tụy",
+      "B": "Kích thích co bóp túi mật tống mật vào tá tràng và kích thích bài tiết dịch tụy giàu enzym tiêu hóa",
+      "C": "Giãn cơ vòng Oddi và giảm nhu động ruột",
+      "D": "Kích thích tế bào viền dạ dày tăng tiết HCl"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Cholecystokinin (CCK) được tiết từ tế bào I ở tá tràng và hỗng tràng khi có sản phẩm tiêu hóa mỡ và protein. CCK có tác dụng kích thích co bóp cơ thành túi mật, giãn cơ vòng Oddi và kích thích tế bào nang tuyến tụy tiết dịch tụy giàu enzym.",
+      "wrong_options_analysis": {
+        "A": "CCK KÍCH THÍCH tiết enzym tụy, không ức chế.",
+        "C": "CCK làm tăng nhu động ruột non.",
+        "D": "CCK ức chế nhẹ sự bài tiết acid dạ dày."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 43)"
+    }
+  },
+  {
+    "id": "PHYS_2025_GI_025",
+    "question_number": 25,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 45",
+    "question": "Muối mật (Bile salts) đóng vai trò quan trọng nhất trong quá trình tiêu hóa mỡ nhờ khả năng nào?",
+    "options": {
+      "A": "Trực tiếp thủy phân triglyceride thành acid béo tự do",
+      "B": "Nhũ tương hóa mỡ (tạo các hạt mỡ nhỏ) và tạo các hạt micelle giúp vận chuyển acid béo/monoglyceride tới bờ bàn chải tế bào niêm mạc ruột",
+      "C": "Biến đổi cholesterol thành phospholipid",
+      "D": "Ức chế hoạt tính của lipase tụy"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Muối mật không phải là enzym (không cắt liên kết hóa học) mà là chất diện hoạt có 2 cực: cực ưa nước và cực ưa mỡ. Muối mật giúp nhũ tương hóa hạt mỡ lớn thành vô số hạt mỡ cực nhỏ cho Lipase thủy phân, đồng thời tạo hạt Micelle vận chuyển sản phẩm mỡ đến màng tế bào ruột để hấp thu.",
+      "wrong_options_analysis": {
+        "A": "Thủy phân triglyceride là vai trò của enzym Lipase tụy.",
+        "C, D": "Muối mật làm tăng hoạt tính xúc tác của lipase, không ức chế."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 45)"
+    }
+  },
+  {
+    "id": "PHYS_2025_GI_030",
+    "question_number": 30,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 46",
+    "question": "Glucose được hấp thu từ lòng ruột non vào tế bào biểu mô niêm mạc ruột theo cơ chế nào?",
+    "options": {
+      "A": "Khuếch tán đơn thuần",
+      "B": "Khuếch tán được hỗ trợ qua kênh GLUT2",
+      "C": "Đồng vận chuyển tích cực thứ phát với ion Na+ (qua protein SGLT-1)",
+      "D": "Vận chuyển tích cực nguyên phát nhờ phân giải ATP trực tiếp"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Ở bờ tự do (bờ bàn chải) tế bào niêm mạc ruột, Glucose và Galactose được hấp thu qua màng bằng cơ chế đồng vận chuyển tích cực thứ phát với ion Na+ thông qua protein SGLT-1 (Sodium-Glucose Cotransporter-1), nhờ gradient nồng độ Na+ do bơm Na+-K+ ATPase ở bờ bên đáy duy trì.",
+      "wrong_options_analysis": {
+        "A": "Glucose không tự khuếch tán qua lớp đôi mỡ.",
+        "B": "GLUT2 vận chuyển Glucose ở bờ đáy bên từ tế bào vào máu.",
+        "D": "SGLT-1 sử dụng năng lượng gián tiếp từ gradient Na+, là vận chuyển tích cực thứ phát."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 46)"
+    }
+  },
+  {
+    "id": "PHYS_2025_GI_035",
+    "question_number": 35,
+    "chapter": "Chương 4 - Sinh lý Hệ Tiêu hóa (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 48",
+    "question": "Vitamin B12 được hấp thu chủ yếu ở đoạn nào của ống tiêu hóa?",
+    "options": {
+      "A": "Dạ dày",
+      "B": "Tá tràng",
+      "C": "Hống tràng",
+      "D": "Đoạn cuối hồi tràng (Terminal ileum)"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Vitamin B12 gắn với Yếu tố nội (IF) từ dạ dày đi xuống ruột non. Phức hợp B12 - Yếu tố nội di chuyển đến đoạn cuối hồi tràng (terminal ileum) mới gắn vào thụ thể đặc hiệu cubilin trên tế bào biểu mô hồi tràng và được hấp thu theo cơ chế ẩm bào.",
+      "wrong_options_analysis": {
+        "A, B, C": "Các đoạn này chỉ vận chuyển phức hợp B12-IF chứ không có thụ thể hấp thu."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 48)"
+    }
+  }
+]

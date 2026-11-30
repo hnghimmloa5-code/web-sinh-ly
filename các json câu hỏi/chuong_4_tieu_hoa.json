@@ -1,0 +1,50 @@
+{
+  "title": "CHƯƠNG 4: SINH LÝ HỆ TIÊU HÓA",
+  "questions": [
+    {
+      "id": "PHYS_1000_GI_022",
+      "question_number": 22,
+      "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 69 & Đáp án trang 191)",
+      "question": "Trong điều trị loét dạ dày tá tràng, cimetidine được sử dụng để:",
+      "options": {
+        "A": "Tăng tiết chất nhầy",
+        "B": "Giảm tiết acid HCl",
+        "C": "Tăng tiết Prostaglandin E2",
+        "D": "Ức chế thụ thể H2 của tế bào viền",
+        "E": "Câu B và D đều đúng"
+      },
+      "correct_answer": "E",
+      "explanation_summary": "Đáp án E: Cimetidine kháng thụ thể H2 tại tế bào viền (D) từ đó làm giảm bài tiết acid HCl (B)."
+    },
+    {
+      "id": "PHYS_1000_GI_033",
+      "question_number": 33,
+      "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 71 & Đáp án trang 191)",
+      "question": "Chymotrypsinogen chuyển thành chymotrypsin là nhờ:",
+      "options": {
+        "A": "Enteropeptidase",
+        "B": "Carboxypeptidase",
+        "C": "Trypsin",
+        "D": "Pepsin",
+        "E": "Carboxypeptidase"
+      },
+      "correct_answer": "C",
+      "explanation_summary": "Đáp án C: Trypsin hoạt hóa tiền enzym chymotrypsinogen thành chymotrypsin hoạt động."
+    },
+    {
+      "id": "PHYS_1000_GI_065",
+      "question_number": 65,
+      "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 75 & Đáp án trang 191)",
+      "question": "Pepsinogen chuyển thành pepsin nhờ:",
+      "options": {
+        "A": "Trypsin",
+        "B": "Acid HCl",
+        "C": "Lipase",
+        "D": "Pepton",
+        "E": "Proteose"
+      },
+      "correct_answer": "B",
+      "explanation_summary": "Đáp án B: Môi trường acid HCl của dạ dày cắt chuỗi polypeptid biến tiền enzym pepsinogen thành pepsin."
+    }
+  ]
+}

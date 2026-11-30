@@ -1,0 +1,488 @@
+[
+  {
+    "id": "NOI_TIET_001",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 98 & Đáp án trang 198)",
+    "question": "Hormone có bản chất steroid được bài tiết bởi các tuyến nội tiết nào sau đây?",
+    "options": [
+      "Tuyến yên và tuyến giáp",
+      "Vỏ thượng thận, tinh hoàn và buồng trứng",
+      "Tủy thượng thận và tụy nội tiết",
+      "Tuyến cận giáp và tuyến yên",
+      "Vùng hạ đồi và tuyến giáp"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Hormone steroid có nguồn gốc chuyển hóa từ Cholesterol, bao gồm các hormone của Vỏ thượng thận (Cortisol, Aldosterone, DHEA) và Tuyến sinh dục (Testosterone ở tinh hoàn; Estrogen, Progesterone ở buồng trứng). Cấu trúc vòng cyclopentanoperhydrophenanthren giúp chúng hòa tan trong mỡ và tự do khuếch tán qua màng tế bào.</li><li><strong>Loại A, D, E:</strong> Hormone tuyến yên, tuyến giáp, vùng hạ đồi, tuyến cận giáp có bản chất là Peptide/Protein hoặc Amin.</li><li><strong>Loại C:</strong> Tủy thượng thận tiết Catecholamine (amin), tụy tiết Insulin/Glucagon (peptide).</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_002",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 98 & Đáp án trang 198)",
+    "question": "Hormone GH (Growth Hormone) của thùy trước tuyến yên có tác dụng sinh lý nào sau đây?",
+    "options": [
+      "Kích thích tăng tổng hợp protein, kích thích phát triển sụn và mô xương, tăng thoái hóa mỡ tạo năng lượng",
+      "Tăng tổng hợp mỡ và giảm nồng độ đường huyết",
+      "Ức chế phân giải glycogen ở gan",
+      "Ức chế sự phát triển của sụn tiếp hợp",
+      "Tăng thoái hóa protein ở cơ bắp"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> GH (Somatotropin) tác động gián tiếp qua Somatomedin C (IGF-1) từ gan để kích thích tăng trưởng mô xương/sụn, tăng thu nhận acid amin và tổng hợp protein ở tế bào, đồng thời kích thích mô mỡ tăng phân giải triglyceride giải phóng acid béo tự do để sinh năng lượng.</li><li><strong>Loại B:</strong> GH làm TĂNG đường huyết (gây đái tháo đường tuyến yên) và giảm dự trữ mỡ.</li><li><strong>Loại C:</strong> GH kích thích phân giải glycogen gan thành glucose.</li><li><strong>Loại D, E:</strong> GH kích thích phát triển sụn và tích tụ protein, không ức chế hay thoái hóa.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_003",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 101 & Đáp án trang 198)",
+    "question": "Câu nào sau đây KHÔNG đúng khi nói về loại tế bào và hormone tương ứng của đảo tụy?",
+    "options": [
+      "Tế bào B (Beta) : Insulin",
+      "Tế bào A (Alpha) : Glucagon",
+      "Tế bào D (Delta) : Somatostatin",
+      "Tế bào F (PP) : Gastrin",
+      "Tế bào ngoại tiết tụy : Chymotrypsinogen"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Tế bào F (tế bào PP) của đảo Langerhans tụy bài tiết Polypeptid tụy (Pancreatic Polypeptide), không bài tiết Gastrin. Gastrin do tế bào G vùng hang vị dạ dày tiết ra.</li><li><strong>Loại A:</strong> Đúng. Tế bào Beta chiếm 60-70% đảo tụy, tiết Insulin.</li><li><strong>Loại B:</strong> Đúng. Tế bào Alpha chiếm 20%, tiết Glucagon.</li><li><strong>Loại C:</strong> Đúng. Tế bào Delta tiết Somatostatin ức chế tại chỗ cả Insulin và Glucagon.</li><li><strong>Loại E:</strong> Đúng. Nang tụy ngoại tiết bài tiết chymotrypsinogen.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_004",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 81",
+    "question": "Hội chứng Cushing (Cushing's syndrome - Cường vỏ thượng thận) có các biểu hiện lâm sàng đặc trưng nào?",
+    "options": [
+      "Sụt cân nhanh, hạ đường huyết, huyết áp thấp và sạm da",
+      "Béo phì trung tâm (mặt tròn như mặt trăng, bướu trâu ở cổ, bụng to), rạn da màu tím đỏ, teo cơ cơ chi, tăng đường huyết và tăng huyết áp",
+      "Bướu cổ, mắt lồi, run tay, chịu nóng kém",
+      "Tiểu nhiều, uống nhiều, hạ natri máu nặng"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Hội chứng Cushing do dư thừa Cortisol mãn tính: Cortisol làm tái phân bố mỡ tích tụ ở vùng mặt (moon face), gáy (buffalo hump) và bụng, nhưng làm thoái hóa protein gây teo cơ tay chân, mỏng da dòn mạch máu gây rạn da tím đỏ (striae), tăng tân tạo đường gây đái tháo đường vỏ thượng thận và giữ Na+ gây tăng huyết áp.</li><li><strong>Loại A:</strong> Là biểu hiện của bệnh Addison (Suy vỏ thượng thận mãn tính).</li><li><strong>Loại C:</strong> Là biểu hiện của Bệnh Basedow (Cường giáp).</li><li><strong>Loại D:</strong> Là biểu hiện của Đái tháo nhạt hoặc hội chứng SIADH.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_005",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 88",
+    "question": "Cơ chế sinh lý bệnh chính của Đái tháo đường týp 2 (Type 2 Diabetes Mellitus) là gì?",
+    "options": [
+      "Hoại tử tự miễn gần như toàn bộ tế bào Beta tụy",
+      "Đề kháng Insulin ở tế bào mô đích (như mô cơ, mô mỡ, gan) kết hợp với sự suy giảm tiết insulin tiến triển",
+      "U tuyến yên tiết quá nhiều ACTH",
+      "Thiếu hụt hoàn toàn thụ thể vận chuyển GLUT-4 bẩm sinh"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Đái tháo đường týp 2 chiếm 90-95% các trường hợp đái tháo đường, khởi phát ở người trưởng thành/béo phì. Cơ chế trung tâm là TÌNH TRẠNG ĐỀ KHÁNG INSULIN (tế bào đích giảm nhạy cảm với hiệu ứng của insulin) kết hợp với phản ứng bù trừ tiết insulin của tụy suy giảm dần theo thời gian.</li><li><strong>Loại A:</strong> Là cơ chế của Đái tháo đường týp 1.</li><li><strong>Loại C:</strong> Là cơ chế bệnh Cushing gây đái tháo đường thứ phát.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_006",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Nội tiết",
+    "question": "Hormone vùng dưới đồi nào đóng vai trò là yếu tố ức chế (Prolactin-Inhibiting Hormone - PIH) kiểm soát sự bài tiết Prolactin của thùy trước tuyến yên trong điều kiện bình thường?",
+    "options": [
+      "Somatostatin (GHIH)",
+      "Dopamin (tiết ra từ nhân cung vùng dưới đồi qua hệ cửa dưới đồi - yên)",
+      "TRH (Thyrotropin-Releasing Hormone)",
+      "Oxytocin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khác với đa số hormone thùy trước tuyến yên chịu kích thích chủ đạo, <strong>Prolactin</strong> luôn bị ức chế trương lực bởi <strong>Dopamin (PIH)</strong>. Khi tổn thương cuống tuyến yên hoặc dùng thuốc đối kháng thụ thể Dopamin $D_2$, sự ức chế này mất đi làm Prolactin tăng cao gây tiết sữa bất thường (galactorrhea).</li><li><strong>Loại A:</strong> Somatostatin ức chế GH và TSH.</li><li><strong>Loại C:</strong> TRH kích thích tiết TSH và kích thích nhẹ tiết Prolactin.</li><li><strong>Loại D:</strong> Oxytocin gây co bóp tử cung và tống sữa (milk ejection), không điều hòa bài tiết Prolactin.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_007",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Nội tiết",
+    "question": "Trong quá trình tổng hợp hormone tuyến giáp ($T_3, T_4$) tại nang tuyến giáp, enzym Thyroid Peroxidase (TPO) xúc tác những giai đoạn nào?",
+    "options": [
+      "Chỉ duy nhất bước bắt giữ Iodua (I-) qua bơm NIS",
+      "Oxy hóa Iodua ($I^-$) thành Iod hoạt động ($I^0$), gắn Iod vào gốc Tyrosin trên Thyroglobulin (tạo MIT, DIT) và ghép đôi MIT với DIT tạo $T_3, T_4$",
+      "Thủy phân Thyroglobulin để giải phóng $T_3, T_4$ vào máu",
+      "Khử Iod của $T_4$ thành $T_3$ ở mô ngoại biên"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Enzym <strong>Thyroid Peroxidase (TPO)</strong> ở màng đỉnh tế bào nang giáp xúc tác cả 3 phản ứng then chốt (đích tác dụng của thuốc kháng giáp tổng hợp <em>PTU, Methimazole</em>): (1) Oxy hóa $I^- \\rightarrow I_2$; (2) Iod hóa gốc tyrosin tạo MIT và DIT; (3) Ghép đôi DIT + DIT $\\rightarrow T_4$ và MIT + DIT $\\rightarrow T_3$.</li><li><strong>Loại A:</strong> Bắt giữ iod qua kênh đồng vận chuyển $Na^+/I^-$ (NIS) ở màng đáy bên.</li><li><strong>Loại C:</strong> Thực hiện bởi enzym tiêu thể (protease) sau khi nhập bào keo giáp.</li><li><strong>Loại D:</strong> Thực hiện bởi enzym <em>5'-deiodinase</em> ở gan, thận, cơ.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_008",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 101 & 198)",
+    "question": "Câu nào không đúng:",
+    "options": [
+      "Tế bào B : Insulin",
+      "Tế bào A : Glucagon",
+      "Tế bào D : Somatostatin",
+      "Tế bào F : Gastrin",
+      "Tế bào ngoại tiết tụy : Chymotrypsinogen"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Tế bào F (hay tế bào PP) ở tụy nội tiết bài tiết Polypeptid tụy (Pancreatic Polypeptide), không phải tiết Gastrin. Gastrin chủ yếu do tế bào G vùng hang vị dạ dày bài tiết.</li><li><strong>Loại A:</strong> Đúng. Tế bào B (Beta) tiết Insulin.</li><li><strong>Loại B:</strong> Đúng. Tế bào A (Alpha) tiết Glucagon.</li><li><strong>Loại C:</strong> Đúng. Tế bào D (Delta) tiết Somatostatin.</li><li><strong>Loại E:</strong> Đúng. Tế bào tuyến ngoại tiết tụy tiết tiền enzym chymotrypsinogen.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_009",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 99 & Đáp án trang 198)",
+    "question": "Hormone T3 và T4 của tuyến giáp có tác dụng sinh lý quan trọng nào?",
+    "options": [
+      "Giảm chuyển hóa cơ sở và giảm nhịp tim",
+      "Tăng chuyển hóa cơ sở, tăng tiêu thụ O2 hầu hết các mô, tăng nhịp tim và cần thiết cho sự phát triển não bộ ở trẻ nhỏ",
+      "Giảm tổng hợp Na+-K+ ATPase ở tế bào",
+      "Ức chế sự phát triển tinh thần và thể chất",
+      "Hạ đường huyết"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại A:</strong> T3/T4 không giảm chuyển hóa cơ sở; chúng thực tế tăng cường chuyển hóa.</li><li><strong>Chọn B (Đúng):</strong> T3/T4 tăng chuyển hóa cơ sở, tăng tiêu thụ O2 ở hầu hết các mô, tăng nhịp tim và rất quan trọng cho sự phát triển não bộ ở trẻ sơ sinh.</li><li><strong>Loại C:</strong> T3/T4 không giảm tổng hợp Na⁺‑K⁺‑ATPase; ngược lại chúng tăng hoạt động của enzyme này.</li><li><strong>Loại D:</strong> T3/T4 không ức chế mà ngược lại thúc đẩy sự phát triển tinh thần và thể chất.</li><li><strong>Loại E:</strong> T3/T4 thường làm tăng đường huyết do tăng gluconeogenesis, không hạ đường huyết.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_010",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 102 & Đáp án trang 198)",
+    "question": "Đặc điểm bệnh lý của Đái tháo đường týp 1 (Type 1 Diabetes Mellitus):",
+    "options": [
+      "Do thiếu tương đối hoặc tuyệt đối insulin",
+      "Do phản ứng tự miễn phá hủy các tế bào B (Beta) của đảo tụy",
+      "Thường gặp ở trẻ em và người trẻ tuổi",
+      "Có nguy cơ cao tử vong do biến chứng nhiễm toan Ceton (Ketoacidosis)",
+      "Tất cả các câu trên đều đúng"
+    ],
+    "answer": 4,
+    "explanation": "<ul><li><strong>Loại A:</strong> Thiếu insulin (tương đối hoặc tuyệt đối) là nguyên nhân cơ bản của bệnh.</li><li><strong>Loại B:</strong> Đúng, bệnh là do phản ứng tự miễn phá hủy tế bào beta của tụy.</li><li><strong>Loại C:</strong> Đúng, bệnh thường xuất hiện ở trẻ em và người trẻ tuổi.</li><li><strong>Loại D:</strong> Đúng, bệnh có nguy cơ cao tử vong do nhiễm toan ketoacidosis.</li><li><strong>Chọn E (Đúng):</strong> Tất cả các câu trên đều đúng, vì vậy đây là đáp án đúng.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_011",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 69",
+    "question": "Hormone nào sau đây gắn vào thụ thể nằm TRÊN MÀNG TẾ BÀO (Membrane receptor) và sử dụng AMP vòng (cAMP) làm chất truyền tin thứ hai?",
+    "options": [
+      "Cortisol",
+      "Thyroxine (T4)",
+      "Aldosterone",
+      "ACTH và TSH"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Loại A:</strong> Cortisol là hormone steroid, tác động qua thụ thể nội bào, không dùng cAMP.</li><li><strong>Loại B:</strong> Thyroxine (T4) cũng là hormone nội bào, không gắn vào thụ thể màng.</li><li><strong>Loại C:</strong> Aldosterone gắn vào thụ thể nội bào (mineralocorticoid receptor), không dùng cAMP.</li><li><strong>Chọn D (Đúng):</strong> ACTH và TSH gắn vào thụ thể G‑protein trên màng tế bào và truyền tín hiệu qua đường dẫn cAMP.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_012",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 72",
+    "question": "Bệnh Basedow (Bệnh Graves - Cường giáp tự miễn) được đặc trưng bởi cơ chế sinh lý bệnh nào?",
+    "options": [
+      "Xuất hiện kháng thể tự sinh TSI (Thyroid Stimulating Immunoglobulin) gắn và kích thích liên tục thụ thể TSH ở tế bào tuyến giáp",
+      "Tuyến yên bị u làm tăng bài tiết TSH quá mức",
+      "Vùng hạ đồi tăng tiết TRH không kiểm soát",
+      "Thiếu hụt trầm trọng iốt trong chế độ ăn"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Trong bệnh Graves, kháng thể TSI gắn và kích thích liên tục thụ thể TSH trên tế bào tuyến giáp, gây tăng sản xuất hormone.</li><li><strong>Loại B:</strong> Tuyến yên không phải là nguyên nhân; bệnh không do u tuyến yên.</li><li><strong>Loại C:</strong> Tăng TRH không phải cơ chế chính của Graves.</li><li><strong>Loại D:</strong> Thiếu iốt không liên quan tới cơ chế tự miễn của Graves.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_013",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 78",
+    "question": "Hormone Cortisol (Glucocorticoid) của vỏ thượng thận có các tác dụng sinh lý sau đây, NGOẠI TRỪ:",
+    "options": [
+      "Kích thích tân tạo đường (gluconeogenesis) tại gan và tăng nồng độ đường huyết",
+      "Chống viêm mạnh, chống dị ứng và ức chế miễn dịch",
+      "Giúp cơ thể chịu đựng các tình trạng stress (chấn thương, phẫu thuật, nhiễm trùng)",
+      "Tăng tổng hợp protein ở mô cơ bắp và làm tăng tạo xương"
+    ],
+    "answer": 3,
+    "explanation": "<ul><li><strong>Loại A:</strong> Cortisol thực sự kích thích gluconeogenesis và làm tăng đường huyết.</li><li><strong>Loại B:</strong> Cortisol có tác dụng chống viêm, ức chế miễn dịch và chống dị ứng.</li><li><strong>Loại C:</strong> Cortisol giúp cơ thể chịu đựng stress bằng nhiều cơ chế, bao gồm tăng gluconeogenesis và ức chế phản ứng viêm.</li><li><strong>Chọn D (Đúng):</strong> Cortisol không tăng tổng hợp protein ở mô cơ bắp mà ngược lại gây catabol protein và ức chế tạo xương.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_014",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 85",
+    "question": "Hormone Parathyroid (PTH) của tuyến cận giáp có tác dụng điều hòa nồng độ Ca2+ và PO4 3- trong máu như thế nào?",
+    "options": [
+      "Làm hạ Ca2+ máu và tăng PO4 3- máu",
+      "Làm TĂNG Ca2+ máu và GIẢM PO4 3- máu (nhờ huy động Ca2+ từ xương, tăng tái hấp thu Ca2+ ở ống thận và kích thích tổng hợp Vitamin D3 hoạt tính)",
+      "Ức chế hủy xương bào (Osteoclasts)",
+      "Tăng bài xuất Ca2+ ra nước tiểu"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại A:</strong> PTH không làm hạ Ca2+ máu; ngược lại nó làm tăng Ca2+.</li><li><strong>Chọn B (Đúng):</strong> PTH làm tăng Ca2+ máu (huy động từ xương, tăng tái hấp thu thận, kích thích vitamin D3) và giảm PO4 3- máu (tăng bài tiết phosphat).</li><li><strong>Loại C:</strong> PTH không ức chế hủy xương; thực tế nó kích hoạt osteoclasts.</li><li><strong>Loại D:</strong> PTH không tăng bài xuất Ca2+ ra nước tiểu; nó giảm bài tiết Ca2+.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_015",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Nội tiết",
+    "question": "Nhóm hormone nào sau đây có bản chất hóa học là Steroid (tổng hợp từ tiền chất Cholesterol), tan trong lipid và gắn vào thụ thể nằm trong bào tương hoặc nhân tế bào đích?",
+    "options": [
+      "Insulin, Glucagon, GH và Prolactin",
+      "Cortisol, Aldosterone, Testosterone, Estrogen và Progesterone",
+      "Adrenalin, Noradrenalin và Dopamin",
+      "TRH, GnRH, CRH và Oxytocin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> Insulin, Glucagon, GH và Prolactin là hormone peptide, không có cấu trúc steroid và không tan trong lipid.</li><li><strong>Chọn [1] (Đúng):</strong> Cortisol, Aldosterone, Testosterone, Estrogen và Progesterone được tổng hợp từ cholesterol, tan trong lipid, và gắn vào thụ thể nội bào (nằm trong bào tương hoặc nhân).</li><li><strong>Loại [2]:</strong> Adrenalin, Noradrenalin và Dopamin là catecholamine, không phải steroid.</li><li><strong>Loại [3]:</strong> TRH, GnRH, CRH và Oxytocin là hormone peptide hoặc neuropeptide, không có bản chất steroid.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_016",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Mặc dù có bản chất hóa học là dẫn xuất của acid amin Tyrosin, hormone tuyến giáp ($T_3, T_4$) lại có cơ chế tác dụng lên tế bào đích tương tự nhóm hormone Steroid vì đặc điểm nào?",
+    "options": [
+      "Gắn vào thụ thể màng liên kết protein Gs làm tăng cAMP",
+      "Tan trong lipid, vận chuyển qua màng tế bào và gắn trực tiếp vào thụ thể nằm trong nhân tế bào (Thyroid Hormone Receptor - TR) để hoạt hóa phiên mã mRNA",
+      "Hoạt hóa kênh ion Na+ trên màng tế bào",
+      "Gắn vào thụ thể Tyrosin kinase"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> Gắn vào thụ thể màng liên kết protein Gs làm tăng cAMP là cơ chế của các hormone peptide (ví dụ TSH), không phải của hormone tuyến giáp.</li><li><strong>Chọn [1] (Đúng):</strong> Hormone T3 và T4 tan trong lipid, xuyên qua màng tế bào, gắn trực tiếp vào thụ thể nội bào (Thyroid Hormone Receptor) và điều hòa phiên mã mRNA, tương tự cơ chế của hormone steroid.</li><li><strong>Loại [2]:</strong> Hoạt hoá kênh ion Na+ là cơ chế của một số hormone peptide (ví dụ ADH), không phải của hormone tuyến giáp.</li><li><strong>Loại [3]:</strong> Gắn vào thụ thể tyrosine kinase là cơ chế của các hormone peptide như insulin, không áp dụng cho T3/T4.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_017",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Cặp hormone nào sau đây do các tế bào thần kinh ở vùng dưới đồi (nhân trên thị và nhân cạnh não thất) tổng hợp, vận chuyển theo sợi trục xuống dự trữ và bài tiết tại thùy sau tuyến yên (tuyến yên thần kinh)?",
+    "options": [
+      "GH và Prolactin",
+      "ADH (Vasopressin) và Oxytocin",
+      "ACTH và TSH",
+      "FSH và LH"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> GH và Prolactin được tổng hợp và bài tiết bởi tuyến yên trước, không phải bởi các tế bào thần kinh ở dưới đồi.</li><li><strong>Chọn [1] (Đúng):</strong> ADH (Vasopressin) và Oxytocin được tổng hợp ở nhân trên thị và nhân cạnh não thất, vận chuyển dọc sợi trục tới tuyến yên sau và được lưu trữ, bài tiết từ đây.</li><li><strong>Loại [2]:</strong> ACTH và TSH là hormone peptide được sản xuất ở tuyến yên trước.</li><li><strong>Loại [3]:</strong> FSH và LH cũng là hormone peptide của tuyến yên trước.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_018",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Nội tiết",
+    "question": "Hormone tăng trưởng (GH - Growth Hormone) kích thích sự phát triển chiều dài của xương (sụn tiếp hợp) và mô mềm chủ yếu thông qua chất trung gian nào được gan tổng hợp và bài tiết?",
+    "options": [
+      "Calcitonin",
+      "Somatomedin C (IGF-1 - Insulin-like Growth Factor 1)",
+      "Somatostatin",
+      "Aldosterone"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> Calcitonin được tiết bởi tế bào C của tuyến giáp, không phải chất trung gian của GH.</li><li><strong>Chọn [1] (Đúng):</strong> GH kích thích gan tổng hợp Somatomedin C (IGF‑1), chất trung gian chính thúc đẩy tăng trưởng xương và mô mềm.</li><li><strong>Loại [2]:</strong> Somatostatin là hormone ức chế GH, không phải chất trung gian của GH.</li><li><strong>Loại [3]:</strong> Aldosterone là hormone aldosterone của vỏ thượng thận, không liên quan tới GH.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_019",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Tác dụng chuyển hóa của hormone tăng trưởng (GH) lên chuyển hóa Glucid, Lipid và Protein trong cơ thể là gì?",
+    "options": [
+      "Tăng tổng hợp protein, tăng thoái hóa lipid (tăng acid béo tự do trong máu) và giảm sử dụng glucose ở mô (gây tăng đường huyết - tác dụng kháng Insulin)",
+      "Giảm tổng hợp protein và hạ đường huyết mạnh",
+      "Tăng tích trữ mỡ và giảm đường huyết",
+      "Tăng thải Nitơ qua nước tiểu"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [0] (Đúng):</strong> GH tăng tổng hợp protein, kích thích lipolysis (tăng acid béo tự do trong máu) và giảm sử dụng glucose ở mô, gây tăng đường huyết – phản ứng kháng insulin.</li><li><strong>Loại [1]:</strong> GH không làm giảm tổng hợp protein mà ngược lại tăng; nó không gây hạ đường huyết mạnh.</li><li><strong>Loại [2]:</strong> GH không tăng tích trữ mỡ mà thúc đẩy phân giải lipid; nó không làm giảm đường huyết.</li><li><strong>Loại [3]:</strong> GH không tăng thải nitơ qua nước tiểu; thực tế nó giảm mất nitơ bằng cách tăng tổng hợp protein.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_020",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "So sánh đặc điểm sinh lý giữa hai hormone tuyến giáp Thyroxin ($T_4$) và Triiodothyronin ($T_3$), phát biểu nào sau đây là ĐÚNG?",
+    "options": [
+      "T3 được tuyến giáp bài tiết với số lượng nhiều hơn T4 và có thời gian bán hủy dài hơn T4",
+      "T4 chiếm ~90-93% lượng hormone tuyến giáp tiết ra (thời gian bán hủy ~6-7 ngày), nhưng T3 có hoạt tính sinh học mạnh gấp 3 - 5 lần T4 và phần lớn T3 trong máu được tạo thành do khử iod của T4 ở mô ngoại biên",
+      "T4 không gắn với protein vận chuyển huyết tương (TBG)",
+      "T3 không có tác dụng lên chuyển hóa cơ sở"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Loại [0]:</strong> T3 không được tuyến giáp tiết nhiều hơn T4; thực tế T4 chiếm phần lớn và có bán hủy lâu hơn.</li><li><strong>Chọn [1] (Đúng):</strong> T4 chiếm ~90‑93% hormone tuyến giáp (bán hủy ~6‑7 ngày); T3 hoạt tính mạnh hơn 3‑5 lần và phần lớn T3 trong máu sinh ra từ việc deiodin hoá T4 ở mô ngoại biên.</li><li><strong>Loại [2]:</strong> T4 gắn chặt với các protein vận chuyển huyết tương (TBG, transthyretin, albumin).</li><li><strong>Loại [3]:</strong> T3 có tác dụng mạnh trên chuyển hoá cơ bản, tăng tiêu hao oxy, tăng nhiệt sinh, không thể nói là không có tác dụng.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_021",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Tác dụng sinh lý đặc trưng của hormone tuyến giáp ($T_3, T_4$) lên hệ tim mạch là gì?",
+    "options": [
+      "Làm giảm số lượng thụ thể Beta-adrenergic ở tim và giảm nhịp tim",
+      "Tăng biểu hiện thụ thể Beta-1 adrenergic ở cơ tim (tăng nhạy cảm với Catecholamin), tăng nhịp tim, tăng sức co bóp cơ tim và giảm sức cản ngoại biên do giãn mạch chuyển hóa",
+      "Gây co mạch ngoại biên mạnh làm tăng huyết áp tâm trương",
+      "Làm giảm cung lượng tim lúc nghỉ"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1] (Đúng):</strong> Thyroid hormones up‑regulate transcription of β1‑adrenergic receptors in cardiomyocytes, increase catecholamine sensitivity, raise heart rate (positive chronotropy), enhance contractility (positive inotropy) and promote peripheral vasodilation by stimulating endothelial nitric‑oxide production, thereby lowering systemic vascular resistance.</li><li><strong>Loại [0]:</strong> T₃/T₄ do not down‑regulate β‑adrenergic receptors; instead they increase their density, so heart rate is elevated, not reduced.</li><li><strong>Loại [2]:</strong> Thyroid hormones cause vasodilation, not marked peripheral vasoconstriction; they lower, not raise, systemic vascular resistance and do not produce a primary hypertensive surge.</li><li><strong>Loại [3]:</strong> Cardiac output at rest is increased by thyroid hormones because of higher heart rate and contractility; they do not diminish resting stroke volume or cardiac output.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_022",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Nội tiết",
+    "question": "Hormone Cortisol do lớp bó vỏ thượng thận tiết ra có tác dụng sinh lý nào sau đây?",
+    "options": [
+      "Hạ đường huyết, tăng tổng hợp protein ở cơ vân và kích thích đáp ứng viêm",
+      "Tăng đường huyết (do kích thích tân tạo đường ở gan và giảm sử dụng glucose ngoại biên), tăng thoái hóa protein ở cơ/da, phân bố lại mỡ và chống viêm - ức chế miễn dịch mạnh",
+      "Tăng hấp thu Calci ở ruột non và tăng tạo xương",
+      "Tăng bài tiết Kali và H+ mạnh hơn Aldosterone gấp 100 lần"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1] (Đúng):</strong> Cortisol stimulates hepatic gluconeogenesis and glycogenolysis, raising plasma glucose; it promotes proteolysis in muscle and skin, mobilising amino acids; it redistributes fat to the trunk; it has potent anti‑inflammatory effects by inhibiting NF‑κB and suppresses immune cell activation.</li><li><strong>Loại [0]:</strong> Cortisol is hyperglycemic, not hypoglycemic; it catabolises protein rather than synthesising it, and it is anti‑inflammatory, not pro‑inflammatory.</li><li><strong>Loại [2]:</strong> Calcium absorption and bone formation are actions of vitamin D, not cortisol.</li><li><strong>Loại [3]:</strong> Potassium and H⁺ excretion are mineralocorticoid actions of aldosterone; cortisol has only weak mineralocorticoid activity and does not exceed aldosterone potency.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_023",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Sự bài tiết Cortisol của vỏ thượng thận tuân theo nhịp ngày đêm (Circadian rhythm) như thế nào ở người sinh hoạt bình thường?",
+    "options": [
+      "Đạt nồng độ cao nhất vào lúc nửa đêm (0h - 2h sáng) và thấp nhất vào buổi sáng sớm",
+      "Đạt nồng độ cao nhất vào buổi sáng sớm ngay trước và sau khi thức dậy (~6h - 8h sáng) và giảm xuống mức thấp nhất vào khoảng nửa đêm",
+      "Tiết hằng định không thay đổi suốt 24 giờ",
+      "Chỉ tiết ra sau bữa ăn giàu tinh bột"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1] (Đúng):</strong> In healthy individuals cortisol peaks shortly after awakening (≈06:00‑08:00 h) to assist the metabolic transition to activity and falls to its nadir around midnight.</li><li><strong>Loại [0]:</strong> Cortisol levels are lowest during the night; a midnight peak would be characteristic of a pathological rhythm (e.g., Cushing’s syndrome).</li><li><strong>Loại [2]:</strong> Cortisol secretion is markedly circadian, not constant.</li><li><strong>Loại [3]:</strong> Food intake can cause a modest post‑prandial rise, but the dominant driver of cortisol rhythm is the hypothalamic‑pituitary‑adrenal axis, not carbohydrate meals.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_024",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Nội tiết",
+    "question": "Tế bào Beta (chiếm ~60-70% tế bào đảo tụy Langerhans) bài tiết hormone Insulin thông qua cơ chế cảm ứng nồng độ Glucose máu như thế nào?",
+    "options": [
+      "Glucose vào tế bào qua kênh GLUT2 → Chuyển hóa tạo ATP → Đóng kênh K+ nhạy cảm với ATP ($K_{ATP}$) → Khử cực màng → Mở kênh Ca2+ phụ thuộc điện thế → Dòng Ca2+ đi vào kích thích xuất bào các hạt Insulin",
+      "Glucose gắn trực tiếp vào thụ thể Gs làm tăng cAMP mở kênh K+",
+      "Glucose đi qua kênh SGLT1 làm ưu phân cực màng tế bào Beta",
+      "Insulin được bài tiết liên tục không phụ thuộc nồng độ ATP nội bào"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn [0] (Đúng):</strong> Glucose enters β‑cells via GLUT2, is metabolised to generate ATP, which closes ATP‑sensitive K⁺ channels (K_ATP), depolarising the membrane, opening voltage‑gated Ca²⁺ channels, allowing Ca²⁺ influx that triggers insulin granule exocytosis.</li><li><strong>Loại [1]:</strong> Glucose does not act on a Gs‑coupled receptor; insulin secretion is not mediated by cAMP‑dependent K⁺ channel opening.</li><li><strong>Loại [2]:</strong> SGLT1 is a sodium‑glucose cotransporter expressed mainly in the intestine and renal proximal tubule, not in pancreatic β‑cells, and it does not cause depolarisation.</li><li><strong>Loại [3]:</strong> Insulin release is tightly coupled to glucose‑stimulated ATP production; basal secretion occurs but is far lower than glucose‑triggered secretion.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_025",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Tác dụng sinh lý toàn diện của Insulin trên các mô đích (gan, cơ vân, mô mỡ) là gì?",
+    "options": [
+      "Tăng phân giải glycogen, tăng ly giải mỡ và tăng tân tạo đường",
+      "Hạ đường huyết (tăng thu nạp glucose qua kênh GLUT4 ở cơ và mô mỡ, tăng tổng hợp glycogen ở gan/cơ), tăng tổng hợp acid béo/triglycerid, tăng tổng hợp protein và đưa ion K+ từ dịch ngoại bào vào trong tế bào",
+      "Gây tăng Kali máu nặng",
+      "Chỉ tác động duy nhất lên tế bào thần kinh não"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1] (Đúng):</strong> Insulin lowers blood glucose by stimulating GLUT4 translocation in muscle and adipose tissue, promotes hepatic and muscular glycogen synthesis, drives de novo lipogenesis and triglyceride storage, enhances protein synthesis, and facilitates cellular K⁺ uptake.</li><li><strong>Loại [0]:</strong> Insulin suppresses glycogenolysis and lipolysis; it does not increase glycogen breakdown or fatty‑acid mobilisation.</li><li><strong>Loại [2]:</strong> Insulin reduces, not raises, serum potassium; severe hyperkalaemia is not a direct effect.</li><li><strong>Loại [3]:</strong> Insulin has widespread metabolic actions beyond the CNS; it is not limited to neuronal cells.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_026",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Hormone Glucagon do tế bào Alpha của đảo tụy tiết ra khi đường huyết giảm (< 70 mg/dL) có tác dụng chủ yếu tại cơ quan nào?",
+    "options": [
+      "Cơ vân (tăng phân giải glycogen cơ tạo glucose tự do vào máu)",
+      "Gan (kích thích phân giải Glycogen thành Glucose và tăng tân tạo đường từ acid amin, lactat, glycerol; đồng thời kích thích phân giải mỡ và tạo thể ceton khi nhịn đói kéo dài)",
+      "Mô xương",
+      "Tuyến giáp"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn [1] (Đúng):</strong> Glucagon primarily targets the liver, stimulating glycogenolysis, gluconeogenesis from amino acids, lactate and glycerol, and, during prolonged fasting, hepatic lipolysis and ketogenesis.</li><li><strong>Loại [0]:</strong> Skeletal muscle lacks glucagon receptors; hepatic glucose output, not muscle glycogenolysis, is the main source of glucose during hypoglycaemia.</li><li><strong>Loại [2]:</strong> Bone is not a major glucagon target for glucose homeostasis.</li><li><strong>Loại [3]:</strong> The thyroid gland is regulated by TSH, not glucagon.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_027",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Nội tiết",
+    "question": "Hormone cận giáp PTH (Parathyroid Hormone) được bài tiết khi nồng độ ion $Ca^{2+}$ huyết tương giảm và điều hòa cân bằng Calci - Phosphat thông qua 3 tác dụng chính nào?",
+    "options": [
+      "Tăng tạo xương, tăng thải Ca2+ qua thận và giảm hấp thu Ca2+ ở ruột",
+      "Tăng hủy xương (hoạt hóa gián tiếp hủy cốt bào Osteoclast qua hệ RANK/RANKL để giải phóng Ca2+ và PO4^3- vào máu), tăng tái hấp thu Ca2+ ở ống lượn xa đồng thời tăng thải PO4^3- ở ống lượn gần, và kích thích enzym 1α-hydroxylase thận tạo Calcitriol tăng hấp thu Ca2+ ở ruột",
+      "Giảm nồng độ Ca2+ máu và tăng nồng độ PO4^3- máu",
+      "Ức chế hoàn toàn hoạt động của hủy cốt bào"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> PTH kích hoạt osteoclast gián tiếp qua hệ RANK/RANKL, làm tăng hủy xương và giải phóng Ca²⁺, PO₄³⁻ vào máu; đồng thời tăng tái hấp thu Ca²⁺ ở ống lượn xa và giảm tái hấp thu PO₄³⁻ ở ống lượn gần; cuối cùng PTH kích thích enzym 1α‑hydroxylase thận tạo calcitriol, tăng hấp thu Ca²⁺ ở ruột.</li><li><strong>Loại A:</strong> PTH không tăng tạo xương, không làm tăng thải Ca²⁺ qua thận mà tăng tái hấp thu, và không giảm hấp thu Ca²⁺ ở ruột.</li><li><strong>Loại C:</strong> PTH không làm giảm nồng độ Ca²⁺ máu; ngược lại nó làm tăng Ca²⁺ và giảm PO₄³⁻.</li><li><strong>Loại D:</strong> PTH không ức chế hủy cốt bào mà thực tế kích hoạt chúng.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_028",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Hormone Calcitonin do tế bào cận nang (tế bào C) của tuyến giáp tiết ra khi nồng độ $Ca^{2+}$ máu tăng cao có tác dụng sinh lý đối lập với PTH như thế nào?",
+    "options": [
+      "Ức chế hoạt động của hủy cốt bào (Osteoclast) làm giảm tiêu xương và tăng thải Ca2+ qua nước tiểu, từ đó làm giảm nhẹ nồng độ Ca2+ máu",
+      "Kích thích hủy xương mạnh để tăng Ca2+ máu",
+      "Kích thích enzym 1α-hydroxylase ở thận",
+      "Gây co mạch vành"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Calcitonin ức chế hoạt động của osteoclast, giảm tiêu xương và do đó giảm nồng độ Ca²⁺ máu; đồng thời tăng thải Ca²⁺ qua nước tiểu, góp phần hạ Ca máu.</li><li><strong>Loại B:</strong> Calcitonin không kích thích hủy xương; tác dụng ngược lại của nó là ức chế osteoclast.</li><li><strong>Loại C:</strong> Calcitonin không kích thích enzym 1α‑hydroxylase; chức năng này thuộc về PTH.</li><li><strong>Loại D:</strong> Calcitonin không gây co mạch vành; tác dụng chính là trên xương và thận.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_029",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Hormone Melatonin do tuyến tùng (Pineal gland) bài tiết chủ yếu vào ban đêm chịu sự điều hòa của cấu trúc thần kinh nào và có vai trò sinh lý gì?",
+    "options": [
+      "Nhân trên chéo thị giác (Suprachiasmatic nucleus - SCN) vùng dưới đồi; giúp điều hòa nhịp sinh học thức - ngủ và ức chế nhẹ trục sinh dục trước dậy thì",
+      "Hành não; điều hòa nhịp thở",
+      "Tiểu não; điều hòa thăng bằng",
+      "Tuyến thượng thận; điều hòa huyết áp"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Melatonin được điều hòa bởi nhân trên chéo thị giác (SCN) của vùng dưới đồi; SCN nhận tín hiệu ánh sáng và đồng bộ hoá tiết melatonin vào ban đêm. Melatonin điều chỉnh nhịp sinh học ngủ‑thức và ức chế nhẹ trục sinh dục trước dậy thì.</li><li><strong>Loại B:</strong> “Hành não” không phải là cấu trúc thần kinh điều hòa melatonin; melatonin không liên quan trực tiếp tới nhịp thở.</li><li><strong>Loại C:</strong> Tiểu não không phải trung tâm điều hòa melatonin; không có vai trò trong cân bằng nội tiết này.</li><li><strong>Loại D:</strong> Tuyến thượng thận không điều hòa melatonin; chức năng chính của nó là sản xuất catecholamine và corticosteroid.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_030",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Nội tiết",
+    "question": "Trong tủy thượng thận (hoạt động như một hạch giao cảm biến đổi), tỷ lệ bài tiết giữa hai Catecholamin là Adrenalin (Epinephrin) và Noradrenalin (Norepinephrin) như thế nào và nhờ enzym đặc hiệu nào?",
+    "options": [
+      "80% Noradrenalin và 20% Adrenalin",
+      "Khoảng 80% Adrenalin và 20% Noradrenalin, nhờ enzym PNMT (Phenylethanolamine N-methyltransferase) được cảm ứng bởi nồng độ Cortisol cao từ vỏ thượng thận đi qua hệ tĩnh mạch cửa thượng thận",
+      "100% Dopamin",
+      "50% Adrenalin và 50% Acetylcholin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tuyến thượng thận tiết khoảng 80 % epinephrine và 20 % norepinephrine. Enzym PNMT (Phenylethanolamine N‑methyltransferase) chuyển norepinephrine thành epinephrine; hoạt tính của PNMT được tăng cường bởi cortisol truyền từ vỏ thượng thận qua tĩnh mạch cửa thượng thận.</li><li><strong>Loại A:</strong> Tỷ lệ ngược lại (80 % norepinephrine) không phản ánh thực tế; epinephrine chiếm đa số.</li><li><strong>Loại C:</strong> Dopamine không phải là sản phẩm chính của tủy thượng thận ở người trưởng thành.</li><li><strong>Loại D:</strong> Tỷ lệ 50/50 và sự tham gia acetylcholin không đúng; acetylcholin không phải catecholamine.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_031",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Bệnh đái tháo nhạt trung ương (Central Diabetes Insipidus) biểu hiện bằng tình trạng tiểu nhiều (đa niệu nhược trương > 3 Lít/ngày, áp suất thẩm thấu nước tiểu < 300 mOsm/L) và uống nhiều là do thiếu hụt hormone nào?",
+    "options": [
+      "Insulin",
+      "ADH (Arginine Vasopressin)",
+      "Aldosterone",
+      "Cortisol"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Central Diabetes Insipidus do thiếu hụt hormone ADH (arginine vasopressin) từ hypothalamus‑posterior pituitary, dẫn tới giảm khả năng tái hấp thu nước ở ống thu thận, gây đa niệu và khát nước.</li><li><strong>Loại A:</strong> Insulin điều hòa glucose, không liên quan tới cân bằng nước.</li><li><strong>Loại C:</strong> Aldosterone ảnh hưởng tới tái hấp thu Na⁺/K⁺, không gây đa niệu như DI.</li><li><strong>Loại D:</strong> Cortisol có tác dụng chống viêm và ảnh hưởng tới chuyển hoá, không gây thiếu ADH.</li></ul>"
+  },
+  {
+    "id": "NOI_TIET_032",
+    "chapter": "NOI_TIET",
+    "chapterName": "Chương VI: Sinh lý Nội tiết",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Nội tiết",
+    "question": "Hội chứng Cushing (tăng tiết Cortisol mạn tính) có đặc điểm xét nghiệm nào giúp phân biệt giữa nguyên nhân do u tuyến yên tăng tiết ACTH (bệnh Cushing) với nguyên nhân do u vỏ thượng thận tự chủ?",
+    "options": [
+      "Nồng độ ACTH huyết tương tăng cao trong bệnh Cushing do tuyến yên, nhưng bị ức chế giảm rất thấp trong u vỏ thượng thận (do điều hòa ngược âm tính của Cortisol cao lên tuyến yên)",
+      "Nồng độ ACTH giảm thấp ở cả hai trường hợp",
+      "Nồng độ Cortisol máu giảm thấp trong u vỏ thượng thận",
+      "Không có sự khác biệt về nồng độ ACTH"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Trong Cushing bệnh (ACTH‑dependent) nồng độ ACTH tăng cao; trong u vỏ thượng thận tự chủ (ACTH‑independent) nồng độ ACTH bị ức chế mạnh do phản hồi tiêu cực của cortisol cao lên tuyến yên.</li><li><strong>Loại B:</strong> ACTH không giảm ở cả hai trường hợp; ở Cushing bệnh nó tăng.</li><li><strong>Loại C:</strong> Cortisol không giảm trong u vỏ thượng thận; ngược lại nó tăng.</li><li><strong>Loại D:</strong> ACTH luôn có sự khác biệt giữa hai nguyên nhân; không đúng rằng không có sự khác biệt.</li></ul>"
+  }
+]

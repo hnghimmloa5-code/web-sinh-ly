@@ -1,0 +1,64 @@
+{
+  "title": "CHƯƠNG 3: SINH LÝ HỆ HÔ HẤP",
+  "questions": [
+    {
+      "id": "PHYS_1000_RESP_005",
+      "question_number": 5,
+      "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 53 & Đáp án trang 187)",
+      "question": "Tế bào phế nang loại II có chức năng:",
+      "options": {
+        "A": "Bài tiết surfactant",
+        "B": "Chống bụi",
+        "C": "Thực bào",
+        "D": "Sưởi ấm không khí đi vào",
+        "E": "Bão hòa hơi nước cho không khí đi vào"
+      },
+      "correct_answer": "A",
+      "explanation_summary": "Đáp án A: Tế bào phế nang loại II chịu trách nhiệm bài tiết chất hoạt hóa bề mặt Surfactant."
+    },
+    {
+      "id": "PHYS_1000_RESP_006",
+      "question_number": 6,
+      "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 53 & Đáp án trang 187)",
+      "question": "Kích thích muscarinic receptor sẽ gây ra:",
+      "options": {
+        "A": "Giãn cơ Reissessen",
+        "B": "Giãn phế nang",
+        "C": "Co các phế quản nhỏ",
+        "D": "Xẹp phế nang",
+        "E": "Giãn các phế quản nhỏ"
+      },
+      "correct_answer": "C",
+      "explanation_summary": "Đáp án C: Kích thích thụ thể Muscarinic của hệ phó giao cảm làm co cơ trơn phế quản nhỏ."
+    },
+    {
+      "id": "PHYS_1000_RESP_008",
+      "question_number": 8,
+      "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 53 & Đáp án trang 187)",
+      "question": "Chất surfactant:",
+      "options": {
+        "A": "Lót bên trong đường dẫn khí và phế nang",
+        "B": "Không có ở người hút thuốc lá",
+        "C": "Có thành phần protein là chủ yếu",
+        "D": "Làm các phế nang co lại tốt hơn",
+        "E": "Có tác dụng tốt đối với sự trao đổi khí ở phổi"
+      },
+      "correct_answer": "E",
+      "explanation_summary": "Đáp án E: Surfactant làm giảm sức căng bề mặt phế nang, giữ phế nang không bị xẹp, hỗ trợ tốt cho trao đổi khí."
+    },
+    {
+      "id": "PHYS_2025_RESP_001",
+      "question_number": 1,
+      "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf (Trang 26)",
+      "question": "Áp màng phổi của một người bình thường ngay trước hít vào khoảng -5 cm H2O. Khi hít vào bình thường, áp suất màng phổi đạt giá trị nào?",
+      "options": {
+        "A": "+3 cm H2O",
+        "B": "+7 cm H2O",
+        "C": "-3 cm H2O",
+        "D": "-7 cm H2O"
+      },
+      "correct_answer": "D",
+      "explanation_summary": "Đáp án D: Khi hít vào bình thường, lồng ngực giãn làm áp suất khoang màng phổi càng âm hơn, đạt khoảng -7 cm H2O."
+    }
+  ]
+}

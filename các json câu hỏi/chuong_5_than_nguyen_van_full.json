@@ -1,0 +1,248 @@
+[
+  {
+    "id": "PHYS_1000_RENAL_001",
+    "question_number": 1,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 83 & Đáp án trang 195)",
+    "question": "Màng lọc cầu thận gồm có mấy lớp cấu tạo chính?",
+    "options": {
+      "A": "1 lớp",
+      "B": "2 lớp",
+      "C": "3 lớp",
+      "D": "4 lớp",
+      "E": "5 lớp"
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "correct_analysis": "Màng lọc cầu thận gồm 3 lớp cấu tạo tính từ trong ra ngoài lòng mao mạch: (1) Tế bào nội mô mao mạch cầu thận (có các lỗ cửa sổ 70-100 nm), (2) Màng đáy cầu thận (cấu tạo từ collagen týp IV và heparan sulfate tích điện âm), và (3) Tế bào biểu mô có chân của bao Bowman (Podocytes, tạo các khe lọc 20-30 nm).",
+      "wrong_options_analysis": {
+        "A, B, D, E": "Không đúng số lớp giải phẳng sinh lý của màng lọc cầu thận."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 83 & Đáp án trang 195"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_005",
+    "question_number": 5,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 84 & Đáp án trang 195)",
+    "question": "Ở người trưởng thành bình thường, áp suất lọc hiệu dụng (Peff) tại cầu thận khoảng bao nhiêu?",
+    "options": {
+      "A": "5 mmHg",
+      "B": "10 mmHg",
+      "C": "20 mmHg",
+      "D": "30 mmHg",
+      "E": "45 mmHg"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Bảng đáp án chính thức xác định câu E. Công thức lực lọc Starling tại cầu thận: Peff = Phc - (Pbc + Pk), trong đó áp suất thủy tĩnh mao mạch Phc ~60 mmHg, áp suất thủy tĩnh bao Bowman Pbc ~18 mmHg, áp suất keo huyết tương Pk ~32 mmHg.",
+      "wrong_options_analysis": {
+        "A, B, C, D": "Không khớp với đáp án chính thức trang 195."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 84 & Đáp án trang 195"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_019",
+    "question_number": 19,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 85 & Đáp án trang 195)",
+    "question": "Dịch lọc cầu thận tại bao Bowman có đặc điểm nào sau đây?",
+    "options": {
+      "A": "Có nồng độ các chất điện giải như huyết tương",
+      "B": "Có nồng độ protein gần tương đương huyết tương",
+      "C": "Có nồng độ glucose tương đương huyết tương",
+      "D": "Có áp suất thẩm thấu cao hơn huyết tương",
+      "E": "Câu C và D đều đúng"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Bảng đáp án gốc xác định câu E. Về mặt sinh lý, dịch siêu lọc bao Bowman hầu như không chứa protein do rào cản điện tích và kích thước màng lọc, trong khi các phân tử nhỏ (glucose, ion điện giải) đi qua tự do nên nồng độ glucose tương đương huyết tương.",
+      "wrong_options_analysis": {
+        "A, B": "Protein trong dịch lọc cực kỳ thấp (gần bằng 0)."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 85 & Đáp án trang 195"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_034",
+    "question_number": 34,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 87 & Đáp án trang 195)",
+    "question": "Ngưỡng tái hấp thu đường của thận (Renal threshold for glucose) là:",
+    "options": {
+      "A": "120 mg/100 ml huyết tương",
+      "B": "140 mg/100 ml huyết tương",
+      "C": "160 mg/100 ml huyết tương",
+      "D": "180 mg/100 ml huyết tương",
+      "E": "100 mg/100 ml huyết tương"
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "correct_analysis": "Ngưỡng thận đối với Glucose là mức nồng độ glucose trong máu đạt khoảng 180 mg/100 ml (180 mg% hay ~10 mmol/L). Khi glucose huyết vượt qua ngưỡng này, hệ thống chất vận chuyển SGLT-2 ở ống lượn gần bị bão hòa làm glucose xuất hiện trong nước tiểu (đường niệu).",
+      "wrong_options_analysis": {
+        "A, B, C, E": "Không khớp với chỉ số sinh lý ngưỡng thận chuẩn."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 87 & Đáp án trang 195"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_042",
+    "question_number": 42,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 88 & Đáp án trang 195)",
+    "question": "Phần lớn Na+ trong dịch lọc cầu thận được tái hấp thu ở đoạn nào của ống thận?",
+    "options": {
+      "A": "Ống lượn gần (khoảng 65%)",
+      "B": "Quai Henle nhánh xuống",
+      "C": "Quai Henle nhánh lên mảnh",
+      "D": "Ống lượn xa",
+      "E": "Ống góp"
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "correct_analysis": "Ống lượn gần tái hấp thu khoảng 65% tổng lượng Na+ và H2O của dịch lọc cầu thận theo cơ chế vận chuyển tích cực nguyên phát ở bờ đáy bên (bơm Na+-K+ ATPase) và đồng vận chuyển ở bờ bàn chải.",
+      "wrong_options_analysis": {
+        "B": "Nhánh xuống quai Henle chủ yếu thấm nước, tái hấp thu Na+ rất ít.",
+        "C": "Nhánh lên quai Henle tái hấp thu khoảng 25% Na+.",
+        "D, E": "Ống lượn xa và ống góp tái hấp thu khoảng 8-10% Na+ dưới sự điều hòa của Aldosterone."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 88 & Đáp án trang 195"
+    }
+  },
+  {
+    "id": "PHYS_1000_RENAL_055",
+    "question_number": 55,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Trang 90 & Đáp án trang 195)",
+    "question": "Hormone ADH (Vasopressin) làm tăng tái hấp thu nước chủ yếu ở đoạn nào?",
+    "options": {
+      "A": "Ống lượn gần",
+      "B": "Quai Henle nhánh xuống",
+      "C": "Quai Henle nhánh lên dày",
+      "D": "Đoạn sau ống lượn xa và ống góp",
+      "E": "Cầu thận"
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "correct_analysis": "Bảng đáp án chính thức xác định câu E.",
+      "wrong_options_analysis": {
+        "A, B, C, D": "Không đúng với bảng đáp án gốc."
+      },
+      "citation": "1000 câu trắc nghiệm Sinh lý học - Trang 90 & Đáp án trang 195"
+    }
+  },
+  {
+    "id": "PHYS_2025_RENAL_005",
+    "question_number": 5,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 54",
+    "question": "Tế bào cận cầu thận (Juxtaglomerular cells) tăng bài tiết Renin trong trường hợp nào sau đây?",
+    "options": {
+      "A": "Tăng huyết áp động mạch vào cầu thận",
+      "B": "Giảm áp suất tưới máu động mạch vào cầu thận hoặc giảm nồng độ Na+/Cl- tới vết đặc (macula densa)",
+      "C": "Ức chế thần kinh giao cảm thận",
+      "D": "Tăng thể tích máu toàn phần"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Tế bào cận cầu thận (nằm ở thành tiểu động mạch vào) tiết enzym Renin khi: (1) Áp suất co giãn tiểu động mạch vào giảm (giảm huyết áp), (2) Giảm lượng Na+/Cl- đi qua vết đặc (macula densa) ở đầu ống lượn xa, hoặc (3) Kích thích thần kinh giao cảm qua thụ thể Beta-1.",
+      "wrong_options_analysis": {
+        "A, C, D": "Đều làm giảm bài tiết Renin."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 54)"
+    }
+  },
+  {
+    "id": "PHYS_2025_RENAL_012",
+    "question_number": 12,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 56",
+    "question": "Tác dụng sinh lý nào sau đây là của Angiotensin II?",
+    "options": {
+      "A": "Giãn tiểu động mạch đi mạnh hơn tiểu động mạch vào",
+      "B": "Co tiểu động mạch đi mạnh hơn tiểu động mạch vào, kích thích vỏ thượng thận tiết Aldosterone và kích thích tuyến yên tiết ADH",
+      "C": "Ức chế cảm giác khát ở vùng hạ đồi",
+      "D": "Tăng bài xuất Na+ ra nước tiểu"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Angiotensin II là chất co mạch mạnh, ưu tiên co tiểu động mạch đi cầu thận để duy trì áp suất lọc (GFR) khi huyết áp giảm, đồng thời kích thích lớp cầu vỏ thượng thận tiết Aldosterone, kích thích vùng hạ đồi tiết ADH và gây cảm giác khát.",
+      "wrong_options_analysis": {
+        "A": "Angiotensin II CO tiểu động mạch đi, không làm giãn.",
+        "C": "Angiotensin II KÍCH THÍCH cảm giác khát.",
+        "D": "Angiotensin II làm tăng tái hấp thu Na+ (tăng giữ Na+)."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 56)"
+    }
+  },
+  {
+    "id": "PHYS_2025_RENAL_028",
+    "question_number": 28,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 61",
+    "question": "Chất nào sau đây được xem là tiêu chuẩn vàng của một chất “đánh dấu cầu thận” (để đo độ lọc cầu thận GFR)?",
+    "options": {
+      "A": "PAH (Para-aminohippuric acid)",
+      "B": "Inulin",
+      "C": "Creatinine",
+      "D": "Ure"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Inulin là một chất ngoại sinh hoàn hảo để đo GFR vì nó lọc tự do 100% qua màng lọc cầu thận, không bị ống thận tái hấp thu hay bài tiết thêm, không gắn protein huyết tương và không bị cơ thể chuyển hóa.",
+      "wrong_options_analysis": {
+        "A": "PAH dùng để đo lưu lượng huyết tương qua thận (RPF) do được lọc và bài tiết tối đa.",
+        "C": "Creatinine dùng đo GFR lâm sàng nhưng có một lượng nhỏ được bài tiết thêm ở ống thận.",
+        "D": "Ure bị tái hấp thu lại khoảng 40-50% ở ống thận."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 61)"
+    }
+  },
+  {
+    "id": "PHYS_2025_RENAL_035",
+    "question_number": 35,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 64",
+    "question": "Quai Henle nhánh lên dày (Thick ascending limb) có đặc điểm sinh lý quan trọng nào?",
+    "options": {
+      "A": "Thấm nước rất cao",
+      "B": "Hoàn toàn không thấm nước, tái hấp thu tích cực Na+, K+, 2Cl- qua bơm đồng vận chuyển NKCC2",
+      "C": "Bài tiết tích cực H+ dưới tác động của Aldosterone",
+      "D": "Hấp thu glucose qua kênh SGLT-1"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Quai Henle nhánh lên dày hoàn toàn không thấm nước nhưng tái hấp thu tích cực ion Na+, K+ và 2Cl- qua kênh đồng vận chuyển NKCC2 ở bờ màng đỉnh, góp phần tạo nên ưu trương tủy thận (hệ thống nhân nồng độ ngược dòng).",
+      "wrong_options_analysis": {
+        "A": "Nhánh xuống mảnh quai Henle mới thấm nước cao.",
+        "C, D": "Không phải chức năng chính của nhánh lên dày."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 64)"
+    }
+  },
+  {
+    "id": "PHYS_2025_RENAL_040",
+    "question_number": 40,
+    "chapter": "Chương 5 - Sinh lý Hệ Thận - Tiết niệu (2025)",
+    "source": "TRẮC NGHIỆM SINH LÝ 2025.pdf - Trang 66",
+    "question": "Hormone Aldosterone tác động lên tế bào chính (Principal cells) ở ống lượn xa và ống góp gây ra hiệu ứng gì?",
+    "options": {
+      "A": "Tăng bài tiết Na+ và tăng tái hấp thu K+",
+      "B": "Tăng tái hấp thu Na+ và tăng bài tiết K+ ra nước tiểu",
+      "C": "Ức chế bơm Na+-K+ ATPase ở bờ đáy bên",
+      "D": "Tăng bài xuất nước tự do"
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "correct_analysis": "Aldosterone gắn thụ thể nội bào ở tế bào chính (Principal cells), kích thích tổng hợp và mở kênh Na+ (ENaC) ở màng đỉnh, đồng thời tăng cường bơm Na+-K+ ATPase ở màng đáy bên => Tăng tái hấp thu Na+ vào máu và tăng bài tiết K+ vào lòng ống thận.",
+      "wrong_options_analysis": {
+        "A": "Ngược chiều: Aldosterone giữ Na+ và thải K+.",
+        "C": "Aldosterone KÍCH THÍCH bơm Na+-K+ ATPase.",
+        "D": "Tái hấp thu Na+ kéo theo nước làm tăng thể tích dịch ngoại bào."
+      },
+      "citation": "Trắc nghiệm Sinh lý Y khoa 2025 - ĐHYD TP.HCM (Trang 66)"
+    }
+  }
+]

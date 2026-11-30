@@ -1,0 +1,302 @@
+[
+  {
+    "id": "THAN_KINH_001",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Thần kinh",
+    "question": "Điện thế nghỉ của màng tế bào thần kinh (khoảng -70 mV) được duy trì chủ yếu nhờ yếu tố nào?",
+    "options": [
+      "Dòng ion Na+ đi ồ ạt vào trong tế bào qua kênh Na+ mở cổng điện thế",
+      "Sự khuếch tán của ion K+ từ trong ra ngoài tế bào qua các kênh rò rỉ K+ (K+ leak channels) theo bậc thang nồng độ, kết hợp với hoạt động của bơm Na+/K+-ATPase (bơm 3 Na+ ra, 2 K+ vào)",
+      "Dòng ion Ca2+ đi vào tế bào",
+      "Sự khuếch tán của các anion protein từ trong ra ngoài tế bào"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Ở trạng thái nghỉ, tính thấm của màng đối với $K^+$ cao gấp ~50-100 lần so với $Na^+$ nên $K^+$ khuếch tán ra ngoài để lại các anion protein tích điện âm bên trong (tiến gần điện thế cân bằng Nernst của $K^+$ là -90 mV). Bơm điện sinh <strong>$Na^+/K^+$-ATPase</strong> duy trì sự chênh lệch nồng độ ion hai bên màng và đóng góp thêm khoảng -4 mV.</li><li><strong>Loại A:</strong> Gây pha khử cực của điện thế hoạt động.</li><li><strong>Loại C & D:</strong> Sai cơ chế điện thế nghỉ.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_002",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Đặc điểm nào sau đây phân biệt sự dẫn truyền xung động trên sợi trục thần kinh có bao Myelin so với sợi không có bao Myelin?",
+    "options": [
+      "Sợi có bao Myelin dẫn truyền liên tục dọc toàn bộ màng sợi trục nên tốc độ chậm hơn",
+      "Sợi có bao Myelin dẫn truyền theo kiểu 'nhảy cóc' (Saltatory conduction) từ eo Ranvier này sang eo Ranvier kế tiếp (nơi tập trung mật độ kênh Na+ điện thế rất cao), giúp tăng vận tốc dẫn truyền lên tới 100 - 120 m/s và tiết kiệm năng lượng ATP",
+      "Bao Myelin ở hệ thần kinh trung ương do tế bào Schwann tạo thành",
+      "Sợi không có bao Myelin dẫn truyền nhanh hơn sợi có bao Myelin cùng đường kính"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Bao myelin đóng vai trò lớp cách điện làm giảm điện dung màng và ngăn rò rỉ dòng điện, buộc điện thế hoạt động nhảy cóc qua các <strong>eo Ranvier</strong> (vừa nhanh vừa giảm lượng ion $Na^+/K^+$ trao đổi nên bơm $Na^+/K^+$-ATPase tiêu tốn ít ATP hơn).</li><li><strong>Loại C:</strong> Ở thần kinh trung ương myelin do <strong>tế bào ít nhánh (Oligodendrocyte)</strong> tạo thành, còn tế bào Schwann tạo myelin ở thần kinh ngoại biên.</li><li><strong>Loại A & D:</strong> Sai quy luật dẫn truyền xung thần kinh.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_003",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Thần kinh",
+    "question": "Tại synap hóa học, khi điện thế hoạt động lan tới cúc tận cùng (màng trước synap), sự kiện ion trực tiếp kích thích các túi synap hòa màng giải phóng chất truyền đạt thần kinh vào khe synap là gì?",
+    "options": [
+      "Dòng ion K+ đi ra ngoài cúc tận cùng",
+      "Mở kênh Ca2+ phụ thuộc điện thế (loại N và P/Q) làm ion Ca2+ từ dịch ngoại bào đi vào cúc tận cùng gắn với protein Synaptotagmin",
+      "Dòng ion Cl- đi vào cúc tận cùng",
+      "Bơm Na+/K+-ATPase ngừng hoạt động"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khử cực cúc tận cùng mở kênh $Ca^{2+}$ điện thế; <strong>dòng $Ca^{2+}$ đi vào</strong> gắn vào cảm biến <em>Synaptotagmin</em> kích hoạt phức hợp protein SNARE kéo túi synap hòa nhập màng trước synap và xuất bào chất truyền đạt thần kinh.</li><li><strong>Loại A, C, D:</strong> Sai cơ chế giải phóng chất dẫn truyền tại synap hóa học.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_004",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Chất truyền đạt thần kinh ức chế (Inhibitory neurotransmitter) chủ yếu ở não bộ là GABA và ở tủy sống là Glycin tạo ra điện thế sau synap ức chế (IPSP) thông qua cơ chế mở kênh ion nào?",
+    "options": [
+      "Mở kênh Na+ làm khử cực màng sau synap",
+      "Mở kênh Cl- (thụ thể $GABA_A$ và thụ thể Glycin) làm ion $Cl^-$ đi vào tế bào hoặc mở kênh $K^+$ (thụ thể $GABA_B$) làm $K^+$ đi ra, gây ưu phân cực màng sau synap",
+      "Mở kênh Ca2+ type L",
+      "Đóng tất cả các kênh K+ trên màng sau synap"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>GABA</strong> (gắn thụ thể $GABA_A$ - đích tác dụng của thuốc an thần Benzodiazepin và Barbiturat) và <strong>Glycin</strong> mở kênh <strong>$Cl^-$</strong> cho $Cl^-$ tràn vào tế bào đưa điện thế màng âm hơn (ví dụ từ -70 mV xuống -75 mV — ưu phân cực), làm neuron sau synap khó đạt ngưỡng khử cực hơn.</li><li><strong>Loại A, C, D:</strong> Gây khử cực (tạo điện thế sau synap kích thích EPSP).</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_005",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Thần kinh",
+    "question": "Trong cơ chế co cơ vân (thuyết sợi trượt - Sliding filament theory), ion $Ca^{2+}$ được giải phóng từ túi tận cùng của lưới nội cơ tương (qua thụ thể Ryanodine) sẽ gắn vào tiểu đơn vị protein điều hòa nào để bộc lộ vị trí gắn cầu nối đầu Myosin trên sợi Actin?",
+    "options": [
+      "Tropomyosin",
+      "Troponin C",
+      "Troponin I",
+      "Dystrophin"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Khi điện thế hoạt động theo ống ngang T kích hoạt thụ thể DHP mở kênh Ryanodine của lưới nội cơ tương, <strong>$Ca^{2+}$ gắn vào Troponin C</strong> làm phức hợp Troponin thay đổi cấu hình, kéo <strong>Tropomyosin</strong> dịch chuyển ra khỏi rãnh xoắn Actin để đầu Myosin gắn vào Actin thực hiện nhát chèo kéo co cơ. (Lưu ý: Ở <em>cơ trơn</em> không có Troponin, $Ca^{2+}$ gắn với <strong>Calmodulin</strong> hoạt hóa enzym MLCK).</li><li><strong>Loại A, C, D:</strong> Sai vị trí gắn trực tiếp của ion $Ca^{2+}$ trong cơ vân.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_006",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Trong chu kỳ cầu nối co cơ vân, vai trò trực tiếp của phân tử ATP khi gắn vào đầu Myosin là gì?",
+    "options": [
+      "Giúp đầu Myosin gắn chặt hơn vào sợi Actin",
+      "Làm giảm ái lực của đầu Myosin với Actin để giải phóng cầu nối (tách đầu Myosin khỏi Actin), sau đó thủy phân ATP (ADP + Pi) đưa đầu Myosin về tư thế 'lên cò' sẵn sàng cho chu kỳ tiếp theo",
+      "Kích thích giải phóng Ca2+ từ ống T",
+      "Tổng hợp sợi Tropomyosin mới"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Sự gắn <strong>ATP mới</strong> vào đầu Myosin là điều kiện bắt buộc để <strong>tách đầu Myosin ra khỏi sợi Actin</strong> (nếu cạn kiệt ATP sau khi chết sẽ gây hiện tượng <em>cứng tử thi - rigor mortis</em>), đồng thời cung cấp năng lượng cho bơm SERCA thu hồi $Ca^{2+}$ để cơ giãn ra.</li><li><strong>Loại A, C, D:</strong> Sai vai trò phân tử của ATP trong cơ chế co cơ.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_007",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Sự khác biệt chức năng giữa hai thụ thể cảm thụ bản thể trong cơ vân là Thoi cơ (Muscle spindle) và Thể gân Golgi (Golgi tendon organ) là gì?",
+    "options": [
+      "Thoi cơ nằm song song với sợi cơ ngoại suốt, cảm nhận sự thay đổi CHIỀU DÀI cơ (khởi phát phản xạ căng cơ - stretch reflex); Thể gân Golgi nằm nối tiếp tại chỗ nối cơ - gân, cảm nhận SỨC CĂNG cơ (khởi phát phản xạ ức chế tự sinh bảo vệ cơ khỏi đứt gân)",
+      "Thoi cơ cảm nhận sức căng cơ; Thể gân Golgi cảm nhận chiều dài cơ",
+      "Cả hai đều gây co cơ tối đa khi cơ bị căng quá mức",
+      "Thoi cơ chỉ có ở cơ trơn thành ruột"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Khi cơ bị kéo giãn đột ngột (như gõ búa phản xạ gân gối), <strong>thoi cơ</strong> (sợi hướng tâm Ia) kích thích trực tiếp neuron vận động alpha làm cơ đó co lại (phản xạ đơn synap). Ngược lại, khi lực co cơ quá lớn, <strong>thể gân Golgi</strong> (sợi Ib) kích thích neuron trung gian ức chế làm giãn cơ để bảo vệ gân.</li><li><strong>Loại B, C, D:</strong> Sai cấu tạo và chức năng phản xạ tủy của hai thụ thể bản thể.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_008",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Thần kinh",
+    "question": "Bó dẫn truyền cảm giác nào sau đây dẫn truyền cảm giác đau và nhiệt độ (Spinothalamic tract) và bắt chéo sang bên đối diện ngay tại tủy sống?",
+    "options": [
+      "Hệ thống cột sau - liềm trong (Dorsal column - medial lemniscus)",
+      "Hệ thống trước - bên (Bó gai - đồi thị trước bên / Spinothalamic tract): neuron chặng 2 bắt chéo qua mép trắng trước sang cột bên đối diện ngay trong vòng 1 - 2 đốt tủy rồi đi thẳng lên đồi thị",
+      "Bó tháp (Corticospinal tract)",
+      "Bó gai - tiểu não sau"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> <strong>Bó gai - đồi thị (đau, nhiệt, xúc giác thô sơ)</strong> bắt chéo ngay tại <strong>tủy sống</strong> (nên tổn thương nửa tủy Brown-Séquard gây mất cảm giác đau - nhiệt ở <em>bên đối diện</em> dưới mức tổn thương). Ngược lại, <em>hệ cột sau - liềm trong</em> (xúc giác tinh tế, rung động, cảm giác sâu có ý thức) bắt chéo ở <strong>hành não</strong> nên mất cảm giác sâu ở <em>cùng bên</em> tổn thương tủy.</li><li><strong>Loại A, C, D:</strong> Sai đường dẫn truyền và vị trí bắt chéo.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_009",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Trên vỏ não đại não, vùng Broca (diện 44, 45 ở hồi trán dưới bán cầu ưu thế) và vùng Wernicke (diện 22 ở hồi thái dương trên bán cầu ưu thế) lần lượt đảm nhiệm chức năng ngôn ngữ nào?",
+    "options": [
+      "Vùng Broca: Hiểu ngôn ngữ; Vùng Wernicke: Vận động phát âm",
+      "Vùng Broca: Trung tâm vận động ngôn ngữ (lập kế hoạch cử động cơ phát âm để nói trôi chảy); Vùng Wernicke: Trung tâm hiểu ngôn ngữ nói và viết",
+      "Cả hai vùng đều nằm ở thùy chẩm",
+      "Vùng Broca nhận cảm thị giác sơ cấp"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tổn thương <strong>vùng Broca</strong> gây <em>thất ngôn vận động</em> (bệnh nhân hiểu lời nói nhưng không thể phát âm trôi chảy); tổn thương <strong>vùng Wernicke</strong> gây <em>thất ngôn tiếp nhận</em> (bệnh nhân nói lưu loát nhưng câu từ vô nghĩa và không hiểu người khác nói gì). Hai vùng này nối với nhau qua <em>bó cung (arcuate fasciculus)</em>.</li><li><strong>Loại A, C, D:</strong> Sai vị trí và chức năng ngôn ngữ của hai vùng vỏ não.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_010",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Tiểu não (Cerebellum) đóng vai trò trung tâm trong việc phối hợp động tác chính xác, giữ thăng bằng và điều hòa trương lực cơ. Tổn thương một bên bán cầu tiểu não sẽ gây ra triệu chứng vận động như thế nào?",
+    "options": [
+      "Liệt cứng nửa người bên đối diện và dấu hiệu Babinski dương tính",
+      "Rối loạn phối hợp động tác (thất điều - Ataxia), run khi chủ ý (intention tremor), quá tầm (dysmetria) ở CÙNG BÊN với bán cầu tiểu não bị tổn thương",
+      "Mất cảm giác đau và nhiệt nửa người đối diện",
+      "Run khi nghỉ ngơi (resting tremor) và cứng đờ kiểu bánh xe răng cưa"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Do đường dẫn truyền vào và ra của tiểu não bắt chéo hai lần nên bán cầu tiểu não kiểm soát vận động <strong>cùng bên cơ thể</strong> (khác với vỏ não vận động kiểm soát bên đối diện). Tổn thương tiểu não không gây liệt mà gây thất điều, run khi làm động tác chính xác và mất liên động.</li><li><strong>Loại A:</strong> Là tổn thương bó tháp (neuron vận động trên).</li><li><strong>Loại D:</strong> Là triệu chứng tổn thương hạch nền (bệnh Parkinson).</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_011",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Thần kinh",
+    "question": "Trong hạch nền (Basal ganglia), bệnh Parkinson xảy ra do sự thoái hóa tiến triển của các neuron tiết Dopamin nằm ở cấu trúc nào chiếu tới thể vân (Striatum)?",
+    "options": [
+      "Chất đen (Substantia nigra pars compacta)",
+      "Nhân đỏ (Red nucleus)",
+      "Vỏ tiểu não",
+      "Đồi thị"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Các neuron từ <strong>phần đặc của chất đen (Substantia nigra pars compacta)</strong> tiết <strong>Dopamin</strong> tác động lên thể vân (kích thích con đường trực tiếp qua thụ thể $D_1$ và ức chế con đường gián tiếp qua thụ thể $D_2$ để thúc đẩy khởi phát vận động). Thoái hóa chất đen làm thiếu hụt Dopamin gây chậm vận động, cứng đờ và run khi nghỉ.</li><li><strong>Loại B, C, D:</strong> Sai cấu trúc giải phẫu sinh lý bệnh của Parkinson.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_012",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Hệ thần kinh giao cảm và phó giao cảm chi phối các cơ quan nội tạng có đặc điểm giải phẫu - sinh lý nào sau đây?",
+    "options": [
+      "Sợi trước hạch giao cảm dài, sợi sau hạch ngắn; chất truyền đạt sau hạch là Acetylcholin",
+      "Sợi trước hạch giao cảm ngắn (xuất phát từ sừng bên tủy sống T1 - L2/L3), sợi sau hạch dài tiết Noradrenalin (trừ tuyến mồ hôi tiết Acetylcholin); sợi trước hạch phó giao cảm dài (dây III, VII, IX, X và S2 - S4), sợi sau hạch ngắn tiết Acetylcholin",
+      "Tất cả các hạch tự chủ đều sử dụng Noradrenalin làm chất truyền đạt",
+      "Hệ phó giao cảm làm giãn đồng tử và tăng nhịp tim"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tất cả các sợi <strong>trước hạch</strong> của cả hai hệ đều tiết <strong>Acetylcholin</strong> gắn thụ thể <em>Nicotinic ($N_N$)</em>. Ở sau hạch: <strong>Phó giao cảm</strong> tiết <strong>Acetylcholin</strong> (gắn thụ thể <em>Muscarinic</em>); <strong>Giao cảm</strong> tiết <strong>Noradrenalin</strong> (gắn thụ thể $\\alpha, \\beta$), ngoại lệ duy nhất là tuyến mồ hôi tiết Acetylcholin gắn thụ thể Muscarinic.</li><li><strong>Loại A, C, D:</strong> Sai đặc điểm giải phẫu và chất dẫn truyền hệ thần kinh tự chủ.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_013",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Dịch não tủy (Cerebrospinal fluid - CSF) được bài tiết chủ yếu (~70%) từ cấu trúc nào và được hấp thu trở lại máu tĩnh mạch qua cấu trúc nào?",
+    "options": [
+      "Bài tiết từ đám rối mạch mạc (Choroid plexus) trong các não thất; hấp thu qua các hạt màng nhện (Arachnoid villi) đổ vào xoang tĩnh mạch dọc trên",
+      "Bài tiết từ tuyến yên; hấp thu qua động mạch cảnh trong",
+      "Bài tiết từ tiểu não; hấp thu qua ống tâm tủy",
+      "Bài tiết từ màng cứng; hấp thu qua hạch bạch huyết cổ"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> <strong>Đám rối mạch mạc</strong> (chủ yếu ở não thất bên) sản xuất khoảng 500 mL dịch não tủy/ngày (tổng thể tích khoang dịch não tủy ~150 mL nên được đổi mới ~3 lần/ngày), lưu thông qua lỗ Monro → não thất III → cống Sylvius → não thất IV → khoang dưới nhện và hấp thu một chiều qua <strong>nhung mao/hạt màng nhện</strong>.</li><li><strong>Loại B, C, D:</strong> Sai vị trí bài tiết và hấp thu dịch não tủy.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_014",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Thần kinh",
+    "question": "Khi ánh sáng chiếu vào võng mạc mắt, sự hoạt hóa phân tử sắc tố thị giác Rhodopsin ở tế bào que (Rod cell) gây ra biến đổi điện thế màng nào để truyền tín hiệu thị giác?",
+    "options": [
+      "Mở kênh Na+ gây khử cực mạnh tế bào que và tăng giải phóng Glutamat",
+      "Hoạt hóa Transducin → Hoạt hóa Phosphodiesterase (PDE) thủy phân cGMP → Đóng các kênh Na+ phụ thuộc cGMP → Gây ƯU PHÂN CỰC (Hyperpolarization) màng tế bào que (từ -40 mV xuống -70 mV) và làm GIẢM giải phóng chất truyền đạt Glutamat",
+      "Mở kênh Ca2+ làm tế bào que phát điện thế hoạt động",
+      "Tăng nồng độ cGMP nội bào gấp 10 lần"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Đây là cơ chế đặc biệt nhất của tế bào nhận cảm ánh sáng (tế bào que và tế bào nón): trong bóng tối kênh $Na^+$ luôn mở ('dòng tối') giữ màng khử cực ở -40 mV; khi có <strong>ánh sáng</strong> làm giảm cGMP khiến kênh $Na^+$ đóng lại, tế bào bị <strong>ưu phân cực</strong> và giảm tiết Glutamat tới tế bào lưỡng cực.</li><li><strong>Loại A, C, D:</strong> Ngược với cơ chế quang truyền tín hiệu (phototransduction) ở võng mạc.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_015",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "So sánh chức năng sinh lý giữa tế bào que (Rods) và tế bào nón (Cones) trên võng mạc người, phát biểu nào sau đây là ĐÚNG?",
+    "options": [
+      "Tế bào nón tập trung dày đặc ở hoàng điểm/hố trung tâm (Fovea), có độ nhạy sáng thấp nhưng độ phân giải thị lực rất cao và nhận cảm màu sắc (3 loại sắc tố đỏ, lục, lam)",
+      "Tế bào que tập trung ở hố trung tâm và giúp nhìn rõ màu sắc ban ngày",
+      "Tế bào nón giúp nhìn trong bóng tối (thị giác hoàng hôn)",
+      "Tế bào que không chứa sắc tố Rhodopsin"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Tại <strong>hố trung tâm (Fovea centralis)</strong> chỉ có duy nhất <strong>tế bào nón</strong> (tỷ lệ nối 1:1 với tế bào lưỡng cực và tế bào hạch) giúp nhìn chi tiết sắc nét và phân biệt màu sắc ban ngày. <strong>Tế bào que</strong> (~120 triệu tế bào) phân bố ở ngoại vi võng mạc, cực kỳ nhạy với ánh sáng yếu (giúp nhìn ban đêm) nhưng thị lực thấp và chỉ thấy ảnh đen trắng.</li><li><strong>Loại B, C, D:</strong> Sai sự phân bố và chức năng của hai loại tế bào cảm quang.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_016",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Cơ chế khuếch đại áp lực sóng âm của chuỗi xương con tai giữa (xương búa, xương đe, xương bàn đạp) truyền từ màng nhĩ vào cửa sổ bầu dục của ốc tai giúp tăng áp lực âm thanh lên khoảng bao nhiêu lần?",
+    "options": [
+      "1,3 lần",
+      "Khoảng 22 lần (nhờ diện tích màng nhĩ lớn gấp ~17 lần diện tích đế xương bàn đạp kết hợp đòn bẩy xương con tăng lực 1,3 lần: 17 × 1,3 ≈ 22 lần)",
+      "100 lần",
+      "Giảm áp lực đi 10 lần"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Do nội dịch ốc tai có trở kháng âm học lớn hơn không khí rất nhiều, hệ thống màng nhĩ - xương con đóng vai trò biến thế trở kháng giúp tăng áp lực sóng âm lên <strong>~22 lần</strong> (tương đương ~25 - 27 dB) tại cửa sổ bầu dục để làm rung động ngoại dịch và màng đáy ốc tai.</li><li><strong>Loại A, C, D:</strong> Sai hệ số khuếch đại áp lực của tai giữa.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_017",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Thần kinh",
+    "question": "Sự phân tích tần số âm thanh (cao độ - Pitch) dọc theo màng đáy (Basilar membrane) của ốc tai tuân theo quy luật cấu tạo cơ học nào?",
+    "options": [
+      "Âm tần số cao làm rung động cực đại ở đỉnh ốc tai; âm tần số thấp làm rung động ở đáy ốc tai",
+      "Âm tần số CAO (âm bổng) làm rung động cực đại ở vùng ĐÁY ốc tai (gần cửa sổ bầu dục, nơi màng đáy hẹp và cứng); âm tần số THẤP (âm trầm) làm rung động cực đại ở vùng ĐỈNH ốc tai (nơi màng đáy rộng và mềm mại)",
+      "Mọi tần số âm thanh đều làm rung động toàn bộ màng đáy như nhau",
+      "Tế bào lông trong giải phóng chất dẫn truyền khi lông chuyển bị uốn cong làm mở kênh Na+ nhờ ATP"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Màng đáy ốc tai hẹp (~0,04 mm) và cứng ở <strong>đáy ốc tai</strong> nên cộng hưởng với <strong>âm tần số cao</strong>; rộng (~0,5 mm) và mềm ở <strong>đỉnh ốc tai</strong> nên cộng hưởng với <strong>âm tần số thấp</strong> (tổ chức bản đồ tần số - <em>tonotopic organization</em>). Khi lông chuyển tế bào lông uốn cong về phía lông cao nhất sẽ kéo mở cơ học kênh <strong>$K^+$</strong> (vì nội dịch giàu $K^+$ tới 150 mEq/L) gây khử cực tế bào lông.</li><li><strong>Loại A, C, D:</strong> Sai quy luật mã hóa tần số âm thanh tại ốc tai.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_018",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Trong hệ thống tiền đình (Vestibular apparatus) của tai trong, sự phân biệt chức năng giữa 3 ống bán khuyên (Semicircular canals) và hai túi tiền đình (Soan nang - Utricle và Cầu nang - Saccule) là gì?",
+    "options": [
+      "Ống bán khuyên nhận cảm gia tốc góc (chuyển động xoay của đầu); Soan nang và Cầu nang nhận cảm gia tốc thẳng (nằm ngang và thẳng đứng) và tư thế đầu so với trọng lực",
+      "Ống bán khuyên nhận cảm gia tốc thẳng; Soan nang nhận cảm chuyển động xoay",
+      "Cả hai cấu trúc đều có chức năng nghe âm thanh siêu âm",
+      "Chỉ hoạt động khi cơ thể nằm bất động hoàn toàn"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Ba <strong>ống bán khuyên</strong> (trước, sau, ngang) đặt vuông góc nhau trong 3 mặt phẳng không gian chứa bóng ống bán khuyên (crista ampullaris) phát hiện <strong>gia tốc góc (xoay đầu)</strong>; còn <strong>soan nang</strong> (mặt phẳng ngang) và <strong>cầu nang</strong> (mặt phẳng đứng) chứa vết nhĩ thạch (macula với tinh thể otolith) phát hiện <strong>gia tốc thẳng và trọng lực</strong>.</li><li><strong>Loại B, C, D:</strong> Sai chức năng nhận cảm tiền đình.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_019",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "1000 Câu Trắc Nghiệm Sinh Lý - Chương Thần kinh",
+    "question": "Bốn vị giác cơ bản truyền thống và vị thứ năm Umami (vị ngọt thịt của Monosodium Glutamate - MSG) được tiếp nhận qua cơ chế thụ thể nào trên tế bào vị giác?",
+    "options": [
+      "Vị mặn và vị chua tác động trực tiếp qua kênh ion (kênh Na+ biểu mô ENaC cho vị mặn; kênh H+/acid cho vị chua); vị ngọt, vị đắng và vị Umami tác động thông qua thụ thể gắn protein G (GPCR - họ T1R và T2R)",
+      "Tất cả 5 vị đều chỉ đi qua kênh Na+",
+      "Vị đắng đi qua kênh Cl-",
+      "Vị chua do phân tử Glucose gắn thụ thể T1R2/T1R3"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Các vị ion đơn giản (<strong>mặn</strong> do $Na^+$, <strong>chua</strong> do $H^+$) mở/tác động trực tiếp lên <strong>kênh ion</strong> trên vi nhung mao tế bào vị giác; còn các phân tử hữu cơ phức tạp (<strong>ngọt</strong> qua T1R2/T1R3, <strong>umami</strong> qua T1R1/T1R3, <strong>đắng</strong> qua họ thụ thể T2R) kích hoạt <strong>thụ thể GPCR (Gustducin)</strong>.</li><li><strong>Loại B, C, D:</strong> Sai cơ chế tiếp nhận phân tử vị giác.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_020",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh – Cơ – Giác quan",
+    "source": "Trắc nghiệm Sinh lý 2025 - Chương Thần kinh",
+    "question": "Giấc ngủ REM (Rapid Eye Movement - ngủ cử động mắt nhanh) chiếm khoảng 20 - 25% tổng thời gian ngủ ở người trưởng thành có đặc điểm sinh lý nào nổi bật?",
+    "options": [
+      "Sóng điện não Delta biên độ cao, tần số chậm; không có giấc mơ và trương lực cơ vân tăng cao",
+      "Điện não đồ xuất hiện sóng tần số nhanh, biên độ thấp giống lúc thức (nên gọi là 'giấc ngủ nghịch thường'), xuất hiện nhiều giấc mơ sống động, cử động nhãn cầu nhanh và mất trương lực hầu hết các cơ vân ngoại biên (trừ cơ hoành và cơ vận nhãn)",
+      "Chỉ xuất hiện duy nhất trong 10 phút đầu ngay sau khi nhắm mắt",
+      "Nhịp tim và nhịp thở hoàn toàn đều đặn và chậm tối đa"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Trong <strong>giấc ngủ REM</strong> (lặp lại mỗi ~90 phút và kéo dài hơn về gần sáng), hoạt động chuyển hóa não rất cao, xuất hiện các <strong>giấc mơ sinh động</strong>, đồng thời thân não ức chế neuron vận động tủy sống làm <strong>mất trương lực cơ vân</strong> (ngăn cơ thể hành động theo giấc mơ), nhịp tim và nhịp thở dao động không đều.</li><li><strong>Loại A, C, D:</strong> Mô tả đặc điểm của giấc ngủ sóng chậm (Non-REM giai đoạn 3/4).</li></ul>"
+  }
+]
