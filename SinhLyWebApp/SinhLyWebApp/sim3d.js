@@ -1,448 +1,453 @@
 (function () {
-  let canvas, ctx, animId, isPaused = false;
-  let rotX = 0.25, rotY = 0.35, isDrag = false, prevX = 0, prevY = 0, zoom = 1.05;
-  let currentCode = 'TIM_MACH', currentSub = 0, currentPhase = 0;
+  let currentCode = 'MAU', currentSub = 0, currentPhase = 0;
+  let canvas, ctx, offCanvas, offCtx, animId;
+  let rotX = 0.08, rotY = -0.12, targetRotX = 0.08, targetRotY = -0.12;
+  let scale = 1.0, targetScale = 1.0, panX = 0, panY = 0, targetPanX = 0, targetPanY = 0;
+  let isDrag = false, startX = 0, startY = 0;
+  let meshCols = 96, meshRows = 56, gridPts = [], imgReady = false;
 
   const LIBRARY = {
     MAU: [
       {
-        name: "1. Đông cầm máu & Lưới Fibrin",
+        name: "1. Đông cầm máu & Mạng lưới Fibrin",
+        img: "models/dong_cam_mau_fibrin_3d",
         phases: [
-          { name: "Pha 1: Kết tập tiểu cầu", desc: "<strong>Cầm máu kỳ đầu (Guyton Ch.37):</strong> Tiểu cầu (vàng) bám dính collagen dưới nội mô tổn thương, phóng thích ADP & Thromboxane A2 gắn thụ thể P2Y12/TP tạo nút tiểu cầu." },
-          { name: "Pha 2: Hình thành lưới Fibrin", desc: "<strong>Đông máu huyết tương:</strong> Thrombin cắt Fibrinogen thành sợi <strong>Fibrin (xanh ngọc)</strong> đan mạng lưới 3D giam giữ hồng cầu đĩa lõm hai mặt (đỏ) tạo cục máu đông bền vững." }
+          { name: "Pha 1: Hoạt hóa & Kết tập Tiểu cầu", x: 19, y: 52, zoom: 1.85, desc: "<strong>Cầm máu kỳ đầu (Guyton Ch.37):</strong> Tiểu cầu biến dạng mọc chân giả tua rua, giải phóng ADP & Thromboxane A2 kết dính tạo nút tiểu cầu." },
+          { name: "Pha 2: Mạng lưới sợi Fibrin giam giữ Hồng cầu", x: 50, y: 50, zoom: 1.85, desc: "<strong>Đông máu huyết tương:</strong> Thrombin cắt Fibrinogen hòa tan thành các sợi <strong>Fibrin không hòa tan</strong> đan chéo giam chặt hồng cầu đĩa lõm hai mặt." },
+          { name: "Pha 3: Cục máu đông hoàn chỉnh bịt vết rách", x: 82, y: 46, zoom: 1.85, desc: "<strong>Co cục máu đông & Bịt thành mạch:</strong> Cục huyết khối ổn định bịt kín tổn thương nội mô, ngăn máu thoát ra ngoài." }
         ]
       },
       {
-        name: "2. Phản ứng nhóm máu ABO",
+        name: "2. Ngưng kết nhóm máu ABO",
+        img: "models/ngung_ket_nhom_mau_abo_3d",
         phases: [
-          { name: "Pha 1: Tương thích nhóm máu", desc: "<strong>Không ngưng kết:</strong> Hồng cầu lưu thông tự do do kháng thể huyết tương không khớp với kháng nguyên A/B trên màng hồng cầu." },
-          { name: "Pha 2: Ngưng kết Kháng nguyên–Kháng thể", desc: "<strong>Tai biến truyền máu (Guyton Ch.36):</strong> Kháng thể IgM (vàng) gắn cầu nối các kháng nguyên trên màng hồng cầu làm chúng kết cụm lại thành đám." }
+          { name: "Pha 1: Kháng nguyên bề mặt hồng cầu", x: 20, y: 50, zoom: 1.8, desc: "<strong>Hệ nhóm máu ABO (Guyton Ch.36):</strong> Kháng nguyên ngưng kết A/B nằm trên màng hồng cầu quyết định tính tương thích khi truyền máu." },
+          { name: "Pha 2: Kháng thể IgM gắn cầu nối", x: 50, y: 50, zoom: 1.8, desc: "<strong>Phản ứng Kháng nguyên–Kháng thể:</strong> Kháng thể IgM huyết tương nhận diện và gắn vào kháng nguyên lạ trên màng hồng cầu." },
+          { name: "Pha 3: Ngưng kết hồng cầu & Tan máu", x: 82, y: 50, zoom: 1.8, desc: "<strong>Tai biến truyền máu:</strong> Các hồng cầu kết cụm thành đám gây tắc vi mạch và hoạt hóa bổ thể làm vỡ hồng cầu." }
+        ]
+      },
+      {
+        name: "3. Bạch cầu xuyên mạch & Thực bào",
+        img: "models/bach_cau_xuyen_mach_thuc_bao_3d",
+        phases: [
+          { name: "Pha 1: Lăn & Bám dính nội mô (Selectin/Integrin)", x: 20, y: 50, zoom: 1.8, desc: "<strong>Đáp ứng viêm (Guyton Ch.34):</strong> Bạch cầu trung tính lăn dọc thành mạch và bám chặt vào phân tử ICAM-1 trên tế bào nội mô." },
+          { name: "Pha 2: Xuyên mạch (Diapedesis) & Hóa ứng động", x: 50, y: 50, zoom: 1.8, desc: "<strong>Thoát mạch:</strong> Bạch cầu biến dạng chui qua khe nối tế bào nội mô tiến về ổ viêm theo bậc thang hóa chất." },
+          { name: "Pha 3: Thực bào & Tiêu hủy vi khuẩn", x: 82, y: 50, zoom: 1.8, desc: "<strong>Thực bào (Phagocytosis):</strong> Chân giả bao vây vi khuẩn tạo túi thực bào, hòa màng với lysosome giải phóng enzym tiêu hủy." }
         ]
       }
     ],
     TIM_MACH: [
       {
         name: "1. Phản xạ Áp thụ cảm thể (Huyết áp)",
+        img: "models/phan_xa_ap_thu_cam_the_3d",
         phases: [
-          { name: "Pha 1: Huyết áp tăng -> Căng Áp thụ cảm thể", desc: "<strong>Baroreceptor xoang cảnh & quai ĐMC (Guyton Ch.18):</strong> Huyết áp tăng làm căng thành mạch, kích thích <strong>áp thụ cảm thể (vàng)</strong> tăng tần số phát xung theo dây IX (Hering) & dây X về nhân bó đơn độc (NTS) ở hành não." },
-          { name: "Pha 2: Ức chế Giao cảm -> Giãn mạch, Giảm HA", desc: "<strong>Đáp ứng điều hòa ngược âm:</strong> Hành não ức chế vùng co mạch C1 và kích thích nhân mơ hồ (phó giao cảm dây X), làm <strong>giãn tiểu động mạch</strong> và giảm nhịp tim đưa huyết áp về bình thường." }
+          { name: "Pha 1: Huyết áp tăng -> Căng Áp thụ cảm thể", x: 20, y: 50, zoom: 1.8, desc: "<strong>Baroreceptor xoang cảnh & quai ĐMC (Guyton Ch.18):</strong> Huyết áp tăng làm căng thành mạch, kích thích áp thụ cảm thể tăng tần số phát xung." },
+          { name: "Pha 2: Dẫn truyền dây IX, X về Hành não", x: 50, y: 50, zoom: 1.8, desc: "<strong>Trung tâm vận mạch:</strong> Xung theo dây Hering (IX) và dây X về nhân bó đơn độc (NTS), ức chế vùng co mạch C1 và kích thích dây X." },
+          { name: "Pha 3: Giãn tiểu động mạch & Giảm nhịp tim", x: 82, y: 50, zoom: 1.8, desc: "<strong>Điều hòa ngược âm:</strong> Giảm tổng kháng lực ngoại vi (TPR) và cung lượng tim, đưa huyết áp trở về bình thường." }
         ]
       },
       {
         name: "2. Hệ Renin–Angiotensin–Aldosterone (RAAS)",
+        img: "models/he_thong_raas_3d",
         phases: [
-          { name: "Pha 1: Giảm HA thận -> Tiết Renin & Angiotensin II", desc: "<strong>Điều hòa huyết áp trung/dài hạn (Guyton Ch.19):</strong> Giảm áp suất tưới máu thận kích thích tế bào cận cầu thận tiết Renin -> tạo Angiotensin I -> men chuyển ACE ở phổi tạo <strong>Angiotensin II (đỏ)</strong>." },
-          { name: "Pha 2: Angiotensin II gắn thụ thể AT1 & Aldosterone", desc: "<strong>Co mạch & Giữ muối nước:</strong> Angiotensin II gắn <strong>thụ thể AT1</strong> gây co mạnh tiểu động mạch (tăng tổng kháng lực ngoại vi TPR) và kích thích vỏ thượng thận tiết Aldosterone tái hấp thu Na⁺/H₂O." }
+          { name: "Pha 1: Thận tiết Renin -> Angiotensin I", x: 20, y: 50, zoom: 1.8, desc: "<strong>Điều hòa huyết áp dài hạn (Guyton Ch.19):</strong> Giảm áp suất tưới máu thận kích thích tế bào cận cầu thận tiết Renin cắt Angiotensinogen." },
+          { name: "Pha 2: Men chuyển ACE tại Phổi tạo Angiotensin II", x: 50, y: 50, zoom: 1.8, desc: "<strong>Hoạt hóa tại mao mạch phổi:</strong> Enzym ACE chuyển Angiotensin I thành chất co mạch cực mạnh <strong>Angiotensin II</strong>." },
+          { name: "Pha 3: Co mạch AT1 & Tiết Aldosterone giữ Na⁺/H₂O", x: 82, y: 50, zoom: 1.8, desc: "<strong>Phục hồi huyết áp:</strong> Angiotensin II gắn thụ thể AT1 co tiểu động mạch và kích thích vỏ thượng thận tiết Aldosterone giữ muối nước." }
         ]
       },
       {
-        name: "3. Chu chuyển tim & Đóng mở Van",
+        name: "3. Chu chuyển tim & Đóng mở Van tim",
+        img: "models/chu_chuyen_tim_van_tim_3d",
         phases: [
-          { name: "Pha 1: Tâm thất thu (Tống máu)", desc: "<strong>Kỳ Tâm thất thu (Guyton Ch.9):</strong> Áp suất thất trái > 80 mmHg mở tung van động mạch chủ (vàng) đẩy máu lên động mạch; van 2 lá đóng kín tạo tiếng tim T1." },
-          { name: "Pha 2: Tâm trương (Đổ đầy thất)", desc: "<strong>Kỳ Tâm trương:</strong> Van động mạch chủ đóng chặt ngăn máu trào ngược (tiếng tim T2), van nhĩ-thất mở cho máu từ tâm nhĩ đổ xuống tâm thất." }
+          { name: "Pha 1: Tâm nhĩ thu & Đổ đầy thất", x: 20, y: 50, zoom: 1.8, desc: "<strong>Kỳ Tâm trương (Guyton Ch.9):</strong> Van nhĩ-thất (2 lá, 3 lá) mở rộng cho máu từ tâm nhĩ đổ xuống tâm thất." },
+          { name: "Pha 2: Co đồng thể tích (Đóng van Nhĩ-Thất)", x: 50, y: 50, zoom: 1.8, desc: "<strong>Tiếng tim T1:</strong> Áp suất tâm thất tăng vọt đóng sập van 2 lá và 3 lá, tất cả 4 van tim đều đóng kín." },
+          { name: "Pha 3: Tâm thất thu tống máu (Mở van ĐMC)", x: 82, y: 50, zoom: 1.8, desc: "<strong>Kỳ Tống máu:</strong> Áp suất thất trái vượt 80 mmHg mở tung van tổ chim động mạch chủ đẩy máu ra đại tuần hoàn." }
         ]
       },
       {
-        name: "4. Điện thế hoạt động Cơ tim",
+        name: "4. Hệ dẫn truyền tự động Tim",
+        img: "models/he_dan_truyen_tim_3d",
         phases: [
-          { name: "Pha 1: Khử cực nhanh (Kênh Na⁺ mở)", desc: "<strong>Pha 0 (Guyton Ch.10):</strong> Kênh Na⁺ nhanh đóng mở theo điện thế mở ồ ạt làm điện thế màng vọt từ -85 mV lên +20 mV." },
-          { name: "Pha 2: Cao nguyên (Kênh Ca²⁺ chậm)", desc: "<strong>Pha 2 (Plateau):</strong> Ion Ca²⁺ đi vào qua kênh Ca²⁺ type L duy trì khử cực 0.2–0.3s, kích hoạt co cơ tim và ngăn hiện tượng co cứng (tetanus)." }
+          { name: "Pha 1: Nút Xoang (SA) phát nhịp 70–80 lần/phút", x: 20, y: 45, zoom: 1.8, desc: "<strong>Chủ nhịp tim (Guyton Ch.10):</strong> Kênh rò Na⁺/Ca²⁺ tại nút xoang tự khử cực tạo xung động lan tỏa khắp hai tâm nhĩ." },
+          { name: "Pha 2: Nút Nhĩ–Thất (AV) làm chậm xung 0.1s", x: 50, y: 50, zoom: 1.8, desc: "<strong>Thời gian nghỉ nhĩ-thất:</strong> Xung chậm lại tại nút AV giúp tâm nhĩ bóp hết máu xuống tâm thất trước khi thất co." },
+          { name: "Pha 3: Bó His & Mạng Purkinje khử cực thất", x: 82, y: 55, zoom: 1.8, desc: "<strong>Dẫn truyền siêu tốc (4 m/s):</strong> Mạng lưới Purkinje truyền xung đồng bộ khắp cơ tâm thất tạo lực tống máu tối ưu." }
         ]
       }
     ],
     HO_HAP: [
       {
-        name: "1. Trao đổi khí Phế nang – Mao mạch",
+        name: "1. Phế nang & Mao mạch trao đổi khí",
+        img: "models/phe_nang_mao_mach_trao_doi_khi_3d",
         phases: [
-          { name: "Pha 1: Khuếch tán O₂ vào máu", desc: "<strong>Chênh lệch phân áp PO₂ (Guyton Ch.40):</strong> PO₂ phế nang (104 mmHg) > máu tĩnh mạch (40 mmHg) đẩy <strong>O₂ (đỏ)</strong> xuyên màng hô hấp gắn vào Hemoglobin." },
-          { name: "Pha 2: Thải trừ CO₂ ra phế nang", desc: "<strong>Khuếch tán CO₂:</strong> PCO₂ máu tĩnh mạch (45 mmHg) > phế nang (40 mmHg) đẩy <strong>CO₂ (xanh dương)</strong> vào lòng phế nang thở ra ngoài." }
+          { name: "Pha 1: Khí O₂ vào lòng Phế nang (PO₂=104 mmHg)", x: 20, y: 50, zoom: 1.8, desc: "<strong>Thông khí phế nang (Guyton Ch.40):</strong> Không khí giàu O₂ đi tới tận phế nang, tạo chênh lệch phân áp lớn qua màng hô hấp." },
+          { name: "Pha 2: Khuếch tán O₂ vào Hồng cầu (Gắn Hb)", x: 50, y: 50, zoom: 1.8, desc: "<strong>Trao đổi khí tại phổi:</strong> O₂ khuếch tán qua 6 lớp màng hô hấp vào mao mạch phổi gắn thuận nghịch với Hemoglobin." },
+          { name: "Pha 3: Thải trừ CO₂ từ máu tĩnh mạch ra ngoài", x: 82, y: 50, zoom: 1.8, desc: "<strong>Khuếch tán ngược chiều:</strong> CO₂ (PCO₂=45 mmHg) khuếch tán nhanh gấp 20 lần O₂ vào phế nang để thở ra." }
         ]
       },
       {
-        name: "2. Hóa thụ cảm thể & Hiệu ứng Bohr",
+        name: "2. Cơ hoành & Lồng ngực thông khí phổi",
+        img: "models/co_hoanh_long_nguc_thong_khi_3d",
         phases: [
-          { name: "Pha 1: Hóa thụ cảm thể thể cảnh/thể chủ", desc: "<strong>Điều hòa hô hấp hóa học (Guyton Ch.42):</strong> Giảm PO₂ động mạch (< 60 mmHg) hoặc tăng CO₂/H⁺ kích thích <strong>hóa thụ cảm thể ngoại biên</strong> truyền xung theo dây IX, X tăng thông khí phế nang." },
-          { name: "Pha 2: Hiệu ứng Bohr nhả O₂ tại mô", desc: "<strong>Đường cong phân ly Hb–O₂ dịch phải:</strong> Tại mô có pH giảm và PCO₂ tăng, ái lực Hb với O₂ giảm xuống giúp giải phóng tối đa O₂ cho tế bào." }
+          { name: "Pha 1: Hít vào bình thường (Cơ hoành hạ thấp)", x: 25, y: 50, zoom: 1.75, desc: "<strong>Cơ học hô hấp (Guyton Ch.38):</strong> Cơ hoành co hạ xuống 1–2 cm, áp suất khoang màng phổi âm thêm (-7.5 cmH₂O) kéo phổi nở ra." },
+          { name: "Pha 2: Hít vào gắng sức (Cơ liên sườn ngoài)", x: 55, y: 50, zoom: 1.75, desc: "<strong>Tăng thể tích lồng ngực:</strong> Xương sườn nâng lên đẩy xương ức ra trước, áp suất phế nang giảm xuống -1 cmH₂O hút khí vào." },
+          { name: "Pha 3: Thở ra thụ động (Tính đàn hồi phổi)", x: 82, y: 50, zoom: 1.75, desc: "<strong>Đàn hồi phổi & Sức căng bề mặt:</strong> Cơ hoành giãn đẩy lên trên, áp suất phế nang tăng (+1 cmH₂O) đẩy khí ra ngoài." }
+        ]
+      },
+      {
+        name: "3. Hóa thụ cảm thể & Trung tâm hô hấp",
+        img: "models/hoa_thu_cam_the_trung_tam_ho_hap_3d",
+        phases: [
+          { name: "Pha 1: Giảm PO₂ / Tăng H⁺ kích thích Thể cảnh", x: 20, y: 50, zoom: 1.8, desc: "<strong>Hóa thụ cảm thể ngoại biên (Guyton Ch.42):</strong> Thể cảnh & thể chủ nhạy cảm khi PO₂ < 60 mmHg, phát xung theo dây IX, X." },
+          { name: "Pha 2: Ion H⁺ kích thích vùng nhạy cảm hành não", x: 50, y: 50, zoom: 1.8, desc: "<strong>Hóa thụ cảm thể trung ương:</strong> CO₂ qua hàng rào máu não tạo H⁺ kích thích trực tiếp trung tâm hô hấp hành não." },
+          { name: "Pha 3: Tăng tần số & Biên độ hô hấp", x: 82, y: 50, zoom: 1.8, desc: "<strong>Điều hòa thông khí:</strong> Nhóm nơron hô hấp lưng (DRG) phát xung mạnh xuống thần kinh hoành tăng đào thải CO₂." }
         ]
       }
     ],
     TIEU_HOA: [
       {
-        name: "1. Nhu động & Hấp thu Na⁺–Glucose",
+        name: "1. Vi nhung mao ruột & Hấp thu SGLT1",
+        img: "models/vi_nhung_mao_ruot_sglt1_3d",
         phases: [
-          { name: "Pha 1: Sóng nhu động đẩy thức ăn", desc: "<strong>Đám rối Auerbach (Guyton Ch.63):</strong> Vòng cơ trơn co thắt phía sau viên thức ăn (vàng) và giãn phía trước đẩy dưỡng trấp dọc ruột non." },
-          { name: "Pha 2: Đồng vận chuyển SGLT1", desc: "<strong>Hấp thu tích cực thứ phát (Guyton Ch.66):</strong> Chất mang SGLT1 kéo đồng thời 2 ion Na⁺ và 1 Glucose qua màng đỉnh tế bào biểu mô ruột." }
+          { name: "Pha 1: Tăng diện tích hấp thu gấp 600 lần", x: 20, y: 50, zoom: 1.8, desc: "<strong>Cấu trúc niêm mạc ruột non (Guyton Ch.66):</strong> Nếp gấp Kerckring, nhung mao và vi nhung mao bờ bàn chải tối ưu hóa hấp thu." },
+          { name: "Pha 2: Đồng vận chuyển Na⁺–Glucose (SGLT1)", x: 50, y: 50, zoom: 1.8, desc: "<strong>Hấp thu tích cực thứ phát:</strong> Bơm Na⁺/K⁺ đáy bên tạo bậc thang kéo đồng thời 2 Na⁺ và 1 Glucose qua kênh SGLT1." },
+          { name: "Pha 3: Dưỡng chất vào Mao mạch & Mạch dưỡng chấp", x: 82, y: 50, zoom: 1.8, desc: "<strong>Vận chuyển về gan & bạch huyết:</strong> Đường/Axit amin vào tĩnh mạch cửa; Chylomicron mỡ vào ống dưỡng chấp trung tâm." }
         ]
       },
       {
-        name: "2. Tế bào viền & Thụ thể H2 / M3 / CCK-B",
+        name: "2. Tế bào viền dạ dày & Bơm Proton HCl",
+        img: "models/te_bao_vien_da_day_bom_proton_3d",
         phases: [
-          { name: "Pha 1: Histamin, Gastrin, ACh gắn thụ thể", desc: "<strong>Kích thích tiết dịch vị (Guyton Ch.65):</strong> Histamin gắn thụ thể H2 (tăng cAMP), Gastrin gắn CCK-B và ACh gắn M3 (tăng Ca²⁺) hoạt hóa tế bào viền." },
-          { name: "Pha 2: Bơm Proton H⁺/K⁺-ATPase tiết HCl", desc: "<strong>Bài tiết acid:</strong> Bơm H⁺/K⁺-ATPase đưa H⁺ vào lòng dạ dày kết hợp với Cl⁻ tạo HCl (pH ~ 0.8), đồng thời đưa HCO₃⁻ vào máu." }
+        phases: [
+          { name: "Pha 1: Giảm PO₂ / Tăng H⁺ kích thích Thể cảnh", x: 20, y: 50, zoom: 1.8, desc: "<strong>Hóa thụ cảm thể ngoại biên (Guyton Ch.42):</strong> Thể cảnh & thể chủ nhạy cảm khi PO₂ < 60 mmHg, phát xung theo dây IX, X." },
+          { name: "Pha 2: Ion H⁺ kích thích vùng nhạy cảm hành não", x: 50, y: 50, zoom: 1.8, desc: "<strong>Hóa thụ cảm thể trung ương:</strong> CO₂ qua hàng rào máu não tạo H⁺ kích thích trực tiếp trung tâm hô hấp hành não." },
+          { name: "Pha 3: Tăng tần số & Biên độ hô hấp", x: 82, y: 50, zoom: 1.8, desc: "<strong>Điều hòa thông khí:</strong> Nhóm nơron hô hấp lưng (DRG) phát xung mạnh xuống thần kinh hoành tăng đào thải CO₂." }
+        ]
+      }
+    ],
+    TIEU_HOA: [
+      {
+        name: "1. Vi nhung mao ruột & Hấp thu SGLT1",
+        img: "models/vi_nhung_mao_ruot_sglt1_3d",
+        phases: [
+          { name: "Pha 1: Tăng diện tích hấp thu gấp 600 lần", x: 20, y: 50, zoom: 1.8, desc: "<strong>Cấu trúc niêm mạc ruột non (Guyton Ch.66):</strong> Nếp gấp Kerckring, nhung mao và vi nhung mao bờ bàn chải tối ưu hóa hấp thu." },
+          { name: "Pha 2: Đồng vận chuyển Na⁺–Glucose (SGLT1)", x: 50, y: 50, zoom: 1.8, desc: "<strong>Hấp thu tích cực thứ phát:</strong> Bơm Na⁺/K⁺ đáy bên tạo bậc thang kéo đồng thời 2 Na⁺ và 1 Glucose qua kênh SGLT1." },
+          { name: "Pha 3: Dưỡng chất vào Mao mạch & Mạch dưỡng chấp", x: 82, y: 50, zoom: 1.8, desc: "<strong>Vận chuyển về gan & bạch huyết:</strong> Đường/Axit amin vào tĩnh mạch cửa; Chylomicron mỡ vào ống dưỡng chấp trung tâm." }
+        ]
+      },
+      {
+        name: "2. Tế bào viền dạ dày & Bơm Proton HCl",
+        img: "models/te_bao_vien_da_day_bom_proton_3d",
+        phases: [
+          { name: "Pha 1: Histamin (H2), Gastrin, ACh (M3) kích thích", x: 20, y: 50, zoom: 1.8, desc: "<strong>Điều hòa tiết dịch vị (Guyton Ch.65):</strong> Ba chất kích thích gắn thụ thể màng làm hòa màng các kênh tiểu quản nội bào." },
+          { name: "Pha 2: Bơm Proton H⁺/K⁺-ATPase bơm H⁺", x: 50, y: 50, zoom: 1.8, desc: "<strong>Bài tiết acid mạnh:</strong> Bơm H⁺/K⁺-ATPase vận chuyển tích cực H⁺ vào lòng dạ dày đổi lấy ion K⁺." },
+          { name: "Pha 3: Kết hợp H⁺ + Cl⁻ tạo HCl & Sóng kiềm máu", x: 82, y: 50, zoom: 1.8, desc: "<strong>pH dịch vị ~ 0.8:</strong> Cl⁻ đi qua kênh Cl⁻ tạo HCl, đồng thời HCO₃⁻ khuếch tán vào máu gây hiện tượng kiềm sau ăn." }
+        ]
+      },
+      {
+        name: "3. Tiểu thùy gan, Túi mật & Tụy ngoại tiết",
+        img: "models/tieu_thuy_gan_tui_mat_tuy_ngoai_tiet_3d",
+        phases: [
+          { name: "Pha 1: Tế bào gan bài tiết Muối mật", x: 20, y: 50, zoom: 1.8, desc: "<strong>Tiêu hóa lipid (Guyton Ch.65):</strong> Muối mật nhũ tương hóa các hạt mỡ lớn thành hạt nhũ tương siêu nhỏ." },
+          { name: "Pha 2: Hormon CCK co Túi mật & Tiết enzym Tụy", x: 50, y: 50, zoom: 1.8, desc: "<strong>Cholecystokinin (CCK):</strong> Mỡ trong tá tràng kích thích tiết CCK làm co bóp túi mật, giãn cơ vòng Oddi và tiết Lipase tụy." },
+          { name: "Pha 3: Secretin kích thích tiết dịch tụy giàu HCO₃⁻", x: 82, y: 50, zoom: 1.8, desc: "<strong>Trung hòa acid vị tràng:</strong> Acid HCl kích thích tiết Secretin làm ống tụy bài tiết dịch kiềm HCO₃⁻ bảo vệ niêm mạc tá tràng." }
         ]
       }
     ],
     TIET_NIEU: [
       {
-        name: "1. Siêu lọc Cầu thận & Điều hòa GFR",
+        name: "1. Tiểu cầu thận & Màng lọc cầu thận",
+        img: "models/tieu_cau_than_mang_loc_3d",
         phases: [
-          { name: "Pha 1: Áp suất lọc hữu hiệu (+10 mmHg)", desc: "<strong>Động lực lọc (Guyton Ch.27):</strong> Áp suất thủy tĩnh mao mạch (60 mmHg) thắng áp suất keo (32 mmHg) + áp suất bao Bowman (18 mmHg) đẩy dịch lọc vào nang Bowman." },
-          { name: "Pha 2: Feedback ống–cầu thận (Macula Densa)", desc: "<strong>Tự điều hòa GFR:</strong> Tế bào vết đặc (Macula densa) cảm nhận nồng độ NaCl dịch lọc, tiết Adenosine co tiểu động mạch đến hoặc Renin co tiểu động mạch đi." }
+          { name: "Pha 1: Áp suất thủy tĩnh cầu thận (60 mmHg)", x: 20, y: 50, zoom: 1.8, desc: "<strong>Động lực siêu lọc (Guyton Ch.27):</strong> Áp suất máu trong búi mao mạch cầu thận đẩy nước và chất hòa tan qua thành mạch." },
+          { name: "Pha 2: Màng lọc 3 lớp tích điện âm ngăn Protein", x: 50, y: 50, zoom: 1.8, desc: "<strong>Hàng rào chọn lọc:</strong> Nội mô có lỗ thủng, màng đáy tích điện âm và khe chân giả Podocyte giữ lại Albumin." },
+          { name: "Pha 3: Áp suất lọc hữu hiệu +10 mmHg tạo dịch lọc", x: 82, y: 50, zoom: 1.8, desc: "<strong>GFR = 125 mL/phút:</strong> Dịch lọc không chứa protein đi vào khoang Bowman đổ xuống ống lượn gần." }
         ]
       },
       {
-        name: "2. Tăng nồng độ ngược dòng & Thụ thể V2",
+        name: "2. Nephron, Quai Henle & Ống góp (ADH)",
+        img: "models/nephron_quai_henle_ong_gop_adh_3d",
         phases: [
-          { name: "Pha 1: Quai Henle tạo tủy thận ưu trương", desc: "<strong>Nhánh lên dày không thấm nước:</strong> Bơm Na⁺–K⁺–2Cl⁻ vận chuyển muối ra dịch kẽ tạo độ thẩm thấu tủy thận lên tới 1200 mOsm/L." },
-          { name: "Pha 2: ADH gắn thụ thể V2 mở Aquaporin-2", desc: "<strong>Cô đặc nước tiểu (Guyton Ch.29):</strong> ADH gắn <strong>thụ thể V2</strong> làm hòa màng các kênh nước Aquaporin-2 vào màng đỉnh ống góp, tái hấp thu nước tối đa." }
+          { name: "Pha 1: Tái hấp thu 65% Na⁺ & Glucose tại Ống gần", x: 20, y: 50, zoom: 1.8, desc: "<strong>Tái hấp thu đẳng trương (Guyton Ch.28):</strong> Bơm Na⁺/K⁺ đáy bên kéo theo nước, Glucose và Axit amin trở lại máu." },
+          { name: "Pha 2: Nhánh lên dày Quai Henle tạo tủy ưu trương", x: 50, y: 50, zoom: 1.8, desc: "<strong>Cơ chế nhân ngược dòng:</strong> Bơm Na⁺-K⁺-2Cl⁻ đưa muối ra dịch kẽ nâng độ thẩm thấu tủy thận lên 1200 mOsm/L." },
+          { name: "Pha 3: Hormon ADH mở kênh Aquaporin-2 ở Ống góp", x: 82, y: 50, zoom: 1.8, desc: "<strong>Cô đặc nước tiểu (Guyton Ch.29):</strong> ADH gắn thụ thể V2 chèn kênh nước Aquaporin-2 tái hấp thu nước tối đa." }
+        ]
+      },
+      {
+        name: "3. Bộ máy cận cầu thận (Macula Densa)",
+        img: "models/bo_may_can_cau_than_macula_densa_3d",
+        phases: [
+          { name: "Pha 1: Tế bào vết đặc cảm nhận nồng độ NaCl", x: 22, y: 50, zoom: 1.8, desc: "<strong>Feedback ống–cầu thận (Guyton Ch.27):</strong> Tế bào Macula densa ở đầu ống lượn xa đo lưu lượng NaCl đi qua." },
+          { name: "Pha 2: Co tiểu động mạch đến khi NaCl tăng cao", x: 52, y: 50, zoom: 1.8, desc: "<strong>Tự điều hòa GFR:</strong> Khi GFR quá cao, Macula densa giải phóng ATP/Adenosine làm co tiểu động mạch đến." },
+          { name: "Pha 3: Tiết Renin & Co tiểu động mạch đi khi NaCl giảm", x: 82, y: 50, zoom: 1.8, desc: "<strong>Bảo vệ mức lọc:</strong> Khi NaCl giảm, tế bào cận cầu thận tiết Renin tạo Angiotensin II co tiểu động mạch đi giữ vững GFR." }
         ]
       }
     ],
     NOI_TIET: [
       {
-        name: "1. Thụ thể màng & Chất truyền tin cAMP",
+        name: "1. Hormon Peptid & Thụ thể màng (cAMP)",
+        img: "models/hormon_peptid_thu_the_mang_camp_3d",
         phases: [
-          { name: "Pha 1: Hormon gắn thụ thể cặp Protein Gs", desc: "<strong>Truyền tin nội bào (Guyton Ch.75):</strong> Hormon peptid gắn thụ thể xuyên màng, hoạt hóa tiểu đơn vị Gs kích thích Adenylyl Cyclase." },
-          { name: "Pha 2: Tạo cAMP & Hoạt hóa Protein Kinase A", desc: "<strong>Khuếch đại tín hiệu:</strong> ATP chuyển thành <strong>cAMP (tím)</strong> hoạt hóa PKA gây phosphoryl hóa chuỗi enzym đích." }
+          { name: "Pha 1: Hormon gắn thụ thể cặp Protein Gs", x: 20, y: 50, zoom: 1.8, desc: "<strong>Chất truyền tin thứ hai (Guyton Ch.75):</strong> Hormon tan trong nước gắn thụ thể xuyên màng hoạt hóa tiểu đơn vị Gs." },
+          { name: "Pha 2: Adenylyl Cyclase chuyển ATP thành cAMP", x: 50, y: 50, zoom: 1.8, desc: "<strong>Khuếch đại tín hiệu:</strong> Enzym Adenylyl Cyclase xúc tác tạo hàng loạt phân tử cAMP trong bào tương." },
+          { name: "Pha 3: cAMP hoạt hóa Protein Kinase A (PKA)", x: 82, y: 50, zoom: 1.8, desc: "<strong>Đáp ứng sinh lý nhanh:</strong> PKA phosphoryl hóa các enzym đích gây thay đổi chuyển hóa tế bào tức thì." }
         ]
       },
       {
-        name: "2. Hormon Steroid & Thụ thể nhân",
+        name: "2. Hormon Steroid & Thụ thể nhân ADN",
+        img: "models/hormon_steroid_thu_the_nhan_adn_3d",
         phases: [
-          { name: "Pha 1: Khuếch tán xuyên màng lipid", desc: "<strong>Bản chất tan trong mỡ:</strong> Cortisol / Aldosterone / Testosterone đi xuyên lớp kép phospholipid gắn thụ thể bào tương/nhân." },
-          { name: "Pha 2: Gắn ADN & Phiên mã mRNA", desc: "<strong>Đáp ứng gen (Guyton Ch.75):</strong> Phức hợp Hormon–Thụ thể gắn vùng HRE trên ADN kích thích tổng hợp protein chức năng mới." }
+          { name: "Pha 1: Khuếch tán trực tiếp qua lớp kép Phospholipid", x: 20, y: 50, zoom: 1.8, desc: "<strong>Bản chất tan trong lipid (Guyton Ch.75):</strong> Cortisol, Aldosterone, Estrogen, Testosterone dễ dàng đi xuyên màng tế bào." },
+          { name: "Pha 2: Gắn thụ thể bào tương/nhân tạo phức hợp", x: 50, y: 50, zoom: 1.8, desc: "<strong>Hoạt hóa thụ thể nội bào:</strong> Phức hợp Hormon–Thụ thể di chuyển vào nhân tế bào gắn lên vùng HRE của ADN." },
+          { name: "Pha 3: Phiên mã mRNA & Tổng hợp Protein mới", x: 82, y: 50, zoom: 1.8, desc: "<strong>Tác dụng chậm nhưng kéo dài:</strong> Ribosome dịch mã mRNA tạo các enzym và protein cấu trúc mới." }
+        ]
+      },
+      {
+        name: "3. Trục Hạ đồi – Tuyến yên – Tuyến giáp",
+        img: "models/truc_ha_doi_tuyen_yen_tuyen_giap_3d",
+        phases: [
+          { name: "Pha 1: Hạ đồi tiết TRH qua hệ mạch cửa", x: 20, y: 50, zoom: 1.8, desc: "<strong>Chỉ huy nội tiết (Guyton Ch.76):</strong> Vùng hạ đồi bài tiết TRH theo tĩnh mạch cửa dưới đồi–yên xuống thùy trước tuyến yên." },
+          { name: "Pha 2: Tuyến yên tiết TSH kích thích Nang giáp", x: 50, y: 50, zoom: 1.8, desc: "<strong>Tổng hợp T3, T4:</strong> TSH kích thích bơm Iod, iod hóa Thyroglobulin giải phóng T3 (mạnh) và T4 vào máu." },
+          { name: "Pha 3: Feedback âm của T3/T4 tự do", x: 82, y: 50, zoom: 1.8, desc: "<strong>Cân bằng chuyển hóa:</strong> Nồng độ T3/T4 tăng cao ức chế ngược lên tuyến yên và hạ đồi giảm tiết TSH." }
         ]
       }
     ],
     SINH_DUC: [
       {
-        name: "1. Nang noãn & Đỉnh LH Phóng noãn",
+        name: "1. Nang noãn, Đỉnh LH phóng noãn & Hoàng thể",
+        img: "models/nang_noan_phong_noan_hoang_the_3d",
         phases: [
-          { name: "Pha 1: Nang noãn phát triển (Thụ thể FSH)", desc: "<strong>Nửa đầu chu kỳ (Guyton Ch.82):</strong> FSH gắn thụ thể tế bào hạt kích thích phát triển nang noãn và bài tiết Estrogen." },
-          { name: "Pha 2: Đỉnh LH vỡ nang phóng noãn", desc: "<strong>Ngày thứ 14:</strong> Feedback dương của Estrogen tạo đỉnh LH làm vỡ thành nang giải phóng noãn bào vào vòi tử cung." }
+          { name: "Pha 1: FSH kích thích Nang noãn & Tiết Estrogen", x: 20, y: 50, zoom: 1.8, desc: "<strong>Giai đoạn nang noãn (Guyton Ch.82):</strong> FSH làm tế bào hạt tăng sinh, tạo hốc nang và bài tiết Estrogen." },
+          { name: "Pha 2: Đỉnh LH ngày 14 gây Vỡ nang Phóng noãn", x: 50, y: 50, zoom: 1.8, desc: "<strong>Feedback dương Estrogen:</strong> Nồng độ Estrogen cao kích hoạt đỉnh LH làm vỡ thành nang giải phóng noãn bào." },
+          { name: "Pha 3: Hoàng thể tiết Progesterone & Estrogen", x: 82, y: 50, zoom: 1.8, desc: "<strong>Giai đoạn hoàng thể:</strong> LH biến tế bào hạt thành hoàng thể tiết Progesterone làm dày và chế tiết nội mạc tử cung." }
         ]
       },
       {
-        name: "2. Trục Hạ đồi–Yên–Tinh hoàn",
+        name: "2. Ống sinh tinh, Tế bào Sertoli & Leydig",
+        img: "models/ong_sinh_tinh_sertoli_leydig_3d",
         phases: [
-          { name: "Pha 1: Xung GnRH kích thích FSH & LH", desc: "<strong>Điều hòa sinh tinh (Guyton Ch.81):</strong> LH gắn thụ thể tế bào Leydig tiết Testosterone; FSH gắn tế bào Sertoli nuôi dưỡng tinh trùng." },
-          { name: "Pha 2: Feedback âm Testosterone & Inhibin", desc: "<strong>Cân bằng nội tiết:</strong> Testosterone ức chế ngược hạ đồi/tuyến yên; Inhibin từ tế bào Sertoli ức chế chọn lọc FSH." }
-        ]
-      }
-    ],
-    THAN_KINH: [
-      {
-        name: "1. Thụ cảm thể Adrenergic & Cholinergic",
-        phases: [
-          { name: "Pha 1: Thụ thể α1 (Co mạch) & β1 (Tăng nhịp tim)", desc: "<strong>Hệ Giao cảm (Guyton Ch.61):</strong> Noradrenalin gắn <strong>thụ thể α1</strong> (qua IP3/Ca²⁺) gây co cơ trơn mạch máu tăng huyết áp; gắn <strong>thụ thể β1</strong> (qua cAMP) tăng tần số nút xoang và lực co cơ tim." },
-          { name: "Pha 2: Gắn ADN & Phiên mã mRNA", desc: "<strong>Đáp ứng gen (Guyton Ch.75):</strong> Phức hợp Hormon–Thụ thể gắn vùng HRE trên ADN kích thích tổng hợp protein chức năng mới." }
+          { name: "Pha 1: LH kích thích tế bào Leydig tiết Testosterone", x: 20, y: 50, zoom: 1.8, desc: "<strong>Nội tiết nam (Guyton Ch.81):</strong> Tế bào kẽ Leydig nằm ngoài ống sinh tinh bài tiết Testosterone dưới tác dụng của LH." },
+          { name: "Pha 2: FSH & Testosterone kích thích tế bào Sertoli", x: 50, y: 50, zoom: 1.8, desc: "<strong>Quá trình sinh tinh:</strong> Tế bào Sertoli tạo hàng rào máu–tinh hoàn, tiết ABP giữ Testosterone cao nuôi dưỡng tinh trùng." },
+          { name: "Pha 3: Feedback âm của T3/T4 tự do", x: 82, y: 50, zoom: 1.8, desc: "<strong>Cân bằng chuyển hóa:</strong> Nồng độ T3/T4 tăng cao ức chế ngược lên tuyến yên và hạ đồi giảm tiết TSH." }
         ]
       }
     ],
     SINH_DUC: [
       {
-        name: "1. Nang noãn & Đỉnh LH Phóng noãn",
+        name: "1. Nang noãn, Đỉnh LH phóng noãn & Hoàng thể",
+        img: "models/nang_noan_phong_noan_hoang_the_3d",
         phases: [
-          { name: "Pha 1: Nang noãn phát triển (Thụ thể FSH)", desc: "<strong>Nửa đầu chu kỳ (Guyton Ch.82):</strong> FSH gắn thụ thể tế bào hạt kích thích phát triển nang noãn và bài tiết Estrogen." },
-          { name: "Pha 2: Đỉnh LH vỡ nang phóng noãn", desc: "<strong>Ngày thứ 14:</strong> Feedback dương của Estrogen tạo đỉnh LH làm vỡ thành nang giải phóng noãn bào vào vòi tử cung." }
+          { name: "Pha 1: FSH kích thích Nang noãn & Tiết Estrogen", x: 20, y: 50, zoom: 1.8, desc: "<strong>Giai đoạn nang noãn (Guyton Ch.82):</strong> FSH làm tế bào hạt tăng sinh, tạo hốc nang và bài tiết Estrogen." },
+          { name: "Pha 2: Đỉnh LH ngày 14 gây Vỡ nang Phóng noãn", x: 50, y: 50, zoom: 1.8, desc: "<strong>Feedback dương Estrogen:</strong> Nồng độ Estrogen cao kích hoạt đỉnh LH làm vỡ thành nang giải phóng noãn bào." },
+          { name: "Pha 3: Hoàng thể tiết Progesterone & Estrogen", x: 82, y: 50, zoom: 1.8, desc: "<strong>Giai đoạn hoàng thể:</strong> LH biến tế bào hạt thành hoàng thể tiết Progesterone làm dày và chế tiết nội mạc tử cung." }
         ]
       },
       {
-        name: "2. Trục Hạ đồi–Yên–Tinh hoàn",
+        name: "2. Ống sinh tinh, Tế bào Sertoli & Leydig",
+        img: "models/ong_sinh_tinh_sertoli_leydig_3d",
         phases: [
-          { name: "Pha 1: Xung GnRH kích thích FSH & LH", desc: "<strong>Điều hòa sinh tinh (Guyton Ch.81):</strong> LH gắn thụ thể tế bào Leydig tiết Testosterone; FSH gắn tế bào Sertoli nuôi dưỡng tinh trùng." },
-          { name: "Pha 2: Feedback âm Testosterone & Inhibin", desc: "<strong>Cân bằng nội tiết:</strong> Testosterone ức chế ngược hạ đồi/tuyến yên; Inhibin từ tế bào Sertoli ức chế chọn lọc FSH." }
+          { name: "Pha 1: LH kích thích tế bào Leydig tiết Testosterone", x: 20, y: 50, zoom: 1.8, desc: "<strong>Nội tiết nam (Guyton Ch.81):</strong> Tế bào kẽ Leydig nằm ngoài ống sinh tinh bài tiết Testosterone dưới tác dụng của LH." },
+          { name: "Pha 2: FSH & Testosterone kích thích tế bào Sertoli", x: 50, y: 50, zoom: 1.8, desc: "<strong>Quá trình sinh tinh:</strong> Tế bào Sertoli tạo hàng rào máu–tinh hoàn, tiết ABP giữ Testosterone cao nuôi dưỡng tinh trùng." },
+          { name: "Pha 3: Feedback âm Testosterone & Inhibin", x: 82, y: 50, zoom: 1.8, desc: "<strong>Điều hòa ngược:</strong> Testosterone ức chế GnRH/LH; Inhibin từ tế bào Sertoli ức chế chọn lọc FSH tuyến yên." }
+        ]
+      },
+      {
+        name: "3. Thụ tinh, Làm tổ & Bánh nhau",
+        img: "models/thu_tinh_lam_to_banh_nhau_3d",
+        phases: [
+          { name: "Pha 1: Thụ tinh ở 1/3 ngoài vòi tử cung", x: 20, y: 50, zoom: 1.8, desc: "<strong>Phản ứng cực đầu & Vỏ (Guyton Ch.83):</strong> Tinh trùng xuyên qua màng trong suốt, phản ứng vỏ ngăn đa thụ tinh." },
+          { name: "Pha 2: Phôi nang làm tổ & Tiết hCG duy trì Hoàng thể", x: 50, y: 50, zoom: 1.8, desc: "<strong>Ngày thứ 6–7:</strong> Lá nuôi hợp bào xâm nhập nội mạc tử cung và tiết hCG giữ hoàng thể không thoái hóa." },
+          { name: "Pha 3: Bánh nhau đảm nhiệm nội tiết thai kỳ", x: 82, y: 50, zoom: 1.8, desc: "<strong>Từ tuần thứ 12:</strong> Bánh nhau tự bài tiết Progesterone, Estrogen và hCS (hPL) nuôi dưỡng thai nhi." }
         ]
       }
     ],
     THAN_KINH: [
       {
-        name: "1. Thụ cảm thể Adrenergic & Cholinergic",
+        name: "1. Khe Synap & Thụ cảm thể (α, β, M, N)",
+        img: "models/khe_synap_thu_cam_the_alpha_beta_m_n_3d",
         phases: [
-          { name: "Pha 1: Thụ thể α1 (Co mạch) & β1 (Tăng nhịp tim)", desc: "<strong>Hệ Giao cảm (Guyton Ch.61):</strong> Noradrenalin gắn <strong>thụ thể α1</strong> (qua IP3/Ca²⁺) gây co cơ trơn mạch máu tăng huyết áp; gắn <strong>thụ thể β1</strong> (qua cAMP) tăng tần số nút xoang và lực co cơ tim." },
-          { name: "Pha 2: Thụ thể β2 (Giãn mạch/PQ) & M2 (Chậm tim)", desc: "<strong>Cân bằng đối kháng:</strong> Adrenalin gắn <strong>thụ thể β2</strong> làm giãn phế quản & giãn mạch cơ vân; Acetylcholin phó giao cảm gắn <strong>thụ thể M2</strong> mở kênh K⁺ làm chậm nhịp tim." }
+          { name: "Pha 1: Kênh Ca²⁺ mở & Hòa màng túi Synap", x: 18, y: 50, zoom: 1.85, desc: "<strong>Cúc tận cùng trước Synap (Guyton Ch.45):</strong> Xung điện thế hoạt động mở kênh Ca²⁺ đóng mở theo điện thế, dòng Ca²⁺ đi vào làm các túi synap hòa màng." },
+          { name: "Pha 2: Gắn Thụ cảm thể α, β, M, N", x: 50, y: 50, zoom: 1.85, desc: "<strong>Thụ cảm thể tự chủ (Guyton Ch.61):</strong> Noradrenalin gắn <strong>α₁</strong> (co mạch), <strong>β₁</strong> (tăng nhịp tim), <strong>β₂</strong> (giãn phế quản); Acetylcholin gắn <strong>M₂</strong> (chậm tim) và <strong>Nₘ</strong> (cơ vân)." },
+          { name: "Pha 3: Mở kênh Ion & Điện thế sau Synap", x: 82, y: 50, zoom: 1.85, desc: "<strong>EPSP & IPSP:</strong> Mở kênh Na⁺ gây khử cực hưng phấn (EPSP), hoặc mở kênh K⁺/Cl⁻ gây ưu phân cực ức chế (IPSP)." }
         ]
       },
       {
-        name: "2. Dẫn truyền nhảy cóc & Khe Synap",
+        name: "2. Co cơ vân Actin–Myosin & Eo Ranvier",
+        img: "models/co_co_van_actin_myosin_eo_ranvier_3d",
         phases: [
-          { name: "Pha 1: Xung điện nhảy cóc Eo Ranvier", desc: "<strong>Tốc độ dẫn truyền tới 100 m/s (Guyton Ch.5):</strong> Bao Myelin cách điện buộc dòng Na⁺ khử cực nhảy vọt qua các eo Ranvier." },
-          { name: "Pha 2: Ion Ca²⁺ & Phóng thích túi Synap", desc: "<strong>Truyền tin qua Synap (Guyton Ch.45):</strong> Ion Ca²⁺ đi vào cúc tận cùng làm túi synap hòa màng, giải phóng chất dẫn truyền gắn thụ thể màng sau." }
-        ]
-      },
-      {
-        name: "3. Cơ chế trượt sợi Co cơ vân (Actin–Myosin)",
-        phases: [
-          { name: "Pha 1: Ca²⁺ gắn Troponin C bộc lộ Actin", desc: "<strong>Kích thích – Co cơ (Guyton Ch.6):</strong> Ca²⁺ từ lưới cơ tương gắn Troponin C kéo Tropomyosin khỏi vị trí hoạt động trên sợi Actin." },
-          { name: "Pha 2: Cầu nối Myosin kéo trượt (Thủy phân ATP)", desc: "<strong>Chu kỳ cầu nối ngang:</strong> Đầu Myosin gập góc 45° kéo sợi Actin trượt vào trung tâm đĩa A làm ngắn đơn vị co cơ Sarcomere." }
+          { name: "Pha 1: Dẫn truyền nhảy cóc Eo Ranvier", x: 18, y: 50, zoom: 1.85, desc: "<strong>Dẫn truyền thần kinh (Guyton Ch.5):</strong> Bao Myelin cách điện buộc dòng Na⁺ khử cực nhảy vọt từ eo Ranvier này sang eo kế tiếp với tốc độ tới 100 m/s." },
+          { name: "Pha 2: Ca²⁺ gắn Troponin C bộc lộ Actin", x: 50, y: 50, zoom: 1.85, desc: "<strong>Kích thích – Co cơ (Guyton Ch.6):</strong> Lưới cơ tương phóng thích Ca²⁺ gắn Troponin C kéo Tropomyosin rời khỏi vị trí hoạt động trên sợi mảnh Actin." },
+          { name: "Pha 3: Cầu nối Myosin kéo trượt (ATP)", x: 82, y: 50, zoom: 1.85, desc: "<strong>Cơ chế trượt sợi:</strong> Đầu Myosin thủy phân ATP, gập góc 45° kéo sợi Actin trượt vào trung tâm đĩa A làm ngắn đơn vị co cơ Sarcomere." }
         ]
       }
     ]
   };
 
-  function initCanvas() {
-    const box = document.getElementById('sim3d-canvas');
-    if (canvas) return;
-    canvas = document.createElement('canvas');
-    canvas.style.width = '100%';
-    canvas.style.height = '100%';
-    canvas.style.display = 'block';
-    box.appendChild(canvas);
-    ctx = canvas.getContext('2d');
 
-    canvas.addEventListener('pointerdown', e => { isDrag = true; prevX = e.clientX; prevY = e.clientY; });
-    window.addEventListener('pointerup', () => isDrag = false);
-    window.addEventListener('pointermove', e => {
-      if (!isDrag) return;
-      rotY += (e.clientX - prevX) * 0.012;
-      rotX += (e.clientY - prevY) * 0.012;
-      prevX = e.clientX; prevY = e.clientY;
-    });
-    canvas.addEventListener('wheel', e => {
-      e.preventDefault();
-      zoom = Math.max(0.55, Math.min(2.1, zoom - e.deltaY * 0.001));
-    }, { passive: false });
+  function buildHeightMesh(img) {
+    offCanvas = document.createElement('canvas');
+    offCanvas.width = meshCols;
+    offCanvas.height = meshRows;
+    offCtx = offCanvas.getContext('2d');
+    offCtx.drawImage(img, 0, 0, meshCols, meshRows);
+    const data = offCtx.getImageData(0, 0, meshCols, meshRows).data;
+    gridPts = [];
+    for (let r = 0; r < meshRows; r++) {
+      const row = [];
+      for (let c = 0; c < meshCols; c++) {
+        const idx = (r * meshCols + c) * 4;
+        const lum = (0.299 * data[idx] + 0.587 * data[idx + 1] + 0.114 * data[idx + 2]) / 255;
+        row.push({
+          x: (c / (meshCols - 1) - 0.5) * 340,
+          y: (r / (meshRows - 1) - 0.5) * 195,
+          z: (lum - 0.35) * 58,
+          color: `rgb(${data[idx]},${data[idx + 1]},${data[idx + 2]})`
+        });
+      }
+      gridPts.push(row);
+    }
+    imgReady = true;
   }
 
-  function project(x, y, z, w, h) {
+  function project3D(x, y, z, w, h) {
     const cy = Math.cos(rotY), sy = Math.sin(rotY);
     const cx = Math.cos(rotX), sx = Math.sin(rotX);
     const x1 = x * cy - z * sy;
     const z1 = z * cy + x * sy;
     const y2 = y * cx - z1 * sx;
     const z2 = z1 * cx + y * sx;
-    const fov = 440 * zoom;
-    const scale = fov / (fov + z2 + 270);
-    return { px: w / 2 + x1 * scale, py: h / 2 + y2 * scale, z: z2, s: scale };
+    const fov = 460 * scale;
+    const s = fov / (fov + z2 + 240);
+    return { px: w / 2 + panX + x1 * s, py: h / 2 + panY + y2 * s };
   }
 
-  function drawNode(p, r, c1, c2, label, glow) {
-    const rad = Math.max(2, r * p.s);
-    if (glow) {
-      ctx.save();
-      ctx.shadowColor = c1;
-      ctx.shadowBlur = 14 * p.s;
-    }
-    const g = ctx.createRadialGradient(p.px - rad * 0.3, p.py - rad * 0.3, rad * 0.1, p.px, p.py, rad);
-    g.addColorStop(0, c1);
-    g.addColorStop(1, c2);
-    ctx.beginPath();
-    ctx.arc(p.px, p.py, rad, 0, Math.PI * 2);
-    ctx.fillStyle = g;
-    ctx.fill();
-    if (glow) ctx.restore();
-
-    if (label && p.s > 0.65) {
-      ctx.font = `bold ${Math.max(10, Math.round(11 * p.s))}px system-ui, sans-serif`;
-      ctx.fillStyle = '#f8fafc';
-      ctx.textAlign = 'center';
-      ctx.fillText(label, p.px, p.py - rad - 5);
-    }
-  }
-
-  function drawTube(pts, color, width, w, h) {
-    if (pts.length < 2) return;
-    ctx.save();
-    ctx.strokeStyle = color;
-    ctx.lineWidth = width;
-    ctx.lineCap = 'round';
-    ctx.lineJoin = 'round';
-    ctx.beginPath();
-    pts.forEach((pt, idx) => {
-      const p = project(pt.x, pt.y, pt.z, w, h);
-      if (idx === 0) ctx.moveTo(p.px, p.py);
-      else ctx.lineTo(p.px, p.py);
-    });
-    ctx.stroke();
-    ctx.restore();
-  }
-
-  function renderFrame(t) {
+  function renderMesh3D(t) {
+    animId = requestAnimationFrame(renderMesh3D);
     const box = document.getElementById('sim3d-canvas');
+    if (!box || !canvas) return;
     const w = canvas.width = box.clientWidth || 640;
-    const h = canvas.height = box.clientHeight || 360;
+    const h = canvas.height = box.clientHeight || 350;
+
+    rotX += (targetRotX - rotX) * 0.12;
+    rotY += (targetRotY - rotY) * 0.12;
+    scale += (targetScale - scale) * 0.12;
+    panX += (targetPanX - panX) * 0.12;
+    panY += (targetPanY - panY) * 0.12;
+
+    if (!isDrag) {
+      targetRotY = Math.sin(t * 0.0008) * 0.25;
+      targetRotX = Math.cos(t * 0.0006) * 0.12;
+    }
+
     ctx.fillStyle = '#050a14';
     ctx.fillRect(0, 0, w, h);
+    if (!imgReady) return;
 
-    // Sàn lưới 3D
-    ctx.strokeStyle = 'rgba(56, 189, 248, 0.1)';
-    ctx.lineWidth = 1;
-    for (let g = -160; g <= 160; g += 40) {
-      const a = project(g, 105, -160, w, h), b = project(g, 105, 160, w, h);
-      ctx.beginPath(); ctx.moveTo(a.px, a.py); ctx.lineTo(b.px, b.py); ctx.stroke();
-      const c = project(-160, 105, g, w, h), d = project(160, 105, g, w, h);
-      ctx.beginPath(); ctx.moveTo(c.px, c.py); ctx.lineTo(d.px, d.py); ctx.stroke();
-    }
-
-    const items = [];
-
-    // 1. TIM MẠCH - MÔ HÌNH 0: PHẢN XẠ ÁP THỤ CẢM THỂ (HUYẾT ÁP)
-    if (currentCode === 'TIM_MACH' && currentSub === 0) {
-      const rV = currentPhase === 0 ? 58 + 10 * Math.sin(t * 6) : 74;
-      for (let x = -140; x <= 140; x += 28) {
-        for (let a = 0; a < 360; a += 30) {
-          const rad = a * Math.PI / 180;
-          items.push({ x, y: Math.cos(rad) * rV, z: Math.sin(rad) * rV, r: 6, c1: '#fb7185', c2: '#881337' });
-        }
-      }
-      items.push({ x: -45, y: -rV, z: 0, r: 17, c1: '#fef08a', c2: '#d97706', label: 'Baroreceptor Xoang cảnh', glow: true });
-      items.push({ x: 45, y: rV, z: 0, r: 17, c1: '#fef08a', c2: '#d97706', label: 'Baroreceptor Quai ĐMC', glow: true });
-      items.push({ x: 0, y: -120, z: 0, r: 24, c1: '#7dd3fc', c2: '#0369a1', label: 'Hành não (NTS / C1)', glow: true });
-      drawTube([{ x: -45, y: -rV, z: 0 }, { x: 0, y: -120, z: 0 }], '#facc15', 3, w, h);
-      drawTube([{ x: 45, y: rV, z: 0 }, { x: 0, y: -120, z: 0 }], '#38bdf8', 3, w, h);
-      const nPulse = currentPhase === 0 ? 7 : 2;
-      for (let k = 0; k < nPulse; k++) {
-        const p = (t * (currentPhase === 0 ? 1.8 : 0.6) + k / nPulse) % 1;
-        items.push({ x: -45 * (1 - p), y: -rV * (1 - p) - 120 * p, z: 0, r: 8, c1: '#fef08a', c2: '#eab308', glow: true });
-      }
-      for (let i = 0; i < 24; i++) {
-        const bx = ((i * 25 + t * (currentPhase === 0 ? 140 : 65)) % 280) - 140;
-        items.push({ x: bx, y: Math.sin(i * 2) * (rV * 0.45), z: Math.cos(i * 3) * (rV * 0.45), r: 9, c1: '#fca5a5', c2: '#dc2626' });
-      }
-    }
-    // 2. TIM MẠCH - MÔ HÌNH 1: HỆ RAAS
-    else if (currentCode === 'TIM_MACH' && currentSub === 1) {
-      items.push({ x: -120, y: 25, z: 0, r: 26, c1: '#fda4af', c2: '#be123c', label: 'Thận (Tiết Renin)', glow: true });
-      items.push({ x: 0, y: -75, z: 0, r: 26, c1: '#93c5fd', c2: '#1d4ed8', label: 'Phổi (Men chuyển ACE)', glow: true });
-      items.push({ x: 120, y: 25, z: 0, r: 26, c1: '#fde047', c2: '#b45309', label: currentPhase === 0 ? 'Angiotensin II' : 'Thụ thể AT1 & Aldosterone', glow: true });
-      drawTube([{ x: -120, y: 25, z: 0 }, { x: 0, y: -75, z: 0 }, { x: 120, y: 25, z: 0 }], '#38bdf8', 3.5, w, h);
-      for (let i = 0; i < 18; i++) {
-        const p = (t * 0.75 + i / 18) % 1;
-        const seg = p < 0.5 ? p * 2 : (p - 0.5) * 2;
-        const x = p < 0.5 ? -120 * (1 - seg) : 120 * seg;
-        const y = p < 0.5 ? 25 * (1 - seg) - 75 * seg : -75 * (1 - seg) + 25 * seg;
-        items.push({ x, y, z: Math.sin(i + t * 3) * 16, r: 8.5, c1: p < 0.5 ? '#fef08a' : '#f87171', c2: p < 0.5 ? '#ca8a04' : '#991b1b', glow: true });
-      }
-    }
-    // 3. TIM MẠCH - MÔ HÌNH 2: CHU CHUYỂN TIM & VAN TIM
-    else if (currentCode === 'TIM_MACH' && currentSub === 2) {
-      const sq = currentPhase === 0 ? 1 - 0.22 * Math.abs(Math.sin(t * 4.5)) : 1 + 0.12 * Math.sin(t * 2.5);
-      for (let lat = -60; lat <= 60; lat += 20) {
-        for (let lon = 0; lon < 360; lon += 24) {
-          const rad = lon * Math.PI / 180;
-          const rRing = Math.cos(lat * Math.PI / 180) * 82 * sq;
-          items.push({ x: Math.cos(rad) * rRing, y: lat * 1.3 * sq + 15, z: Math.sin(rad) * rRing, r: 8.5, c1: '#fda4af', c2: '#be123c' });
-        }
-      }
-      // Van ĐMC & Van 2 lá
-      const vOpen = currentPhase === 0 ? 28 : 8;
-      items.push({ x: -30, y: -75, z: 0, r: vOpen, c1: '#fef08a', c2: '#d97706', label: currentPhase === 0 ? 'Van ĐMC MỞ' : 'Van ĐMC ĐÓNG', glow: true });
-      items.push({ x: 35, y: -55, z: 0, r: currentPhase === 1 ? 26 : 8, c1: '#6ee7b7', c2: '#059669', label: currentPhase === 1 ? 'Van 2 lá MỞ' : 'Van 2 lá ĐÓNG', glow: true });
-    }
-    // 4. TIM MẠCH - MÔ HÌNH 3: ĐIỆN THẾ HOẠT ĐỘNG CƠ TIM (SÓNG 5 PHA)
-    else if (currentCode === 'TIM_MACH' && currentSub === 3) {
-      const wavePts = [
-        { x: -150, y: 65, z: 0 }, { x: -100, y: 65, z: 0 },
-        { x: -90, y: -85, z: 0 }, { x: -75, y: -55, z: 0 },
-        { x: 25, y: -50, z: 0 },  { x: 75, y: 65, z: 0 }, { x: 150, y: 65, z: 0 }
-      ];
-      drawTube(wavePts, '#38bdf8', 4.5, w, h);
-      items.push({ x: -90, y: -95, z: 0, r: 12, c1: '#fef08a', c2: '#ca8a04', label: 'Pha 0 (Na⁺ vào)', glow: currentPhase === 0 });
-      items.push({ x: -25, y: -52, z: 0, r: 13, c1: '#f87171', c2: '#991b1b', label: 'Pha 2 Cao nguyên (Ca²⁺)', glow: currentPhase === 1 });
-      items.push({ x: 55, y: 10, z: 0, r: 11, c1: '#34d399', c2: '#047857', label: 'Pha 3 (K⁺ ra)', glow: false });
-      const scanX = -150 + ((t * 95) % 300);
-      const scanY = scanX < -100 ? 65 : (scanX < -85 ? -85 : (scanX < 25 ? -52 : (scanX < 75 ? -52 + (scanX - 25) * 2.3 : 65)));
-      items.push({ x: scanX, y: scanY, z: 0, r: 11, c1: '#ffffff', c2: '#38bdf8', glow: true });
-    }
-    // 5. THỤ CẢM THỂ α1, β1, β2, M2 (THẦN KINH)
-    else if (currentCode === 'THAN_KINH' && currentSub === 0) {
-      const receptors = [
-        { x: -115, y: 10, z: 0, label: 'Thụ thể α1 (Co mạch)', c1: '#f87171', c2: '#991b1b', active: currentPhase === 0 },
-        { x: -38, y: 10, z: 0, label: 'Thụ thể β1 (Tăng tim)', c1: '#fbbf24', c2: '#b45309', active: currentPhase === 0 },
-        { x: 38, y: 10, z: 0, label: 'Thụ thể β2 (Giãn PQ)', c1: '#34d399', c2: '#047857', active: currentPhase === 1 },
-        { x: 115, y: 10, z: 0, label: 'Thụ thể M2 (Chậm tim)', c1: '#60a5fa', c2: '#1d4ed8', active: currentPhase === 1 }
-      ];
-      drawTube([{ x: -155, y: 10, z: 0 }, { x: 155, y: 10, z: 0 }], 'rgba(148,163,184,0.55)', 7, w, h);
-      receptors.forEach(rc => {
-        const pulseR = rc.active ? 22 + 4 * Math.sin(t * 6) : 16;
-        items.push({ x: rc.x, y: rc.y, z: rc.z, r: pulseR, c1: rc.c1, c2: rc.c2, label: rc.label, glow: rc.active });
-        if (rc.active) {
-          for (let k = 0; k < 5; k++) {
-            const ly = -90 + ((t * 75 + k * 18) % 85);
-            items.push({ x: rc.x + Math.sin(k + t * 4) * 8, y: ly, z: 0, r: 6.5, c1: '#fef08a', c2: '#eab308', glow: true });
-          }
-        }
-      });
-    }
-    // 6. CO CƠ VÂN ACTIN - MYOSIN (THẦN KINH - MÔ HÌNH 2)
-    else if (currentCode === 'THAN_KINH' && currentSub === 2) {
-      const shift = currentPhase === 1 ? 35 + 15 * Math.sin(t * 3) : 0;
-      // Sợi dày Myosin ở giữa (đỏ)
-      for (let y = -45; y <= 45; y += 30) {
-        drawTube([{ x: -65, y, z: 0 }, { x: 65, y, z: 0 }], '#ef4444', 8, w, h);
-        items.push({ x: 0, y, z: 0, r: 10, c1: '#fca5a5', c2: '#991b1b', label: y === -45 ? 'Myosin (Đĩa A)' : '' });
-      }
-      // Sợi mảnh Actin 2 bên trượt vào (xanh)
-      for (let y = -60; y <= 60; y += 30) {
-        drawTube([{ x: -145 + shift, y, z: 0 }, { x: -35 + shift, y, z: 0 }], '#38bdf8', 4.5, w, h);
-        drawTube([{ x: 35 - shift, y, z: 0 }, { x: 145 - shift, y, z: 0 }], '#38bdf8', 4.5, w, h);
-      }
-      items.push({ x: -145 + shift, y: -70, z: 0, r: 11, c1: '#fef08a', c2: '#ca8a04', label: 'Đĩa Z (Actin trượt vào)', glow: true });
-      items.push({ x: 145 - shift, y: -70, z: 0, r: 11, c1: '#fef08a', c2: '#ca8a04', label: 'Đĩa Z', glow: true });
-    }
-    // 7. TRAO ĐỔI KHÍ PHẾ NANG (HÔ HẤP)
-    else if (currentCode === 'HO_HAP') {
-      const br = 1 + 0.14 * Math.sin(t * 2.5);
-      for (let a = 0; a < 360; a += 20) {
-        const rad = a * Math.PI / 180;
-        items.push({ x: Math.cos(rad) * 65 * br, y: Math.sin(rad) * 65 * br, z: 0, r: 6, c1: 'rgba(251,113,133,0.6)', c2: '#9f1239' });
-        items.push({ x: Math.cos(rad) * 105, y: Math.sin(rad) * 105, z: 0, r: 7, c1: 'rgba(56,189,248,0.45)', c2: '#0369a1' });
-      }
-      items.push({ x: 0, y: 0, z: 0, r: 16, c1: '#fda4af', c2: '#be123c', label: 'Phế nang (PO₂=104)', glow: true });
-      for (let i = 0; i < 20; i++) {
-        const ang = (i / 20) * Math.PI * 2 + t * 0.3;
-        const isO2 = currentPhase === 0;
-        const dist = isO2 ? 25 + ((t * 45 + i * 9) % 80) : 105 - ((t * 45 + i * 9) % 80);
-        items.push({
-          x: Math.cos(ang) * dist, y: Math.sin(ang) * dist, z: Math.sin(i + t) * 20,
-          r: 8.5, c1: isO2 ? '#f87171' : '#38bdf8', c2: isO2 ? '#991b1b' : '#1d4ed8', glow: true
-        });
-      }
-    }
-    // 8. MÔ HÌNH ĐẶC TRƯNG CHO MÁU, TIÊU HÓA, TIẾT NIỆU, NỘI TIẾT, SINH DỤC
-    else {
-      drawTube([{ x: -145, y: -55, z: 0 }, { x: 145, y: -55, z: 0 }], 'rgba(56,189,248,0.45)', 5, w, h);
-      drawTube([{ x: -145, y: 55, z: 0 }, { x: 145, y: 55, z: 0 }], 'rgba(56,189,248,0.45)', 5, w, h);
-      const colors = {
-        MAU: ['#f87171', '#991b1b', '#fef08a', '#ca8a04'],
-        TIEU_HOA: ['#fbbf24', '#b45309', '#34d399', '#047857'],
-        TIET_NIEU: ['#22d3ee', '#0e7490', '#fde047', '#ca8a04'],
-        NOI_TIET: ['#c084fc', '#6b21a8', '#fef08a', '#ca8a04'],
-        SINH_DUC: ['#f472b6', '#9d174d', '#fde047', '#ca8a04']
-      }[currentCode] || ['#38bdf8', '#0369a1', '#fef08a', '#ca8a04'];
-
-      for (let i = 0; i < 36; i++) {
-        const isSpec = i % 3 === 0;
-        let x = ((i * 31 + t * (currentPhase === 0 ? 90 : 45)) % 290) - 145;
-        let y = isSpec && currentPhase === 1 ? Math.sin(i) * 18 : Math.sin(i * 1.9 + t * 2) * 38;
-        let z = Math.cos(i * 2.1) * 38;
-        items.push({
-          x, y, z,
-          r: isSpec ? 13 : 9.5,
-          c1: isSpec ? colors.at(2) : colors.at(0),
-          c2: isSpec ? colors.at(3) : colors.at(1),
-          glow: isSpec && currentPhase === 1
-        });
+    const proj = gridPts.map(row => row.map(pt => project3D(pt.x, pt.y, pt.z, w, h)));
+    for (let r = 0; r < meshRows - 1; r++) {
+      for (let c = 0; c < meshCols - 1; c++) {
+        const p00 = proj[r][c], p10 = proj[r][c + 1], p11 = proj[r + 1][c + 1], p01 = proj[r + 1][c];
+        ctx.beginPath();
+        ctx.moveTo(p00.px, p00.py);
+        ctx.lineTo(p10.px, p10.py);
+        ctx.lineTo(p11.px, p11.py);
+        ctx.lineTo(p01.px, p01.py);
+        ctx.closePath();
+        ctx.fillStyle = gridPts[r][c].color;
+        ctx.fill();
       }
     }
 
-    const projected = items.map(it => ({ ...it, p: project(it.x, it.y, it.z, w, h) }));
-    projected.sort((a, b) => b.p.z - a.p.z);
-    projected.forEach(it => drawNode(it.p, it.r, it.c1, it.c2, it.label, it.glow));
+    const list = Object.getOwnPropertyDescriptor(LIBRARY, currentCode)?.value || LIBRARY.MAU;
+    const model = list.at(currentSub) || list.at(0);
+    const ph = model.phases.at(currentPhase);
+    if (ph) {
+      const gx = (ph.x / 100 - 0.5) * 340;
+      const gy = (ph.y / 100 - 0.5) * 195;
+      const gp = project3D(gx, gy, 32, w, h);
+      const pulse = 14 + 5 * Math.sin(t * 0.006);
+      ctx.save();
+      ctx.strokeStyle = '#facc15';
+      ctx.lineWidth = 2.5;
+      ctx.shadowColor = '#facc15';
+      ctx.shadowBlur = 16;
+      ctx.beginPath();
+      ctx.arc(gp.px, gp.py, pulse, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.fillStyle = '#fef08a';
+      ctx.beginPath();
+      ctx.arc(gp.px, gp.py, 5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
   }
 
-  function loop(ms) {
-    animId = requestAnimationFrame(loop);
-    if (!isPaused) {
-      if (!isDrag) rotY += 0.007;
-      renderFrame(ms * 0.001);
-    }
+  function loadReliefModel(basePath) {
+    const box = document.getElementById('sim3d-canvas');
+    imgReady = false;
+    cancelAnimationFrame(animId);
+    box.innerHTML = `
+      <div style="position:relative;width:100%;height:100%;overflow:hidden">
+        <canvas id="relief-canvas" style="width:100%;height:100%;display:block;cursor:grab;touch-action:none"></canvas>
+        <div id="relief-missing" style="display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;color:#94a3b8;gap:8px;background:#050a14">
+          <strong style="color:#38bdf8;font-size:15px">🖼️ Chưa tìm thấy ảnh nguồn để dựng khối 3D</strong>
+          <span style="font-size:13px">Hãy chép ảnh vào thư mục:<br><code style="color:#fbbf24">SinhLyWebApp/SinhLyWebApp/${basePath}.png</code></span>
+        </div>
+        <div style="position:absolute;top:10px;right:10px;display:flex;gap:6px;z-index:10">
+          <button id="btn-z-in" class="btn-ghost" style="padding:4px 10px;background:rgba(15,23,42,.85)">➕</button>
+          <button id="btn-z-out" class="btn-ghost" style="padding:4px 10px;background:rgba(15,23,42,.85)">➖</button>
+          <button id="btn-z-rst" class="btn-ghost" style="padding:4px 10px;background:rgba(15,23,42,.85)">↺ Góc chuẩn</button>
+        </div>
+      </div>
+    `;
+    canvas = document.getElementById('relief-canvas');
+    ctx = canvas.getContext('2d');
+
+    canvas.addEventListener('pointerdown', e => { isDrag = true; startX = e.clientX; startY = e.clientY; });
+    window.addEventListener('pointerup', () => { isDrag = false; });
+    window.addEventListener('pointermove', e => {
+      if (!isDrag) return;
+      targetRotY += (e.clientX - startX) * 0.008;
+      targetRotX += (e.clientY - startY) * 0.008;
+      startX = e.clientX; startY = e.clientY;
+    });
+    canvas.addEventListener('wheel', e => {
+      e.preventDefault();
+      targetScale = Math.max(0.7, Math.min(2.6, targetScale - e.deltaY * 0.001));
+    }, { passive: false });
+
+    document.getElementById('btn-z-in').onclick = () => { targetScale = Math.min(2.6, targetScale + 0.3); };
+    document.getElementById('btn-z-out').onclick = () => { targetScale = Math.max(0.7, targetScale - 0.3); };
+    document.getElementById('btn-z-rst').onclick = () => { targetScale = 1; targetPanX = 0; targetPanY = 0; targetRotX = 0.08; targetRotY = -0.12; };
+
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    img.onload = () => { buildHeightMesh(img); renderMesh3D(0); };
+    img.onerror = () => {
+      if (!img.dataset.triedJpg) { img.dataset.triedJpg = '1'; img.src = basePath + '.jpg'; }
+      else { document.getElementById('relief-missing').style.display = 'flex'; }
+    };
+    img.src = basePath + '.png';
+  }
+
+  function setPhase(idx, model) {
+    currentPhase = idx;
+    const ph = model.phases.at(idx);
+    document.querySelectorAll('#sim3d-phases button').forEach((b, i) => {
+      b.style.background = i === idx ? 'var(--ac)' : 'rgba(255,255,255,.06)';
+      b.style.color = i === idx ? '#080d17' : 'var(--tx)';
+    });
+    document.getElementById('sim3d-desc').innerHTML = ph.desc;
+    const box = document.getElementById('sim3d-canvas');
+    const bw = box ? box.clientWidth : 640;
+    const bh = box ? box.clientHeight : 350;
+    targetScale = ph.zoom || 1.5;
+    targetPanX = ((50 - ph.x) / 100) * bw * 0.55;
+    targetPanY = ((50 - ph.y) / 100) * bh * 0.55;
   }
 
   function selectModel(subIdx) {
     currentSub = subIdx;
-    currentPhase = 0;
-    const list = Object.getOwnPropertyDescriptor(LIBRARY, currentCode)?.value || LIBRARY.TIM_MACH;
+    const list = Object.getOwnPropertyDescriptor(LIBRARY, currentCode)?.value || LIBRARY.MAU;
     const model = list.at(subIdx) || list.at(0);
 
     document.querySelectorAll('#sim3d-models button').forEach((b, i) => {
@@ -451,28 +456,18 @@
       b.style.fontWeight = i === subIdx ? '800' : '600';
     });
 
+    loadReliefModel(model.img);
     const phBox = document.getElementById('sim3d-phases');
     phBox.innerHTML = model.phases.map((p, i) => `<button class="btn-ghost" data-p="${i}">${p.name}</button>`).join('');
     phBox.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setPhase(Number(b.dataset.p), model)));
     setPhase(0, model);
   }
 
-  function setPhase(idx, model) {
-    currentPhase = idx;
-    document.querySelectorAll('#sim3d-phases button').forEach((b, i) => {
-      b.style.background = i === idx ? 'var(--ac)' : 'rgba(255,255,255,.06)';
-      b.style.color = i === idx ? '#080d17' : 'var(--tx)';
-    });
-    document.getElementById('sim3d-desc').innerHTML = model.phases.at(idx).desc;
-    if (isPaused) renderFrame(performance.now() * 0.001);
-  }
-
   window.openSim3D = function (code) {
-    currentCode = code || 'TIM_MACH';
-    const list = LIBRARY[currentCode] || LIBRARY.TIM_MACH;
-    document.getElementById('sim3d-title').textContent = `Phòng thí nghiệm Cơ chế 3D (${list.length} mô hình chuyên sâu)`;
+    currentCode = code || 'MAU';
+    const list = Object.getOwnPropertyDescriptor(LIBRARY, currentCode)?.value || LIBRARY.MAU;
+    document.getElementById('sim3d-title').textContent = `Mô hình Nổi khối 3D từ Ảnh Giải phẫu (${list.length} mô hình)`;
     document.getElementById('sim3d-modal').classList.remove('hidden');
-    initCanvas();
 
     let modelBar = document.getElementById('sim3d-models');
     if (!modelBar) {
@@ -484,18 +479,11 @@
     }
     modelBar.innerHTML = list.map((m, i) => `<button class="btn-ghost" data-m="${i}">${m.name}</button>`).join('');
     modelBar.querySelectorAll('button').forEach(b => b.addEventListener('click', () => selectModel(Number(b.dataset.m))));
-
     selectModel(0);
-    cancelAnimationFrame(animId);
-    loop(0);
   };
 
   document.getElementById('btn-close-3d').addEventListener('click', () => {
     cancelAnimationFrame(animId);
     document.getElementById('sim3d-modal').classList.add('hidden');
-  });
-  document.getElementById('btn-3d-pause').addEventListener('click', function () {
-    isPaused = !isPaused;
-    this.textContent = isPaused ? '▶ Tiếp tục' : '⏸ Tạm dừng';
   });
 })();
