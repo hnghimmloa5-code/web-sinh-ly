@@ -5,7 +5,7 @@
   let rotX = 0.08, rotY = -0.12, targetRotX = 0.08, targetRotY = -0.12;
   let scale = 1.0, targetScale = 1.0, panX = 0, panY = 0, targetPanX = 0, targetPanY = 0;
   let isDrag = false, startX = 0, startY = 0, isPaused = false;
-  let meshCols = 96, meshRows = 56, gridPts = [], imgReady = false;
+  let meshCols = 140, meshRows = 82, gridPts = [], imgReady = false;
 
   function getList(code) {
     return Object.getOwnPropertyDescriptor(LIBRARY, code)?.value || LIBRARY.MAU;
@@ -45,7 +45,7 @@
     const z2 = z1 * cx + y * sx;
     const fov = 460 * scale;
     const s = fov / (fov + z2 + 240);
-    return { px: w / 2 + panX + x1 * s, py: h / 2 + panY + y2 * s };
+    return { px: w / 2 + panX + x1 * s, py: h * 0.48 + panY + y2 * s };
   }
 
   function drawBioCell(px, py, rx, ry, angle, c1, c2, glow) {
@@ -212,8 +212,7 @@
     animId = requestAnimationFrame(renderMesh3D);
     const box = document.getElementById('sim3d-canvas');
     if (!box || !canvas) return;
-    const w = canvas.width = box.clientWidth || 640;
-    const h = canvas.height = box.clientHeight || 350;
+    box.style.height = '380px'; const w = canvas.width = box.clientWidth || 640; const h = canvas.height = 380;
 
     rotX += (targetRotX - rotX) * 0.12;
     rotY += (targetRotY - rotY) * 0.12;
@@ -256,8 +255,7 @@
     animId = requestAnimationFrame(renderMesh3D);
     const box = document.getElementById('sim3d-canvas');
     if (!box || !canvas) return;
-    const w = canvas.width = box.clientWidth || 640;
-    const h = canvas.height = box.clientHeight || 350;
+    box.style.height = '380px'; const w = canvas.width = box.clientWidth || 640; const h = canvas.height = 380;
 
     rotX += (targetRotX - rotX) * 0.12;
     rotY += (targetRotY - rotY) * 0.12;
@@ -325,7 +323,7 @@
     imgReady = false;
     cancelAnimationFrame(animId);
     box.innerHTML = `
-      <div style="position:relative;width:100%;height:100%;overflow:hidden">
+      <div style="position:relative;width:100%;height:380px;overflow:hidden">
         <canvas id="relief-canvas" style="width:100%;height:100%;display:block;cursor:grab;touch-action:none"></canvas>
         <div id="relief-missing" style="display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;color:#94a3b8;gap:8px;background:#050a14">
           <strong style="color:#38bdf8;font-size:15px">🖼️ Chưa tìm thấy ảnh nguồn để dựng khối 3D</strong>
