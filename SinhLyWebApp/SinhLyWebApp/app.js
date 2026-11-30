@@ -266,8 +266,8 @@ function submit() {
   updateWrongBadges();
 
   // Mở màn hình kết quả chấm điểm
-  if (typeof showView === 'function') {
-    showView('result');
+  if (typeof go === 'function') {
+    go('screen-result');
   } else {
     document.querySelectorAll('.view, section[id^="view-"]').forEach(v => v.classList.add('hidden'));
     const resEl = document.getElementById('view-result') || document.getElementById('result-view') || resScore?.closest('section, div[id]');
@@ -299,7 +299,7 @@ function submit() {
   document.getElementById('btn-next-part').onclick = () => {
     if (nextChap && typeof pick === 'function') {
       pick(nextChap.code);
-      if (typeof showView === 'function') showView('home');
+      if (typeof go === 'function') go('screen-home');
       else {
         document.querySelectorAll('.view, section[id^="view-"]').forEach(v => v.classList.add('hidden'));
         const homeEl = document.getElementById('view-home') || document.getElementById('home-view');
@@ -310,8 +310,8 @@ function submit() {
   };
 
   document.getElementById('btn-go-home').onclick = () => {
-    if (typeof showView === 'function') {
-      showView('home');
+    if (typeof go === 'function') {
+      go('screen-home');
     } else {
       document.querySelectorAll('.view, section[id^="view-"]').forEach(v => v.classList.add('hidden'));
       const homeEl = document.getElementById('view-home') || document.getElementById('home-view');
@@ -322,11 +322,6 @@ function submit() {
 }
 
 document.querySelectorAll('.hotspot').forEach(b => b.addEventListener('click', () => pick(b.dataset.ch)));
-  document.getElementById('watermark').textContent = c.en;
-  document.getElementById('sum-tag').textContent = c.tag;
-  document.getElementById('sum-title').textContent = c.title;
-  document.getElementById('sum-desc').textContent = c.desc;
-  document.getElementById('sum-cnt').textContent = `${cnt} câu hỏi`;
 
 function launchQuiz({ questions, quizMode, type, title, minutes }) {
   if (!questions.length) return alert('Chưa có câu hỏi phù hợp!');
