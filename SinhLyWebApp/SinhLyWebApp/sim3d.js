@@ -334,7 +334,7 @@
         { x: -105, y: 0, z: 0, label: 'Thụ thể α1 (Co mạch)', c1: '#f87171', c2: '#991b1b', active: currentPhase === 0 },
         { x: -35, y: 0, z: 0, label: 'Thụ thể β1 (Tăng nhịp tim)', c1: '#fbbf24', c2: '#b45309', active: currentPhase === 0 },
         { x: 35, y: 0, z: 0, label: 'Thụ thể β2 (Giãn PQ)', c1: '#34d399', c2: '#047857', active: currentPhase === 1 },
-        items.push({ x: bx, y: Math.sin(i * 2) * (vesselR * 0.45), z: Math.cos(i * 3) * (vesselR * 0.45), r: 8, c1: '#fca5a5', c2: '#dc2626' });
+    const model = list[subIdx] || list.at(0);
       }
     }
     // 2. MÔ HÌNH HỆ RAAS ĐIỀU HÒA HUYẾT ÁP

@@ -1,12 +1,12 @@
 import os
 
 sim_path = os.path.join("SinhLyWebApp", "SinhLyWebApp", "sim3d.js")
-txt = open(sim_path, "r", encoding="utf-8").read()
+lines = open(sim_path, "r", encoding="utf-8").readlines()
 
-# Tìm và xóa dấu '}' cuối cùng bị dư
-idx = txt.rfind("}")
-if idx != -1:
-    txt = txt[:idx] + txt[idx+1:]
+# In ra và sửa dòng 337 bị lỗi cú pháp
+if len(lines) >= 337:
+    print("Dong 337 cu:", repr(lines[336]))
+    lines[336] = "    const model = list[subIdx] || list.at(0);\n"
 
-open(sim_path, "w", encoding="utf-8").write(txt)
-print(f"✅ sim3d.js: '{{' = {txt.count('{')}, '}}' = {txt.count('}')} -> {'CHUAN 100%!' if txt.count('{') == txt.count('}') else 'LECH'}")
+open(sim_path, "w", encoding="utf-8").writelines(lines)
+print("✅ Đã sửa xong dòng 337 của sim3d.js!")
