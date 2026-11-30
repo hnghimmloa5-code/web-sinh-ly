@@ -581,5 +581,485 @@
     ],
     "answer": 1,
     "explanation": "<ul><li>Dung tích chết giải phẫu là thể tích của đường dẫn khí từ mũi đến phân nhánh cuối cùng của tiểu phế quản (nơi không có trao đổi khí).</li><li>Bao gồm mũi, xoang, hầu, thanh quản, khí quản, phế quản và tiểu phế quản dẫn khí.</li><li>Giá trị trung bình khoảng 150 ml.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_GUYTON_001",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Tế bào vỏ não sẽ có những tổn thương không hôi phục sau khi:",
+    "options": [
+      "Ngừng thở 30 giây",
+      "Ngừng thở 3 phút",
+      "Thiếu O; 6 phút",
+      "Thiếu O; 15 phút",
+      "Cả 4 câu trên đều sai"
+    ],
+    "answer": 2,
+    "explanation": "Chọn C. Theo sinh lý hô hấp, đáp án phù hợp là: Thiếu O; 6 phút."
+  },
+  {
+    "id": "HO_HAP_GUYTON_002",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Các bước đầu tiên để cấp cứu bệnh nhân nói chung theo thứ tự là:",
+    "options": [
+      "Hô hấp nhân tạo, khai thông đường thd, cấp cứu tần hoàn",
+      "Cấp cứu tuần hoàn, hô hấp nhân tạo, khai thông duong thở",
+      "Hô hấp nhân tạo, cấp cứu tuần hoàn, khai thong dường thở",
+      "Khai thông đường thở, hô hấp nhân tae, cấp cứu tuần hoàn",
+      "Khai thông đường thở, cấp cứu tuần hoàn, hô hấp nhân tạo"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: Khai thông đường thở, hô hấp nhân tae, cấp cứu tuần hoàn."
+  },
+  {
+    "id": "HO_HAP_GUYTON_003",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Cơ hô hấp co giãn 5. Phổi co giãn 6. Thể tích khoang màng phổi thay đổi",
+    "options": [
+      "1, 6, 2, 5,3,4",
+      "4,2, 3, 1, 6,5",
+      "6, 1,3, 4, 5,2",
+      "4, 1, 3, 6, 2, 5",
+      "4, 1,3,2,5,6 4. Cấu trúc nào sau đây của bộ máy hô hấp không tham gia vào cơ chế chống bụi:"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: 4, 1, 3, 6, 2, 5."
+  },
+  {
+    "id": "HO_HAP_GUYTON_004",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "_ Kích thích muscarinic receptor sẽ gây ra:",
+    "options": [
+      "Giãn cơ Reissessen",
+      "Giãn phế nang",
+      "Co các phế quản nhỏ",
+      "Xep phế nang",
+      "Giãn các phế quản nhỏ"
+    ],
+    "answer": 2,
+    "explanation": "Chọn C. Theo sinh lý hô hấp, đáp án phù hợp là: Co các phế quản nhỏ."
+  },
+  {
+    "id": "HO_HAP_GUYTON_005",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Bệnh nhân xep phổi bị suy hô hấp là do:",
+    "options": [
+      "Màng hô hấp dày lên",
+      "Tăng khoảng chết sinh lý",
+      "Diện trao đổi giảm xuống",
+      "Tràn dịch phế nang",
+      "Giảm phân bố mạch máu ở phế nang"
+    ],
+    "answer": 2,
+    "explanation": "Chọn C. Theo sinh lý hô hấp, đáp án phù hợp là: Diện trao đổi giảm xuống."
+  },
+  {
+    "id": "HO_HAP_GUYTON_006",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Bệnh màng trong:",
+    "options": [
+      "Là bệnh không có chất surfactant trong đường dẫn khí",
+      "Thưởng gặp 6 trẻ sơ sinh dé non dưới 42 tuần",
+      "Gây suy hô hấp rất nặng 6 trẻ dé non do xẹp các phế quản nhỏ",
+      "Do tế bào phế nang loại I chưa bài tiết chất surfactant",
+      "Cả 4 câu trên đều sai"
+    ],
+    "answer": 2,
+    "explanation": "Chọn C. Theo sinh lý hô hấp, đáp án phù hợp là: Gây suy hô hấp rất nặng 6 trẻ dé non do xẹp các phế quản nhỏ."
+  },
+  {
+    "id": "HO_HAP_GUYTON_007",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Khoang màng phổi:",
+    "options": [
+      "Là khoảng hồ giữa phổi và thành ngực",
+      "Do lá thành và lá tạng dính vào nhau tạo nên",
+      "Chứa một ít không khí trong thì hít vào",
+      "Luôn có áp suất nhỏ hơn áp suất trong phế nang",
+      "Có áp suất rất cao 6 bệnh nhân viêm thanh quan"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: Luôn có áp suất nhỏ hơn áp suất trong phế nang."
+  },
+  {
+    "id": "HO_HAP_GUYTON_008",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Áp suất âm khoang màng phổi:",
+    "options": [
+      "Ít âm nhất ở thì hít vào",
+      "Tạo ra do tính đàn hôi của lồng ngực",
+      "Mất di 6 bệnh nhân viêm thanh quản",
+      "Âm nhất ỏ thì hít vào",
+      "Giúp cho tim trái làm việc dễ dàng hơn"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: Âm nhất ỏ thì hít vào."
+  },
+  {
+    "id": "HO_HAP_GUYTON_009",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Khi P khoang màng phổi bằng 755 mm Hg thì gui ra áp suất âm là:",
+    "options": [
+      "- 755 mm Hg",
+      "- 10 mm Hg",
+      "-5 mm Hg",
+      "- 15 mm Hg",
+      "- 55 mm Hg"
+    ],
+    "answer": 2,
+    "explanation": "Chọn C. Theo sinh lý hô hấp, đáp án phù hợp là: -5 mm Hg."
+  },
+  {
+    "id": "HO_HAP_GUYTON_010",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Khi áp suất âm khoang màng phổi bằng - 12 mm Hg thi qui theo vật lý sẽ có áp suất là:",
+    "options": [
+      "738 mm Hg",
+      "772 mm Hg",
+      "752 mm Hg",
+      "748 mm Hg",
+      "Cả 4 câu trên đều sai"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: 748 mm Hg."
+  },
+  {
+    "id": "HO_HAP_GUYTON_011",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Áp suất âm của khoang màng phổi khi hít vào và thé ra theo thứ tự là:",
+    "options": [
+      "- 2,5 mm Hg; - 6 mm Hg",
+      "- 6 mm Hg; - 3,5 mm Hg",
+      "- 6,5 mm Hg; - 2,5 mm Hg",
+      "- 6,5 mm Hg; - 2 mm Hg",
+      "- 6 mm Hg; - 2,5 mm Hg"
+    ],
+    "answer": 4,
+    "explanation": "Chọn E. Theo sinh lý hô hấp, đáp án phù hợp là: - 6 mm Hg; - 2,5 mm Hg."
+  },
+  {
+    "id": "HO_HAP_GUYTON_012",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Ap suất âm khoang màng phổi không có tác dụng nào sau đây:",
+    "options": [
+      "Giúp máu trổ về tim dé dàng",
+      "Làm phổi co giãn theo léng ngực",
+      "Làm thuận lợi cho sự trao đổi khí ở phổi",
+      "Làm tuần hoàn phổi có áp suất rất thấp",
+      "Làm thuận lợi cho hoạt động của tim trái"
+    ],
+    "answer": 4,
+    "explanation": "Chọn E. Theo sinh lý hô hấp, đáp án phù hợp là: Làm thuận lợi cho hoạt động của tim trái."
+  },
+  {
+    "id": "HO_HAP_GUYTON_013",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Vết thương lồng ngực hỏ sẽ dẫn đến:",
+    "options": [
+      "Phổi giãn ra ít trong thì hít vào",
+      "Phổi không co giãn theo lồng ngực",
+      "Áp suất khoang màng phổi luôn luôn dương",
+      "Phổi co lại ít trong thì thở ra",
+      "Áp suất khoang màng phổi sẽ bót âm"
+    ],
+    "answer": 1,
+    "explanation": "Chọn B. Theo sinh lý hô hấp, đáp án phù hợp là: Phổi không co giãn theo lồng ngực."
+  },
+  {
+    "id": "HO_HAP_GUYTON_014",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Mục dich của quá trình thông khí là:",
+    "options": [
+      "Dé làm tăng sự trao đổi khí 6 phế nang",
+      "Để duy trì sự chênh lệch phân áp của O; và:CO; giữa phế nang và máu",
+      "Dé đổi mdi không khí trong phế nang",
+      "Câu B và C đúng",
+      "Cả 3 câu A, B và C đều đúng"
+    ],
+    "answer": 4,
+    "explanation": "Chọn E. Theo sinh lý hô hấp, đáp án phù hợp là: Cả 3 câu A, B và C đều đúng."
+  },
+  {
+    "id": "HO_HAP_GUYTON_015",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Động tác hít vào có tac dụng:",
+    "options": [
+      "Làm tăng phân áp O; trong phế nang",
+      "Làm giảm phân áp CO; trong phế nang",
+      "Tạo ra sự chênh lệch phân áp của O; giữa phế nang và máu",
+      "Câu A và C đúng",
+      "Cả 3 câu A, B và C đều đúng"
+    ],
+    "answer": 4,
+    "explanation": "Chọn E. Theo sinh lý hô hấp, đáp án phù hợp là: Cả 3 câu A, B và C đều đúng."
+  },
+  {
+    "id": "HO_HAP_GUYTON_016",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Khi hít vào làm tăng:",
+    "options": [
+      "Áp suất trong ổ bụng",
+      "Áp suất trong phế nang",
+      "Áp suất trong tuần hoàn phổi",
+      "Áp suất trong lồng ngực",
+      "Áp suất trong khoang màng phổi"
+    ],
+    "answer": 0,
+    "explanation": "Chọn A. Theo sinh lý hô hấp, đáp án phù hợp là: Áp suất trong ổ bụng."
+  },
+  {
+    "id": "HO_HAP_GUYTON_017",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Khi hít vào:",
+    "options": [
+      "Lồng ngực tăng kích thước do phổi giãn ra",
+      "Phổi giãn ra do lồng ngực tăng kích thước",
+      "Phổi giãn ra do áp suất trong phế nang giảm",
+      "Lực đàn hỏi làm cho phổi giãn ra",
+      "Phổi giãn ra do áp suất trong khoang màng phổi tăng lên"
+    ],
+    "answer": 1,
+    "explanation": "Chọn B. Theo sinh lý hô hấp, đáp án phù hợp là: Phổi giãn ra do lồng ngực tăng kích thước."
+  },
+  {
+    "id": "HO_HAP_GUYTON_018",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Khi cơ hoành co lại và hạ xuống 4 cm, nó đã làm tăng thể tích lồng ngực lên khoảng:",
+    "options": [
+      "250 ml",
+      "500 ml",
+      "1.000 ml",
+      "1.500 ml",
+      "2.000 ml"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: 1.500 ml."
+  },
+  {
+    "id": "HO_HAP_GUYTON_019",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Liệt cơ hoành dẫn đến giảm thông khí là do:",
+    "options": [
+      "Khoảng chết sinh lý tăng lên",
+      "Áp suất khoang màng phổi trổ nên dương",
+      "Chiều trước sau không tăng lên khi hít vào",
+      "Chiều thang đứng giảm khi hít vào",
+      "Áp suất trong ổ bụng tăng lên rẤt cao"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: Chiều thang đứng giảm khi hít vào."
+  },
+  {
+    "id": "HO_HAP_GUYTON_020",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Khi hô hấp bình thường, tỷ lệ % thông khí do cơ hoành dam nhiệm là:",
+    "options": [
+      "10%",
+      "30%",
+      "50%",
+      "70%",
+      "90%"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: 70%."
+  },
+  {
+    "id": "HO_HAP_GUYTON_021",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Cơ chế gây ra dấu hiệu co kéo 6 bệnh nhân viêm thanh quản là:",
+    "options": [
+      "Bệnh nhân hít vào cố gắng làm P khoang màng phổi tăng lên quá cao",
+      "Bệnh nhân thở ra cố gắng làm P khoang màng phổi tăng lên quá cao",
+      "Bệnh nhân thở ra cố gắng làm P khoang màng phổi giảm quá thấp",
+      "Bệnh nhân hít vào cố gắng làm P khoang màng phổi giảm quá thấp",
+      "Bệnh nhân hít vào cố gắng làm P trong ổ bụng tăng lên quá cao"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: Bệnh nhân hít vào cố gắng làm P khoang màng phổi giảm quá thấp."
+  },
+  {
+    "id": "HO_HAP_GUYTON_022",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Áp suất trong phế nang:",
+    "options": [
+      "Luôn cao hơn áp suất khí quyển",
+      "Luôn thấp hơn áp suất khí quyển",
+      "Không thay đổi trong suốt quá trình thở",
+      "Rất cao ổ bệnh nhân viêm thanh quản",
+      "Có giá trị âm ở thì hít vào"
+    ],
+    "answer": 4,
+    "explanation": "Chọn E. Theo sinh lý hô hấp, đáp án phù hợp là: Có giá trị âm ở thì hít vào."
+  },
+  {
+    "id": "HO_HAP_GUYTON_023",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Khi thé ra làm tăng:",
+    "options": [
+      "Thể tích khoang màng phổi",
+      "Trao đổi khí ổ phổi",
+      "Áp suất trong phế nang",
+      "Lượng máu trỏ về tim",
+      "Thể tích khoảng chết"
+    ],
+    "answer": 2,
+    "explanation": "Chọn C. Theo sinh lý hô hấp, đáp án phù hợp là: Áp suất trong phế nang."
+  },
+  {
+    "id": "HO_HAP_GUYTON_024",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Một người có khoảng chết giải phẫu 150 ml, thở qua một cái ống có thể tích 50 ml với tần số thd là 15 lằn/phút, thể tích mỗi lần thở là 800 ml. Lượng không khí thực sự tham gia trao đổi trong 1 phút là:",
+    "options": [
+      "5 lit",
+      "7 lit",
+      "9 lit",
+      "10 lit",
+      "12 lit"
+    ],
+    "answer": 2,
+    "explanation": "Chọn C. Theo sinh lý hô hấp, đáp án phù hợp là: 9 lit."
+  },
+  {
+    "id": "HO_HAP_GUYTON_025",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Thông khí phế nang là:",
+    "options": [
+      "Thể tích không khí hít vào hoặc thd ra trong | phút",
+      "Thể tích không khí hít vào trong 1 phút",
+      "Thể tích không khí thé ra trong | phút",
+      "Thể tích không khí thực su tham gia trao đổi trong | phút",
+      "Thể tích không khí thực sii tham gia trao đổi trong 1 lần thé"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: Thể tích không khí thực su tham gia trao đổi trong | phút."
+  },
+  {
+    "id": "HO_HAP_GUYTON_026",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Bệnh nhân hen phế quản có tình trạng nào sau đây:",
+    "options": [
+      "Khó thé thì hít vào làm áp suất khoang màng phổi gidm rất thấp",
+      "Khó thở thì hít vào làm áp suất khoang màng phổi tăng rất cao",
+      "Khó thé thì thé ra làm áp suất khoang màng phổi giảm rất thấp",
+      "Khó thé thì thé ra làm áp suất khoang màng phổi tăng cao",
+      "Áp suất tuần hoàn phổi giảm rất thấp"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: Khó thé thì thé ra làm áp suất khoang màng phổi tăng cao."
+  },
+  {
+    "id": "HO_HAP_GUYTON_027",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "O; từ phế nang vào máu theo phương thức:",
+    "options": [
+      "Vận chuyển tích cực",
+      "Lọc",
+      "Khuếch tán đơn thuần",
+      "Khuếch tán có chất tải",
+      "Vận chuyển tích cực thứ cấp"
+    ],
+    "answer": 2,
+    "explanation": "Chọn C. Theo sinh lý hô hấp, đáp án phù hợp là: Khuếch tán đơn thuần."
+  },
+  {
+    "id": "HO_HAP_GUYTON_028",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Khả năng vận chuyển O; của máu phụ thuộc vào:",
+    "options": [
+      "pH máu",
+      "Lượng Hb máu",
+      "Lượng CO; máu",
+      "Nhiệt độ máu",
+      "Độ hòa tan của O; trong huyết tương"
+    ],
+    "answer": 1,
+    "explanation": "Chọn B. Theo sinh lý hô hấp, đáp án phù hợp là: Lượng Hb máu."
+  },
+  {
+    "id": "HO_HAP_GUYTON_029",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Yếu tố quyết định cho sự trao đổi khí 6 phổi là:",
+    "options": [
+      "Độ lón của diện trao đổi",
+      "Độ dày của màng hô hấp",
+      "Sự phong phú của mao mạch quanh phế nang",
+      "Áp suất âm khoang màng phổi",
+      "Sự chênh lệch phân áp các khí giữa phế nang và máu"
+    ],
+    "answer": 4,
+    "explanation": "Chọn E. Theo sinh lý hô hấp, đáp án phù hợp là: Sự chênh lệch phân áp các khí giữa phế nang và máu."
+  },
+  {
+    "id": "HO_HAP_GUYTON_030",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "O, được vận chuyển trong máu chủ yếu dưới dạng:",
+    "options": [
+      "Hòa tan trong huyết tương",
+      "Hòa tan trong hồng cau",
+      "Kết hợp trong huyết tương",
+      "Kết hợp trong hồng cau",
+      "Kết hợp với globin của Hb"
+    ],
+    "answer": 3,
+    "explanation": "Chọn D. Theo sinh lý hô hấp, đáp án phù hợp là: Kết hợp trong hồng cau."
   }
 ]

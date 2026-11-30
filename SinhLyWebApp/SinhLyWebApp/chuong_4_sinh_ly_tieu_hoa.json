@@ -484,5 +484,485 @@
     ],
     "answer": 3,
     "explanation": "<ul><li><strong>Loại [0]:</strong> Vitamin B12 không hấp thu ở dạ dày; ở đó chỉ gắn với protein và được giải phóng bởi acid và pepsin.</li><li><strong>Loại [1]:</strong> Tá tràng không là vị trí chính; B12 đã được giải phóng và gắn với intrinsic factor trước khi tới đây.</li><li><strong>Loại [2]:</strong> Hống tràng (jejunum) hấp thu nhiều dưỡng chất nhưng B12 cần intrinsic factor để được hấp thu.</li><li><strong>Chọn [3] (Đúng):</strong> Complex B12‑intrinsic factor được nhận diện bởi receptor cubilin ở đoạn cuối hồi tràng (terminal ileum), nơi hấp thu chính.</li></ul>"
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_001",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Hoạt động cơ học của ống tiêu hóa được điều hòa bởi:",
+    "options": [
+      "Thần kinh tự động và đám rối Meissner",
+      "Thần kinh tự động và đám rối Auerbach",
+      "Thần kinh tự động, đám rối Auerbach và bản thân thức ăn trong ống tiêu hóa",
+      "Thần kinh phó giao cảm và đám rối Auerbach",
+      "Thần kinh phó giao cảm và các đám rối thần kinh nội tại"
+    ],
+    "answer": 2,
+    "explanation": "Đám rối Auerbach điều hòa vận động; hoạt động còn chịu ảnh hưởng thần kinh tự chủ và kích thích tại chỗ."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_002",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Nước bọt gồm các thành phần sau đây, ngoại trừ:",
+    "options": [
+      "Cl⁻",
+      "Amylase",
+      "Chất nhầy",
+      "Glucose",
+      "Kháng thể"
+    ],
+    "answer": 3,
+    "explanation": "Nước bọt có enzym, chất nhầy, ion và kháng thể; glucose không phải thành phần bình thường được nêu."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_003",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Trong bữa ăn, nước bọt được tăng cường bài tiết do dây phó giao cảm bị kích thích bởi:",
+    "options": [
+      "Phản xạ có điều kiện và phản xạ ruột",
+      "Phản xạ có điều kiện và phản xạ không điều kiện",
+      "Phản xạ không điều kiện và phản xạ ruột",
+      "Phản xạ tủy",
+      "Phản xạ thần kinh"
+    ],
+    "answer": 1,
+    "explanation": "Bài tiết nước bọt khi ăn do cả phản xạ có điều kiện và không điều kiện."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_004",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Nước bọt:",
+    "options": [
+      "Amylase nước bọt phân giải tất cả tinh bột thành maltose",
+      "Chất nhầy làm tăng tác dụng của amylase nước bọt",
+      "Kháng thể nhóm máu ABO được bài tiết trong nước bọt",
+      "Nước bọt có tác dụng diệt khuẩn",
+      "Cả 4 câu trên đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Nước bọt có tác dụng kháng khuẩn; các lựa chọn khác khẳng định quá mức hoặc sai tác dụng enzym."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_005",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Nuốt:",
+    "options": [
+      "Là một động tác hoàn toàn tự động",
+      "Có tác dụng đẩy thức ăn từ thực quản đi vào dạ dày",
+      "Là động tác cơ học hoàn toàn thuộc về thực quản",
+      "Động tác nuốt luôn luôn bị rối loạn ở bệnh nhân hôn mê",
+      "Cả 4 câu trên đều sai"
+    ],
+    "answer": 4,
+    "explanation": "Nuốt có giai đoạn miệng chủ động, không chỉ thuộc thực quản; phản xạ nuốt có thể còn ở người hôn mê."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_006",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Trung tâm nuốt nằm ở:",
+    "options": [
+      "Thân não",
+      "Hành não",
+      "Hành não và cầu não",
+      "Gần trung tâm hít vào",
+      "Câu B và D đúng"
+    ],
+    "answer": 4,
+    "explanation": "Trung tâm nuốt ở hành não và cầu não, phối hợp chặt với trung tâm hô hấp gần đó."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_007",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Chất nào sau đây được hấp thu ở miệng:",
+    "options": [
+      "Acid amin",
+      "Glucose",
+      "Acid béo",
+      "Vitamin",
+      "Cả 4 câu đều sai"
+    ],
+    "answer": 4,
+    "explanation": "Các chất dinh dưỡng nêu trong các lựa chọn không được hấp thu đáng kể qua miệng bình thường."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_008",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Đến cuối bữa ăn, thức ăn trong dạ dày được sắp xếp như sau:",
+    "options": [
+      "Thức ăn vào trước nằm ở hang vị, thức ăn vào sau nằm ở thân dạ dày",
+      "Thức ăn vào trước nằm ở thân dạ dày, thức ăn vào sau nằm ở hang vị",
+      "Thức ăn vào trước nằm ở giữa, thức ăn vào sau nằm ở xung quanh",
+      "Thức ăn vào trước nằm ở xung quanh, thức ăn vào sau nằm ở giữa",
+      "Thức ăn vào trước hay vào sau đều trộn lẫn với nhau"
+    ],
+    "answer": 3,
+    "explanation": "Theo đáp án tài liệu, thức ăn mới vào ở trung tâm và phần vào trước bị đẩy ra xung quanh."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_009",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Hoạt động cơ học của dạ dày:",
+    "options": [
+      "Nhu động làm mở tâm vị để tiếp nhận thức ăn đi vào dạ dày",
+      "Co thắt tâm vị mở ra khi có thức ăn ở trên tâm vị",
+      "Được chi phối bởi đám rối Meissner",
+      "Nhu động có tác dụng đẩy thức ăn từ dạ dày đi vào tá tràng",
+      "Cả 4 câu trên đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Nhu động nghiền, trộn thức ăn và đưa nhũ trấp qua môn vị xuống tá tràng."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_010",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Nói về bài tiết acid HCl ở dạ dày, câu nào sau đây sai:",
+    "options": [
+      "Có sử dụng CO₂",
+      "Do tế bào cổ tuyến bài tiết",
+      "Thông qua bơm proton",
+      "Được kích thích bởi acetylcholin",
+      "Bị ức chế bởi các thuốc kháng thụ thể H₂"
+    ],
+    "answer": 1,
+    "explanation": "HCl do tế bào viền tiết, không phải tế bào cổ tuyến; tế bào viền dùng bơm H⁺/K⁺-ATPase."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_011",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Enzym nào sau đây thủy phân được liên kết peptid của acid amin có nhân thơm:",
+    "options": [
+      "Pepsin",
+      "Carboxypeptidase",
+      "Aminopeptidase",
+      "Trypsin",
+      "Câu A, B và C đều đúng"
+    ],
+    "answer": 4,
+    "explanation": "Khóa đáp án tài liệu chọn A, B và C đều đúng."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_012",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Nếu dạ dày hoàn toàn không bài tiết acid HCl thì:",
+    "options": [
+      "Chỉ có protid trong dạ dày không được thủy phân",
+      "Chỉ có protid trong dạ dày giảm thủy phân",
+      "Cả protid và lipid trong dạ dày đều giảm thủy phân",
+      "Cả protid và lipid trong dạ dày đều không được thủy phân",
+      "Không có phản ứng thủy phân xảy ra trong dạ dày"
+    ],
+    "answer": 0,
+    "explanation": "Thiếu HCl làm pepsinogen không được hoạt hóa, nên tiêu hóa protid của dạ dày mất; lipase vẫn có thể tiêu hóa một phần lipid."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_013",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Các enzym tiêu hóa của dịch vị là:",
+    "options": [
+      "Lipase, lactase, sucrase",
+      "Pepsin, trypsin, lactase",
+      "Presur, pepsin, lipase",
+      "Sucrase, pepsin, lipase",
+      "Presur, lipase, chymotrypsin"
+    ],
+    "answer": 2,
+    "explanation": "Dịch vị có pepsin, lipase và chymosin/rennin (presur); trypsin và disaccharidase không phải enzym dịch vị."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_014",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Bài tiết gastrin tăng lên bởi:",
+    "options": [
+      "Acid trong lòng dạ dày tăng",
+      "Sự căng của thành dạ dày do thức ăn",
+      "Do tăng nồng độ secretin trong máu",
+      "Tăng nồng độ cholecystokinin trong máu",
+      "Cắt dây thần kinh X"
+    ],
+    "answer": 1,
+    "explanation": "Thức ăn làm căng dạ dày và kích thích tế bào G tiết gastrin."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_015",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "HCl và yếu tố nội được tiết ra từ:",
+    "options": [
+      "Tế bào chính",
+      "Tế bào viền",
+      "Tế bào cổ tuyến",
+      "Toàn bộ niêm mạc dạ dày",
+      "Tuyến môn vị và tâm vị"
+    ],
+    "answer": 1,
+    "explanation": "Tế bào viền của tuyến đáy vị tiết HCl và yếu tố nội."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_016",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Dịch vị có thể tiêu hóa được:",
+    "options": [
+      "Protid và glucid",
+      "Glucid và lipid",
+      "Lipid và protid",
+      "Protid, lipid và một phần glucid nằm ở giữa trung tâm dạ dày",
+      "Protid, tinh bột chín và triglycerid đã được nhũ tương hóa sẵn"
+    ],
+    "answer": 2,
+    "explanation": "Dịch vị tiêu hóa chủ yếu protid và một phần lipid; amylase nước bọt còn tiêu hóa tạm thời tinh bột ở vùng trung tâm."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_017",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Chất nào sau đây được thủy phân ở dạ dày:",
+    "options": [
+      "Protid và lipid",
+      "Lipid và glucid",
+      "Glucid và protid",
+      "Protid và triglycerid đã được nhũ tương hóa sẵn",
+      "Protid, glucid và lipid"
+    ],
+    "answer": 4,
+    "explanation": "Dạ dày tiêu hóa protid, lipid và một phần glucid nhờ amylase nước bọt còn hoạt động."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_018",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Tác dụng của các thành phần trong dịch vị:",
+    "options": [
+      "Pepsin thủy phân protein thành acid amin",
+      "Men sữa thủy phân các thành phần của sữa",
+      "HCl có tác dụng hoạt hóa pepsin",
+      "Chất nhầy có tác dụng bảo vệ niêm mạc dạ dày",
+      "Cả 4 câu trên đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Chất nhầy bảo vệ niêm mạc khỏi acid và enzym; pepsin chủ yếu tạo peptid, không thủy phân hoàn toàn thành acid amin."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_019",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Caseinogen chuyển thành casein nhờ:",
+    "options": [
+      "Chymosin",
+      "Pepsin",
+      "Lipase",
+      "Maltase",
+      "Lactase"
+    ],
+    "answer": 0,
+    "explanation": "Chymosin (rennin/presur) làm đông sữa bằng cách chuyển caseinogen thành casein."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_020",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Hàng rào bảo vệ niêm mạc dạ dày được cấu tạo bởi:",
+    "options": [
+      "Chất nhầy và tế bào niêm mạc dạ dày",
+      "HCO₃⁻ và chất nhầy",
+      "Chất nhầy và yếu tố nội",
+      "HCO₃⁻ và prostaglandin E₂",
+      "Chất nhầy và prostaglandin E₂"
+    ],
+    "answer": 1,
+    "explanation": "Lớp nhầy giữ bicarbonat sát biểu mô, tạo hàng rào nhầy–HCO₃⁻."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_021",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Hormon glucocorticoid của vỏ thượng thận có tác dụng:",
+    "options": [
+      "Kích thích bài tiết HCl",
+      "Kích thích bài tiết pepsin",
+      "Ức chế bài tiết nhầy, tăng tiết HCl và pepsin",
+      "Ức chế bài tiết nhầy",
+      "Ức chế bài tiết prostaglandin E₂"
+    ],
+    "answer": 2,
+    "explanation": "Glucocorticoid làm giảm cơ chế bảo vệ niêm mạc và có thể làm tăng tiết acid/pepsin."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_022",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Prostaglandin E₂ là hormon của tế bào niêm mạc dạ dày có tác dụng:",
+    "options": [
+      "Bảo vệ niêm mạc dạ dày",
+      "Ức chế bài tiết pepsin và tăng tiết nhầy",
+      "Tăng bài tiết nhầy, ức chế bài tiết acid HCl và pepsin",
+      "Giảm tiết nhầy và tăng tiết acid HCl",
+      "Câu A và C đều đúng"
+    ],
+    "answer": 4,
+    "explanation": "PGE₂ bảo vệ niêm mạc bằng tăng nhầy/bicarbonat và giảm bài tiết acid."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_023",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Yếu tố nào sau đây không tham gia điều hòa bài tiết dịch vị bằng đường thể dịch:",
+    "options": [
+      "Gastrin",
+      "Glucocorticoid",
+      "Dây X",
+      "Histamin",
+      "Prostaglandin E₂"
+    ],
+    "answer": 2,
+    "explanation": "Dây X điều hòa theo đường thần kinh; các chất còn lại tác động thể dịch."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_024",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Những yếu tố sau đây đều có cùng một tác dụng lên cơ chế bài tiết dịch vị, ngoại trừ:",
+    "options": [
+      "Gastrin",
+      "Glucocorticoid",
+      "Gastrin-like",
+      "Histamin",
+      "Prostaglandin E₂"
+    ],
+    "answer": 4,
+    "explanation": "PGE₂ bảo vệ niêm mạc và ức chế tiết acid, trái với các yếu tố kích thích được nêu."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_025",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Chất nào sau đây được hấp thu chủ yếu ở dạ dày:",
+    "options": [
+      "Acid amin",
+      "Glucose",
+      "Sắt",
+      "Nước",
+      "Rượu"
+    ],
+    "answer": 4,
+    "explanation": "Trong các lựa chọn, rượu được hấp thu đáng kể tại dạ dày."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_026",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Dịch tiêu hóa nào sau đây có pH kiềm nhất:",
+    "options": [
+      "Nước bọt",
+      "Dịch tụy",
+      "Dịch vị",
+      "Dịch mật",
+      "Dịch ruột non"
+    ],
+    "answer": 1,
+    "explanation": "Dịch tụy giàu bicarbonat nên có tính kiềm rõ."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_027",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Dịch tiêu hóa nào sau đây có pH hơi ngả về acid:",
+    "options": [
+      "Nước bọt",
+      "Dịch tụy",
+      "Dịch vị",
+      "Dịch mật",
+      "Dịch ruột non"
+    ],
+    "answer": 0,
+    "explanation": "Nước bọt gần trung tính nhưng hơi acid; dịch vị acid mạnh."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_028",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Dịch tiêu hóa nào sau đây có hệ enzym tiêu hóa protid phong phú nhất:",
+    "options": [
+      "Nước bọt",
+      "Dịch tụy",
+      "Dịch vị",
+      "Dịch mật",
+      "Dịch ruột non"
+    ],
+    "answer": 1,
+    "explanation": "Dịch tụy chứa nhiều protease như trypsin, chymotrypsin và carboxypeptidase."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_029",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Dịch tiêu hóa nào sau đây có hệ enzym tiêu hóa glucid phong phú nhất:",
+    "options": [
+      "Nước bọt",
+      "Dịch tụy",
+      "Dịch vị",
+      "Dịch mật",
+      "Dịch ruột non"
+    ],
+    "answer": 4,
+    "explanation": "Dịch ruột có nhiều enzym bờ bàn chải hoàn tất tiêu hóa glucid."
+  },
+  {
+    "id": "TIEU_HOA_GUYTON_030",
+    "chapter": "TIEU_HOA",
+    "chapterName": "Chương IV: Sinh lý Tiêu hóa",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Chuẩn Guyton)",
+    "question": "Enzym tiêu hóa protid của dịch tụy là:",
+    "options": [
+      "Trypsin, pepsin, procarboxypeptidase",
+      "Chymotrypsin, carboxypeptidase, trypsin",
+      "Carboxypeptidase, pepsin, lactase",
+      "Pepsin, chymosin, trypsin",
+      "Chymotrypsin, procarboxypeptidase, pepsin"
+    ],
+    "answer": 1,
+    "explanation": "Dịch tụy có trypsin, chymotrypsin và carboxypeptidase; pepsin là enzym dạ dày."
   }
 ]

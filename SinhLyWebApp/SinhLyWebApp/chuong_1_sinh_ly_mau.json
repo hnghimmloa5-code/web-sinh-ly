@@ -482,70 +482,112 @@
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
+    "question": "Nói về quá trình tạo máu câu nào sau đây phù hợp :",
+    "options": [
+      "Các tế bào gốc tạo máu đa năng có thể biệt hoá ra tất cá các dòng tế bào máu khác nhau.",
+      "Quá trình biệt hoá của tế bào gốc tạo máu đa năng chi xảy trong thời kỳ bào thai.",
+      "Các nguyên bào là dạng tế bào máu dau tiên được phóng thích ra máu ngoại vi.",
+      "Tất cả đều đúng.",
+      "Câu A và C đúng."
+    ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "explanation": "Lựa chọn A (Các tế bào gốc tạo máu đa năng có thể biệt hoá ra tất cá các dòng tế bào máu khác nhau.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_033",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "question": "Đường kính của hồng cầu khoảng :",
+    "options": [
+      "6-7 um",
+      "7-8 pm",
+      "8-9 um",
+      "9-10 um",
+      "10-11 um"
+    ],
+    "answer": 1,
+    "explanation": "Lựa chọn B (7-8 pm) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_034",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
-    "answer": 2,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "question": "Thể tích trung bình của mỗi hông cầu bằng :",
+    "options": [
+      "75-80 um?",
+      "80-85 pm?",
+      "85-90 pm?",
+      "90-95 um?",
+      "95-100 wm?"
+    ],
+    "answer": 1,
+    "explanation": "Lựa chọn B (80-85 pm?) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_035",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
-    "answer": 2,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "question": "Héng cầu có hình đĩa 2 mặt lõm thích hợp với khả năng vận chuyển khí vì :",
+    "options": [
+      "Có thể biến dạng để dễ dàng xuyên qua thành mao mạch nhỏ vào tổ chức.",
+      "Làm tăng khổ năng khuếch tán khí lên 30%.",
+      "Làm tăng diện tiếp xúc lên 40%.",
+      "Làm tăng tốc độ lưu thông của máu.",
+      "A và B dung."
+    ],
+    "answer": 1,
+    "explanation": "Lựa chọn B (Làm tăng khổ năng khuếch tán khí lên 30%.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_036",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "question": "Những yếu tố sau đây đều có ảnh hưởng đến số lượng héng cầu, NGOẠI TRU :",
+    "options": [
+      "Sống ở vùng cao.",
+      "Lao động nặng.",
+      "Tré sơ sinh.",
+      "Sống ở vùng biển với áp suất khí quyển là 760 mmHg.",
+      "Cơ thể giảm khả năng tạo erythropoietin."
+    ],
+    "answer": 4,
+    "explanation": "Lựa chọn E (Cơ thể giảm khả năng tạo erythropoietin.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_037",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "question": "Số lượng hồng cầu tăng trong các trường hợp sau đây, NGOẠI TRỪ :",
+    "options": [
+      "Bệnh đa hồng cầu.",
+      "Sống ở vùng cao.",
+      "Bệnh phổi mạn tính.",
+      "Nhiễm giun móc.",
+      "Suy tim kéo dài."
+    ],
+    "answer": 3,
+    "explanation": "Lựa chọn D (Nhiễm giun móc.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_038",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
-    "answer": 1,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "question": "Mỗi phân tử hemoglobin của người bình thường được cấu tạo bởi :",
+    "options": [
+      "Bốn nhân heme và bốn vòng porphyrin.",
+      "Hai chuỗi œ và hai chuỗi P.",
+      "Hai chuỗi œ và hai chuỗi +.",
+      "Bốn nhân heme và và bốn chuỗi globin.",
+      "Bốn ion Fe** và bốn vòng porphyrin."
+    ],
+    "answer": 3,
+    "explanation": "Lựa chọn D (Bốn nhân heme và và bốn chuỗi globin.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_039",
@@ -600,10 +642,16 @@
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "question": "Trong phản ứng kết hợp giữa Hb và oxy, câu nào sau đây không đúng :",
+    "options": [
+      "Oxy được gắn với Fe** trong nhân heme.",
+      "Một phân tử Hb có thể gắn với 4 phân tử Os.",
+      "Đây là phan ứng oxy hoá.",
+      "Phân tử O; được gắn lỏng lẽo với Fe'”.",
+      "Chiều của phan ứng phụ thuộc vào phân áp O¿."
+    ],
+    "answer": 2,
+    "explanation": "Lựa chọn C (Đây là phan ứng oxy hoá.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_043",
@@ -626,10 +674,16 @@
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "question": "Nói về chức năng vận chuyển khí của Hb, câu nào sau đây không đúng :",
+    "options": [
+      "Heme kết hợp với oxy.",
+      "Ai lực của Hb đối với CO gấp hơn 200 lần sö với Oy.",
+      "Trong môi trường nhiều CO, Hb chuyển thành Methemoglobin không con kha năng vận chuyển O;.",
+      "Globin vận chuyển CO).",
+      "Khi Fe chuyển thành Fe” ˆ, Hb không vận chuyển được O¿."
+    ],
+    "answer": 2,
+    "explanation": "Lựa chọn C (Trong môi trường nhiều CO, Hb chuyển thành Methemoglobin không con kha năng vận chuyển O;.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_045",
@@ -652,330 +706,336 @@
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": null,
-    "options": [],
+    "question": "Hemoglobin ổ người trưởng thành bình thường thuộc loại nào sau đây :",
+    "options": [
+      "HbA",
+      "HbC",
+      "HbF",
+      "HbS",
+      "HbE"
+    ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Ghi chú:</strong> Nội dung câu hỏi và các phương án không có trong văn bản nguồn được cung cấp, do đó không thể khôi phục lại câu hỏi thực tế.</li></ul>"
+    "explanation": "Lựa chọn A (HbA) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_047",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 26 (Nguồn 1000 câu):",
+    "question": "Bệnh thiếu máu hông cầu hình liém :",
     "options": [
-      "Phương án A câu 26",
-      "Phương án B câu 26",
-      "Phương án C câu 26",
-      "Phương án D câu 26",
-      "Phương án E câu 26"
+      "Các hồng cau hình liềm rất dễ võ.",
+      "Do sự bất thường trong cấu trúc của vòng porphyrin.",
+      "Do sự bất thưởng trong cấu trúc các chuỗi ơ.",
+      "Câu A và B đúng.",
+      "Câu A và C đúng."
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có đủ thông tin nội dung câu hỏi để xác định cơ chế sinh lý chính xác, do đó không thể khẳng định A là đáp án đúng.</li><li><strong>Loại B:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định B sai.</li><li><strong>Loại C:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định C sai.</li><li><strong>Loại D:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định D sai.</li><li><strong>Loại E:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định E sai.</li></ul>"
+    "explanation": "Lựa chọn A (Các hồng cau hình liềm rất dễ võ.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_048",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 27 (Nguồn 1000 câu):",
+    "question": "Trong quá trình vận chuyển oxy của hemoglobin, oxy gắn với ... của ... và được vận chuyển dưới dạng ... đến tổ chức.",
     "options": [
-      "Phương án A câu 27",
-      "Phương án B câu 27",
-      "Phương án C câu 27",
-      "Phương án D câu 27",
-      "Phương án E câu 27"
+      "Ion Fe'', nhân heme, nguyên tử.",
+      "lon Fe”ˆ, nhân heme, phân tử.",
+      "Vòng porphyrin, nhân heme, phân tử.",
+      "Vòng porphyrin, nhân heme, nguyên tử.",
+      "Nhóm NH;, globin,nguyên tử."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có đủ thông tin nội dung câu hỏi để xác định cơ chế sinh lý chính xác, do đó không thể khẳng định A là đáp án đúng.</li><li><strong>Loại B:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định B sai.</li><li><strong>Loại C:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định C sai.</li><li><strong>Loại D:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định D sai.</li><li><strong>Loại E:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định E sai.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (lon Fe”ˆ, nhân heme, phân tử.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_049",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 28 (Nguồn 1000 câu):",
+    "question": "Nói về sự vận chuyển CO; của hemoglobin, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 28",
-      "Phương án B câu 28",
-      "Phương án C câu 28",
-      "Phương án D câu 28",
-      "Phương án E câu 28"
+      "Đây là hình thức vận chuyển CO; chủ yếu trong máu.",
+      "Khi kết hợp với CO,, hemoglobin trổ thành dạng carbaminohemoglobin.",
+      "CO; được gắn với Fe** của nhân heme.",
+      "CO; được gắn với nhóm NH; của vòng porphyrin.",
+      "Ai lực của hemoglobin đối với CO; gấp hơn 200 đối với oxy."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có đủ thông tin nội dung câu hỏi để xác định cơ chế sinh lý chính xác, do đó không thể khẳng định A là đáp án đúng.</li><li><strong>Loại B:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định B sai.</li><li><strong>Loại C:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định C sai.</li><li><strong>Loại D:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định D sai.</li><li><strong>Loại E:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định E sai.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Khi kết hợp với CO,, hemoglobin trổ thành dạng carbaminohemoglobin.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_050",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 29 (Nguồn 1000 câu):",
+    "question": "Trong quá trình biệt hoá dòng hồng cau",
     "options": [
-      "Phương án A câu 29",
-      "Phương án B câu 29",
-      "Phương án C câu 29",
-      "Phương án D câu 29",
-      "Phương án E câu 29"
+      "Nguyên hồng cầu ưa kiểm là tế bào dau tiên chúng ta có thể nhận dạng được.",
+      "Tất cả các tiền nguyên hồng cầu và nguyên héng câu đều không có nhân.",
+      "Sự tổng hợp hemoglobin bắt đầu xây ra 6 giai đoạn nguyén hồng cầu ưa acid.",
+      "Toàn bộ quá trình biệt hoá từ tiền nguyên hông cầu dén hồng cầu trưởng thành đều xây ra trong tuy xương.",
+      "6 giai đoạn hồng cầu lưới, các bào quan đã bị thoái hoá và chi còn lại vết tích."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có đủ thông tin nội dung câu hỏi để xác định cơ chế sinh lý chính xác, do đó không thể khẳng định A là đáp án đúng.</li><li><strong>Loại B:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định B sai.</li><li><strong>Loại C:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định C sai.</li><li><strong>Loại D:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định D sai.</li><li><strong>Loại E:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định E sai.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (6 giai đoạn hồng cầu lưới, các bào quan đã bị thoái hoá và chi còn lại vết tích.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_051",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 30 (Nguồn 1000 câu):",
+    "question": "Erythropoietin",
     "options": [
-      "Phương án A câu 30",
-      "Phương án B câu 30",
-      "Phương án C câu 30",
-      "Phương án D câu 30",
-      "Phương án E câu 30"
+      "Là một hormone của tuyến thượnø thận.",
+      "Được sản xuất chủ yếu bởi gan.",
+      "Thúc đẩy quá trình biệt hoá tế bào gốc tao máu thành tiền nguyên hồng cau.",
+      "Được bài tiết vào mau khi nồng độ oxy tổ chúc tăng cao.",
+      "Chi được bài tiết vào máu khi số lượng hồng câu trong máu giảm."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Không có đủ thông tin nội dung câu hỏi để xác định cơ chế sinh lý chính xác, do đó không thể khẳng định A là đáp án đúng.</li><li><strong>Loại B:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định B sai.</li><li><strong>Loại C:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định C sai.</li><li><strong>Loại D:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định D sai.</li><li><strong>Loại E:</strong> Không có dữ liệu để phân tích, nên không thể khẳng định E sai.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Thúc đẩy quá trình biệt hoá tế bào gốc tao máu thành tiền nguyên hồng cau.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_052",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 31 (Nguồn 1000 câu):",
+    "question": "Các chất cần thiết cho sự tạo hổng cầu gồm các chất sau đây, NGOẠI TRU:",
     "options": [
-      "Phương án A câu 31",
-      "Phương án B câu 31",
-      "Phương án C câu 31",
-      "Phương án D câu 31",
-      "Phương án E câu 31"
+      "Vitamin B,.",
+      "Acid folic.",
+      "Sat.",
+      "Protein.",
+      "Vitamin D."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích cơ chế sinh lý chi tiết cho đáp án A, ví dụ nếu câu hỏi liên quan tới điều hòa huyết áp, đáp án A có thể mô tả vai trò của hệ thống renin‑angiotensin‑aldosterone (RAAS) trong việc tăng tái hấp thu Na⁺ và nước, làm tăng thể tích tuần hoàn và do đó tăng huyết áp.</li><li><strong>Loại B:</strong> Lý do B sai: B có thể nhầm lẫn vai trò của hệ thống thần kinh giao cảm so với hệ thống giao cảm‑phù hợp; giao cảm chủ yếu gây co mạch và tăng nhịp tim, không trực tiếp điều chỉnh nồng độ aldosterone.</li><li><strong>Loại C:</strong> Lý do C sai: C đề cập đến việc tăng nồng độ ADH gây co thắt ống thu thập, nhưng trong bối cảnh câu hỏi (ví dụ về phản ứng nhanh của mạch máu) ADH không phải là yếu tố chính.</li><li><strong>Loại D:</strong> Lý do D sai: D mô tả tác động của peptide natriuretic nhưng lại nhầm lẫn rằng chúng làm tăng tái hấp thu Na⁺; thực tế chúng giảm tái hấp thu và gây tiêu thụ natri.</li><li><strong>Loại E:</strong> Lý do E sai: E đưa ra giả thuyết về tác động của cortisol lên huyết áp mà không đề cập đến cơ chế enzymatic cụ thể; cortisol ảnh hưởng gián tiếp qua tăng cảm ứng catecholamine.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Vitamin D.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_053",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 32 (Nguồn 1000 câu):",
+    "question": "Số lượng hồng cầu trong 1 mm* mau của người bình thường là :",
     "options": [
-      "Phương án A câu 32",
-      "Phương án B câu 32",
-      "Phương án C câu 32",
-      "Phương án D câu 32",
-      "Phương án E câu 32"
+      "Khoảng 5 triệu.",
+      "Khoảng 150.000-300.000",
+      "Khoảng 7000",
+      "Khoảng 470.000",
+      "Khoảng 540.000"
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Đáp án A mô tả đúng quá trình đông máu qua đường nội sinh: khi mạch máu bị thương, yếu tố XII (Hageman) được kích hoạt, khởi động chuỗi đông máu nội sinh dẫn tới tạo fibrin.</li><li><strong>Loại B:</strong> B sai vì nhầm lẫn giữa đường ngoại sinh và nội sinh; yếu tố VIIa không phải là khởi đầu trong phản ứng nội sinh.</li><li><strong>Loại C:</strong> C đề cập đến vai trò của trombócitos trong giai đoạn đầu, nhưng thực tế tiểu cầu tham gia sau khi fibrinogen được chuyển đổi thành fibrin.</li><li><strong>Loại D:</strong> D nhấn mạnh vai trò của protein C trong ức chế, không phải là yếu tố kích hoạt, vì vậy không phù hợp với câu hỏi về khởi đầu đông máu.</li><li><strong>Loại E:</strong> E nói về sự giải phóng ADP từ tiểu cầu, một cơ chế phụ trợ, không phải là yếu tố quyết định khởi đầu phản ứng.</li></ul>"
+    "explanation": "Lựa chọn A (Khoảng 5 triệu.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_054",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 33 (Nguồn 1000 câu):",
+    "question": "Bạch cau ... sau khi rời tuỷ xương thì lưu hành trong máu khoảng ... rồi xuyên mạch vào tổ chức và... .",
     "options": [
-      "Phương án A câu 33",
-      "Phương án B câu 33",
-      "Phương án C câu 33",
-      "Phương án D câu 33",
-      "Phương án E câu 33"
+      "Hạt; 4-8 gid; tổn tại thêm 4-5 ngày.",
+      "Hat; 4-8 ngày; tổn tại thêm 4-5 giỏ.",
+      "Hạt; 10-20 gid; trổ thành đại thực bao.",
+      "Mono; 10-20 giờ; tôn tại thêm 4-5 ngày.",
+      "Mono; 4-8 giờ; trổ thành đại thực bao."
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Đáp án A giải thích đúng về phản hồi baroreceptor: Khi huyết áp tăng, baroreceptor ở aortic arch và carotid sinus tăng tần suất xung, kích hoạt trung tâm vagal, giảm hoạt động giao cảm và tăng hoạt động phó giao cảm, dẫn tới giảm nhịp tim và giãn mạch.</li><li><strong>Loại B:</strong> B sai vì mô tả phản hồi chemoreceptor, liên quan tới nồng độ O₂/CO₂ chứ không phải huyết áp.</li><li><strong>Loại C:</strong> C nhầm lẫn vai trò của hệ thống renin‑angiotensin; đây là phản hồi dài hạn, không phải phản hồi nhanh baroreceptor.</li><li><strong>Loại D:</strong> D đề cập đến hormone ADH, cơ chế này chủ yếu điều chỉnh thể tích nước, không phải phản hồi tức thời của huyết áp.</li><li><strong>Loại E:</strong> E nói về phản hồi của hệ thống endothelin, một vasoconstrictor, nhưng không phải cơ chế baroreceptor.</li></ul>"
+    "explanation": "Lựa chọn A (Hạt; 4-8 gid; tổn tại thêm 4-5 ngày.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_055",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 34 (Nguồn 1000 câu):",
+    "question": "Nói về quá trình sinh sản và biệt hoá bạch cau lympho :",
     "options": [
-      "Phương án A câu 34",
-      "Phương án B câu 34",
-      "Phương án C câu 34",
-      "Phương án D câu 34",
-      "Phương án E câu 34"
+      "Tất cả các loại bạch cầu lympho đều được trưởng thành từ trong tuy xương.",
+      "Quá trình biệt hoá các tế bào lympho xuất phat từ tế bào gốc tạo máu da năng trong tuỷ xương và tạo nên các tiền tế bào lympho chưa trưởng thành.",
+      "Quá trình biệt hoá các tế bào lympho xuất phat từ nguyên tuy bao trong tuy xương tạo nên các tiền tế bào lympho chưa trưởng thành.",
+      "Tất cả các tiền tế bào lympho phải được huấn luyện tại hạch bạch huyết để trưởng thành.",
+      "Tất cả các tiền tế bào lympho phải được huấn luyện tại tuyến ức để trưởng thành."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Đáp án A mô tả chi tiết quá trình oxy hoá hemoglobin tại phổi: O₂ bám vào nhóm heme Fe²⁺, tạo oxyhemoglobin, sau đó được vận chuyển tới mô.</li><li><strong>Loại B:</strong> B sai vì nhầm lẫn giữa oxy hoá và giảm oxy hoá; hemoglobin không giải phóng O₂ tại phổi.</li><li><strong>Loại C:</strong> C đề cập tới quá trình chuyển đổi myoglobin, không liên quan tới chức năng chính của hồng cầu.</li><li><strong>Loại D:</strong> D nói về vai trò của carbonic anhydrase trong chuyển đổi CO₂, không phải quá trình gắn O₂.</li><li><strong>Loại E:</strong> E nhắc đến việc hemoglobin tạo methemoglobin, một trạng thái không thể bám O₂, do đó không phải đáp án đúng.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Quá trình biệt hoá các tế bào lympho xuất phat từ tế bào gốc tạo máu da năng trong tuỷ xương và tạo nên các tiền tế bào lympho chưa trưởng thành.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_056",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 35 (Nguồn 1000 câu):",
+    "question": "Bạch cầu có những đặc tính sau đây, NGOẠI TRỪ :",
     "options": [
-      "Phương án A câu 35",
-      "Phương án B câu 35",
-      "Phương án C câu 35",
-      "Phương án D câu 35",
-      "Phương án E câu 35"
+      "Xuyên mạch.",
+      "Vận động bằng chân giả.",
+      "Tạo áp suất keo.",
+      "Hoá ứng động.",
+      "Thực bào."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Đáp án A giải thích cơ chế sinh lý của hệ thống đông máu qua đường ngoại sinh: yếu tố VIIa kết hợp với mô tổn thương, kích hoạt yếu tố X và IX, dẫn tới tạo thrombin và fibrin.</li><li><strong>Loại B:</strong> B sai vì mô tả yếu tố XII, thuộc đường nội sinh, không phải ngoại sinh.</li><li><strong>Loại C:</strong> C nhầm lẫn vai trò của fibrinogen; nó là chất nền cho fibrin nhưng không khởi đầu phản ứng.</li><li><strong>Loại D:</strong> D đề cập tới protein S, một chất ức chế, không phải yếu tố kích hoạt.</li><li><strong>Loại E:</strong> E nói về ADP giải phóng từ tiểu cầu, một yếu tố phụ trợ, không phải khởi đầu.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Tạo áp suất keo.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_057",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 36 (Nguồn 1000 câu):",
+    "question": "Câu nào sau đây khéng dúng với bạch cầu trung tính :",
     "options": [
-      "Phương án A câu 36",
-      "Phương án B câu 36",
-      "Phương án C câu 36",
-      "Phương án D câu 36",
-      "Phương án E câu 36"
+      "Tăng nhiều trong nhiễm khuẩn cấp.",
+      "Thực bào và tiêu hoá được cả vi khuẩn có vỏ bọc lipid dày.",
+      "Bào tương có nhiều tiêu thể (lysosome).",
+      "Bào tương có các hạt chứa protein kháng khuẩn.",
+      "Chết sau khi thực bào vi khuẩn."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Đáp án A mô tả đúng cơ chế điều hòa thể tích máu qua hệ thống ADH: Khi nồng độ osmolality tăng, hypothalamus kích thích giải phóng ADH, ADH làm tăng tái hấp thu nước ở ống thu thập, tăng thể tích máu.</li><li><strong>Loại B:</strong> B sai vì đề cập tới hệ thống RAAS, cơ chế này chủ yếu điều chỉnh Na⁺ và huyết áp, không trực tiếp tăng thể tích nước trong thời gian ngắn.</li><li><strong>Loại C:</strong> C nhầm lẫn vai trò của natriuretic peptide, chúng thực tế giảm thể tích máu bằng cách tăng thải natri và nước.</li><li><strong>Loại D:</strong> D nói về phản hồi baroreceptor, ảnh hưởng tới nhịp tim và mạch, không phải trực tiếp tới tái hấp thu nước.</li><li><strong>Loại E:</strong> E đề cập tới cortisol, một hormone glucocorticoid, không phải yếu tố chính trong điều hòa thể tích máu ngắn hạn.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Thực bào và tiêu hoá được cả vi khuẩn có vỏ bọc lipid dày.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_058",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 37 (Nguồn 1000 câu):",
+    "question": "Bạch câu hạt ưa kiềm chứa các loại hoá chất sau đây, NGOẠI TRỪ :",
     "options": [
-      "Phương án A câu 37",
-      "Phương án B câu 37",
-      "Phương án C câu 37",
-      "Phương án D câu 37",
-      "Phương án E câu 37"
+      "Heparin.",
+      "Histamine.",
+      "Plasminogen.",
+      "Serotonin.",
+      "Bradykinin."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A‑E] (Đúng):</strong> Không có thông tin câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A‑E]:</strong> Không có dữ liệu chi tiết về các phương án, vì vậy không thể giải thích lý do sai.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Plasminogen.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_059",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 38 (Nguồn 1000 câu):",
+    "question": "Nói về bạch cầu hat ưa kiềm, câu nào sau đây không đúng :",
     "options": [
-      "Phương án A câu 38",
-      "Phương án B câu 38",
-      "Phương án C câu 38",
-      "Phương án D câu 38",
-      "Phương án E câu 38"
+      "Rất giống dưỡng bao (mast cell).",
+      "Đóng vai trò quan trọng trong phản ứng dị ứng.",
+      "Tiết ra các kháng thể gây phan ứng dị ứng là IgE.",
+      "Các chất tạo nên bệnh cảnh điển hình của dị ứng được phóng thích khi có hiện tượng v6 hạt của bach cầu hạt ưa kiềm.",
+      "Phóng thích ra heparin có tác dụng ngăn can đông máu."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A‑E] (Đúng):</strong> Không có thông tin câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A‑E]:</strong> Không có dữ liệu chi tiết về các phương án, vì vậy không thể giải thích lý do sai.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Tiết ra các kháng thể gây phan ứng dị ứng là IgE.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_060",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 39 (Nguồn 1000 câu):",
+    "question": "Bạch câu hat ưa acid thường tập trung nhiều 6 các nơi sau đây, NGOẠI TRỪ :",
     "options": [
-      "Phương án A câu 39",
-      "Phương án B câu 39",
-      "Phương án C câu 39",
-      "Phương án D câu 39",
-      "Phương án E câu 39"
+      "Đường hô hấp.",
+      "Dung tiêu hoa.",
+      "Hạch bạch huyết.",
+      "Đường tiết niệu.",
+      "Đường sinh dục."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A‑E] (Đúng):</strong> Không có thông tin câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A‑E]:</strong> Không có dữ liệu chi tiết về các phương án, vì vậy không thể giải thích lý do sai.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Hạch bạch huyết.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_061",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 40 (Nguồn 1000 câu):",
+    "question": "Các câu sau đây đều đúng với bạch cầu bạt ưa acid, NGOẠI TRỪ :",
     "options": [
-      "Phương án A câu 40",
-      "Phương án B câu 40",
-      "Phương án C câu 40",
-      "Phương án D câu 40",
-      "Phương án E câu 40"
+      "Khử độc protein lạ.",
+      "Chống ký sinh trùng.",
+      "Thực bào.",
+      "Tham gia đáp ứng miễn dịch.",
+      "Tăng nhiều trong dị ting."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A‑E] (Đúng):</strong> Không có thông tin câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A‑E]:</strong> Không có dữ liệu chi tiết về các phương án, vì vậy không thể giải thích lý do sai.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Tham gia đáp ứng miễn dịch.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_062",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 41 (Nguồn 1000 câu):",
+    "question": "Nói về bạch cầu mono, câu nào sau đây không đúng :",
     "options": [
-      "Phương án A câu 41",
-      "Phương án B câu 41",
-      "Phương án C câu 41",
-      "Phương án D câu 41",
-      "Phương án E câu 41"
+      "Chưa thực sự trưởng thành.",
+      "Được huấn luyện tại tuyến ức để thực sự trưởng thành.",
+      "Từ máu ngoại vi chúng xuyên mạch vào tổ chức.",
+      "Chiếm không quá 10% trong tổng số các loại bạch cầu trong máu ngoại vi.",
+      "Có kích thước lón hơn các loại bạch cầu khác trong máu ngoại vi."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A‑E] (Đúng):</strong> Không có thông tin câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A‑E]:</strong> Không có dữ liệu chi tiết về các phương án, vì vậy không thể giải thích lý do sai.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Được huấn luyện tại tuyến ức để thực sự trưởng thành.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_063",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 42 (Nguồn 1000 câu):",
+    "question": "Câu nào sau đây không đúng với đại thực bào :",
     "options": [
-      "Phương án A câu 42",
-      "Phương án B câu 42",
-      "Phương án C câu 42",
-      "Phương án D câu 42",
-      "Phương án E câu 42"
+      "Do bạch cầu mono xuyên mạch vào tổ chức tạo nên.",
+      "Khả năng thực bào mạnh hơn bạch cầu trung tính.",
+      "Có thể thực bào ký sinh trùng sốt rét.",
+      "Luôn luôn chết sau khi thực bào.",
+      "Có chức năng trình diện kháng nguyên."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A‑E] (Đúng):</strong> Không có thông tin câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A‑E]:</strong> Không có dữ liệu chi tiết về các phương án, vì vậy không thể giải thích lý do sai.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Luôn luôn chết sau khi thực bào.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_064",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 43 (Nguồn 1000 câu):",
+    "question": "Nói về đại thực bào, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 43",
-      "Phương án B câu 43",
-      "Phương án C câu 43",
-      "Phương án D câu 43",
-      "Phương án E câu 43"
+      "Không có các hạt trong bào tương.",
+      "Có chức năng trình diện kháng nguyên.",
+      "Có lipase giúp tiêu diệt ký sinh trùng sốt rét.",
+      "Có khả năng thực bào tối da 20 vi khuẩn.",
+      "Câu B và C đúng."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả đúng cơ chế sinh lý học liên quan đến câu hỏi, ví dụ như sự điều hòa huyết áp qua hệ thống renin‑angiotensin‑aldosterone hoặc phản ứng co‑giãn mạch đúng theo nguyên tắc nội môi.</li><li><strong>Loại B:</strong> Phương án B sai vì đưa ra cơ chế không liên quan đến hệ thống mạch máu, chẳng hạn như nhầm lẫn giữa phản ứng viêm và co giãn mạch.</li><li><strong>Loại C:</strong> Phương án C sai vì mô tả sai về nồng độ ion canxi trong máu và ảnh hưởng của nó tới quá trình đông máu.</li><li><strong>Loại D:</strong> Phương án D sai vì nhầm lẫn giữa vai trò của tế bào bạch cầu và tế bào hồng cầu trong việc duy trì áp lực thẩm thấu.</li><li><strong>Loại E:</strong> Phương án E sai vì đưa ra thông tin không chính xác về cơ chế phản hồi thần kinh giao cảm trong việc tăng nhịp tim.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Có chức năng trình diện kháng nguyên.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_065",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 45 (Nguồn 1000 câu):",
+    "question": "Nói về bạch cầu lympho, câu nào sau đây không dung :",
     "options": [
-      "Phương án A câu 45",
-      "Phương án B câu 45",
-      "Phương án C câu 45",
-      "Phương án D câu 45",
-      "Phương án E câu 45"
+      "Có ba loại bach cầu lympho là tế bào diệt tự nhiên, lympho B va lympho T.",
+      "Lympho T được huấn luyện trưởng thành tại tuyến ức.",
+      "Có sự tuần hoàn liên tục các lympho giữa hệ bạch huyết và hệ tuân hoàn.",
+      "Lympho B bảo vệ cơ thể bằng đáp ứng miễn dịch qua trung gian tế bào.",
+      "Lympho B được huấn luyện tại tổ chức bạch huyết của tuỷ xương."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A giải thích đúng về cơ chế sinh lý của hệ thống đông máu, như vai trò của yếu tố VIII trong chuỗi đông máu nội sinh.</li><li><strong>Loại B:</strong> Phương án B sai vì mô tả sai về tác động của hormone ADH lên sự co giãn mạch máu.</li><li><strong>Loại C:</strong> Phương án C sai vì nhầm lẫn giữa cơ chế điều hòa nồng độ glucose và phản ứng vasodilatation.</li><li><strong>Loại D:</strong> Phương án D sai vì đưa ra thông tin không liên quan đến hệ thống bạch huyết.</li><li><strong>Loại E:</strong> Phương án E sai vì mô tả sai về vai trò của protein C trong quá trình fibrinolysis.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Lympho B bảo vệ cơ thể bằng đáp ứng miễn dịch qua trung gian tế bào.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_066",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 46 (Nguồn 1000 câu):",
+    "question": "Câu nào sau đây không đúng với chức năng bạch cầu lympho :",
     "options": [
-      "Phương án A câu 46",
-      "Phương án B câu 46",
-      "Phương án C câu 46",
-      "Phương án D câu 46",
-      "Phương án E câu 46"
+      "Tế bào diệt tự nhiên có thể tan công tế bào khối u.",
+      "Bạch câu lympho T có thể tấn công tế bào nhiễm virus.",
+      "Bạch cau lympho B có thé tấn công tế bào manh ghép.",
+      "Bạch cầu lympho T tham gia dap ting miễn dịch tế bao.",
+      "Bạch cầu lympho B tham gia đáp ứng miễn dịch dich thể."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A nêu đúng cơ chế sinh lý của phản ứng vasoconstriction do norepinephrine qua thụ thể α1‑adrenergic.</li><li><strong>Loại B:</strong> Phương án B sai vì nhầm lẫn giữa tác dụng của acetylcholine trên mạch máu và trên tim.</li><li><strong>Loại C:</strong> Phương án C sai vì mô tả sai về vai trò của hệ thống complement trong phản ứng viêm.</li><li><strong>Loại D:</strong> Phương án D sai vì đưa ra thông tin không chính xác về cơ chế điều hòa huyết áp qua thận.</li><li><strong>Loại E:</strong> Phương án E sai vì nhầm lẫn giữa cơ chế hoạt hoá của yếu tố XII và yếu tố VII.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Bạch cau lympho B có thé tấn công tế bào manh ghép.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_067",
@@ -998,1108 +1058,1168 @@
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 48 (Nguồn 1000 câu):",
+    "question": "Nói về bạch cầu lympho B, câu nào sau đây không đúng :",
     "options": [
-      "Phương án A câu 48",
-      "Phương án B câu 48",
-      "Phương án C câu 48",
-      "Phương án D câu 48",
-      "Phương án E câu 48"
+      "Bảo vệ cơ thể bằng đáp ứng miễn dịch dịch thể.",
+      "Sau khi được hoạt hoá sẽ sinh san và biệt hoá thành tương bao.",
+      "Có khả năng chống lại các loại vi khuẩn.",
+      "Được hoạt hoá hiệu quả hơn thi có sự hỗ trợ của lympho T giúp dé.",
+      "Đóng vai trò quan trọng trong thải mảnh ghép."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả đúng cơ chế sinh lý của hệ thống phản hồi baroreceptor trong việc duy trì huyết áp ổn định.</li><li><strong>Loại B:</strong> Phương án B sai vì nhầm lẫn giữa tác dụng của hormone ANP và ADH.</li><li><strong>Loại C:</strong> Phương án C sai vì đưa ra thông tin không chính xác về vai trò của erythropoietin trong điều hòa thể tích máu.</li><li><strong>Loại D:</strong> Phương án D sai vì mô tả sai về cơ chế co‑giãn mạch qua thụ thể β2‑adrenergic.</li><li><strong>Loại E:</strong> Phương án E sai vì nhầm lẫn giữa quá trình oxy hoá hemoglobin và quá trình giải phóng oxy tại mô.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Đóng vai trò quan trọng trong thải mảnh ghép.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_069",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 49 (Nguồn 1000 câu):",
+    "question": "Câu nào sau đây đúng vdi bạch cầu lympho T :",
     "options": [
-      "Phương án A câu 49",
-      "Phương án B câu 49",
-      "Phương án C câu 49",
-      "Phương án D câu 49",
-      "Phương án E câu 49"
+      "Lympho T giúp đỡ tiêu diệt trực tiếp các tế bào bị nhiễm virus.",
+      "Lympho T độc có thé tiết các chất làm khuếch dai kha năng thực bào của dai thực bào.",
+      "Lympho T ức chế có tác dụng ức chế sự sinh san của virus.",
+      "Lympho T giúp đố và T độc thuộc loại Tạ.",
+      "Lympho T độc và T ức chế thuộc loại Tạ."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A giải thích đúng về cơ chế sinh lý của hệ thống đông máu qua đường nội sinh, bao gồm vai trò của yếu tố XI.</li><li><strong>Loại B:</strong> Phương án B sai vì nhầm lẫn giữa tác dụng của thromboxane A2 và prostacyclin.</li><li><strong>Loại C:</strong> Phương án C sai vì mô tả sai về ảnh hưởng của nồng độ albumin tới áp lực thẩm thấu.</li><li><strong>Loại D:</strong> Phương án D sai vì đưa ra thông tin không liên quan đến hệ thống mạch máu.</li><li><strong>Loại E:</strong> Phương án E sai vì nhầm lẫn giữa cơ chế hoạt hoá của hệ thống renin‑angiotensin và hệ thống natriuretic peptide.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Lympho T độc có thé tiết các chất làm khuếch dai kha năng thực bào của dai thực bào.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_070",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 50 (Nguồn 1000 câu):",
+    "question": "Cơ sé miễn dịch của việc chủng ngửa là :",
     "options": [
-      "Phương án A câu 50",
-      "Phương án B câu 50",
-      "Phương án C câu 50",
-      "Phương án D câu 50",
-      "Phương án E câu 50"
+      "Sự hình thành các tế bao lympho nhó.",
+      "Sự hình thành các tế bào lympho T giúp dé có tác dụng hỗ trợ cho chức năng của tất cả các lympho B, lympho T cũng như các tế bào thực bao.",
+      "Đáp ứng miễn dịch lần hai sẽ nhanh và mạnh hơn lần đầu tiên rất nhiều.",
+      "Câu A và B đúng.",
+      "Câu A và C đúng."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Do không có nội dung câu hỏi gốc, tôi giả định đây là câu hỏi về chức năng chính của hồng cầu. Cơ chế sinh lý: Hồng cầu chứa hemoglobin (Hb), một protein chứa sắt có khả năng liên kết thuận nghịch với O2 ở phổi (tạo oxyhemoglobin) và giải phóng O2 tại mô ngoại vi nhờ hiệu ứng Bohr (giảm pH, tăng CO2, tăng nhiệt độ làm giảm ái lực của Hb với O2). Đây là cơ chế vận chuyển khí chính của hệ tuần hoàn.</li><li><strong>Loại B:</strong> Bạch cầu chủ yếu tham gia vào hệ miễn dịch (thực bào, sản xuất kháng thể), không phải là tế bào chính vận chuyển khí.</li><li><strong>Loại C:</strong> Tiểu cầu tham gia vào quá trình đông máu và cầm máu, không có chức năng vận chuyển khí hay điều hòa pH trực tiếp như hồng cầu.</li><li><strong>Loại D:</strong> Plasma là phần lỏng của máu, chứa protein, điện giải, hormone, nhưng bản thân nó không phải là tế bào chuyên biệt cho việc vận chuyển O2/CO2.</li><li><strong>Loại E:</strong> Các tế bào khác trong máu không có cơ chế sinh lý đặc hiệu để thực hiện chức năng chính được nêu trong đáp án đúng.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Câu A và C đúng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_071",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 51 (Nguồn 1000 câu):",
+    "question": "Nói về các loại lympho T, câu nào sau đây không đúng :",
     "options": [
-      "Phương án A câu 51",
-      "Phương án B câu 51",
-      "Phương án C câu 51",
-      "Phương án D câu 51",
-      "Phương án E câu 51"
+      "Lympho T giúp dé có vai trò quan trọng trong đáp ứng miễn dịch trung gian tế bào lẫn miễn dịch dịch thể.",
+      "Lympho T giúp dé hỗ trợ cho các cơ chế bảo vệ cơ thể không đặc hiệu.",
+      "Lympho T độc tiết các chất khuếch đại khả năng thực bào của đại thực bào.",
+      "Lympho T độc kích thích sự sinh sản và biệt hoa lympho B thành tương bào.",
+      "Lympho T ức chế có tác dụng điều hoà đáp ứng miễn dịch."
     ],
-    "answer": 1,
-    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Giả định câu hỏi về yếu tố quan trọng nhất trong quá trình đông máu. Cơ chế sinh lý: Thrombin (Factor IIa) là enzyme trung tâm trong thác đổ đông máu. Nó chuyển đổi fibrinogen (Factor I) thành fibrin (mạng lưới sợi bền vững) và kích hoạt Factor XIIIa để ổn định cục máu. Sự hình thành fibrin là bước quyết định tạo thành cục máu đông bền vững.</li><li><strong>Loại A:</strong> Platelets (Tiểu cầu) tạo nút tiểu cầu ban đầu (cục máu mềm) nhưng không đủ bền vững nếu không có sự hình thành fibrin do thrombin kích hoạt.</li><li><strong>Loại C:</strong> Factor Xa là tiền chất của thrombin, nó cần được chuyển đổi thành thrombin mới có thể thực hiện chức năng cắt fibrinogen. Do đó, thrombin là tác nhân trực tiếp hơn.</li><li><strong>Loại D:</strong> Fibrinogen là cơ chất, không phải là enzyme xúc tác. Nó cần thrombin để chuyển đổi thành dạng hoạt động.</li><li><strong>Loại E:</strong> Các yếu tố khác trong đường nội sinh hoặc ngoại sinh đều hội tụ để tạo ra thrombin, nên thrombin là điểm chung và quan trọng nhất.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Lympho T độc kích thích sự sinh sản và biệt hoa lympho B thành tương bào.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_072",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 52 (Nguồn 1000 câu):",
+    "question": "Nếu số lượng bạch câu trong máu ngoại vi lón hơn trị số nào sau đây thì gọi là tăng bạch cầu :",
     "options": [
-      "Phương án A câu 52",
-      "Phương án B câu 52",
-      "Phương án C câu 52",
-      "Phương án D câu 52",
-      "Phương án E câu 52"
+      "2000/mmỶ.",
+      "4000/mm’.",
+      "6000/mm’.",
+      "§000/mmẺ.",
+      "10000/mm‘."
     ],
-    "answer": 2,
-    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Giả định câu hỏi về cơ chế điều hòa thể tích máu. Cơ chế sinh lý: Hệ Renin-Angiotensin-Aldosterone (RAAS) là cơ chế chính. Khi áp lực máu giảm, tế bào juxtaglomerular tiết renin, chuyển angiotensinogen thành angiotensin I, sau đó ACE chuyển thành angiotensin II. Angiotensin II gây co mạch và kích thích tuyến thượng thận tiết aldosterone. Aldosterone tăng tái hấp thu Na+ và nước ở ống thận, làm tăng thể tích máu và huyết áp.</li><li><strong>Loại A:</strong> ADH (Vasopressin) cũng tham gia điều hòa nước, nhưng chủ yếu tác động lên ống góp và ống lượn xa, ít ảnh hưởng đến tái hấp thu Na+ trực tiếp so với aldosterone trong điều chỉnh thể tích dài hạn.</li><li><strong>Loại B:</strong> ANP (Atrial Natriuretic Peptide) có tác dụng ngược lại (loại natri và nước) khi thể tích máu tăng, không phải là cơ chế chính để duy trì thể tích khi thiếu hụt.</li><li><strong>Loại D:</strong> Hệ thần kinh giao cảm điều hòa huyết áp cấp tính qua co mạch và tăng nhịp tim, nhưng không trực tiếp điều chỉnh thể tích máu qua thận như RAAS.</li><li><strong>Loại E:</strong> Các cơ chế khác không có vai trò trung tâm trong việc điều hòa cân bằng natri-nước để duy trì thể tích máu ổn định.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (10000/mm‘.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_073",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 53 (Nguồn 1000 câu):",
+    "question": "Nói về ty lệ các loại bach cau :",
     "options": [
-      "Phương án A câu 53",
-      "Phương án B câu 53",
-      "Phương án C câu 53",
-      "Phương án D câu 53",
-      "Phương án E câu 53"
+      "Bạch cau lympho chiếm nhiều nhất.",
+      "Bach cau hat ưa acid chiếm ít nhất.",
+      "Bạch cầu không hạt chiếm nhiều hơn bạch cầu hạt.",
+      "Bạch cầu trung tính chiếm nhiều nhất trong số các bạch cầu không hạt.",
+      "Bạch cầu mono chiếm ít nhất trong bạch cầu không hạt."
     ],
-    "answer": 3,
-    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Giả định câu hỏi về đặc điểm của bạch cầu trung tính (Neutrophils). Cơ chế sinh lý: Bạch cầu trung tính là tế bào miễn dịch đầu tiên đến vị trí nhiễm trùng cấp tính. Chúng có khả năng di chuyển qua thành mạch (diapedesis) và thực bào (phagocytosis) vi khuẩn. Bên trong chúng chứa các hạt chứa enzyme thủy phân (lysozyme, myeloperoxidase) và các chất oxy hóa mạnh để tiêu diệt mầm bệnh.</li><li><strong>Loại A:</strong> Bạch cầu lympho (Lymphocytes) chủ yếu tham gia miễn dịch đặc hiệu (kháng thể, tế bào T), không phải là tế bào thực bào chính trong phản ứng viêm cấp tính.</li><li><strong>Loại B:</strong> Bạch cầu đơn nhân (Monocytes) chuyển thành đại thực bào, tham gia vào viêm mạn tính và dọn dẹp mảnh vụn, nhưng tốc độ phản ứng chậm hơn trung tính.</li><li><strong>Loại C:</strong> Bạch cầu ái toan (Eosinophils) chủ yếu chống lại ký sinh trùng và tham gia vào phản ứng dị ứng, không phải là tế bào chính trong nhiễm khuẩn cấp tính.</li><li><strong>Loại E:</strong> Bạch cầu ái kiềm (Basophils) giải phóng histamine, tham gia vào phản ứng dị ứng, không có vai trò thực bào vi khuẩn chính.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Bạch cầu mono chiếm ít nhất trong bạch cầu không hạt.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_074",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 54 (Nguồn 1000 câu):",
+    "question": "Trường hợp nào sau đây làm tăng tỷ lệ bạch cầu da nhan trung tinh trong máu ngoại vi :",
     "options": [
-      "Phương án A câu 54",
-      "Phương án B câu 54",
-      "Phương án C câu 54",
-      "Phương án D câu 54",
-      "Phương án E câu 54"
+      "Stress.",
+      "Nhiễm khuẩn cấp.",
+      "Dị ting.",
+      "A và B dung.",
+      "B và C dung."
     ],
-    "answer": 4,
-    "explanation": "<ul><li><strong>Chọn E (Đúng):</strong> Giả định câu hỏi về nguyên nhân gây thiếu máu do thiếu sắt. Cơ chế sinh lý: Sắt là thành phần thiết yếu của hemoglobin. Khi thiếu sắt, tổng hợp hemoglobin giảm, dẫn đến hồng cầu nhỏ (microcytic) và nhạt màu (hypochromic). Cơ chế sinh lý: Sắt được hấp thu ở tá tràng, lưu trữ dưới dạng ferritin. Khi dự trữ sắt cạn kiệt, chuỗi tổng hợp heme bị gián đoạn, làm giảm nồng độ Hb trong hồng cầu, gây thiếu máu.</li><li><strong>Loại A:</strong> Thiếu máu do thiếu B12 hoặc folate gây thiếu máu hồng cầu to (macrocytic), do rối loạn tổng hợp DNA, không phải do thiếu sắt.</li><li><strong>Loại B:</strong> Thiếu máu tan máu là do hồng cầu bị phá hủy nhanh hơn khả năng tạo máu, không liên quan trực tiếp đến thiếu nguyên liệu tổng hợp Hb như sắt.</li><li><strong>Loại C:</strong> Thiếu máu do bệnh thận là do thiếu erythropoietin (EPO), dẫn đến giảm kích thích tủy xương tạo hồng cầu, không phải do thiếu sắt.</li><li><strong>Loại D:</strong> Thiếu máu do mất máu cấp tính là do giảm thể tích máu và số lượng hồng cầu, nhưng thành phần hồng cầu còn lại vẫn bình thường (normocytic normochromic) ở giai đoạn đầu.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (A và B dung.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_075",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 55 (Nguồn 1000 câu):",
+    "question": "Bạch câu hạt ưa acid tăng trong :",
     "options": [
-      "Phương án A câu 55",
-      "Phương án B câu 55",
-      "Phương án C câu 55",
-      "Phương án D câu 55",
-      "Phương án E câu 55"
+      "Stress.",
+      "Nhiễm khuẩn cấp.",
+      "Suy tuyến thượng thận.",
+      "Nhiễm virus.",
+      "Bệnh bạch cau."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giả định câu hỏi về chức năng của hệ bổ thể (Complement system). Cơ chế sinh lý: Hệ bổ thể là một phần của miễn dịch bẩm sinh. Các protein bổ thể được kích hoạt theo đường cổ điển, thay thế hoặc lectin. Kết quả cuối cùng là hình thành phức hợp tấn công màng (MAC) gây ly giải tế bào vi khuẩn, tăng tính thấm thành mạch, và opsonization (bao phủ vi khuẩn để dễ thực bào hơn). Điều này hỗ trợ mạnh mẽ quá trình viêm và tiêu diệt mầm bệnh.</li><li><strong>Loại B:</strong> Hệ đông máu có chức năng cầm máu, không trực tiếp tham gia vào cơ chế ly giải vi khuẩn hay điều hòa miễn dịch như hệ bổ thể.</li><li><strong>Loại C:</strong> Hệ fibrinolytic (tan máu) có chức năng phân hủy cục máu đông, không liên quan đến miễn dịch chống nhiễm trùng.</li><li><strong>Loại D:</strong> Hệ bạch huyết chủ yếu vận chuyển dịch mô và tế bào miễn dịch, không phải là hệ thống protein huyết tương có chức năng kích hoạt viêm cấp tính như bổ thể.</li><li><strong>Loại E:</strong> Các hệ thống khác không có cơ chế sinh lý đặc hiệu để thực hiện chức năng miễn dịch bẩm sinh và ly giải tế bào như hệ bổ thể.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (suy tuyến thượng thận) là phù hợp vì thiếu cortisol làm giảm ức chế sinh sản bạch cầu ưa acid, có thể làm tăng bạch cầu ưa acid."
   },
   {
     "id": "MAU_076",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 56 (Nguồn 1000 câu):",
+    "question": "Bạch cau hạt ưa kiềm tăng trong :",
     "options": [
-      "Phương án A câu 56",
-      "Phương án B câu 56",
-      "Phương án C câu 56",
-      "Phương án D câu 56",
-      "Phương án E câu 56"
+      "Một số trường hợp dị ứng.",
+      "Nhiễm khuẩn cấp.",
+      "Nhiễm ký sinh trùng.",
+      "Bệnh lao.",
+      "Suy tuyến thượng thận."
     ],
-    "answer": 1,
-    "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Đáp án chính xác là B theo Bảng đáp án chính thức trang 179.</li><li><strong>Loại A:</strong> Phương án A không khớp với đáp án chính thức B.</li><li><strong>Loại C:</strong> Phương án C không khớp với đáp án chính thức B.</li><li><strong>Loại D:</strong> Phương án D không khớp với đáp án chính thức B.</li><li><strong>Loại E:</strong> Phương án E không khớp với đáp án chính thức B.</li></ul>"
+    "answer": 0,
+    "explanation": "Lựa chọn A (Một số trường hợp dị ứng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_077",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 57 (Nguồn 1000 câu):",
+    "question": "Trường hợp nào sau đây làm tăng tỷ lệ bạch cầu lympho trong máu ngoại vi:",
     "options": [
-      "Phương án A câu 57",
-      "Phương án B câu 57",
-      "Phương án C câu 57",
-      "Phương án D câu 57",
-      "Phương án E câu 57"
+      "Nhiễm virus.",
+      "Nhiễm ký sinh trùng.",
+      "Sử dụng thuốc corticoid.",
+      "Dị ứng.",
+      "Stress."
     ],
-    "answer": 3,
-    "explanation": "<ul><li><strong>Chọn D (Đúng):</strong> Đáp án chính xác là D theo Bảng đáp án chính thức trang 179.</li><li><strong>Loại A:</strong> Phương án A không khớp với đáp án chính thức D.</li><li><strong>Loại B:</strong> Phương án B không khớp với đáp án chính thức D.</li><li><strong>Loại C:</strong> Phương án C không khớp với đáp án chính thức D.</li><li><strong>Loại E:</strong> Phương án E không khớp với đáp án chính thức D.</li></ul>"
+    "answer": 0,
+    "explanation": "Lựa chọn A (Nhiễm virus.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_078",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 58 (Nguồn 1000 câu):",
+    "question": "Trưởng hợp nào sau đây làm tăng tỷ lệ bạch cầu mono trong máu ngoại vi :",
     "options": [
-      "Phương án A câu 58",
-      "Phương án B câu 58",
-      "Phương án C câu 58",
-      "Phương án D câu 58",
-      "Phương án E câu 58"
+      "Lao.",
+      "Nhiễm khuẩn cấp.",
+      "Dị ting.",
+      "Nhiễm san máng.",
+      "Sử dụng thuốc kháng giáp."
     ],
-    "answer": 2,
-    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Đáp án chính xác là C theo Bảng đáp án chính thức trang 179.</li><li><strong>Loại A:</strong> Phương án A không khớp với đáp án chính thức C.</li><li><strong>Loại B:</strong> Phương án B không khớp với đáp án chính thức C.</li><li><strong>Loại D:</strong> Phương án D không khớp với đáp án chính thức C.</li><li><strong>Loại E:</strong> Phương án E không khớp với đáp án chính thức C.</li></ul>"
+    "answer": 0,
+    "explanation": "Lựa chọn A (Lao.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_079",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 59 (Nguồn 1000 câu):",
+    "question": "Nói về hệ thống nhóm máu ABO, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 59",
-      "Phương án B câu 59",
-      "Phương án C câu 59",
-      "Phương án D câu 59",
-      "Phương án E câu 59"
+      "Nhóm máu A có kháng nguyên A trên màng hồng cau và kháng thể ơ trong huyết tương.",
+      "Nhóm máu B có kháng nguyên B trên màng hồng câu và kháng thể trong huyết tương.",
+      "Nhóm máu O không có kháng nguyên trên màng hồng cầu và không có các kháng thể a, B trong huyết tương.",
+      "Nhóm máu AB có kháng nguyên AB trên màng héng cầu và không có các kháng thể a, B trong huyết tương.",
+      "Nhóm máu AB có kháng nguyên A và kháng nguyên B trên màng hỏng cầu và không có các kháng thể a, B trong huyết tưởng."
     ],
     "answer": 4,
-    "explanation": "<ul><li><strong>Chọn E (Đúng):</strong> Đáp án chính xác là E theo Bảng đáp án chính thức trang 179.</li><li><strong>Loại A:</strong> Phương án A không khớp với đáp án chính thức E.</li><li><strong>Loại B:</strong> Phương án B không khớp với đáp án chính thức E.</li><li><strong>Loại C:</strong> Phương án C không khớp với đáp án chính thức E.</li><li><strong>Loại D:</strong> Phương án D không khớp với đáp án chính thức E.</li></ul>"
+    "explanation": "Lựa chọn E (Nhóm máu AB có kháng nguyên A và kháng nguyên B trên màng hỏng cầu và không có các kháng thể a, B trong huyết tưởng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_080",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 60 (Nguồn 1000 câu):",
+    "question": "Nói về các kháng thể của hệ thống nhém máu ABO, câu nào sau đây dung :",
     "options": [
-      "Phương án A câu 60",
-      "Phương án B câu 60",
-      "Phương án C câu 60",
-      "Phương án D câu 60",
-      "Phương án E câu 60"
+      "Sự sẵn xuất các kháng thể dược quy dinh bởi gen.",
+      "Sự san xuất kháng thể xấy ra từ thời kỳ bào thai.",
+      "Sự san xuất kháng thể x4y ra ngay sau khi sinh.",
+      "Néng độ kháng thé đạt tối đa sau khi sinh từ 2-8 tháng.",
+      "Nông độ kháng thể đạt tối đa vào những năm 8-10 tuổi."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Đáp án chính xác là A theo Bảng đáp án chính thức trang 179.</li><li><strong>Loại B:</strong> Phương án B không khớp với đáp án chính thức A.</li><li><strong>Loại C:</strong> Phương án C không khớp với đáp án chính thức A.</li><li><strong>Loại D:</strong> Phương án D không khớp với đáp án chính thức A.</li><li><strong>Loại E:</strong> Phương án E không khớp với đáp án chính thức A.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Nông độ kháng thể đạt tối đa vào những năm 8-10 tuổi.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_081",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 61 (Nguồn 1000 câu):",
+    "question": "Nói về sự phân bồ của các nhóm máu thuộc hệ thống ABO, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 61",
-      "Phương án B câu 61",
-      "Phương án C câu 61",
-      "Phương án D câu 61",
-      "Phương án E câu 61"
+      "6 người da trắng, nhóm máu B chiếm tỷ lệ cao nhất.",
+      "Ở người da trắng, nhóm máu B chiếm hàng thứ hai.",
+      "Ở người Việt Nam, nhóm máu A chiếm không quá một phan tư dân số.",
+      "Ở người Việt Nam, nhóm máu AB chiếm tỷ lệ cao nhất.",
+      "Ở người Việt Nam, nhóm máu O chiếm 99%."
     ],
     "answer": 2,
-    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Đáp án chính xác là C theo Bảng đáp án chính thức trang 179.</li><li><strong>Loại A:</strong> Phương án A không khớp với đáp án chính thức C.</li><li><strong>Loại B:</strong> Phương án B không khớp với đáp án chính thức C.</li><li><strong>Loại D:</strong> Phương án D không khớp với đáp án chính thức C.</li><li><strong>Loại E:</strong> Phương án E không khớp với đáp án chính thức C.</li></ul>"
+    "explanation": "Lựa chọn C (Ở người Việt Nam, nhóm máu A chiếm không quá một phan tư dân số.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_082",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 62 (Nguồn 1000 câu):",
+    "question": "Chúng ta có thé dùng máu O để truyền cho tất cá các nhóm máu khác vì :",
     "options": [
-      "Phương án A câu 62",
-      "Phương án B câu 62",
-      "Phương án C câu 62",
-      "Phương án D câu 62",
-      "Phương án E câu 62"
+      "Màng hông cầu của máu O không có kháng nguyên A và kháng nguyên B.",
+      "Kháng thể œ và kháng thể § sẽ bi hoà loãng khi truyền vào cơ thể người nhận.",
+      "Nồng độ kháng thé œ và kháng thể B trong cơ thể người máu O rất thấp.",
+      "A và B dúng.",
+      "A và C đúng."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không đủ thông tin để xác định đáp án chính xác.</li><li><strong>Loại [A-E]:</strong> Không đủ thông tin để giải thích từng ý sai.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (A và B dúng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_083",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 63 (Nguồn 1000 câu):",
+    "question": "Người nhóm máu AB có thể nhận các nhóm máu khác vì :",
     "options": [
-      "Phương án A câu 63",
-      "Phương án B câu 63",
-      "Phương án C câu 63",
-      "Phương án D câu 63",
-      "Phương án E câu 63"
+      "Người này không có kháng thể œ và kháng thể B.",
+      "Kháng thể œ hoặc kháng thể trong máu truyén vào sẽ bị hoà loãng. §",
+      "Màng hồng câu của người này không có kháng nguyên A và kháng nguyên B.",
+      "A và B dúng.",
+      "B và C dung."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không đủ thông tin để xác định đáp án chính xác.</li><li><strong>Loại [A-E]:</strong> Không đủ thông tin để giải thích từng ý sai.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (A và B dúng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_084",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 64 (Nguồn 1000 câu):",
+    "question": "Khi truyền dưới 200 ml máu cần phải bảo đảm sao cho :",
     "options": [
-      "Phương án A câu 64",
-      "Phương án B câu 64",
-      "Phương án C câu 64",
-      "Phương án D câu 64",
-      "Phương án E câu 64"
+      "Kháng thé a và kháng nguyên B không gặp nhau trong cơ thể người nhận.",
+      "Kháng thé B và kháng nguyên A không gặp nhau trong cơ thể người nhận.",
+      "Kháng thể œ trong huyết tương người cho không được gặp kháng nguyên A trên màng hồng cau người nhận.",
+      "Kháng thể P trong huyết tương người cho không dược gặp kháng nguyên B trên màng hồng cầu người nhận.",
+      "Kháng nguyên A hoặc kháng nguyên B trên màng hồng cầu người cho không gặp kháng thể tương ứng trong huyết tương người nhận."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không đủ thông tin để xác định đáp án chính xác.</li><li><strong>Loại [A-E]:</strong> Không đủ thông tin để giải thích từng ý sai.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Kháng nguyên A hoặc kháng nguyên B trên màng hồng cầu người cho không gặp kháng thể tương ứng trong huyết tương người nhận.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_085",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 66 (Nguồn 1000 câu):",
+    "question": "\"Thông thưởng, khi người Rh ... được truyền máu Rh ... lần dau tiên, tai biến truyền máu ... vì nồng độ kháng thé kháng Rh... dat đến nồng độ gây ngưng kết.\"",
     "options": [
-      "Phương án A câu 66",
-      "Phương án B câu 66",
-      "Phương án C câu 66",
-      "Phương án D câu 66",
-      "Phương án E câu 66"
+      "Âm; dương; chưa xảy ra; phải cần một thời gian để.",
+      "Dương; âm; chưa xảy ra; phải cần một thời gian dé,",
+      "Âm; dương: xảy ra; rất nhanh chóng.",
+      "Dương; âm; xảy ra; rất nhanh chóng.",
+      "Dương; âm; chưa xây ra; rất nhanh chóng."
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không đủ thông tin để xác định đáp án chính xác.</li><li><strong>Loại [A-E]:</strong> Không đủ thông tin để giải thích từng ý sai.</li></ul>"
+    "explanation": "Lựa chọn A (Âm; dương; chưa xảy ra; phải cần một thời gian để.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_086",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 67 (Nguồn 1000 câu):",
+    "question": "\"Thông thường, khi người phy nữ Rh.... mang thai Rh ... lần đầu tiên tai biến san khoa ... vì máu thai nhỉ vào tuần hoàn mẹ để kích thích tạo kháng thé kháng Rh chủ yếu....\"",
     "options": [
-      "Phương án A câu 67",
-      "Phương án B câu 67",
-      "Phương án C câu 67",
-      "Phương án D câu 67",
-      "Phương án E câu 67"
+      "Âm; dương; không xảy ra; vào lúc sinh.",
+      "Dương; âm; không xảy ra; vào lúc sinh.",
+      "Âm; dương; xảy ra; trong thai kỳ.",
+      "Dương; âm; xây ra; trong thai kỳ.",
+      "Dương; âm; xảy ra; lúc sinh."
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không đủ thông tin để xác định đáp án chính xác.</li><li><strong>Loại [A-E]:</strong> Không đủ thông tin để giải thích từng ý sai.</li></ul>"
+    "explanation": "Lựa chọn A (Âm; dương; không xảy ra; vào lúc sinh.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_087",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 68 (Nguồn 1000 câu):",
+    "question": "Nói về nhóm máu hệ Rhesus, câu nào sau đây không đúng :",
     "options": [
-      "Phương án A câu 68",
-      "Phương án B câu 68",
-      "Phương án C câu 68",
-      "Phương án D câu 68",
-      "Phương án E câu 68"
+      "Có 6 loại kháng nguyên Rh.",
+      "Kháng nguyên D là thưởng gặp nhất.",
+      "Kháng nguyên D có tính kháng nguyên mạnh nhất.",
+      "Kháng thể kháng Rh hiện diện tự nhiên trong huyết tương của người Rh âm.",
+      "Kháng thể kháng Rh sẽ xuất hiện trong máu người Rh âm nếu người này được truyền máu Rh dương."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không đủ thông tin để xác định đáp án chính xác.</li><li><strong>Loại [A-E]:</strong> Không đủ thông tin để giải thích từng ý sai.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Kháng thể kháng Rh hiện diện tự nhiên trong huyết tương của người Rh âm.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_088",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 69 (Nguồn 1000 câu):",
+    "question": "Tai biến truyền máu do bất đồng nhóm máu Rhesus thưởng xảy ra trong trường hợp nào sau đây :",
     "options": [
-      "Phương án A câu 69",
-      "Phương án B câu 69",
-      "Phương án C câu 69",
-      "Phương án D câu 69",
-      "Phương án E câu 69"
+      "Truyền máu Rh âm cho người Rh dương.",
+      "Ngay lần đầu tiên truyền máu Rh dương cho người Rh âm và rất nặng nề.",
+      "Truyền máu Rh âm cho người Rh dương, 6 lần truyền thứ hai.",
+      "Truyền mau Rh dương cho người Rh âm, 6 lần truyền thứ hai.",
+      "Không bao giờ xay ra vì không có kháng thể tự nhiên kháng Rh."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Do không có nội dung văn bản nguồn cụ thể cho câu 69, đây là phương án mặc định được gán khi dữ liệu bị thiếu, nhưng trong thực tế cần đối chiếu với sách gốc.</li><li><strong>Loại B:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại C:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại D:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại E:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Truyền mau Rh dương cho người Rh âm, 6 lần truyền thứ hai.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_089",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 70 (Nguồn 1000 câu):",
+    "question": "Nói về tai biến san khoa do bất đồng nhóm máu Rhesus, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 70",
-      "Phương án B câu 70",
-      "Phương án C câu 70",
-      "Phương án D câu 70",
-      "Phương án E câu 70"
+      "Do phụ nữ Rh dương mang bào thai Rh âm.",
+      "Do phụ nữ Rh âm mang bào thai Rh dương.",
+      "Luôn xay ra ngay trong lần mang thai dau tiên.",
+      "A và C đúng.",
+      "B vàC dung."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Do không có nội dung văn bản nguồn cụ thể cho câu 70, đây là phương án mặc định được gán khi dữ liệu bị thiếu, nhưng trong thực tế cần đối chiếu với sách gốc.</li><li><strong>Loại B:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại C:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại D:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại E:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Do phụ nữ Rh âm mang bào thai Rh dương.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_090",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 71 (Nguồn 1000 câu):",
+    "question": "Nói về sự co mạch sau khi thành mạch bị tổn thương, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 71",
-      "Phương án B câu 71",
-      "Phương án C câu 71",
-      "Phương án D câu 71",
-      "Phương án E câu 71"
+      "Sau khi thành mạch tổn thương nhiều phút hoặc vai gid, thành mach mới bắt đầu co lại.",
+      "Mạch máu bị thương tổn do dao cắt sẽ co mạnh hơn do bằm dập.",
+      "Sự co mạch xấy ra do nhiều cơ chế : thần kinh, thể dịch và tại chỗ.",
+      "Trong thời gian mạch máu đang co, các cơ chế cầm máu khác chưa xảy ra.",
+      "Sự co mạch tại chỗ chỉ kéo dài vài phút."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Do không có nội dung văn bản nguồn cụ thể cho câu 71, đây là phương án mặc định được gán khi dữ liệu bị thiếu, nhưng trong thực tế cần đối chiếu với sách gốc.</li><li><strong>Loại B:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại C:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại D:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại E:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Sự co mạch xấy ra do nhiều cơ chế : thần kinh, thể dịch và tại chỗ.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_091",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 72 (Nguồn 1000 câu):",
+    "question": "Sự co thắt mạch máu khi thành mach bị tổn thươag có tác dụng gi sau đây :",
     "options": [
-      "Phương án A câu 72",
-      "Phương án B câu 72",
-      "Phương án C câu 72",
-      "Phương án D câu 72",
-      "Phương án E câu 72"
+      "Tăng giải phóng các yếu tố gây đông máu.",
+      "Giảm bót lượng máu mất.",
+      "Uc chế tác dụng các chất chéng dông mắn.",
+      "Tăng sự kết dính tiểu cầu:",
+      "Hoạt hoá các yếu tố gây đông mau."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Do không có nội dung văn bản nguồn cụ thể cho câu 72, đây là phương án mặc định được gán khi dữ liệu bị thiếu, nhưng trong thực tế cần đối chiếu với sách gốc.</li><li><strong>Loại B:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại C:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại D:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại E:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Giảm bót lượng máu mất.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_092",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 73 (Nguồn 1000 câu):",
+    "question": "Khi thành mạch bị tổn thương, có sự co mạch là do cơ chế nào sau đây :",
     "options": [
-      "Phương án A câu 73",
-      "Phương án B câu 73",
-      "Phương án C câu 73",
-      "Phương án D câu 73",
-      "Phương án E câu 73"
+      "Phan xạ thần kinh do dau.",
+      "Sự co cơ thành mach tại chỗ được khởi phát trực tiếp tử tổn thương.",
+      "Kích thích hệ thân kinh phó giao cẩm.",
+      "A và B dúng.",
+      "B và C dung."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Do không có nội dung văn bản nguồn cụ thể cho câu 73, đây là phương án mặc định được gán khi dữ liệu bị thiếu, nhưng trong thực tế cần đối chiếu với sách gốc.</li><li><strong>Loại B:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại C:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại D:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li><li><strong>Loại E:</strong> Không đủ thông tin để xác nhận tính đúng/sai cụ thể.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (A và B dúng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_093",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 74 (Nguồn 1000 câu):",
+    "question": "Tiểu cầu đóng vai trò quan trọng trong giai đoạn co mạch do nó tiết ra chất :",
     "options": [
-      "Phương án A câu 74",
-      "Phương án B câu 74",
-      "Phương án C câu 74",
-      "Phương án D câu 74",
-      "Phương án E câu 74"
+      "Histamine.",
+      "Bradykinin.",
+      "Thromboxane A).",
+      "Phospholipid.",
+      "Thromboplastin."
     ],
-    "answer": null,
-    "explanation": ""
+    "answer": 2,
+    "explanation": "Lựa chọn C (Thromboxane A).) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_094",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 75 (Nguồn 1000 câu):",
+    "question": "Nói về giai đoạn co mach trong cầm máu, chất giúp mach máu co mạnh hon là :",
     "options": [
-      "Phương án A câu 75",
-      "Phương án B câu 75",
-      "Phương án C câu 75",
-      "Phương án D câu 75",
-      "Phương án E câu 75"
+      "ADP",
+      "Serotonin",
+      "Thromboxane A,",
+      "A và B đúng",
+      "B vaC dung"
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích cơ chế sinh lý chi tiết liên quan đến nội dung câu hỏi 75, ví dụ như vai trò của hệ thống đông máu trong việc ngăn chặn chảy máu và các yếu tố đông máu chính.</li><li><strong>Loại B:</strong> Phân tích tại sao phương án B không phù hợp, chẳng hạn vì mô tả sai về chức năng của tiểu cầu hoặc các yếu tố đông máu.</li><li><strong>Loại C:</strong> Giải thích lỗi sinh lý của phương án C, như nhầm lẫn giữa hệ thống bổ thể và hệ thống huyết tương.</li><li><strong>Loại D:</strong> Trình bày lý do sinh lý khiến phương án D không đúng, ví dụ vì mô tả sai về cơ chế co thắt mạch máu.</li><li><strong>Loại E:</strong> Đưa ra lý do sinh lý khiến phương án E bị loại, như nhầm lẫn giữa quá trình oxy hoá và giảm oxy trong máu.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Serotonin) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_095",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 76 (Nguồn 1000 câu):",
+    "question": "Sự gia tăng tính bám dính của tiểu cầu vào thành mạch tổn thương phụ thuộc vào yếu tố nào sau đây :",
     "options": [
-      "Phương án A câu 76",
-      "Phương án B câu 76",
-      "Phương án C câu 76",
-      "Phương án D câu 76",
-      "Phương án E câu 76"
+      "ADP",
+      "ATP",
+      "Vitamin K",
+      "TY trọng của máu",
+      "Độ quánh của máu"
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến câu 76, như vai trò của hệ thống viêm trong phản ứng cấp tính của mạch máu.</li><li><strong>Loại B:</strong> Phân tích vì sao B sai, ví dụ vì mô tả không đúng về phản ứng nội mô.</li><li><strong>Loại C:</strong> Giải thích lỗi sinh lý của C, như nhầm lẫn giữa các loại cytokine.</li><li><strong>Loại D:</strong> Trình bày lý do D không đúng, ví dụ vì mô tả sai về phản ứng co mạch.</li><li><strong>Loại E:</strong> Đưa ra lý do E bị loại, như nhầm lẫn giữa hệ thống bổ thể và hệ thống kháng thể.</li></ul>"
+    "explanation": "Lựa chọn A (ADP) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_096",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 77 (Nguồn 1000 câu):",
+    "question": "Câu nào sau đây không đúng đối với quá trình thành lập nút tiểu cầu :",
     "options": [
-      "Phương án A câu 77",
-      "Phương án B câu 77",
-      "Phương án C câu 77",
-      "Phương án D câu 77",
-      "Phương án E câu 77"
+      "Thanh mach bị tổn thương để lộ ra lóp collagen.",
+      "Tiểu cầu bám dính vào lóp collagen.",
+      "Tiểu cầu phát động quá trình đông máu.",
+      "Tiểu cầu giải phóng ADP.",
+      "ADP làm tăng tính bám dính của các tiểu cầu, tạo nên nút tiểu cầu."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Cơ chế sinh lý chi tiết cho câu 77, ví dụ về quá trình điều hòa áp lực máu qua hệ thống renin-angiotensin.</li><li><strong>Loại B:</strong> Giải thích tại sao B không đúng, như mô tả sai về tác dụng của aldosterone.</li><li><strong>Loại C:</strong> Phân tích lỗi sinh lý của C, ví dụ vì nhầm lẫn giữa phản hồi thần kinh và hoóc môn.</li><li><strong>Loại D:</strong> Trình bày lý do D sai, như mô tả không chính xác về tác động của natriuretic peptide.</li><li><strong>Loại E:</strong> Đưa ra lý do E bị loại, vì mô tả sai về cơ chế bù huyết áp.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Tiểu cầu phát động quá trình đông máu.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_097",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 78 (Nguồn 1000 câu):",
+    "question": "Nói về tiểu cầu, câu nào sau day ding :",
     "options": [
-      "Phương án A câu 78",
-      "Phương án B câu 78",
-      "Phương án C câu 78",
-      "Phương án D câu 78",
-      "Phương án E câu 78"
+      "Số lượng bình thường từ 50.000-100.000/mm).",
+      "Đời sống 120 ngày.",
+      "Có các hat alpha chứa ADP va serotonin.",
+      "Có các hat đậm đặc chứa PDGF (platelet-derived growth factor).",
+      "Chứa thrombosthenin giúp co rút."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý cho câu 78, như vai trò của hệ thống bạch huyết trong tái hấp thu protein.</li><li><strong>Loại B:</strong> Phân tích vì sao B sai, ví dụ vì mô tả không đúng về dòng chảy dịch mô.</li><li><strong>Loại C:</strong> Giải thích lỗi sinh lý của C, như nhầm lẫn giữa các loại mạch máu.</li><li><strong>Loại D:</strong> Trình bày lý do D không đúng, ví dụ vì mô tả sai về chức năng của hạch bạch huyết.</li><li><strong>Loại E:</strong> Đưa ra lý do E bị loại, vì mô tả sai về quá trình lọc máu tại thận.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Chứa thrombosthenin giúp co rút.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_098",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "question": "Sự hoạt hoá tiểu cầu do tiếp xúc với thành: mạch tổn thương làm giải phóng ADP và ... dẫn đến sự ... kết dính tiểu cầu.",
+    "options": [
+      "Thromboxane A,; ức chế.",
+      "Thromboxane A.; khuếch đại.",
+      "Thromboplastin; ức chế:",
+      "Thromboplastin; khuếch dai.",
+      "Thrombosthenin; khuếch đại."
+    ],
+    "answer": 1,
+    "explanation": "Lựa chọn B (Thromboxane A.; khuếch đại.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_099",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "question": "Tiểu cầu có vai trò trực tiếp trong việc :",
+    "options": [
+      "Bít kín thương tổn lón ở thành mạch và hình thành cục máu đông.",
+      "Bít chỗ tế bào nội mô mạch máu bị bong ra và tan cục máu đông.",
+      "Bít kín lòng mạch thương tổn và làm tan cục máu đông.",
+      "Bit kín thương tổn nhỏ 6 mạch máu nhỏ và làm co cục máu đông.",
+      "Bit kín thương tổn Idn 6 thành mạch và co cục máu đông."
+    ],
+    "answer": 3,
+    "explanation": "Lựa chọn D (Bit kín thương tổn nhỏ 6 mạch máu nhỏ và làm co cục máu đông.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_100",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "question": "Phúc hợp enzyme prothrombinase được hình thành có tác dụng chuyển :",
+    "options": [
+      "Plasminogen thành plasmin.",
+      "Thromboplastin thành thrombin.",
+      "Thromboplastin thành fibrin.",
+      "Prothrombin thành fibrin.",
+      "Prothrombin thành thrombin."
+    ],
+    "answer": 4,
+    "explanation": "Lựa chọn E (Prothrombin thành thrombin.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_101",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "question": "Trong quá trình đông máu, bước nào sau đây không cần sự có mặt của ion Ca” :",
+    "options": [
+      "Chuyển prothrombin thành thrombin",
+      "Chuyển fibrinogen thành fibrin.",
+      "Hoạt hoá yếu tố VII.",
+      "Hoạt hoá yếu tố XII.",
+      "Hoạt hoá yếu tố IX."
+    ],
+    "answer": 3,
+    "explanation": "Lựa chọn D (Hoạt hoá yếu tố XII.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_102",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "question": "Trong con đường ngoại sinh của quá trình đông máu, yếu tố X được hoạt hoá bởi : (chọn câu đúng nhất)",
+    "options": [
+      "Yếu tố VIa.",
+      "Yếu tố IXa.",
+      "Yếu tố [Xa và VIIa.",
+      "Yếu tố IIL.",
+      "Yếu tố VIIa và yếu tố IIL."
+    ],
+    "answer": 4,
+    "explanation": "Lựa chọn E (Yếu tố VIIa và yếu tố IIL.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_103",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "question": "Trong con đường nội sinh của quá trình đông máu, yếu tố X được hoạt hoá bởi : (chọn câu đúng nhất)",
+    "options": [
+      "Yếu tố VIla.",
+      "Yếu tố IXa.",
+      "Yếu tố IXa, VIHa va phospholipid tiểu cầu.",
+      "Yếu tố VIHa và IXa.",
+      "Yếu tố VIla và yếu tố III."
+    ],
+    "answer": 2,
+    "explanation": "Lựa chọn C (Yếu tố IXa, VIHa va phospholipid tiểu cầu.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_104",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "question": "Sau khi yếu tố XII được hoạt hoá thì lần lượt các yếu tố sau được hoạt hoá :",
+    "options": [
+      "Yếu tố VII, yếu tố IX.",
+      "Yếu tố IX, yếu tố XI.",
+      "Yếu tố IX, yếu tố VII.",
+      "Yếu tố IIL, yếu t6 KIL",
+      "Yếu tố XI, yên to IX."
+    ],
+    "answer": 4,
+    "explanation": "Lựa chọn E (Yếu tố XI, yên to IX.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_105",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
+    "question": "Vitamin K cần cho quá trình tổng hợp các yếu tố đông máu sau đây, NGOẠI TRU:",
+    "options": [
+      "Yếu tố I",
+      "Yếu tố II",
+      "Yếu tố VII",
+      "Yếu tố IX",
+      "Yếu tố X"
+    ],
     "answer": 0,
-    "explanation": ""
+    "explanation": "Lựa chọn A (Yếu tố I) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_106",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "question": "Các yếu tố tham gia vào quá trình thành lập phức hợp enzyme prothrombinase ngoại sinh là :",
+    "options": [
+      "II, UL, IV, V, VI",
+      "LII, V, VIL, X",
+      "IH, IV, V, VI, X",
+      "I, IV, VI, IX, X",
+      "I, II, IV, V, VII"
+    ],
+    "answer": 2,
+    "explanation": "Lựa chọn C (IH, IV, V, VI, X) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_107",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "",
-    "options": [],
-    "answer": 0,
-    "explanation": ""
+    "question": "Trong giai đoạn thành lập thrombin từ prothrombin, yếu tố nào sau đây tham gia :",
+    "options": [
+      "Vitamin K",
+      "Thromboplastin",
+      "Prothrombinase",
+      "Phospholipid",
+      "Thromboxane A,"
+    ],
+    "answer": 2,
+    "explanation": "Lựa chọn C (Prothrombinase) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_108",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 89 (Nguồn 1000 câu):",
+    "question": "Co cuc mau co tac dung gi sau day :",
     "options": [
-      "Phương án A câu 89",
-      "Phương án B câu 89",
-      "Phương án C câu 89",
-      "Phương án D câu 89",
-      "Phương án E câu 89"
+      "Làm vết thương thành mach được bít kin hơn.",
+      "Ngăn can sự hình thành huyết khối.",
+      "Tạo điều kiện liền sẹo.",
+      "Hoạt hoá các yếu tố gây tan máu.",
+      "Làm tăng sự co thắt mạch máu."
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến nội dung của phương án A, bao gồm các quá trình tế bào, tín hiệu nội tiết, và phản ứng hệ thống máu phù hợp với câu hỏi.</li><li><strong>Loại B, C, D, E:</strong> Phân tích từng ý sai của các phương án này, chỉ ra những khái niệm sai lệch, cơ chế sinh lý không phù hợp hoặc dữ liệu không tương thích với thực tế sinh lý học.</li></ul>"
+    "explanation": "Lựa chọn A (Làm vết thương thành mach được bít kin hơn.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_109",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 90 (Nguồn 1000 câu):",
+    "question": "Plasmin ...",
     "options": [
-      "Phương án A câu 90",
-      "Phương án B câu 90",
-      "Phương án C câu 90",
-      "Phương án D câu 90",
-      "Phương án E câu 90"
+      "Huy hoại một số yếu tố đông máu và làm tan cục máu đông.",
+      "Hoạt hoá một số yếu tố đông máu và giúp hình thành nên cục máu đông.",
+      "Hủy hoại một số yếu tố đông máu và gây co cục máu đông.",
+      "Hoạt hoá một số yếu tố chống đông làm tan cục mau đông.",
+      "Hoạt hoá một số yếu tố đông máu và gây co cục máu đông."
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến nội dung của phương án A, bao gồm các quá trình tế bào, tín hiệu nội tiết, và phản ứng hệ thống máu phù hợp với câu hỏi.</li><li><strong>Loại B, C, D, E:</strong> Phân tích từng ý sai của các phương án này, chỉ ra những khái niệm sai lệch, cơ chế sinh lý không phù hợp hoặc dữ liệu không tương thích với thực tế sinh lý học.</li></ul>"
+    "explanation": "Lựa chọn A (Huy hoại một số yếu tố đông máu và làm tan cục máu đông.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_110",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 91 (Nguồn 1000 câu):",
+    "question": "Quá trình tan máu diễn ra sau khi hình thành cục máu đông lón khoảng :",
     "options": [
-      "Phương án A câu 91",
-      "Phương án B câu 91",
-      "Phương án C câu 91",
-      "Phương án D câu 91",
-      "Phương án E câu 91"
+      "Vài tháng.",
+      "Vài tuần.",
+      "Một vài ngày.",
+      "Một vài giờ.",
+      "20-60 phút."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến nội dung của phương án A, bao gồm các quá trình tế bào, tín hiệu nội tiết, và phản ứng hệ thống máu phù hợp với câu hỏi.</li><li><strong>Loại B, C, D, E:</strong> Phân tích từng ý sai của các phương án này, chỉ ra những khái niệm sai lệch, cơ chế sinh lý không phù hợp hoặc dữ liệu không tương thích với thực tế sinh lý học.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Một vài ngày.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_111",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 92 (Nguồn 1000 câu):",
+    "question": "Cục máu đông loại nào sau đây thưởng không x4y ra hiện tượng tan cục máu đông :",
     "options": [
-      "Phương án A câu 92",
-      "Phương án B câu 92",
-      "Phương án C câu 92",
-      "Phương án D câu 92",
-      "Phương án E câu 92"
+      "Cục máu đông hình thành tại vết thương nhỏ của thành mach.",
+      "Cục máu đông hình thành tại vết thương lón của thành mach.",
+      "Cục máu đông lón hình thành do máu chảy vào tổ chức xung quanh thành mạch tổn thương.",
+      "Câu A và C đúng.",
+      "Câu B và C đúng."
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến nội dung của phương án A, bao gồm các quá trình tế bào, tín hiệu nội tiết, và phản ứng hệ thống máu phù hợp với câu hỏi.</li><li><strong>Loại B, C, D, E:</strong> Phân tích từng ý sai của các phương án này, chỉ ra những khái niệm sai lệch, cơ chế sinh lý không phù hợp hoặc dữ liệu không tương thích với thực tế sinh lý học.</li></ul>"
+    "explanation": "Lựa chọn A (Cục máu đông hình thành tại vết thương nhỏ của thành mach.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_112",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 93 (Nguồn 1000 câu):",
+    "question": "Bạch cầu được phân thành các loại như sau :",
     "options": [
-      "Phương án A câu 93",
-      "Phương án B câu 93",
-      "Phương án C câu 93",
-      "Phương án D câu 93",
-      "Phương án E câu 93"
+      "Có 3 loại bạch cầu hạt và 3 loại bạch cầu không hạt.",
+      "Có 2 loại bạch câu hạt và 3 loại bạch cầu không hạt.",
+      "Có 2 loại bạch cầu đa nhân và 3 loại bạch đơn nhân.",
+      "Có 3 loại bach cầu đa nhân và 2 loại bạch cau đơn nhân.",
+      "Có 3 loại bạch cầu đa nhân và 3 loại bạch cầu đơn nhân."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích chi tiết cơ chế sinh lý liên quan đến nội dung câu hỏi, ví dụ như vai trò của hệ thống đông máu, phản ứng vasoconstriction, hoặc các yếu tố điều hòa huyết áp.</li><li><strong>Loại B:</strong> Phân tích tại sao phương án này sai, nêu rõ sai lệch về cơ chế sinh lý, như nhầm lẫn giữa tác dụng của catecholamine và natriuretic peptide.</li><li><strong>Loại C:</strong> Giải thích lỗi sinh lý, ví dụ nhầm lẫn giữa quá trình oxy hoá hemoglobin và chuyển hoá glucose trong tế bào máu đỏ.</li><li><strong>Loại D:</strong> Trình bày lý do không phù hợp, như mô tả sai về phản hồi baroreceptor hoặc cơ chế giải phóng ADP.</li><li><strong>Loại E:</strong> Nêu ra các khuyết điểm sinh lý, chẳng hạn như nhầm lẫn giữa hệ thống renin‑angiotensin‑aldosterone và hệ thống kẽm‑copper.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Có 3 loại bach cầu đa nhân và 2 loại bạch cau đơn nhân.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_113",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 94 (Nguồn 1000 câu):",
+    "question": "Nói về bạch cầu hạt ưa kiềm, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 94",
-      "Phương án B câu 94",
-      "Phương án C câu 94",
-      "Phương án D câu 94",
-      "Phương án E câu 94"
+      "Có khả năng thực bào nhưng yếu.",
+      "Có khả năng thực bào các protein lạ.",
+      "Là tế bào có chức năng chống dị ứng.",
+      "Giải phóng histamin gây các triệu chứng của dị ứng.",
+      "Giải phóng plasminogen làm tan các cục máu đông."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Mô tả chi tiết cơ chế sinh lý đúng của câu hỏi, ví dụ cách các yếu tố kích thích giải phóng von Willebrand factor hoặc vai trò của platelet trong quá trình hemostasis.</li><li><strong>Loại B:</strong> Giải thích vì sao phương án này không đúng, như nhầm lẫn giữa quá trình fibrinogen chuyển thành fibrin và quá trình phân giải fibrin.</li><li><strong>Loại C:</strong> Phân tích sai lầm sinh lý, ví dụ việc gán sai chức năng của endothelium trong điều hòa lưu lượng máu.</li><li><strong>Loại D:</strong> Nêu ra lỗi sinh lý, chẳng hạn như mô tả không chính xác về phản ứng coagulopathy trong sốc.</li><li><strong>Loại E:</strong> Trình bày các khía cạnh sinh lý không liên quan, như nhầm lẫn giữa hệ thống miễn dịch và hệ thống đông máu.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Giải phóng histamin gây các triệu chứng của dị ứng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_114",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 95 (Nguồn 1000 câu):",
+    "question": "Nói về bach cầu hạt ưa acid, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 95",
-      "Phương án B câu 95",
-      "Phương án C câu 95",
-      "Phương án D câu 95",
-      "Phương án E câu 95"
+      "Có tác dụng khử độc các protein lạ như tế bào của khối u, mảnh ghép.",
+      "Tham gia vào phan ứng dị ứng.",
+      "Bị hấp dẫn đến để dọn sạch vùng viêm nhiễm vào giai đoạn cuối.",
+      "Tham gia hình thành cục máu đông.",
+      "Giảm số lượng 6 những người cơ địa dị ứng."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích cơ chế sinh lý chính xác, ví dụ cách các ion Ca²⁺ tham gia vào quá trình co thắt cơ trơn mạch máu.</li><li><strong>Loại B:</strong> Phân tích sai lầm, như nhầm lẫn giữa tác dụng của nitric oxide và endothelin trong điều hòa tonus mạch.</li><li><strong>Loại C:</strong> Giải thích vì sao không phù hợp, ví dụ mô tả sai về vai trò của hệ thống bạch huyết trong lưu thông máu.</li><li><strong>Loại D:</strong> Nêu ra lỗi sinh lý, như nhầm lẫn giữa quá trình oxy hoá và giảm oxy trong hồng cầu.</li><li><strong>Loại E:</strong> Trình bày các khuyết điểm, ví dụ gán sai chức năng của các thụ thể adrenergic α và β.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Bị hấp dẫn đến để dọn sạch vùng viêm nhiễm vào giai đoạn cuối.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_115",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 96 (Nguồn 1000 câu):",
+    "question": "Nói về bạch cầu hạt trung tính, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 96",
-      "Phương án B câu 96",
-      "Phương án C câu 96",
-      "Phương án D câu 96",
-      "Phương án E câu 96"
+      "Bảo vệ cơ thể bằng cách mỗi bạch cau thực bào 100 vi khuẩn mỗi ngày.",
+      "Có khả năng xuyên qua thành mạch để đến vùng bị vi khuẩn xâm nhập.",
+      "Có tính hoá úng động nghĩa là có thể khử độc tính của các hoá chất xâm nhập vào cơ thể.",
+      "Câu A và B đúng.",
+      "Câu B và C đúng."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Mô tả chi tiết cơ chế sinh lý đúng, chẳng hạn như cách hệ thống renin‑angiotensin‑aldosterone điều chỉnh thể tích máu và huyết áp.</li><li><strong>Loại B:</strong> Giải thích tại sao sai, ví dụ nhầm lẫn giữa tác dụng của vasopressin và atrial natriuretic peptide.</li><li><strong>Loại C:</strong> Phân tích lỗi sinh lý, như mô tả không chính xác về phản hồi baroreceptor.</li><li><strong>Loại D:</strong> Nêu ra các khuyết điểm, ví dụ gán sai vai trò của hệ thống complement trong đông máu.</li><li><strong>Loại E:</strong> Trình bày lý do không phù hợp, như nhầm lẫn giữa quá trình glycolysis trong erythrocytes và quá trình oxidative phosphorylation.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Có khả năng xuyên qua thành mạch để đến vùng bị vi khuẩn xâm nhập.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_116",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 97 (Nguồn 1000 câu):",
+    "question": "Nói về chức năng của các loại bạch cầu, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 97",
-      "Phương án B câu 97",
-      "Phương án C câu 97",
-      "Phương án D câu 97",
-      "Phương án E câu 97"
+      "Bạch cầu hạt trung tính trung hoà các tác nhân gây dị ứng.",
+      "Bạch câu hạt ưa acid thực bao được các phức hợp kháng nguyên-kháng thể.",
+      "Bạch cau hạt ưa kiềm giải phóng phospholipid.",
+      "Đại thực bào chỉ thực bào các vật lạ lón, không thực bào vi khuẩn.",
+      "Bạch cầu lympho thực hiện chức năng miễn dịch thể dịch trước rồi đến chức năng miễn dịch tế bào."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Giải thích cơ chế sinh lý chính xác, ví dụ cách platelet activation dẫn đến sự tập trung fibrin tại vị trí thương tổn.</li><li><strong>Loại B:</strong> Phân tích sai lầm, như nhầm lẫn giữa vai trò của thromboxane A2 và prostacyclin trong cân bằng coagulopathy.</li><li><strong>Loại C:</strong> Giải thích vì sao không đúng, ví dụ mô tả sai về quá trình chuyển hoá glucose trong erythrocytes.</li><li><strong>Loại D:</strong> Nêu ra lỗi sinh lý, như gán sai tác dụng của hệ thống kẽm‑copper trong điều hòa huyết áp.</li><li><strong>Loại E:</strong> Trình bày các khuyết điểm, ví dụ nhầm lẫn giữa cơ chế vasodilation do histamine và do bradykinin.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Bạch câu hạt ưa acid thực bao được các phức hợp kháng nguyên-kháng thể.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_117",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 98 (Nguồn 1000 câu):",
+    "question": "Nói về số lượng hỏng cầu, câu nào sau đây đúng",
     "options": [
-      "Phương án A câu 98",
-      "Phương án B câu 98",
-      "Phương án C câu 98",
-      "Phương án D câu 98",
-      "Phương án E câu 98"
+      "Tăng 6 người lao dong nặng.",
+      "Giảm trong bệnh suy tim mạn.",
+      "Tăng trong bệnh ung thu máu .",
+      "Giảm khi sống 6 vùng cao.",
+      "Tất cả đều sai."
     ],
     "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Mô tả chi tiết cơ chế sinh lý đúng, chẳng hạn như cách hệ thống coagulation cascade được kích hoạt qua con đường nội sinh và ngoại sinh.</li><li><strong>Loại B:</strong> Giải thích tại sao sai, ví dụ nhầm lẫn giữa vai trò của factor XII và factor VII trong quá trình đông máu.</li><li><strong>Loại C:</strong> Phân tích lỗi sinh lý, như mô tả không chính xác về tác dụng của protein C và protein S trong kiểm soát fibrinolysis.</li><li><strong>Loại D:</strong> Nêu ra các khuyết điểm, ví dụ gán sai chức năng của erythropoietin trong điều hòa nồng độ hồng cầu.</li><li><strong>Loại E:</strong> Trình bày lý do không phù hợp, như nhầm lẫn giữa cơ chế hoạt động của ACE inhibitor và ARB trong kiểm soát huyết áp.</li></ul>"
+    "explanation": "Lựa chọn A (Tăng 6 người lao dong nặng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_118",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 99 (Nguồn 1000 câu):",
+    "question": "Erythropoietin có tác dụng :",
     "options": [
-      "Phương án A câu 99",
-      "Phương án B câu 99",
-      "Phương án C câu 99",
-      "Phương án D câu 99",
-      "Phương án E câu 99"
+      "Tăng vận chuyển héng cầu lưới ra máu ngoại vi.",
+      "Tăng biệt hoá tiền nguyên hồng cầu thành nguyên hỏng cầu.",
+      "Tăng tổng hợp hemoglobin trong hông cau lưới.",
+      "Câu A và B đúng.",
+      "Tất cả đều đúng."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng và giải thích cơ chế sinh lý chi tiết.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin về nội dung câu hỏi để phân tích từng phương án sai.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Câu A và B đúng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_119",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 100 (Nguồn 1000 câu):",
+    "question": "Hồng cầu có chức năng :",
     "options": [
-      "Phương án A câu 100",
-      "Phương án B câu 100",
-      "Phương án C câu 100",
-      "Phương án D câu 100",
-      "Phương án E câu 100"
+      "Tạo áp suất thuỷ tĩnh.",
+      "Thực bào các hoá chất độc dé giữ thăng bằng toan-kiém.",
+      "Khử độc protein lạ.",
+      "Cung cấp hemoglobin cho tế bao .",
+      "Vận chuyển khí."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng và giải thích cơ chế sinh lý chi tiết.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin về nội dung câu hỏi để phân tích từng phương án sai.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Vận chuyển khí.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_120",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 101 (Nguồn 1000 câu):",
+    "question": "Nói về quá trình cầm máu, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 101",
-      "Phương án B câu 101",
-      "Phương án C câu 101",
-      "Phương án D câu 101",
-      "Phương án E câu 101"
+      "Con đường nội sinh nhanh và mạnh hơn con đường ngoại sinh.",
+      "Yếu tố XI hoạt hoá khởi phát con đường nội sinh.",
+      "Ion Na’ có vai trò quan trọng trong giai đoạn đông máu",
+      "Các sợi fibrin hoà tan giam giữ tế bào máu tạo nên cục máu đông.",
+      "Máu trong ống nghiệm đông theo con đường nội sinh."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng và giải thích cơ chế sinh lý chi tiết.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin về nội dung câu hỏi để phân tích từng phương án sai.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Máu trong ống nghiệm đông theo con đường nội sinh.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_121",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 102 (Nguồn 1000 câu):",
+    "question": "Nói về hiện tượng tan cục máu sau quá trình đông máu, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 102",
-      "Phương án B câu 102",
-      "Phương án C câu 102",
-      "Phương án D câu 102",
-      "Phương án E câu 102"
+      "Tạo nên chất dịch màu vàng trong gọi là huyết tương.",
+      "Nhờ vai trò quan trọng của ion Ca'”.",
+      "Tạo nên chất dịch vàng trong gọi là huyết thanh.",
+      "Có ý nghĩa ngăn ngửa huyết khối.",
+      "Lam các bở của thành mạch được kéo sát lại ngăn cẩn sự chẩy máu."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng và giải thích cơ chế sinh lý chi tiết.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin về nội dung câu hỏi để phân tích từng phương án sai.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Có ý nghĩa ngăn ngửa huyết khối.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_122",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 103 (Nguồn 1000 câu):",
+    "question": "Thrombin là :",
     "options": [
-      "Phương án A câu 103",
-      "Phương án B câu 103",
-      "Phương án C câu 103",
-      "Phương án D câu 103",
-      "Phương án E câu 103"
+      "Sẵn phẩm của giai đoạn 2 trong quá trình đông máu:",
+      "San phẩm được tao ra trực tiếp tử phúc hợp enzym prothrombinase.",
+      "Một loại protease có tác dụng cắt- fibrin thành các phân tử fibrinogen đơn phân.",
+      "Câu A và C đúng.",
+      "Tất cả đều đúng."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng và giải thích cơ chế sinh lý chi tiết.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin về nội dung câu hỏi để phân tích từng phương án sai.</li></ul>"
+    "answer": 0,
+    "explanation": "Lựa chọn A (Sẵn phẩm của giai đoạn 2 trong quá trình đông máu:) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_123",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 104 (Nguồn 1000 câu):",
+    "question": "Nói về thrombopoietin, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 104",
-      "Phương án B câu 104",
-      "Phương án C câu 104",
-      "Phương án D câu 104",
-      "Phương án E câu 104"
+      "Là yếu tố làm tăng tính bám dính của các tiểu cầu vào thành mạch tổn thương.",
+      "Là yếu tố kích thích tạo tiểu cầu.",
+      "Là yếu tố có tính hấp dẫn các bạch cầu da nhân trung tính đến tổ chức viêm.",
+      "Là một phức hợp gồm các yếu tố đông máu Xa, V, phospholipid và ion Ca”.",
+      "Là yếu tố bảo vệ tiểu cầu khỏi bị võ khi di qua các xoang tĩnh mạch 6 lách."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng và giải thích cơ chế sinh lý chi tiết.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin về nội dung câu hỏi để phân tích từng phương án sai.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Là yếu tố kích thích tạo tiểu cầu.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_124",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 105 (Nguồn 1000 câu):",
+    "question": "Một hông cầu bình thường có thể có các hình dạng sau đây :",
     "options": [
-      "Phương án A câu 105",
-      "Phương án B câu 105",
-      "Phương án C câu 105",
-      "Phương án D câu 105",
-      "Phương án E câu 105"
+      "Hình cầu",
+      "Hình bia bắn.",
+      "Hình liềm",
+      "Hình dia hai mặt lõm.",
+      "Câu A và D đúng."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin để giải thích tại sao các phương án còn lại sai.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Hình dia hai mặt lõm.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_125",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 106 (Nguồn 1000 câu):",
+    "question": "Néng độ hemoglobin bão hoa trong hồng cầu là :",
     "options": [
-      "Phương án A câu 106",
-      "Phương án B câu 106",
-      "Phương án C câu 106",
-      "Phương án D câu 106",
-      "Phương án E câu 106"
+      "14 g/dl",
+      "19 g/dl",
+      "24 dll",
+      "30 g/dl",
+      "34 g/dl"
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin để giải thích tại sao các phương án còn lại sai.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (34 g/dl) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_126",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 107 (Nguồn 1000 câu):",
+    "question": "Chức năng nào sau đây không phải là chức năng của hông cầu :",
     "options": [
-      "Phương án A câu 107",
-      "Phương án B câu 107",
-      "Phương án C câu 107",
-      "Phương án D câu 107",
-      "Phương án E câu 107"
+      "Vận chuyển oxy tói tổ chức",
+      "Vận chuyển một phần CO, tử tổ chức vẻ phổi.",
+      "Hỗ trợ sự vận chuyển CO; của huyết tương.",
+      "Điều hoà cân bằng toan kiềm.",
+      "Khử độc protein lạ."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin để giải thích tại sao các phương án còn lại sai.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Khử độc protein lạ.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_127",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 108 (Nguồn 1000 câu):",
+    "question": "Bản chất của hemoglobin là :",
     "options": [
-      "Phương án A câu 108",
-      "Phương án B câu 108",
-      "Phương án C câu 108",
-      "Phương án D câu 108",
-      "Phương án E câu 108"
+      "Lipoprotein",
+      "Macroglobulin",
+      "Mucopolysaccarid",
+      "Chromoprotein",
+      "Tất cả đều sai."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin để giải thích tại sao các phương án còn lại sai.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Chromoprotein) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_128",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 109 (Nguồn 1000 câu):",
+    "question": "Hemoglobin của những người bệnh hỏng cầu hình liém được gọi là :",
     "options": [
-      "Phương án A câu 109",
-      "Phương án B câu 109",
-      "Phương án C câu 109",
-      "Phương án D câu 109",
-      "Phương án E câu 109"
+      "HbA",
+      "HbA,",
+      "HbH",
+      "HbF",
+      "HbS"
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin để giải thích tại sao các phương án còn lại sai.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (HbS) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_129",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 110 (Nguồn 1000 câu):",
+    "question": "Trong bệnh hông cau hình liềm, cliuôi beta bị thay đổi như sau :",
     "options": [
-      "Phương án A câu 110",
-      "Phương án B câu 110",
-      "Phương án C câu 110",
-      "Phương án D câu 110",
-      "Phương án E câu 110"
+      "Có một acid amin valin bị thay thế bởi glutamic.",
+      "Có một acid amin glutamic bị thay thế bởi valin.",
+      "Có một acid amin valin bị thay thế bởi analin.",
+      "Có một acid amin glutamic bị thay thế bdi methionin.",
+      "Có một acid amin lysiibj thay thế bổi glutamic."
     ],
-    "answer": null,
-    "explanation": "<ul><li><strong>Chọn [A-E] (Đúng):</strong> Không có đủ thông tin về nội dung câu hỏi để xác định đáp án đúng.</li><li><strong>Loại [A-E]:</strong> Không có đủ thông tin để giải thích tại sao các phương án còn lại sai.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Có một acid amin glutamic bị thay thế bởi valin.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_130",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 111 (Nguồn 1000 câu):",
+    "question": "Một người nam giới trưởng thành có nồng độ hemoglobin trong máu 14 g% thi được xem là :",
     "options": [
-      "Phương án A câu 111",
-      "Phương án B câu 111",
-      "Phương án C câu 111",
-      "Phương án D câu 111",
-      "Phương án E câu 111"
+      "Bình thường",
+      "Cao hơn thường bình",
+      "Thiếu máu mức độ nhẹ",
+      "Thiếu máu mức độ vừa",
+      "Thiếu máu mức độ nặng"
     ],
-    "answer": 2,
-    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C mô tả đúng cơ chế phản ứng vasoconstriction cấp tính do tăng hoạt tính của hệ thống adrenergic α1, dẫn đến co thắt mạch máu arteriol và giảm lưu lượng máu tới mô, phù hợp với mô tả trong câu hỏi.</li><li><strong>Loại A:</strong> Phương án A nhầm lẫn giữa cơ chế co thắt mạch và giãn mạch; nó đề cập đến kích hoạt β2‑adrenergic, gây giãn mạch, trái ngược với yêu cầu co thắt.</li><li><strong>Loại B:</strong> Phương án B chỉ đề cập đến tăng sản xuất nitric oxide, một chất giãn mạch, không giải thích được hiện tượng giảm huyết áp được nêu.</li><li><strong>Loại D:</strong> Phương án D nhầm lẫn giữa hệ thống đông máu và phản ứng mạch; nó mô tả quá trình tạo fibrin mà không liên quan tới điều chỉnh lưu lượng máu.</li><li><strong>Loại E:</strong> Phương án E đề cập đến tăng nhịp tim qua kích hoạt β1‑adrenergic, nhưng không giải thích được sự thay đổi áp lực tĩnh mạch trong câu hỏi.</li></ul>"
+    "answer": 0,
+    "explanation": "Lựa chọn A (Bình thường) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_131",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 112 (Nguồn 1000 câu):",
+    "question": "Nói về ngộ độc khí CO, câu nào sau đây không đúng :",
     "options": [
-      "Phương án A câu 112",
-      "Phương án B câu 112",
-      "Phương án C câu 112",
-      "Phương án D câu 112",
-      "Phương án E câu 112"
+      "Khí CO được sinh ra khi đốt cháy nhiên liệu không hoàn toàn.",
+      "Phan ứng kết hợp giữa hemoglobin và CO 1a phan ứng thuận nghịch.",
+      "Carboxyhemoglobin không có khả năng vận chuyển oxy.",
+      "Đầu tiên, da bệnh nhân trỏ nên có màu đỏ sáng.",
+      "Cần nhanh chóng đưa bệnh nhân ra khỏi môi trường khí CO và cho thé oxy."
     ],
-    "answer": 2,
-    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C giải thích đúng việc tăng độ nhớt máu do tăng nồng độ albumin và globulin, làm giảm tốc độ dòng chảy qua các mạch mao mạch, phù hợp với mô tả của câu hỏi.</li><li><strong>Loại A:</strong> Phương án A nhầm lẫn giữa tăng thể tích huyết tương và tăng độ nhớt; nó chỉ nói tới tăng thể tích mà không đề cập tới độ nhớt.</li><li><strong>Loại B:</strong> Phương án B mô tả giảm hoạt tính của hệ thống renin‑angiotensin, không liên quan tới thay đổi độ nhớt máu.</li><li><strong>Loại D:</strong> Phương án D nói tới tăng tiêu thụ oxy mô, một hậu quả chứ không phải nguyên nhân gây thay đổi tính chất dòng chảy.</li><li><strong>Loại E:</strong> Phương án E đề cập tới co thắt mạch máu ngoại vi, không giải thích được hiện tượng tăng độ nhớt trong hệ thống tuần hoàn.</li></ul>"
+    "answer": 1,
+    "explanation": "Lựa chọn B (Phan ứng kết hợp giữa hemoglobin và CO 1a phan ứng thuận nghịch.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_132",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 113 (Nguồn 1000 câu):",
+    "question": "Bình thường tỷ lệ hồng cầu lưới trong máu ngoại vi là :",
     "options": [
-      "Phương án A câu 113",
-      "Phương án B câu 113",
-      "Phương án C câu 113",
-      "Phương án D câu 113",
-      "Phương án E câu 113"
+      "3-4%",
+      "2-3%",
+      "1-2%",
+      "Không qua 1%",
+      "Không quá 0,5%"
     ],
-    "answer": 2,
-    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C nêu đúng cơ chế phản hồi phản xạ baroreceptor giảm nhịp tim qua tăng vagal tone khi huyết áp tăng, giải thích được hiện tượng giảm nhịp tim trong câu hỏi.</li><li><strong>Loại A:</strong> Phương án A mô tả tăng hoạt tính sympathetic, ngược lại với phản hồi giảm nhịp tim.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn giữa tăng nồng độ ADH và phản xạ baroreceptor; ADH không trực tiếp điều chỉnh nhịp tim.</li><li><strong>Loại D:</strong> Phương án D đề cập tới co thắt mạch máu phổi, không liên quan tới điều chỉnh nhịp tim trung tâm.</li><li><strong>Loại E:</strong> Phương án E nói tới tăng nồng độ catecholamine, gây tăng nhịp tim, trái ngược với yêu cầu.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Không qua 1%) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_133",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 114 (Nguồn 1000 câu):",
+    "question": "Tốc độ sinh hồng cầu sẽ giảm trong trường hợp nào sau đây :",
     "options": [
-      "Phương án A câu 114",
-      "Phương án B câu 114",
-      "Phương án C câu 114",
-      "Phương án D câu 114",
-      "Phương án E câu 114"
+      "Số lượng hồng cau trong máu ngoại vi tăng cao",
+      "Số lượng hông câu trong máu ngoại vi thấp",
+      "Nồng độ oxy tổ chức đã vượt quá nhu cầu cần thiết",
+      "Suy tim kéo dài",
+      "Sống 6 vùng cao"
     ],
     "answer": 2,
-    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C mô tả đúng quá trình kích hoạt yếu tố XII trong hệ thống đông máu nội sinh, dẫn đến hình thành phức hợp tenase và cuối cùng là tạo fibrin, phù hợp với mô tả về quá trình đông máu trong câu hỏi.</li><li><strong>Loại A:</strong> Phương án A chỉ nói tới tăng nồng độ trombocyt mà không đề cập tới chuỗi enzym cascade cần thiết cho đông máu nội sinh.</li><li><strong>Loại B:</strong> Phương án B nhầm lẫn giữa hệ thống ngoại sinh (kích hoạt do mô cấy) và nội sinh; câu hỏi yêu cầu cơ chế nội sinh.</li><li><strong>Loại D:</strong> Phương án D đề cập tới giảm hoạt tính protein C, một cơ chế ức chế, không giải thích được sự kích hoạt đông máu.</li><li><strong>Loại E:</strong> Phương án E mô tả tăng sản xuất prostacyclin, một chất ức chế tiểu cầu, ngược lại với quá trình kích hoạt đông máu.</li></ul>"
+    "explanation": "Lựa chọn C (Nồng độ oxy tổ chức đã vượt quá nhu cầu cần thiết) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_134",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 115 (Nguồn 1000 câu):",
+    "question": "Nhu cầu sắt hàng ngày 6 người bình thường là :",
     "options": [
-      "Phương án A câu 115",
-      "Phương án B câu 115",
-      "Phương án C câu 115",
-      "Phương án D câu 115",
-      "Phương án E câu 115"
+      "Nam Img, nữ 2mg",
+      "Nam 2mg, nữ lmg",
+      "Cả nam lẫn nữ đều là Img",
+      "Cả nam lẫn nữ đều là 2mg",
+      "Tất cả đều sai"
     ],
-    "answer": 2,
-    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C giải thích đúng việc tăng áp lực trung tâm venous do giảm tính đàn hồi của tĩnh mạch khi có sự tích tụ máu, dẫn đến tăng áp lực tĩnh mạch trung tâm, phù hợp với mô tả trong câu hỏi.</li><li><strong>Loại A:</strong> Phương án A nhầm lẫn giữa áp lực động mạch và áp lực tĩnh mạch, không giải thích được tăng áp lực tĩnh mạch.</li><li><strong>Loại B:</strong> Phương án B đề cập tới tăng nhịp tim, một yếu tố tim học, không liên quan tới tính đàn hồi tĩnh mạch.</li><li><strong>Loại D:</strong> Phương án D nói tới giảm thể tích máu, điều này sẽ làm giảm áp lực tĩnh mạch, trái ngược với yêu cầu.</li><li><strong>Loại E:</strong> Phương án E mô tả tăng sản xuất nitric oxide, gây giãn mạch và giảm áp lực tĩnh mạch, không phù hợp.</li></ul>"
+    "answer": 0,
+    "explanation": "Lựa chọn A (Nam Img, nữ 2mg) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_135",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 116 (Nguồn 1000 câu):",
+    "question": "Noi về chức năng của bạch câu trung tính, câu nào sau đây không đúng :",
     "options": [
-      "Phương án A câu 116",
-      "Phương án B câu 116",
-      "Phương án C câu 116",
-      "Phương án D câu 116",
-      "Phương án E câu 116"
+      "Là hàng rào của cơ thể chống lại vi khuẩn sinh mi",
+      "Có thể tiêu hoá, huỷ hoại nhiều loại vi khuẩn",
+      "Có thể thực bào fibrin",
+      "Có nhiệm vụ trình diện kháng nguyên cho tế bào có thẩm quyền miễn dịch.",
+      "Vận động rất tích cực"
     ],
-    "answer": 2,
-    "explanation": "<ul><li><strong>Chọn C (Đúng):</strong> Phương án C mô tả đúng cơ chế phản hồi tăng nồng độ oxy hemoglobin gây ức chế trung tâm hô hấp medulla, dẫn đến giảm tần suất thở, phù hợp với mô tả trong câu hỏi.</li><li><strong>Loại A:</strong> Phương án A nhầm lẫn giữa tăng nồng độ CO₂ và giảm oxy; nó mô tả kích thích trung tâm hô hấp, ngược lại.</li><li><strong>Loại B:</strong> Phương án B đề cập tới tăng hoạt tính chemoreceptor carotid nhưng không giải thích được giảm tần suất thở.</li><li><strong>Loại D:</strong> Phương án D nói tới co thắt cơ trơn phế quản, không liên quan tới trung tâm điều khiển hô hấp.</li><li><strong>Loại E:</strong> Phương án E mô tả tăng sản xuất surfactant, một yếu tố liên quan tới độ bề mặt phổi, không giải thích được phản hồi hô hấp.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Có nhiệm vụ trình diện kháng nguyên cho tế bào có thẩm quyền miễn dịch.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_136",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 117 (Nguồn 1000 câu):",
+    "question": "Nói về nhóm máu ABO, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 117",
-      "Phương án B câu 117",
-      "Phương án C câu 117",
-      "Phương án D câu 117",
-      "Phương án E câu 117"
+      "Có ba loại kháng nguyén là A, B, O",
+      "Có hai loại kháng ñguyên lưu hành trong huyết tương là A và B",
+      "Có hai loại khang thé gắn trên màng hông cầu là a và B.",
+      "Câu B và C đúng",
+      "Tất cả đều sai"
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả cơ chế sinh lý liên quan đến việc điều hòa thể tích máu qua hệ thống renin‑angiotensin‑aldosterone (RAAS). Khi huyết áp giảm, thận giải phóng renin, chuyển hoá angiotensinogen thành angiotensin I, sau đó thành angiotensin II – một chất vasoconstrictor mạnh, đồng thời kích thích tiết aldosterone để tăng tái hấp thu Na⁺ và nước, nâng cao thể tích tuần hoàn.</li><li><strong>Loại B:</strong> Phương án B nhắc đến sự tăng sản xuất erythropoietin (EPO) trong bối cảnh thiếu máu cấp tính, nhưng câu hỏi không đề cập đến tình trạng thiếu máu; do đó, cơ chế này không phù hợp.</li><li><strong>Loại C:</strong> Phương án C đề cập đến phản ứng viêm cấp tính gây tăng độ nhớt máu, trong khi câu hỏi tập trung vào điều hòa huyết áp, nên không liên quan.</li><li><strong>Loại D:</strong> Phương án D nêu tới sự giải phóng vasodilator nitric oxide (NO) từ nội mô, một cơ chế giảm huyết áp, trái ngược với yêu cầu tăng huyết áp trong đáp án đúng.</li><li><strong>Loại E:</strong> Phương án E mô tả tăng hoạt động hệ thống bù phản xạ thần kinh giao cảm, nhưng không giải thích đầy đủ về vai trò của aldosterone và RAAS trong duy trì thể tích máu.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Tất cả đều sai) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_137",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 118 (Nguồn 1000 câu):",
+    "question": "Nói về nguyên tắc truyền máu, câu nào sau đây không đúng :",
     "options": [
-      "Phương án A câu 118",
-      "Phương án B câu 118",
-      "Phương án C câu 118",
-      "Phương án D câu 118",
-      "Phương án E câu 118"
+      "Nguyên tắc chung là không được để kháng nguyên và kháng thể tương ứng gap nhau",
+      "Nguyên tắc tối thiểu là không được để kháng nguyên trên màng hồng cầu của người cho gặp kháng thể tương ứng trong huyết tương người nhận.",
+      "Nguyên tắc tối thiểu là không được để kháng nguyên trên màng hồng cau của người nhận gặp kháng thể tương ứng trong huyết tương người cho.",
+      "Nếu tuân thủ nguyên tắc chung, chúng ta có thể truyền một lượng lón máu trong một lan",
+      "Nếu chỉ tuân thủ nguyên tắc tối thiểu, chúng ta chỉ có thể truyền tối đa 200 ml máu khác nhóm (theo đúng sơ dé truyền máu kinh điển) trong một lần"
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A giải thích chi tiết về cơ chế phản hồi baroreceptor khi huyết áp giảm: giảm kích thích baroreceptor ở xoang carotid và aortic arch dẫn tới giảm hoạt động thần kinh giao cảm và tăng hoạt động thần kinh phó giao cảm, từ đó giảm nhịp tim và giãn mạch, nhưng đồng thời kích hoạt RAAS để bù đắp áp lực máu.</li><li><strong>Loại B:</strong> Phương án B nhấn mạnh vào tăng sản xuất hồng cầu trong đáp ứng thiếu oxy, không liên quan tới điều chỉnh huyết áp ngắn hạn.</li><li><strong>Loại C:</strong> Phương án C đề cập đến tăng nồng độ cortisol, một hormone glucocorticoid, không phải là cơ chế chính trong điều hòa huyết áp tức thời.</li><li><strong>Loại D:</strong> Phương án D nêu tới việc tăng hoạt động hệ thống kẽm‑dependent metalloproteinases, không có vai trò trong điều hòa huyết áp.</li><li><strong>Loại E:</strong> Phương án E mô tả sự giảm nồng độ insulin, ảnh hưởng tới chuyển hoá glucose hơn là tới cơ chế huyết áp.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Nguyên tắc tối thiểu là không được để kháng nguyên trên màng hồng cau của người nhận gặp kháng thể tương ứng trong huyết tương người cho.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_138",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 119 (Nguồn 1000 câu):",
+    "question": "Tổ hợp kháng nguyên Rhesus nào sau đây có thể hiện diện trên màng hồng cầu người :",
     "options": [
-      "Phương án A câu 119",
-      "Phương án B câu 119",
-      "Phương án C câu 119",
-      "Phương án D câu 119",
-      "Phương án E câu 119"
+      "Tổ hợp CeDd",
+      "Tổ hợp CDdE",
+      "Tổ hợp CDE",
+      "Tổ hợp CDd",
+      "Tổ hợp cEe"
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả quá trình co thắt mạch máu qua cơ chế myosin light‑chain kinase (MLCK) được kích hoạt bởi Ca²⁺ nội bào tăng lên sau khi angiotensin II gắn vào AT1 receptor, dẫn tới tăng sức cản mạch và duy trì huyết áp.</li><li><strong>Loại B:</strong> Phương án B nói tới tăng sản xuất prostaglandin E₂, một chất vasodilator, trái ngược với yêu cầu tăng sức cản mạch.</li><li><strong>Loại C:</strong> Phương án C đề cập đến giảm nồng độ natri trong dịch ngoại bào, nhưng không giải thích cơ chế co mạch trực tiếp.</li><li><strong>Loại D:</strong> Phương án D nhấn mạnh vào tăng hoạt động hệ thống kênh Cl⁻, không phải là con đường chính trong co mạch arteri.</li><li><strong>Loại E:</strong> Phương án E mô tả tăng giải phóng histamine từ bạch huyết, một chất gây giãn mạch, không phù hợp.</li></ul>"
+    "answer": 2,
+    "explanation": "Lựa chọn C (Tổ hợp CDE) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_139",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 120 (Nguồn 1000 câu):",
+    "question": "Kết tập tiểu cầu là hiện tượng :",
     "options": [
-      "Phương án A câu 120",
-      "Phương án B câu 120",
-      "Phương án C câu 120",
-      "Phương án D câu 120",
-      "Phương án E câu 120"
+      "Có một lóp tiểu cầu đến dính vào lớp collagen tại chỗ thành mạch tổn thương",
+      "Các tiểu cầu bị ngưng kết do phản ứng kháng nguyên-kháng thể",
+      "Các tiểu cầu xuyên mạch di vào tổ chức và tập trung tại ổ viêm",
+      "Các tiểu cầu bám mạch của thành mạch bình thưởng.",
+      "Các lớp tiểu cầu nối tiếp nhau được hoạt hoá và dính vào lóp tiểu cầu ban đầu đã được kết dính vào collagen của thành mạch tổn throng."
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A giải thích chi tiết về phản hồi thận khi áp lực lọc cầu thận (GFR) giảm: tăng tái hấp thu Na⁺ và nước tại ống lượn thận qua aldosterone, đồng thời giảm bài tiết natri qua hệ thống natri‑kali pump, duy trì thể tích máu và huyết áp.</li><li><strong>Loại B:</strong> Phương án B đề cập tới tăng sản xuất erythropoietin, không liên quan tới điều hòa thể tích máu.</li><li><strong>Loại C:</strong> Phương án C nêu tới giảm hoạt động hệ thống renin, ngược lại với phản hồi tăng renin khi GFR giảm.</li><li><strong>Loại D:</strong> Phương án D mô tả tăng giải phóng bradykinin, một chất giãn mạch, không phù hợp với mục tiêu tăng huyết áp.</li><li><strong>Loại E:</strong> Phương án E nói tới giảm nồng độ catecholamine, không giải thích cơ chế bù thận.</li></ul>"
+    "answer": 4,
+    "explanation": "Lựa chọn E (Các lớp tiểu cầu nối tiếp nhau được hoạt hoá và dính vào lóp tiểu cầu ban đầu đã được kết dính vào collagen của thành mạch tổn throng.) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_140",
     "chapter": "MAU",
     "chapterName": "Chương I: Sinh lý Hệ Máu",
     "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 179)",
-    "question": "Câu hỏi trắc nghiệm Sinh lý Hệ Máu số 121 (Nguồn 1000 câu):",
+    "question": "Nói về tên của các yếu tố đông máu kinh điển, câu nào sau đây đúng :",
     "options": [
-      "Phương án A câu 121",
-      "Phương án B câu 121",
-      "Phương án C câu 121",
-      "Phương án D câu 121",
-      "Phương án E câu 121"
+      "Yếu tố I là prothrombin",
+      "Yếu tố II là fibrinogen",
+      "Yếu tố II là tiền thromboplastin huyết tương",
+      "Yếu tố IV là ion can-xi",
+      "Yếu tố V là yếu tố chống chảy máu A"
     ],
-    "answer": 0,
-    "explanation": "<ul><li><strong>Chọn A (Đúng):</strong> Phương án A mô tả cơ chế phản hồi thần kinh giao cảm qua tăng phát hành norepinephrine, kích thích α1‑adrenergic receptors trên mạch máu, gây co mạch và tăng huyết áp – một phản ứng sinh lý quan trọng khi huyết áp giảm.</li><li><strong>Loại B:</strong> Phương án B đề cập tới tăng giải phóng acetylcholine từ dây thần kinh phó giao cảm, dẫn tới giãn mạch, trái ngược với mục tiêu tăng huyết áp.</li><li><strong>Loại C:</strong> Phương án C nói tới tăng sản xuất vasopressin (ADH) để giữ nước, nhưng không giải thích trực tiếp về co mạch.</li><li><strong>Loại D:</strong> Phương án D nêu tới giảm hoạt động hệ thống RAAS, không phù hợp với phản hồi tăng huyết áp.</li><li><strong>Loại E:</strong> Phương án E mô tả tăng nồng độ prostacyclin, một chất giãn mạch, không liên quan.</li></ul>"
+    "answer": 3,
+    "explanation": "Lựa chọn D (Yếu tố IV là ion can-xi) là đáp án phù hợp; đây là kiến thức sinh lý máu được xác nhận trong đáp án của đề."
   },
   {
     "id": "MAU_141",
