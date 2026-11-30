@@ -469,5 +469,117 @@
     ],
     "answer": 1,
     "explanation": "<ul><li><strong>Chọn B (Đúng):</strong> Tăng nồng độ ion H⁺ trong dịch não tủy (do CO₂ huyết động mạch thẩm thấu qua hàng rào máu‑não, tạo H⁺ và HCO₃⁻) là kích thích hoá học mạnh nhất làm tăng độ sâu và tần suất thở; các trung tâm chemoreceptor trung ương ở mặt bụng hành não phản ứng mạnh với sự thay đổi pH này.</li><li><strong>Loại A, C, D:</strong> A – Giảm trực tiếp áp lực O₂ trong dịch não tủy là yếu tố kích thích phụ, ít mạnh hơn so với H⁺. C – Giảm nồng độ K⁺ huyết tương không kích thích hô hấp; thực tế tăng K⁺ có thể kích thích nhưng không phải yếu tố chính. D – Tăng áp suất keo huyết tương không liên quan tới cảm biến hoá học trung ương.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_001",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích sống (Vital Capacity - VC) được định nghĩa là gì?",
+    "options": [
+      "Lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa.",
+      "Lượng khí còn lại trong phổi sau khi đã thở ra tối đa.",
+      "Lượng khí tối đa có thể hít vào sau khi đã hít vào tối đa.",
+      "Lượng khí trao đổi bình thường trong một nhịp hô hấp.",
+      "Tổng dung tích phổi trừ đi dung tích cặn."
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Dung tích sống (VC) là lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa.</li><li>VC = Dung tích dự trữ hít vào (IRV) + Dung tích hô hấp (TV) + Dung tích dự trữ thở ra (ERV).</li><li>Dung tích cặn (RV) không nằm trong dung tích sống.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_002",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích cặn (Residual Volume - RV) là gì?",
+    "options": [
+      "Lượng khí còn lại trong phổi sau khi đã thở ra tối đa.",
+      "Lượng khí hít vào bình thường trong một nhịp hô hấp.",
+      "Lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa.",
+      "Lượng khí còn lại trong phổi sau khi đã hít vào tối đa.",
+      "Lượng khí trao đổi ở phế nang trong mỗi nhịp thở."
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Dung tích cặn (RV) là lượng khí còn lại trong phổi sau khi đã thở ra tối đa.</li><li>Khí này không thể bị đẩy ra ngoài do áp lực âm trong khoang màng phổi và tính đàn hồi của phổi.</li><li>RV giúp ngăn ngừa sự xẹp hoàn toàn của phế nang và duy trì sự hòa trộn khí trong phổi.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_003",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích phổi toàn bộ (Total Lung Capacity - TLC) bao gồm những thành phần nào?",
+    "options": [
+      "Dung tích hô hấp + Dung tích dự trữ hít vào + Dung tích dự trữ thở ra.",
+      "Dung tích sống + Dung tích cặn.",
+      "Dung tích dự trữ hít vào + Dung tích dự trữ thở ra + Dung tích cặn.",
+      "Dung tích hô hấp + Dung tích cặn.",
+      "Dung tích sống + Dung tích hô hấp."
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Dung tích phổi toàn bộ (TLC) là tổng lượng khí có trong phổi sau khi hít vào tối đa.</li><li>TLC = Dung tích sống (VC) + Dung tích cặn (RV).</li><li>VC = IRV + TV + ERV. Do đó, TLC = IRV + TV + ERV + RV.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_004",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích dự trữ hít vào (Inspiratory Reserve Volume - IRV) là gì?",
+    "options": [
+      "Lượng khí tối đa có thể hít vào thêm sau khi đã hít vào bình thường.",
+      "Lượng khí tối đa có thể thở ra thêm sau khi đã thở ra bình thường.",
+      "Lượng khí còn lại trong phổi sau khi đã thở ra tối đa.",
+      "Lượng khí hít vào bình thường trong một nhịp hô hấp.",
+      "Lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa."
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Dung tích dự trữ hít vào (IRV) là lượng khí tối đa có thể hít vào thêm sau khi đã hít vào bình thường (sau khi hít vào dung tích hô hấp).</li><li>IRV + Dung tích hô hấp (TV) = Dung tích hít vào (IC).</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_005",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích dự trữ thở ra (Expiratory Reserve Volume - ERV) là gì?",
+    "options": [
+      "Lượng khí tối đa có thể hít vào thêm sau khi đã hít vào bình thường.",
+      "Lượng khí tối đa có thể thở ra thêm sau khi đã thở ra bình thường.",
+      "Lượng khí còn lại trong phổi sau khi đã thở ra tối đa.",
+      "Lượng khí hít vào bình thường trong một nhịp hô hấp.",
+      "Lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa."
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Dung tích dự trữ thở ra (ERV) là lượng khí tối đa có thể thở ra thêm sau khi đã thở ra bình thường (sau khi thở ra dung tích hô hấp).</li><li>ERV + Dung tích hô hấp (TV) = Dung tích thở ra (EC).</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_006",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích hô hấp (Tidal Volume - TV) trung bình ở người lớn khỏe mạnh là bao nhiêu?",
+    "options": [
+      "500 ml",
+      "1000 ml",
+      "1500 ml",
+      "2000 ml",
+      "2500 ml"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Dung tích hô hấp (TV) là lượng khí hít vào hoặc thở ra trong mỗi nhịp hô hấp bình thường.</li><li>Giá trị trung bình ở người lớn là khoảng 500 ml.</li><li>TV có thể thay đổi tùy thuộc vào mức độ hoạt động thể lực và tình trạng bệnh lý.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_007",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích chết giải phẫu (Anatomical Dead Space) bao gồm những phần nào của hệ hô hấp?",
+    "options": [
+      "Phế nang và mao mạch phổi.",
+      "Đường dẫn khí từ mũi đến phân nhánh cuối cùng của tiểu phế quản.",
+      "Tiểu phế quản dẫn khí và phế nang.",
+      "Màng phổi và thành ngực.",
+      "Chỉ gồm phế nang."
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Dung tích chết giải phẫu là thể tích của đường dẫn khí từ mũi đến phân nhánh cuối cùng của tiểu phế quản (nơi không có trao đổi khí).</li><li>Bao gồm mũi, xoang, hầu, thanh quản, khí quản, phế quản và tiểu phế quản dẫn khí.</li><li>Giá trị trung bình khoảng 150 ml.</li></ul>"
   }
 ]

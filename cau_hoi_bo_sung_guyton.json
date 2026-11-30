@@ -1,0 +1,258 @@
+[
+  {
+    "id": "HO_HAP_NEW_001",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích sống (Vital Capacity - VC) được định nghĩa là gì?",
+    "options": [
+      "Lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa.",
+      "Lượng khí còn lại trong phổi sau khi đã thở ra tối đa.",
+      "Lượng khí tối đa có thể hít vào sau khi đã hít vào tối đa.",
+      "Lượng khí trao đổi bình thường trong một nhịp hô hấp.",
+      "Tổng dung tích phổi trừ đi dung tích cặn."
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Dung tích sống (VC) là lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa.</li><li>VC = Dung tích dự trữ hít vào (IRV) + Dung tích hô hấp (TV) + Dung tích dự trữ thở ra (ERV).</li><li>Dung tích cặn (RV) không nằm trong dung tích sống.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_002",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích cặn (Residual Volume - RV) là gì?",
+    "options": [
+      "Lượng khí còn lại trong phổi sau khi đã thở ra tối đa.",
+      "Lượng khí hít vào bình thường trong một nhịp hô hấp.",
+      "Lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa.",
+      "Lượng khí còn lại trong phổi sau khi đã hít vào tối đa.",
+      "Lượng khí trao đổi ở phế nang trong mỗi nhịp thở."
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Dung tích cặn (RV) là lượng khí còn lại trong phổi sau khi đã thở ra tối đa.</li><li>Khí này không thể bị đẩy ra ngoài do áp lực âm trong khoang màng phổi và tính đàn hồi của phổi.</li><li>RV giúp ngăn ngừa sự xẹp hoàn toàn của phế nang và duy trì sự hòa trộn khí trong phổi.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_003",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích phổi toàn bộ (Total Lung Capacity - TLC) bao gồm những thành phần nào?",
+    "options": [
+      "Dung tích hô hấp + Dung tích dự trữ hít vào + Dung tích dự trữ thở ra.",
+      "Dung tích sống + Dung tích cặn.",
+      "Dung tích dự trữ hít vào + Dung tích dự trữ thở ra + Dung tích cặn.",
+      "Dung tích hô hấp + Dung tích cặn.",
+      "Dung tích sống + Dung tích hô hấp."
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Dung tích phổi toàn bộ (TLC) là tổng lượng khí có trong phổi sau khi hít vào tối đa.</li><li>TLC = Dung tích sống (VC) + Dung tích cặn (RV).</li><li>VC = IRV + TV + ERV. Do đó, TLC = IRV + TV + ERV + RV.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_004",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích dự trữ hít vào (Inspiratory Reserve Volume - IRV) là gì?",
+    "options": [
+      "Lượng khí tối đa có thể hít vào thêm sau khi đã hít vào bình thường.",
+      "Lượng khí tối đa có thể thở ra thêm sau khi đã thở ra bình thường.",
+      "Lượng khí còn lại trong phổi sau khi đã thở ra tối đa.",
+      "Lượng khí hít vào bình thường trong một nhịp hô hấp.",
+      "Lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa."
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Dung tích dự trữ hít vào (IRV) là lượng khí tối đa có thể hít vào thêm sau khi đã hít vào bình thường (sau khi hít vào dung tích hô hấp).</li><li>IRV + Dung tích hô hấp (TV) = Dung tích hít vào (IC).</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_005",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích dự trữ thở ra (Expiratory Reserve Volume - ERV) là gì?",
+    "options": [
+      "Lượng khí tối đa có thể hít vào thêm sau khi đã hít vào bình thường.",
+      "Lượng khí tối đa có thể thở ra thêm sau khi đã thở ra bình thường.",
+      "Lượng khí còn lại trong phổi sau khi đã thở ra tối đa.",
+      "Lượng khí hít vào bình thường trong một nhịp hô hấp.",
+      "Lượng khí tối đa có thể hít vào sau khi đã thở ra tối đa."
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Dung tích dự trữ thở ra (ERV) là lượng khí tối đa có thể thở ra thêm sau khi đã thở ra bình thường (sau khi thở ra dung tích hô hấp).</li><li>ERV + Dung tích hô hấp (TV) = Dung tích thở ra (EC).</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_006",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích hô hấp (Tidal Volume - TV) trung bình ở người lớn khỏe mạnh là bao nhiêu?",
+    "options": [
+      "500 ml",
+      "1000 ml",
+      "1500 ml",
+      "2000 ml",
+      "2500 ml"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Dung tích hô hấp (TV) là lượng khí hít vào hoặc thở ra trong mỗi nhịp hô hấp bình thường.</li><li>Giá trị trung bình ở người lớn là khoảng 500 ml.</li><li>TV có thể thay đổi tùy thuộc vào mức độ hoạt động thể lực và tình trạng bệnh lý.</li></ul>"
+  },
+  {
+    "id": "HO_HAP_NEW_007",
+    "chapter": "HO_HAP",
+    "chapterName": "Chương III: Sinh lý Hô hấp",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 187)",
+    "question": "Dung tích chết giải phẫu (Anatomical Dead Space) bao gồm những phần nào của hệ hô hấp?",
+    "options": [
+      "Phế nang và mao mạch phổi.",
+      "Đường dẫn khí từ mũi đến phân nhánh cuối cùng của tiểu phế quản.",
+      "Tiểu phế quản dẫn khí và phế nang.",
+      "Màng phổi và thành ngực.",
+      "Chỉ gồm phế nang."
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Dung tích chết giải phẫu là thể tích của đường dẫn khí từ mũi đến phân nhánh cuối cùng của tiểu phế quản (nơi không có trao đổi khí).</li><li>Bao gồm mũi, xoang, hầu, thanh quản, khí quản, phế quản và tiểu phế quản dẫn khí.</li><li>Giá trị trung bình khoảng 150 ml.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_NEW_001",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 207)",
+    "question": "Cơ chế sinh học nào dẫn đến sự mở rộng của kênh Na+ trong quá trình khởi phát tiềm năng hành động?",
+    "options": [
+      "Kênh Na+ mở do điện áp dương ở vùng dendrite",
+      "Kênh Na+ mở do điện áp âm ở vùng soma",
+      "Kênh Na+ mở do sự gia tăng Ca2+ nội bào",
+      "Kênh Na+ mở do sự giảm ATP",
+      "Kênh Na+ mở do sự tăng cường GABA"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Trong Guyton & Hall, khởi phát tiềm năng hành động bắt đầu khi điện áp ẩm tại đầu trục axon đạt ngưỡng, dẫn đến mở rộng kênh Na+ nhanh (voltage‑gated) và dòng Na+ vào tế bào.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_NEW_002",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 207)",
+    "question": "Sự truyền tín hiệu qua dây thần kinh thần kinh trung ương thường được điều chỉnh bởi yếu tố nào?",
+    "options": [
+      "Sự thay đổi pH trong mô não",
+      "Sự thay đổi nhiệt độ cơ thể",
+      "Sự thay đổi nồng độ Ca2+ trong mô não",
+      "Sự thay đổi nồng độ Na+ trong mô não",
+      "Sự thay đổi nồng độ K+ trong mô não"
+    ],
+    "answer": 2,
+    "explanation": "<ul><li>Guyton & Hall chỉ ra rằng Ca2+ nội bào đóng vai trò quan trọng trong quá trình giải phóng neurotransmitter tại đầu mạch synapse, do đó điều chỉnh truyền tín hiệu.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_NEW_003",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 207)",
+    "question": "Trong quá trình truyền dẫn thần kinh, neurotransmitter nào thường được giải phóng tại đầu mạch synapse của hệ thần kinh giao cảm?",
+    "options": [
+      "Acetylcholine",
+      "Noradrenaline",
+      "Dopamine",
+      "Serotonin",
+      "GABA"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Guyton & Hall mô tả rằng hệ thần kinh giao cảm chủ yếu sử dụng noradrenaline (norepinephrine) tại các đầu mạch synapse để kích thích các cơ quan mục tiêu.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_NEW_004",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 207)",
+    "question": "Sự giảm nồng độ Na+ trong mô não sẽ dẫn đến hiện tượng nào?",
+    "options": [
+      "Tăng tốc độ truyền tín hiệu",
+      "Giảm tốc độ truyền tín hiệu",
+      "Tăng độ nhạy của kênh Na+",
+      "Giảm độ nhạy của kênh Na+",
+      "Không ảnh hưởng"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Guyton & Hall giải thích rằng nồng độ Na+ trong mô não quyết định độ dốc của tiềm năng hành động; giảm Na+ làm giảm tốc độ truyền tín hiệu.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_NEW_005",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 207)",
+    "question": "Khi một neuron được kích thích, dòng điện nào sẽ đi qua kênh K+ để hồi phục tiềm năng?",
+    "options": [
+      "Dòng điện dương",
+      "Dòng điện âm",
+      "Dòng điện trung tính",
+      "Dòng điện không có",
+      "Dòng điện phụ thuộc vào Ca2+"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Guyton & Hall mô tả rằng sau khi tiềm năng hành động đạt đỉnh, kênh K+ mở để Na+ rút ra, tạo dòng điện dương ra khỏi tế bào, giúp hồi phục tiềm năng.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_NEW_006",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 207)",
+    "question": "Sự kích hoạt của receptor muscarinic trong hệ thần kinh giao cảm thường dẫn đến hiện tượng gì?",
+    "options": [
+      "Tăng nhịp tim",
+      "Giảm nhịp tim",
+      "Tăng huyết áp",
+      "Giảm huyết áp",
+      "Tăng nồng độ Ca2+"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Guyton & Hall chỉ ra rằng receptor muscarinic (M2) trên tế bào bàng quang tim giảm nhịp tim khi kích hoạt.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_NEW_007",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 207)",
+    "question": "Trong quá trình truyền dẫn thần kinh, neurotransmitter nào thường được giải phóng tại đầu mạch synapse của hệ thần kinh parasympathetic?",
+    "options": [
+      "Acetylcholine",
+      "Noradrenaline",
+      "Dopamine",
+      "Serotonin",
+      "GABA"
+    ],
+    "answer": 0,
+    "explanation": "<ul><li>Guyton & Hall mô tả rằng hệ thần kinh parasympathetic chủ yếu sử dụng acetylcholine tại các đầu mạch synapse để kích thích các cơ quan mục tiêu.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_NEW_008",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 207)",
+    "question": "Sự tăng nồng độ Ca2+ nội bào trong neuron sẽ dẫn đến hiện tượng nào?",
+    "options": [
+      "Giảm giải phóng neurotransmitter",
+      "Tăng giải phóng neurotransmitter",
+      "Giảm dòng điện Na+",
+      "Tăng dòng điện K+",
+      "Không ảnh hưởng"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Guyton & Hall giải thích rằng Ca2+ nội bào kích hoạt quá trình giải phóng neurotransmitter tại đầu mạch synapse.</li></ul>"
+  },
+  {
+    "id": "THAN_KINH_NEW_009",
+    "chapter": "THAN_KINH",
+    "chapterName": "Chương VIII: Sinh lý Thần kinh",
+    "source": "1000 cau trac nghiem sinh ly hoc.pdf (Đáp án trang 207)",
+    "question": "Khi một neuron được kích thích, dòng điện nào sẽ đi qua kênh Na+ để khởi phát tiềm năng hành động?",
+    "options": [
+      "Dòng điện dương",
+      "Dòng điện âm",
+      "Dòng điện trung tính",
+      "Dòng điện không có",
+      "Dòng điện phụ thuộc vào Ca2+"
+    ],
+    "answer": 1,
+    "explanation": "<ul><li>Guyton & Hall mô tả rằng dòng điện âm (Na+ vào) là yếu tố chính trong khởi phát tiềm năng hành động.</li></ul>"
+  }
+]
