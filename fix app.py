@@ -1,18 +1,10 @@
-import os
+import os, re
 
 sim_path = os.path.join("SinhLyWebApp", "SinhLyWebApp", "sim3d.js")
 txt = open(sim_path, "r", encoding="utf-8").read()
 
-# Thay thế đúng đoạn mảng receptors bị chèn nhầm bằng mảng receptors chuẩn
-bad_chunk = """      const receptors = [
-        { x: -105, y: 0, z: 0, label: 'Thụ thể α1 (Co mạch)', c1: '#f87171', c2: '#991b1b', active: currentPhase === 0 },
-    const list = Object.getOwnPropertyDescriptor(LIBRARY, currentCode)?.value || LIBRARY.TIM_MACH;
-    const model = list.at(subIdx) || list.at(0);
-    const model = list.at(subIdx) || list.at(0);
-      }
-    }"""
-
-good_chunk = """      const receptors = [
+# Bắt chính xác đoạn bị chèn nhầm từ "const receptors = [" đến trước "// 4. MÔ HÌNH ĐỘNG"
+good_chunk = """const receptors = [
         { x: -105, y: 0, z: 0, label: 'Thụ thể α1 (Co mạch)', c1: '#f87171', c2: '#991b1b', active: currentPhase === 0 },
         { x: -35, y: 0, z: 0, label: 'Thụ thể β1 (Tăng nhịp tim)', c1: '#fbbf24', c2: '#b45309', active: currentPhase === 0 },
         { x: 35, y: 0, z: 0, label: 'Thụ thể β2 (Giãn PQ)', c1: '#34d399', c2: '#047857', active: currentPhase === 1 },
@@ -28,11 +20,16 @@ good_chunk = """      const receptors = [
             items.push({ x: rc.x + Math.sin(k + t * 4) * 8, y: ly, z: 0, r: 6, c1: '#fef08a', c2: '#eab308', glow: true });
           }
         }
-      });"""
+      });
+    }
+    """
 
-if bad_chunk in txt:
-    txt = txt.replace(bad_chunk, good_chunk, 1)
-    open(sim_path, "w", encoding="utf-8").write(txt)
-    print("✅ Đã sửa sạch 100% file sim3d.js! Không còn bất kỳ lỗi cú pháp nào!")
-else:
-    print("⚠️ Không khớp nguyên văn bad_chunk, kiểm tra lại!")
+new_txt, count = re.subn(
+    r"const receptors = \[[\s\S]*?(?=// 4\. MÔ HÌNH ĐỘNG)",
+    good_chunk,
+    txt,
+    count=1
+)
+
+open(sim_path, "w", encoding="utf-8").write(new_txt)
+print(f"So cho da sua: {count} | Dau '{{' = {new_txt.count('{')}, '}}' = {new_txt.count('}')}")

@@ -347,40 +347,6 @@
           }
         }
       });
-    // 2. MÔ HÌNH HỆ RAAS ĐIỀU HÒA HUYẾT ÁP
-    else if (currentCode === 'TIM_MACH' && currentSub === 1) {
-      items.push({ x: -110, y: 20, z: 0, r: 24, c1: '#fda4af', c2: '#be123c', label: 'Thận (Renin)', glow: true });
-      items.push({ x: 0, y: -65, z: 0, r: 24, c1: '#93c5fd', c2: '#1d4ed8', label: 'Phổi (Men chuyển ACE)', glow: true });
-      items.push({ x: 110, y: 20, z: 0, r: 24, c1: '#fde047', c2: '#b45309', label: currentPhase === 0 ? 'Angiotensin II' : 'Thụ thể AT1 & Aldosterone', glow: true });
-      drawTube([{ x: -110, y: 20, z: 0 }, { x: 0, y: -65, z: 0 }, { x: 110, y: 20, z: 0 }], '#38bdf8', 3, w, h);
-
-      for (let i = 0; i < 16; i++) {
-        const p = ((t * 0.8 + i / 16) % 1);
-        const seg = p < 0.5 ? p * 2 : (p - 0.5) * 2;
-        const x = p < 0.5 ? -110 * (1 - seg) : 110 * seg;
-        const y = p < 0.5 ? 20 * (1 - seg) - 65 * seg : -65 * (1 - seg) + 20 * seg;
-        items.push({ x, y, z: Math.sin(i + t * 3) * 14, r: 7.5, c1: p < 0.5 ? '#fef08a' : '#f87171', c2: p < 0.5 ? '#ca8a04' : '#991b1b', glow: true });
-      }
-    }
-    // 3. MÔ HÌNH THỤ CẢM THỂ ADRENERGIC & CHOLINERGIC (α1, β1, β2, M2)
-    else if (currentCode === 'THAN_KINH' && currentSub === 0) {
-      const receptors = [
-        { x: -105, y: 0, z: 0, label: 'Thụ thể α1 (Co mạch)', c1: '#f87171', c2: '#991b1b', active: currentPhase === 0 },
-        { x: -35, y: 0, z: 0, label: 'Thụ thể β1 (Tăng nhịp tim)', c1: '#fbbf24', c2: '#b45309', active: currentPhase === 0 },
-        { x: 35, y: 0, z: 0, label: 'Thụ thể β2 (Giãn PQ)', c1: '#34d399', c2: '#047857', active: currentPhase === 1 },
-        { x: 105, y: 0, z: 0, label: 'Thụ thể M2 (Chậm tim)', c1: '#60a5fa', c2: '#1d4ed8', active: currentPhase === 1 }
-      ];
-      drawTube([{ x: -140, y: 0, z: 0 }, { x: 140, y: 0, z: 0 }], 'rgba(148,163,184,0.45)', 6, w, h);
-      receptors.forEach(rc => {
-        const pulseR = rc.active ? 20 + 4 * Math.sin(t * 6) : 15;
-        items.push({ x: rc.x, y: rc.y, z: rc.z, r: pulseR, c1: rc.c1, c2: rc.c2, label: rc.label, glow: rc.active });
-        if (rc.active) {
-          for (let k = 0; k < 5; k++) {
-            const ly = -85 + ((t * 70 + k * 18) % 80);
-            items.push({ x: rc.x + Math.sin(k + t * 4) * 8, y: ly, z: 0, r: 6, c1: '#fef08a', c2: '#eab308', glow: true });
-          }
-        }
-      });
     }
     // 4. MÔ HÌNH ĐỘNG CAO CẤP CHO CÁC CHUYÊN ĐỀ CÒN LẠI
     else {
