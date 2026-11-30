@@ -180,44 +180,6 @@
         const cx = gx - 45 + c * 90;
         const cy = gy + Math.cos(c * Math.PI * 2 + i) * 14;
         const p = project3D(cx, cy, 36, w, h);
-    if (currentCode === 'SINH_DUC') {
-      const c = (t * 0.4) % 1;
-      const pOvum = project3D(gx - 35 + c * 75, gy - Math.sin(c * Math.PI) * 18, 36, w, h);
-      drawBioCell(pOvum.px, pOvum.py, 11, 11, 0, '#f472b6', '#be185d', true);
-      for (let s = 0; s < 4; s++) {
-        const sc = (t * 0.7 + s * 0.25) % 1;
-        const pSp = project3D(gx - 45 + sc * 85, gy + (s - 1.5) * 10 + Math.sin(t * 10 + s) * 3, 35, w, h);
-        drawBioCell(pSp.px, pSp.py, 6, 3, 0, '#fef08a', '#ca8a04', true);
-      }
-      return;
-    }
-    if (imgName.includes('co_co') && currentPhase === 2) {
-      const slide = (0.5 + 0.5 * Math.sin(t * 2.5)) * 26;
-      const pL = project3D(gx - 42 + slide, gy, 36, w, h);
-      const pR = project3D(gx + 42 - slide, gy, 36, w, h);
-      drawBioCell(pL.px, pL.py, 15, 5, 0, '#38bdf8', '#0369a1', true);
-      drawBioCell(pR.px, pR.py, 15, 5, 0, '#38bdf8', '#0369a1', true);
-    } else {
-      for (let k = 0; k < 5; k++) {
-        const step = ((t * 0.9 + k * 0.2) % 1);
-        const cx = currentPhase === 0 ? gx - 50 + Math.floor(step * 4) * 28 : gx + Math.sin(k * 2) * 18;
-        const cy = currentPhase === 0 ? gy : gy - 32 + step * 68;
-        const p = project3D(cx, cy, 36, w, h);
-        drawBioCell(p.px, p.py, 5.5, 5.5, 0, '#fef08a', '#d97706', true);
-      }
-    }
-  }
-
-  function renderMesh3D(t) {
-    animId = requestAnimationFrame(renderMesh3D);
-    const box = document.getElementById('sim3d-canvas');
-    if (!box || !canvas) return;
-    box.style.height = '380px'; const w = canvas.width = box.clientWidth || 640; const h = canvas.height = box.clientHeight || 380;
-
-    rotX += (targetRotX - rotX) * 0.12;
-    rotY += (targetRotY - rotY) * 0.12;
-    scale += (targetScale - scale) * 0.12;
-    panX += (targetPanX - panX) * 0.12;
         drawBioCell(p.px, p.py, 6, 6, 0, imgName.includes('camp') ? '#c084fc' : '#fef08a', '#6b21a8', true);
       }
       return;
