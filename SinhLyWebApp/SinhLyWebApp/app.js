@@ -25,6 +25,12 @@ function saveWrongIds(ids) {
   const unique = [...new Set(ids)];
   localStorage.setItem(WRONG_KEY, JSON.stringify(unique));
   updateWrongBadges();
+  if (typeof showView === 'function') showView('result');
+  else {
+    document.querySelectorAll('.view, section[id^="view-"]').forEach(v => v.classList.add('hidden'));
+    const resEl = document.getElementById('view-result') || document.getElementById('result-view') || document.getElementById('res-score')?.closest('section, div[id]');
+    if (resEl) resEl.classList.remove('hidden');
+  }
 }
 
 function getQuestionUid(q) {
