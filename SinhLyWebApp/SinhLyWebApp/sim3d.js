@@ -1,7 +1,7 @@
 (function () {
-  let scene, camera, renderer, animId, isPaused = false;
-  let rotX = 0.25, rotY = 0.3, isDrag = false, prevX = 0, prevY = 0, zoom = 11;
-  let activeGroup = null, updateFn = null, currentPhase = 0;
+  let canvas, ctx, animId, isPaused = false;
+  let rotX = 0.35, rotY = 0.4, isDrag = false, prevX = 0, prevY = 0, zoom = 1.0;
+  let currentCode = 'MAU', currentPhase = 0;
 
   const SCENARIOS = {
     MAU: {
@@ -62,201 +62,204 @@
     }
   };
 
-  function initThree() {
+  function initCanvas() {
     const box = document.getElementById('sim3d-canvas');
-    if (renderer) return;
-    scene = new THREE.Scene();
-    scene.background = new THREE.Color(0x050a14);
-    camera = new THREE.PerspectiveCamera(45, box.clientWidth / box.clientHeight, 0.1, 100);
-    camera.position.set(0, 2, zoom);
+    if (canvas) return;
+    canvas = document.createElement('canvas');
+    canvas.style.width = '100%';
+    canvas.style.height = '100%';
+    canvas.style.display = 'block';
+    box.appendChild(canvas);
+    ctx = canvas.getContext('2d');
 
-    renderer = new THREE.WebGLRenderer({ antialias: true });
-    renderer.setSize(box.clientWidth, box.clientHeight);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-    box.appendChild(renderer.domElement);
-
-    scene.add(new THREE.AmbientLight(0xffffff, 0.65));
-    const dir1 = new THREE.DirectionalLight(0x38bdf8, 1.1);
-    dir1.position.set(6, 10, 8);
-    scene.add(dir1);
-    const dir2 = new THREE.DirectionalLight(0xf43f5e, 0.7);
-    dir2.position.set(-6, -5, -6);
-    scene.add(dir2);
-
-    const dom = renderer.domElement;
-    dom.addEventListener('pointerdown', e => { isDrag = true; prevX = e.clientX; prevY = e.clientY; });
+    canvas.addEventListener('pointerdown', e => { isDrag = true; prevX = e.clientX; prevY = e.clientY; });
     window.addEventListener('pointerup', () => isDrag = false);
     window.addEventListener('pointermove', e => {
       if (!isDrag) return;
-      rotY += (e.clientX - prevX) * 0.01;
-      rotX += (e.clientY - prevY) * 0.01;
+      rotY += (e.clientX - prevX) * 0.012;
+      rotX += (e.clientY - prevY) * 0.012;
       prevX = e.clientX; prevY = e.clientY;
     });
-    dom.addEventListener('wheel', e => {
+    canvas.addEventListener('wheel', e => {
       e.preventDefault();
-      zoom = Math.max(5, Math.min(20, zoom + e.deltaY * 0.008));
-      camera.position.z = zoom;
+      zoom = Math.max(0.55, Math.min(2.0, zoom - e.deltaY * 0.001));
     }, { passive: false });
   }
 
-  function buildModel(code) {
-    if (activeGroup) scene.remove(activeGroup);
-    activeGroup = new THREE.Group();
-    scene.add(activeGroup);
+  function project(x, y, z, w, h) {
+    const cy = Math.cos(rotY), sy = Math.sin(rotY);
+    const cx = Math.cos(rotX), sx = Math.sin(rotX);
+    const x1 = x * cy - z * sy;
+    const z1 = z * cy + x * sy;
+    const y2 = y * cx - z1 * sx;
+    const z2 = z1 * cx + y * sx;
+    const fov = 420 * zoom;
+    const scale = fov / (fov + z2 + 260);
+    return { px: w / 2 + x1 * scale, py: h / 2 + y2 * scale, z: z2, s: scale };
+  }
 
-    const mkMat = (hex, op = 1) => new THREE.MeshPhongMaterial({ color: hex, transparent: op < 1, opacity: op, shininess: 80 });
-    const particles = [];
+  function drawSphere(p, r, c1, c2) {
+    const rad = Math.max(1.5, r * p.s);
+    const g = ctx.createRadialGradient(p.px - rad * 0.3, p.py - rad * 0.3, rad * 0.1, p.px, p.py, rad);
+    g.addColorStop(0, c1);
+    g.addColorStop(1, c2);
+    ctx.beginPath();
+    ctx.arc(p.px, p.py, rad, 0, Math.PI * 2);
+    ctx.fillStyle = g;
+    ctx.fill();
+  }
 
-    if (code === 'MAU') {
-      const tube = new THREE.Mesh(new THREE.CylinderGeometry(2.4, 2.4, 10, 32, 1, true), mkMat(0xef4444, 0.22));
-      tube.rotation.z = Math.PI / 2;
-      activeGroup.add(tube);
-      for (let i = 0; i < 38; i++) {
-        const isPlatelet = i % 4 === 0;
-        const m = new THREE.Mesh(
-          isPlatelet ? new THREE.OctahedronGeometry(0.25) : new THREE.CylinderGeometry(0.45, 0.45, 0.16, 20),
-          mkMat(isPlatelet ? 0xfbbf24 : 0xdc2626)
-        );
-        m.position.set((Math.random() - 0.5) * 9, (Math.random() - 0.5) * 3, (Math.random() - 0.5) * 3);
-        m.userData = { spd: 0.03 + Math.random() * 0.04, isPlatelet };
-        activeGroup.add(m);
-        particles.push(m);
+  function renderFrame(t) {
+    const box = document.getElementById('sim3d-canvas');
+    const w = canvas.width = box.clientWidth || 600;
+    const h = canvas.height = box.clientHeight || 340;
+    ctx.fillStyle = '#050a14';
+    ctx.fillRect(0, 0, w, h);
+
+    // Lưới tọa độ 3D nền
+    ctx.strokeStyle = 'rgba(56, 189, 248, 0.12)';
+    ctx.lineWidth = 1;
+    for (let g = -140; g <= 140; g += 35) {
+      const a = project(g, 90, -140, w, h), b = project(g, 90, 140, w, h);
+      ctx.beginPath(); ctx.moveTo(a.px, a.py); ctx.lineTo(b.px, b.py); ctx.stroke();
+      const c = project(-140, 90, g, w, h), d = project(140, 90, g, w, h);
+      ctx.beginPath(); ctx.moveTo(c.px, c.py); ctx.lineTo(d.px, d.py); ctx.stroke();
+    }
+
+    const items = [];
+    if (currentCode === 'MAU') {
+      for (let i = 0; i < 42; i++) {
+        const isPlat = i % 4 === 0;
+        let x = ((i * 37 + t * (isPlat ? 55 : 85)) % 280) - 140;
+        let y = Math.sin(i * 1.7) * 55;
+        let z = Math.cos(i * 2.3) * 55;
+        if (currentPhase === 1 && isPlat) { x *= 0.22; y *= 0.22; z *= 0.22; }
+        items.push({ x, y, z, r: isPlat ? 7 : 13, c1: isPlat ? '#fef08a' : '#ff6b6b', c2: isPlat ? '#d97706' : '#991b1b' });
       }
-      const net = new THREE.Group();
-      for (let i = 0; i < 14; i++) {
-        const strand = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 4.2, 8), mkMat(0x38bdf8, 0.85));
-        strand.rotation.set(Math.random() * 3, Math.random() * 3, Math.random() * 3);
-        net.add(strand);
+      if (currentPhase === 1) {
+        ctx.strokeStyle = 'rgba(56, 189, 248, 0.75)';
+        ctx.lineWidth = 2.2;
+        for (let k = 0; k < 14; k++) {
+          const p1 = project(Math.sin(k) * 55, Math.cos(k * 2) * 55, Math.sin(k * 3) * 55, w, h);
+          const p2 = project(-Math.cos(k) * 55, -Math.sin(k) * 55, Math.cos(k * 2) * 55, w, h);
+          ctx.beginPath(); ctx.moveTo(p1.px, p1.py); ctx.lineTo(p2.px, p2.py); ctx.stroke();
+        }
       }
-      activeGroup.add(net);
-      updateFn = t => {
-        net.visible = currentPhase === 1;
-        particles.forEach(p => {
-          if (currentPhase === 1 && p.userData.isPlatelet) {
-            p.position.lerp(new THREE.Vector3(0, 0, 0), 0.05);
-          } else {
-            p.position.x += p.userData.spd;
-            if (p.position.x > 4.8) p.position.x = -4.8;
-            p.rotation.x += 0.02;
-          }
+    } else if (currentCode === 'TIM_MACH') {
+      const beat = currentPhase === 0 ? 1 - 0.22 * Math.abs(Math.sin(t * 4.5)) : 1 + 0.1 * Math.sin(t * 2);
+      for (let lat = -60; lat <= 60; lat += 20) {
+        for (let lon = 0; lon < 360; lon += 24) {
+          const rad = (lon * Math.PI) / 180;
+          const rRing = Math.cos((lat * Math.PI) / 180) * 75 * beat;
+          items.push({
+            x: Math.cos(rad) * rRing, y: lat * 1.25 * beat, z: Math.sin(rad) * rRing,
+            r: 8, c1: '#fda4af', c2: '#be123c'
+          });
+        }
+      }
+      for (let j = 0; j < 18; j++) {
+        const flowY = currentPhase === 0 ? -((j * 25 + t * 140) % 180) : ((j * 25 + t * 50) % 140) - 90;
+        items.push({ x: Math.sin(j) * 18, y: flowY, z: Math.cos(j) * 18, r: 6.5, c1: '#fef08a', c2: '#ea580c' });
+      }
+    } else if (currentCode === 'HO_HAP') {
+      const breath = 1 + 0.15 * Math.sin(t * 2.5);
+      for (let i = 0; i < 45; i++) {
+        const isO2 = i < 23;
+        const ang = (i / 23) * Math.PI * 2 + t * 0.4;
+        const dist = isO2
+          ? (currentPhase === 0 ? 35 + ((t * 45 + i * 11) % 75) : 45 * breath)
+        if (currentPhase === 1 && isPlat) { x *= 0.22; y *= 0.22; z *= 0.22; }
+        items.push({ x, y, z, r: isPlat ? 7 : 13, c1: isPlat ? '#fef08a' : '#ff6b6b', c2: isPlat ? '#d97706' : '#991b1b' });
+      }
+      if (currentPhase === 1) {
+        ctx.strokeStyle = 'rgba(56, 189, 248, 0.75)';
+        ctx.lineWidth = 2.2;
+        for (let k = 0; k < 14; k++) {
+          const p1 = project(Math.sin(k) * 55, Math.cos(k * 2) * 55, Math.sin(k * 3) * 55, w, h);
+          const p2 = project(-Math.cos(k) * 55, -Math.sin(k) * 55, Math.cos(k * 2) * 55, w, h);
+          ctx.beginPath(); ctx.moveTo(p1.px, p1.py); ctx.lineTo(p2.px, p2.py); ctx.stroke();
+        }
+      }
+    } else if (currentCode === 'TIM_MACH') {
+      const beat = currentPhase === 0 ? 1 - 0.22 * Math.abs(Math.sin(t * 4.5)) : 1 + 0.1 * Math.sin(t * 2);
+      for (let lat = -60; lat <= 60; lat += 20) {
+        for (let lon = 0; lon < 360; lon += 24) {
+          const rad = (lon * Math.PI) / 180;
+          const rRing = Math.cos((lat * Math.PI) / 180) * 75 * beat;
+          items.push({
+            x: Math.cos(rad) * rRing, y: lat * 1.25 * beat, z: Math.sin(rad) * rRing,
+            r: 8, c1: '#fda4af', c2: '#be123c'
+          });
+        }
+      }
+      for (let j = 0; j < 18; j++) {
+        const flowY = currentPhase === 0 ? -((j * 25 + t * 140) % 180) : ((j * 25 + t * 50) % 140) - 90;
+        items.push({ x: Math.sin(j) * 18, y: flowY, z: Math.cos(j) * 18, r: 6.5, c1: '#fef08a', c2: '#ea580c' });
+      }
+    } else if (currentCode === 'HO_HAP') {
+      const breath = 1 + 0.15 * Math.sin(t * 2.5);
+      for (let i = 0; i < 45; i++) {
+        const isO2 = i < 23;
+        const ang = (i / 23) * Math.PI * 2 + t * 0.4;
+        const dist = isO2
+          ? (currentPhase === 0 ? 35 + ((t * 45 + i * 11) % 75) : 45 * breath)
+          : (currentPhase === 1 ? 110 - ((t * 45 + i * 11) % 75) : 105);
+        items.push({
+          x: Math.cos(ang) * dist, y: Math.sin(i * 1.3 + t) * 45, z: Math.sin(ang) * dist,
+          r: 8.5, c1: isO2 ? '#fca5a5' : '#bae6fd', c2: isO2 ? '#dc2626' : '#0284c7'
         });
-      };
-    } else if (code === 'TIM_MACH') {
-      const lv = new THREE.Mesh(new THREE.SphereGeometry(2.1, 32, 24), mkMat(0xe11d48, 0.75));
-      lv.scale.set(0.85, 1.35, 0.85);
-      const aorta = new THREE.Mesh(new THREE.CylinderGeometry(0.75, 0.75, 4, 24), mkMat(0xf43f5e, 0.5));
-      aorta.position.set(0.6, 2.8, 0);
-      const valve = new THREE.Mesh(new THREE.TorusGeometry(0.65, 0.12, 16, 32), mkMat(0xfbbf24));
-      valve.position.set(0.6, 1.8, 0);
-      valve.rotation.x = Math.PI / 2;
-      activeGroup.add(lv, aorta, valve);
-      for (let i = 0; i < 30; i++) {
-        const drop = new THREE.Mesh(new THREE.SphereGeometry(0.18, 12, 12), mkMat(0xff4d6d));
-        drop.position.set(0.6 + (Math.random() - 0.5) * 0.6, -1 + Math.random() * 5, (Math.random() - 0.5) * 0.6);
-        activeGroup.add(drop);
-        particles.push(drop);
       }
-      updateFn = t => {
-        const s = currentPhase === 0 ? 1 - 0.16 * Math.abs(Math.sin(t * 4)) : 1 + 0.08 * Math.sin(t * 2);
-        lv.scale.set(0.85 * s, 1.35 * s, 0.85 * s);
-        valve.scale.setScalar(currentPhase === 0 ? 1.15 : 0.45);
-        particles.forEach(p => {
-          p.position.y += currentPhase === 0 ? 0.09 : 0.015;
-          if (p.position.y > 4.5) p.position.y = -1.5;
+    } else if (currentCode === 'THAN_KINH') {
+      const nodes = [-120, -60, 0, 60, 120];
+      const activeNode = nodes[Math.floor((t * 4) % nodes.length)];
+      for (let x = -140; x <= 140; x += 14) {
+        const isMyelin = Math.abs(x % 60) > 12 && x < 125;
+        const isPulse = currentPhase === 0 && Math.abs(x - activeNode) < 16;
+        items.push({
+          x, y: 0, z: 0,
+          r: isPulse ? 22 : (isMyelin ? 16 : 8),
+          c1: isPulse ? '#fef08a' : (isMyelin ? '#7dd3fc' : '#fde047'),
+          c2: isPulse ? '#eab308' : (isMyelin ? '#0369a1' : '#ca8a04')
         });
-      };
-    } else if (code === 'HO_HAP') {
-      const alv = new THREE.Mesh(new THREE.SphereGeometry(2.5, 32, 24), mkMat(0xfb7185, 0.25));
-      const cap = new THREE.Mesh(new THREE.TorusGeometry(3.1, 0.35, 16, 48), mkMat(0xef4444, 0.45));
-      cap.rotation.x = Math.PI / 2;
-      activeGroup.add(alv, cap);
-      for (let i = 0; i < 36; i++) {
-        const isO2 = i < 18;
-        const g = new THREE.Mesh(new THREE.SphereGeometry(0.17, 12, 12), mkMat(isO2 ? 0xff3b30 : 0x38bdf8));
-        const ang = (i / 18) * Math.PI * 2;
-        g.userData = { isO2, ang, r: isO2 ? 0.8 + Math.random() * 1.2 : 3.1 };
-        activeGroup.add(g);
-        particles.push(g);
       }
-      updateFn = t => {
-        alv.scale.setScalar(1 + 0.12 * Math.sin(t * 2.5));
-        particles.forEach(p => {
-          if (p.userData.isO2) {
-            p.userData.r += currentPhase === 0 ? 0.025 : 0.005;
-            if (p.userData.r > 3.2) p.userData.r = 0.5;
-          } else {
-            p.userData.r -= currentPhase === 1 ? 0.025 : 0.005;
-            if (p.userData.r < 0.5) p.userData.r = 3.2;
-          }
-          p.position.set(Math.cos(p.userData.ang + t * 0.4) * p.userData.r, Math.sin(t * 2 + p.userData.ang) * 0.5, Math.sin(p.userData.ang + t * 0.4) * p.userData.r);
-        });
-      };
-    } else if (code === 'THAN_KINH') {
-      const axon = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.32, 10, 20), mkMat(0xfde047));
-      axon.rotation.z = Math.PI / 2;
-      activeGroup.add(axon);
-      [-3.2, -1.1, 1.1, 3.2].forEach(x => {
-        const myelin = new THREE.Mesh(new THREE.CylinderGeometry(0.72, 0.72, 1.65, 24), mkMat(0x38bdf8, 0.65));
-        myelin.rotation.z = Math.PI / 2;
-        myelin.position.x = x;
-        activeGroup.add(myelin);
-      });
-      const pulse = new THREE.Mesh(new THREE.SphereGeometry(0.95, 20, 20), mkMat(0xfacc15, 0.85));
-      activeGroup.add(pulse);
-      for (let i = 0; i < 20; i++) {
-        const nt = new THREE.Mesh(new THREE.SphereGeometry(0.14, 10, 10), mkMat(0x10b981));
-        nt.position.set(5.1, (Math.random() - 0.5) * 1.4, (Math.random() - 0.5) * 1.4);
-        activeGroup.add(nt);
-        particles.push(nt);
+      if (currentPhase === 1) {
+        for (let k = 0; k < 20; k++) {
+          const sx = 130 + ((t * 40 + k * 7) % 45);
+          items.push({ x: sx, y: Math.sin(k * 2.1) * 38, z: Math.cos(k * 1.7) * 38, r: 6.5, c1: '#6ee7b7', c2: '#059669' });
+        }
       }
-      updateFn = t => {
-        const nodes = [-4.2, -2.15, 0, 2.15, 4.2];
-        const idxNode = Math.floor((t * 3.5) % nodes.length);
-        pulse.position.x = nodes[idxNode];
-        pulse.visible = currentPhase === 0;
-        particles.forEach(p => {
-          p.visible = currentPhase === 1;
-          p.position.x += 0.03;
-          if (p.position.x > 6.3) p.position.x = 5.0;
-        });
-      };
     } else {
-      // Mô hình 3D tổng quát cho Tiêu hóa, Tiết niệu, Nội tiết, Sinh dục
-      const coreColor = { TIEU_HOA: 0xf59e0b, TIET_NIEU: 0x06b6d4, NOI_TIET: 0xa855f7, SINH_DUC: 0xec4899 }[code] || 0x38bdf8;
-      const core = new THREE.Mesh(new THREE.TorusKnotGeometry(1.7, 0.45, 96, 16), mkMat(coreColor, 0.82));
-      activeGroup.add(core);
-      for (let i = 0; i < 32; i++) {
-        const ion = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 12), mkMat(i % 2 === 0 ? 0xfbbf24 : 0x34d399));
-        const a = (i / 32) * Math.PI * 2;
-        ion.userData = { a, r: 2.2 + (i % 3) * 0.5 };
-        activeGroup.add(ion);
-        particles.push(ion);
-      }
-      updateFn = t => {
-        core.rotation.y = t * 0.5;
-        core.scale.setScalar(1 + (currentPhase === 0 ? 0.08 : 0.15) * Math.sin(t * 3));
-        particles.forEach((p, idx) => {
-          const dir = currentPhase === 0 ? 1 : -1;
-          const ang = p.userData.a + t * 0.8 * dir;
-          const rad = p.userData.r + 0.4 * Math.sin(t * 2 + idx);
-          p.position.set(Math.cos(ang) * rad, Math.sin(t * 1.5 + idx) * 1.4, Math.sin(ang) * rad);
+      const palette = {
+        TIEU_HOA: ['#fcd34d', '#d97706'],
+        TIET_NIEU: ['#67e8f9', '#0e7490'],
+        NOI_TIET: ['#d8b4fe', '#7e22ce'],
+        SINH_DUC: ['#f9a8d4', '#be185d']
+      }[currentCode] || ['#7dd3fc', '#0369a1'];
+
+      for (let i = 0; i < 48; i++) {
+        const a = (i / 48) * Math.PI * 4 + t * 0.6;
+        const wave = Math.sin(a * 2 + t * (currentPhase === 0 ? 3 : -3)) * 28;
+        const r = 68 + wave;
+        items.push({
+          x: Math.cos(a) * r, y: (i - 24) * 3.8, z: Math.sin(a) * r,
+          r: i % 3 === 0 ? 11 : 7.5,
+          c1: i % 3 === 0 ? '#fef08a' : palette[0],
+          c2: i % 3 === 0 ? '#ca8a04' : palette[1]
         });
-      };
+      }
     }
+
+    const projected = items.map(it => ({ ...it, p: project(it.x, it.y, it.z, w, h) }));
+    projected.sort((a, b) => b.p.z - a.p.z);
+    projected.forEach(it => drawSphere(it.p, it.r, it.c1, it.c2));
   }
 
-  function animate(ms) {
-    animId = requestAnimationFrame(animate);
-    const t = ms * 0.001;
+  function loop(ms) {
+    animId = requestAnimationFrame(loop);
     if (!isPaused) {
-      if (!isDrag) rotY += 0.004;
-      if (updateFn) updateFn(t);
+      if (!isDrag) rotY += 0.008;
+      renderFrame(ms * 0.001);
     }
-    if (activeGroup) {
-      activeGroup.rotation.x = rotX;
-      activeGroup.rotation.y = rotY;
-    }
-    if (renderer && scene && camera) renderer.render(scene, camera);
   }
 
   function setPhase(idx, sc) {
@@ -266,83 +269,22 @@
       b.style.color = i === idx ? '#080d17' : 'var(--tx)';
     });
     document.getElementById('sim3d-desc').innerHTML = sc.phases[idx].desc;
+    if (isPaused) renderFrame(performance.now() * 0.001);
   }
 
   window.openSim3D = function (code) {
-    const sc = SCENARIOS[code] || SCENARIOS.MAU;
+    currentCode = code || 'MAU';
+    const sc = SCENARIOS[currentCode] || SCENARIOS.MAU;
     document.getElementById('sim3d-title').textContent = sc.title;
     document.getElementById('sim3d-modal').classList.remove('hidden');
-    initThree();
-    setTimeout(() => {
-      const box = document.getElementById('sim3d-canvas');
-      const w = box.clientWidth || window.innerWidth - 48;
-      const h = box.clientHeight || 320;
-      if (renderer && camera) {
-        renderer.setSize(w, h);
-        camera.aspect = w / h;
-        camera.updateProjectionMatrix();
-      }
-    }, 60);
+    initCanvas();
 
     const phBox = document.getElementById('sim3d-phases');
     phBox.innerHTML = sc.phases.map((p, i) => `<button class="btn-ghost" data-p="${i}">${p.name}</button>`).join('');
     phBox.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setPhase(Number(b.dataset.p), sc)));
     setPhase(0, sc);
-    buildModel(code);
     cancelAnimationFrame(animId);
-    animate(0);
-  };
-  document.getElementById('btn-close-3d').addEventListener('click', () => {
-    cancelAnimationFrame(animId);
-    document.getElementById('sim3d-modal').classList.add('hidden');
-  });
-
-  function animate(ms) {
-    animId = requestAnimationFrame(animate);
-    const t = ms * 0.001;
-    if (!isPaused) {
-      if (!isDrag) rotY += 0.004;
-      if (updateFn) updateFn(t);
-    }
-    if (activeGroup) {
-      activeGroup.rotation.x = rotX;
-      activeGroup.rotation.y = rotY;
-    }
-    if (renderer && scene && camera) renderer.render(scene, camera);
-  }
-
-  function setPhase(idx, sc) {
-    currentPhase = idx;
-    document.querySelectorAll('#sim3d-phases button').forEach((b, i) => {
-      b.style.background = i === idx ? 'var(--ac)' : 'rgba(255,255,255,.06)';
-      b.style.color = i === idx ? '#080d17' : 'var(--tx)';
-    });
-    document.getElementById('sim3d-desc').innerHTML = sc.phases[idx].desc;
-  }
-
-  window.openSim3D = function (code) {
-    const sc = SCENARIOS[code] || SCENARIOS.MAU;
-    document.getElementById('sim3d-title').textContent = sc.title;
-    document.getElementById('sim3d-modal').classList.remove('hidden');
-    initThree();
-    setTimeout(() => {
-      const box = document.getElementById('sim3d-canvas');
-      const w = box.clientWidth || window.innerWidth - 48;
-      const h = box.clientHeight || 320;
-      if (renderer && camera) {
-        renderer.setSize(w, h);
-        camera.aspect = w / h;
-        camera.updateProjectionMatrix();
-      }
-    }, 60);
-
-    const phBox = document.getElementById('sim3d-phases');
-    phBox.innerHTML = sc.phases.map((p, i) => `<button class="btn-ghost" data-p="${i}">${p.name}</button>`).join('');
-    phBox.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setPhase(Number(b.dataset.p), sc)));
-    setPhase(0, sc);
-    buildModel(code);
-    cancelAnimationFrame(animId);
-    animate(0);
+    loop(0);
   };
 
   document.getElementById('btn-close-3d').addEventListener('click', () => {
