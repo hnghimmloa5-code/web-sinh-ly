@@ -347,7 +347,6 @@
           }
         }
       });
-    }
     // 4. MÔ HÌNH ĐỘNG CAO CẤP CHO CÁC CHUYÊN ĐỀ CÒN LẠI
     else {
       const themes = {
