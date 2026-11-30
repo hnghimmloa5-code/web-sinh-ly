@@ -231,46 +231,6 @@ function choose(i) {
   renderQ();
 }
 
-  const q = pool[idx], tot = pool.length, pk = answers[idx], ABC = ['A', 'B', 'C', 'D', 'E'];
-  document.getElementById('p-fill').style.width = `${((idx + 1) / tot) * 100}%`;
-  document.getElementById('q-num').textContent = `Câu ${String(idx + 1).padStart(2, '0')} / ${String(tot).padStart(2, '0')}`;
-  document.getElementById('q-src').textContent = q.source || q.chapterName || 'Sinh lý học';
-  document.getElementById('q-text').innerHTML = q.question;
-  document.getElementById('q-opts').innerHTML = q.options.map((o, i) => {
-    let cls = 'opt-btn';
-    if (pk !== undefined) {
-      if (mode === 'study') cls += i === q.answer ? ' correct' : (i === pk ? ' wrong' : '');
-      else if (i === pk) cls += ' selected';
-    }
-    return `<button class="${cls}" ${mode === 'study' && pk !== undefined ? 'disabled' : ''} onclick="choose(${i})"><strong>${ABC[i]}.</strong> ${o}</button>`;
-  }).join('');
-  const exp = document.getElementById('q-exp');
-  if (mode === 'study' && pk !== undefined) {
-    document.getElementById('q-exp-b').innerHTML = q.explanation || 'Chưa có giải thích.';
-    exp.classList.remove('hidden');
-  } else exp.classList.add('hidden');
-  document.getElementById('btn-prev').style.visibility = idx === 0 ? 'hidden' : 'visible';
-  document.getElementById('btn-next').textContent = idx === tot - 1 ? 'Hoàn thành ✓' : 'Câu tiếp theo →';
-  if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise();
-}
-
-function choose(i) {
-  answers[idx] = i;
-  const q = pool[idx];
-  if (mode === 'study') {
-    if (i === q.answer) {
-      removeWrongQuestion(q);
-    } else {
-      addWrongQuestion(q);
-    }
-    if (sessionType === 'wrong') {
-      const rem = getWrongIds().length;
-      document.getElementById('q-chap').textContent = `Khắc phục câu sai (Còn ${rem} câu)`;
-    }
-  }
-  renderQ();
-}
-
 function submit() {
   clearInterval(timer);
   let ok = 0;

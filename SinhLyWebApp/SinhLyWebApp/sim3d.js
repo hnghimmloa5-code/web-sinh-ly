@@ -273,10 +273,16 @@
     document.getElementById('sim3d-title').textContent = sc.title;
     document.getElementById('sim3d-modal').classList.remove('hidden');
     initThree();
-    const box = document.getElementById('sim3d-canvas');
-    renderer.setSize(box.clientWidth, box.clientHeight);
-    camera.aspect = box.clientWidth / box.clientHeight;
-    camera.updateProjectionMatrix();
+    setTimeout(() => {
+      const box = document.getElementById('sim3d-canvas');
+      const w = box.clientWidth || window.innerWidth - 48;
+      const h = box.clientHeight || 320;
+      if (renderer && camera) {
+        renderer.setSize(w, h);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      }
+    }, 60);
 
     const phBox = document.getElementById('sim3d-phases');
     phBox.innerHTML = sc.phases.map((p, i) => `<button class="btn-ghost" data-p="${i}">${p.name}</button>`).join('');
@@ -291,10 +297,6 @@
     cancelAnimationFrame(animId);
     document.getElementById('sim3d-modal').classList.add('hidden');
   });
-        });
-      };
-    }
-  }
 
   function animate(ms) {
     animId = requestAnimationFrame(animate);
@@ -324,10 +326,16 @@
     document.getElementById('sim3d-title').textContent = sc.title;
     document.getElementById('sim3d-modal').classList.remove('hidden');
     initThree();
-    const box = document.getElementById('sim3d-canvas');
-    renderer.setSize(box.clientWidth, box.clientHeight);
-    camera.aspect = box.clientWidth / box.clientHeight;
-    camera.updateProjectionMatrix();
+    setTimeout(() => {
+      const box = document.getElementById('sim3d-canvas');
+      const w = box.clientWidth || window.innerWidth - 48;
+      const h = box.clientHeight || 320;
+      if (renderer && camera) {
+        renderer.setSize(w, h);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      }
+    }, 60);
 
     const phBox = document.getElementById('sim3d-phases');
     phBox.innerHTML = sc.phases.map((p, i) => `<button class="btn-ghost" data-p="${i}">${p.name}</button>`).join('');
