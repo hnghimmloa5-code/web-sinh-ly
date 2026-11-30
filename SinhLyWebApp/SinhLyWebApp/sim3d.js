@@ -377,11 +377,11 @@
     });
     document.getElementById('sim3d-desc').innerHTML = ph.desc;
     const box = document.getElementById('sim3d-canvas');
+    if (box) box.style.height = '410px';
     const bw = box ? box.clientWidth : 640;
-    const bh = box ? box.clientHeight : 350;
-    targetScale = Math.min(ph.zoom || 1.45, 1.55);
-    targetPanX = ((50 - ph.x) / 100) * bw * 0.42;
-    targetPanY = ((50 - ph.y) / 100) * bh * 0.25;
+    targetScale = 1.28;
+    targetPanX = ((50 - ph.x) / 100) * bw * 0.28;
+    targetPanY = 0;
   }
 
   function selectModel(subIdx) {
@@ -421,10 +421,11 @@
         hideText = !hideText;
         this.textContent = hideText ? '👁 Hiện chữ' : '👁 Ẩn chữ';
         const desc = document.getElementById('sim3d-desc');
-        const hint = document.querySelector('#sim3d-canvas > div:last-child, .sim3d-hint');
         if (desc) desc.style.display = hideText ? 'none' : 'block';
-        document.querySelectorAll('#sim3d-modal span, #sim3d-modal small').forEach(el => {
-          if (el.textContent.includes('Kéo chuột')) el.parentElement.style.display = hideText ? 'none' : 'flex';
+        document.querySelectorAll('#sim3d-modal *').forEach(el => {
+          if (el.children.length === 0 && el.textContent.includes('Kéo chuột')) {
+            el.style.display = hideText ? 'none' : '';
+          }
         });
       };
       const closeBtn = document.getElementById('btn-close-3d');
