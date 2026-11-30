@@ -332,8 +332,8 @@
     else if (currentCode === 'THAN_KINH' && currentSub === 0) {
       const receptors = [
         { x: -105, y: 0, z: 0, label: 'Thụ thể α1 (Co mạch)', c1: '#f87171', c2: '#991b1b', active: currentPhase === 0 },
-        { x: -35, y: 0, z: 0, label: 'Thụ thể β1 (Tăng nhịp tim)', c1: '#fbbf24', c2: '#b45309', active: currentPhase === 0 },
-    const list = LIBRARY[currentCode] || LIBRARY.TIM_MACH;
+    const list = Object.getOwnPropertyDescriptor(LIBRARY, currentCode)?.value || LIBRARY.TIM_MACH;
+    const model = list.at(subIdx) || list.at(0);
     const model = list.at(subIdx) || list.at(0);
       }
     }
