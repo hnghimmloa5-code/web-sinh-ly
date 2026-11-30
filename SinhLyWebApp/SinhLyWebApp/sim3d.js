@@ -116,25 +116,6 @@
       {
         name: "2. Tế bào viền dạ dày & Bơm Proton HCl",
         img: "models/te_bao_vien_da_day_bom_proton_3d",
-        phases: [
-        phases: [
-          { name: "Pha 1: Giảm PO₂ / Tăng H⁺ kích thích Thể cảnh", x: 20, y: 50, zoom: 1.8, desc: "<strong>Hóa thụ cảm thể ngoại biên (Guyton Ch.42):</strong> Thể cảnh & thể chủ nhạy cảm khi PO₂ < 60 mmHg, phát xung theo dây IX, X." },
-          { name: "Pha 2: Ion H⁺ kích thích vùng nhạy cảm hành não", x: 50, y: 50, zoom: 1.8, desc: "<strong>Hóa thụ cảm thể trung ương:</strong> CO₂ qua hàng rào máu não tạo H⁺ kích thích trực tiếp trung tâm hô hấp hành não." },
-          { name: "Pha 3: Tăng tần số & Biên độ hô hấp", x: 82, y: 50, zoom: 1.8, desc: "<strong>Điều hòa thông khí:</strong> Nhóm nơron hô hấp lưng (DRG) phát xung mạnh xuống thần kinh hoành tăng đào thải CO₂." }
-        ]
-      }
-    ],
-    TIEU_HOA: [
-      {
-        name: "1. Vi nhung mao ruột & Hấp thu SGLT1",
-        img: "models/vi_nhung_mao_ruot_sglt1_3d",
-        phases: [
-          { name: "Pha 1: Tăng diện tích hấp thu gấp 600 lần", x: 20, y: 50, zoom: 1.8, desc: "<strong>Cấu trúc niêm mạc ruột non (Guyton Ch.66):</strong> Nếp gấp Kerckring, nhung mao và vi nhung mao bờ bàn chải tối ưu hóa hấp thu." },
-          { name: "Pha 2: Đồng vận chuyển Na⁺–Glucose (SGLT1)", x: 50, y: 50, zoom: 1.8, desc: "<strong>Hấp thu tích cực thứ phát:</strong> Bơm Na⁺/K⁺ đáy bên tạo bậc thang kéo đồng thời 2 Na⁺ và 1 Glucose qua kênh SGLT1." },
-          { name: "Pha 3: Dưỡng chất vào Mao mạch & Mạch dưỡng chấp", x: 82, y: 50, zoom: 1.8, desc: "<strong>Vận chuyển về gan & bạch huyết:</strong> Đường/Axit amin vào tĩnh mạch cửa; Chylomicron mỡ vào ống dưỡng chấp trung tâm." }
-        ]
-      },
-      {
         name: "2. Tế bào viền dạ dày & Bơm Proton HCl",
         img: "models/te_bao_vien_da_day_bom_proton_3d",
         phases: [
@@ -225,11 +206,9 @@
         phases: [
           { name: "Pha 1: LH kích thích tế bào Leydig tiết Testosterone", x: 20, y: 50, zoom: 1.8, desc: "<strong>Nội tiết nam (Guyton Ch.81):</strong> Tế bào kẽ Leydig nằm ngoài ống sinh tinh bài tiết Testosterone dưới tác dụng của LH." },
           { name: "Pha 2: FSH & Testosterone kích thích tế bào Sertoli", x: 50, y: 50, zoom: 1.8, desc: "<strong>Quá trình sinh tinh:</strong> Tế bào Sertoli tạo hàng rào máu–tinh hoàn, tiết ABP giữ Testosterone cao nuôi dưỡng tinh trùng." },
-          { name: "Pha 3: Feedback âm của T3/T4 tự do", x: 82, y: 50, zoom: 1.8, desc: "<strong>Cân bằng chuyển hóa:</strong> Nồng độ T3/T4 tăng cao ức chế ngược lên tuyến yên và hạ đồi giảm tiết TSH." }
+          { name: "Pha 3: Feedback âm Testosterone & Inhibin", x: 82, y: 50, zoom: 1.8, desc: "<strong>Điều hòa ngược:</strong> Testosterone ức chế GnRH/LH; Inhibin từ tế bào Sertoli ức chế chọn lọc FSH tuyến yên." }
         ]
-      }
-    ],
-    SINH_DUC: [
+      },
       {
         name: "1. Nang noãn, Đỉnh LH phóng noãn & Hoàng thể",
         img: "models/nang_noan_phong_noan_hoang_the_3d",
