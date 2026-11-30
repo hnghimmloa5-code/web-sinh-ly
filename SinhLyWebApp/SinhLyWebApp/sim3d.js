@@ -207,11 +207,9 @@
         phases: [
           { name: "Pha 1: Hạ đồi tiết TRH qua hệ mạch cửa", x: 20, y: 50, zoom: 1.8, desc: "<strong>Chỉ huy nội tiết (Guyton Ch.76):</strong> Vùng hạ đồi bài tiết TRH theo tĩnh mạch cửa dưới đồi–yên xuống thùy trước tuyến yên." },
           { name: "Pha 2: Tuyến yên tiết TSH kích thích Nang giáp", x: 50, y: 50, zoom: 1.8, desc: "<strong>Tổng hợp T3, T4:</strong> TSH kích thích bơm Iod, iod hóa Thyroglobulin giải phóng T3 (mạnh) và T4 vào máu." },
-          { name: "Pha 3: Feedback âm của T3/T4 tự do", x: 82, y: 50, zoom: 1.8, desc: "<strong>Cân bằng chuyển hóa:</strong> Nồng độ T3/T4 tăng cao ức chế ngược lên tuyến yên và hạ đồi giảm tiết TSH." }
+          { name: "Pha 3: Feedback âm Testosterone & Inhibin", x: 82, y: 50, zoom: 1.8, desc: "<strong>Điều hòa ngược:</strong> Testosterone ức chế GnRH/LH; Inhibin từ tế bào Sertoli ức chế chọn lọc FSH tuyến yên." }
         ]
-      }
-    ],
-    SINH_DUC: [
+      },
       {
         name: "1. Nang noãn, Đỉnh LH phóng noãn & Hoàng thể",
         img: "models/nang_noan_phong_noan_hoang_the_3d",
