@@ -328,7 +328,6 @@ document.querySelectorAll('.hotspot').forEach(e => e.classList.toggle('active', 
   document.getElementById('sum-title').textContent = c.title;
   document.getElementById('sum-desc').textContent = c.desc;
   document.getElementById('sum-cnt').textContent = `${cnt} câu hỏi`;
-}
 
 function launchQuiz({ questions, quizMode, type, title, minutes }) {
   if (!questions.length) return alert('Chưa có câu hỏi phù hợp!');
