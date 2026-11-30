@@ -401,7 +401,6 @@
     }
     // 8. MÔ HÌNH ĐẶC TRƯNG CHO MÁU, TIÊU HÓA, TIẾT NIỆU, NỘI TIẾT, SINH DỤC
     else {
-      // Ống dẫn / Màng tế bào ngang rõ nét
       drawTube([{ x: -145, y: -55, z: 0 }, { x: 145, y: -55, z: 0 }], 'rgba(56,189,248,0.45)', 5, w, h);
       drawTube([{ x: -145, y: 55, z: 0 }, { x: 145, y: 55, z: 0 }], 'rgba(56,189,248,0.45)', 5, w, h);
       const colors = {
