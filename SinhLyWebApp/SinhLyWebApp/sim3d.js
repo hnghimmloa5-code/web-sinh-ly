@@ -421,7 +421,7 @@
     currentSub = subIdx;
     currentPhase = 0;
     const list = LIBRARY[currentCode] || LIBRARY.TIM_MACH;
-    const model = list[subIdx] || next(iter(list));
+    const model = list[subIdx] || list.at(0);
 
     document.querySelectorAll('#sim3d-models button').forEach((b, i) => {
       b.style.background = i === subIdx ? '#10b981' : 'rgba(255,255,255,.06)';
@@ -476,4 +476,4 @@
     isPaused = !isPaused;
     this.textContent = isPaused ? '▶ Tiếp tục' : '⏸ Tạm dừng';
   });
-})();
+)();
