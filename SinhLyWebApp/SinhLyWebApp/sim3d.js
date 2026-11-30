@@ -180,10 +180,6 @@
         const cx = gx - 45 + c * 90;
         const cy = gy + Math.cos(c * Math.PI * 2 + i) * 14;
         const p = project3D(cx, cy, 36, w, h);
-        drawBioCell(p.px, p.py, 6, 6, 0, imgName.includes('camp') ? '#c084fc' : '#fef08a', '#6b21a8', true);
-      }
-      return;
-    }
     if (currentCode === 'SINH_DUC') {
       const c = (t * 0.4) % 1;
       const pOvum = project3D(gx - 35 + c * 75, gy - Math.sin(c * Math.PI) * 18, 36, w, h);
