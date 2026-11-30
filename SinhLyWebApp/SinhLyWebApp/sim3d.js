@@ -223,6 +223,7 @@
       }
       return;
     }
+
     if (currentCode === 'SINH_DUC') {
       const c = (t * 0.4) % 1;
       const pOvum = project3D(gx - 35 + c * 75, gy - Math.sin(c * Math.PI) * 18, 36, w, h);
