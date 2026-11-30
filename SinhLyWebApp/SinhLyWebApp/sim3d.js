@@ -420,8 +420,8 @@
   function selectModel(subIdx) {
     currentSub = subIdx;
     currentPhase = 0;
-    const list = LIBRARY[currentCode] || LIBRARY.TIM_MACH;
-    const model = list[subIdx] || list.at(0);
+    const list = LIBRARY.TIM_MACH && LIBRARY[currentCode] ? LIBRARY[currentCode] : LIBRARY.TIM_MACH;
+    const model = list.at(subIdx) || list.at(0);
 
     document.querySelectorAll('#sim3d-models button').forEach((b, i) => {
       b.style.background = i === subIdx ? '#10b981' : 'rgba(255,255,255,.06)';
@@ -441,7 +441,7 @@
       b.style.background = i === idx ? 'var(--ac)' : 'rgba(255,255,255,.06)';
       b.style.color = i === idx ? '#080d17' : 'var(--tx)';
     });
-    document.getElementById('sim3d-desc').innerHTML = model.phases[idx].desc;
+    document.getElementById('sim3d-desc').innerHTML = model.phases.at(idx).desc;
     if (isPaused) renderFrame(performance.now() * 0.001);
   }
 
@@ -476,4 +476,4 @@
     isPaused = !isPaused;
     this.textContent = isPaused ? '▶ Tiếp tục' : '⏸ Tạm dừng';
   });
-)();
+})();
