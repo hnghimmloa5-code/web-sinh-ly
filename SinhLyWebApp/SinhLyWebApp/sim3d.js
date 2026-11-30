@@ -292,7 +292,6 @@
     cancelAnimationFrame(animId);
     animate(0);
   };
-
   document.getElementById('btn-close-3d').addEventListener('click', () => {
     cancelAnimationFrame(animId);
     document.getElementById('sim3d-modal').classList.add('hidden');

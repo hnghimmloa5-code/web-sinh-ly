@@ -252,7 +252,6 @@ function submit() {
   document.getElementById('res-err').textContent = `${tot - ok}`;
   document.getElementById('res-time').textContent = `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
   updateWrongBadges();
-  go('screen-result');
 }
 
 document.querySelectorAll('.hotspot').forEach(b => b.addEventListener('click', () => pick(b.dataset.ch)));
